@@ -112,6 +112,7 @@ def careers_url(ats):
             "ashby": f"https://jobs.ashbyhq.com/{s}", "smartrecruiters": f"https://jobs.smartrecruiters.com/{s}",
             "workable": f"https://apply.workable.com/{s}/", "bamboohr": f"https://{s}.bamboohr.com/careers",
             "recruitee": f"https://{s}.recruitee.com/", "breezy": f"https://{s}.breezy.hr/",
+            "rippling": f"https://ats.rippling.com/{s}/jobs", "gem": f"https://jobs.gem.com/{s}",
             "workday": f"https://{ats.get('host')}/en-US/{ats.get('site')}"}[p]
 
 
@@ -126,6 +127,8 @@ LINKS = [
     (r"([a-z0-9-]+)\.bamboohr\.com", lambda m: board("bamboohr", slug=m[0].lower())),
     (r"([a-z0-9-]+)\.recruitee\.com", lambda m: board("recruitee", slug=m[0].lower())),
     (r"([a-z0-9-]+)\.breezy\.hr", lambda m: board("breezy", slug=m[0].lower())),
+    (r"ats\.rippling\.com/([a-z0-9_-]+)", lambda m: board("rippling", slug=m[0].lower())),
+    (r"jobs\.gem\.com/([a-z0-9_-]+)", lambda m: board("gem", slug=m[0].lower())),
     (r"([a-z0-9-]+\.wd\d+\.myworkdayjobs\.com)/(?:[a-z]{2}-[A-Z]{2}/)?([A-Za-z0-9_-]+)", lambda m: try_workday(m[0], m[1])),
 ]
 LINKS = [(re.compile(rx, re.I), fn) for rx, fn in LINKS]
@@ -209,36 +212,75 @@ INDEX_PATTERNS = [
     ("bamboohr", "*.bamboohr.com", r"//([a-z0-9-]+)\.bamboohr\.com"),
     ("recruitee", "*.recruitee.com", r"//([a-z0-9-]+)\.recruitee\.com"),
     ("breezy", "*.breezy.hr", r"//([a-z0-9-]+)\.breezy\.hr"),
+    ("rippling", "ats.rippling.com/*", r"rippling\.com/([a-z0-9_-]+)"),
+    ("gem", "jobs.gem.com/*", r"gem\.com/([a-z0-9_-]+)"),
 ]
+INDEX_TIMEOUT = 240   # seconds; the web index can be slow to answer a big page
+
+
+def _index_get(url):
+    """One page from Common Crawl's index, retrying patiently: it is a free service under heavy load."""
+    for attempt in range(6):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": crawl.UA})
+            with urllib.request.urlopen(req, timeout=INDEX_TIMEOUT) as r:
+                body = r.read().decode("utf-8", "replace")
+            time.sleep(1)   # be polite between pages
+            return body
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                return ""     # no captures for this pattern in this crawl
+        except Exception:
+            pass
+        time.sleep(15 * (attempt + 1))
+    return None
+
+
+def index_slugs(only=None, crawls=2, max_pages=0, minutes=0, log=print):
+    """{(platform, slug)} for every job board seen in the latest Common Crawl crawls.
+
+    Reads every index page (or max_pages), starting at a different page each month so that a run
+    cut short by `minutes` still covers new ground next time."""
+    coll = _json("https://index.commoncrawl.org/collinfo.json") or []
+    if not coll:
+        log("Common Crawl index not reachable; skipping")
+        return set()
+    out, t0 = set(), time.time()
+    for c in coll[:crawls]:
+        api = c["cdx-api"]
+        for platform, pattern, rx in INDEX_PATTERNS:
+            if only and platform != only:
+                continue
+            rx = re.compile(rx, re.I)
+            q = urllib.parse.urlencode({"url": pattern, "output": "json", "fl": "url"})
+            try:
+                pages = int(json.loads(_index_get(f"{api}?{q}&showNumPages=true") or "{}").get("pages", 1) or 1)
+            except ValueError:
+                pages = 1
+            if max_pages:
+                pages = min(pages, max_pages)
+            start = (time.gmtime().tm_mon * 37) % pages
+            before, read, failed = len(out), 0, 0
+            for k in range(pages):
+                if minutes and time.time() - t0 > minutes * 60:
+                    log(f"  time budget reached; stopping the index read")
+                    break
+                text = _index_get(f"{api}?{q}&page={(start + k) % pages}")
+                if text is None:
+                    failed += 1
+                    continue
+                read += 1
+                for line in text.splitlines():
+                    m = rx.search(line)
+                    if m and m.group(1).lower() not in SKIP_SLUGS:
+                        out.add((platform, m.group(1).lower() if platform != "ashby" else urllib.parse.unquote(m.group(1))))
+            log(f"  {c['id']} {pattern}: {len(out) - before} new boards ({read} of {pages} index pages read, {failed} failed)")
+    return out
 
 
 def index_boards(max_pages):
     """{(platform, slug)} for every board seen in the latest Common Crawl index."""
-    coll = _json("https://index.commoncrawl.org/collinfo.json")
-    if not coll:
-        print("Common Crawl index not reachable; skipping")
-        return set()
-    api = coll[0]["cdx-api"]
-    out = set()
-    for platform, pattern, rx in INDEX_PATTERNS:
-        rx = re.compile(rx, re.I)
-        q = urllib.parse.urlencode({"url": pattern, "output": "json", "fl": "url"})
-        meta = _json(f"{api}?{q}&showNumPages=true") or {}
-        pages = min(int(meta.get("pages", 1) or 1), max_pages)
-        before = len(out)
-        for page in range(pages):
-            text = None
-            for attempt in range(4):
-                text = _text(f"{api}?{q}&page={page}")
-                if text is not None:
-                    break
-                time.sleep(5 * (attempt + 1))   # the index asks clients to slow down when busy
-            for line in (text or "").splitlines():
-                m = rx.search(line)
-                if m and m.group(1).lower() not in SKIP_SLUGS:
-                    out.add((platform, m.group(1).lower() if platform != "ashby" else urllib.parse.unquote(m.group(1))))
-        print(f"  {pattern}: {len(out) - before} boards ({pages} index pages)")
-    return out
+    return index_slugs(None, crawls=1, max_pages=max_pages)
 
 
 def board_name(ats, fallback):

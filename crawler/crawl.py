@@ -32,8 +32,10 @@ import json
 import os
 import re
 import sys
+import threading
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
@@ -56,6 +58,21 @@ LISTS = {
 }
 
 
+# At most this many requests at once to one job-board system; more and they start refusing ("429").
+HOST_LIMITS = {"api.lever.co": 6, "apply.workable.com": 4, "api.ashbyhq.com": 12, "boards-api.greenhouse.io": 16,
+               "bamboohr": 8, "api.rippling.com": 8, "api.gem.com": 8, "api.smartrecruiters.com": 8}
+_SEMS, _SEM_LOCK = {}, threading.Lock()
+
+
+def _host_slot(url):
+    host = urllib.parse.urlparse(url).netloc.lower()
+    host = "bamboohr" if host.endswith(".bamboohr.com") else host
+    with _SEM_LOCK:
+        if host not in _SEMS:
+            _SEMS[host] = threading.BoundedSemaphore(HOST_LIMITS.get(host, 16))
+        return _SEMS[host]
+
+
 def http_json(url, body=None, headers=None, tries=3):
     data = None
     h = {"User-Agent": UA, "Accept": "application/json"}
@@ -68,12 +85,20 @@ def http_json(url, body=None, headers=None, tries=3):
     for attempt in range(tries):
         try:
             req = urllib.request.Request(url, data=data, headers=h)
-            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-                return json.loads(r.read().decode("utf-8", "replace"))
+            with _host_slot(url):
+                with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+                    return json.loads(r.read().decode("utf-8", "replace"))
         except urllib.error.HTTPError as e:
             if e.code in (404, 410):
                 raise
             last = e
+            if e.code in (429, 503):   # "too many requests": wait as long as the server asks, then retry
+                try:
+                    wait = int(e.headers.get("Retry-After") or 0)
+                except ValueError:
+                    wait = 0
+                time.sleep(min(60, max(wait, 5 * (attempt + 1))))
+                continue
         except Exception as e:  # network hiccup: back off and retry
             last = e
         time.sleep(2 * (attempt + 1))
@@ -342,6 +367,35 @@ def merge_aggregator(c, board_jobs):
     return merged, None
 
 
+def rippling(ats):
+    # Rippling lists a job once per location; merge them.
+    d = http_json(f"https://api.rippling.com/platform/api/ats/v1/board/{ats['slug']}/jobs")
+    by = {}
+    for j in d if isinstance(d, list) else []:
+        k = j.get("uuid") or j.get("url")
+        loc = (j.get("workLocation") or {}).get("label") or ""
+        if re.fullmatch(r"[A-Z]{2}", loc):
+            loc += ", US"   # sometimes only the state is given
+        if k in by:
+            if loc and loc not in by[k]["locs"]:
+                by[k]["locs"].append(loc)
+            continue
+        by[k] = {"j": j, "locs": [loc] if loc else []}
+    return [job(v["j"].get("name"), "; ".join(v["locs"]), (v["j"].get("department") or {}).get("label"),
+                v["j"].get("url"), "") for v in by.values()]
+
+
+def gem(ats):
+    d = http_json(f"https://api.gem.com/job_board/v0/{ats['slug']}/job_posts/")
+    out = []
+    for j in d if isinstance(d, list) else []:
+        locs = [(o.get("location") or {}).get("name") for o in j.get("offices") or []] or [(j.get("location") or {}).get("name")]
+        loc = "; ".join(dict.fromkeys(l for l in locs if l)) or ("Remote" if j.get("location_type") == "remote" else "")
+        out.append(job(j.get("title"), loc, ", ".join(x.get("name", "") for x in j.get("departments") or []),
+                       j.get("absolute_url"), j.get("first_published_at") or j.get("created_at")))
+    return out
+
+
 def _place(*parts):
     return ", ".join(p for p in parts if p and isinstance(p, str))
 
@@ -390,7 +444,7 @@ def breezy(ats):
 
 
 ADAPTERS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby,
-            "smartrecruiters": smartrecruiters, "workday": workday, "workable": workable, "bamboohr": bamboohr, "recruitee": recruitee, "breezy": breezy}
+            "smartrecruiters": smartrecruiters, "workday": workday, "workable": workable, "bamboohr": bamboohr, "recruitee": recruitee, "breezy": breezy, "rippling": rippling, "gem": gem}
 
 
 def crawl_company(c):
@@ -529,12 +583,37 @@ def write_site(companies=None, list_name="main"):
         geo.place_jobs(c["jobs"])
     json.dump(geo.anchors(), open(os.path.join(DATA, "places.json"), "w"), separators=(",", ":"), ensure_ascii=False)
     slim = {n: {"jobs": c["jobs"]} for n, c in jobs["companies"].items()}
+    if list_name == "startups":
+        slim = {n: _compact(c["jobs"]) for n, c in jobs["companies"].items()}
     json.dump(nan_safe({"generated": jobs["generated"], "first_run": first, "meta": meta, "companies": slim,
                "changes": [{k: v for k, v in c.items() if k in ("date", "added", "removed")} for c in changes]}),
               open(os.path.join(DATA, F["site"]), "w"), separators=(",", ":"), ensure_ascii=False)
     if list_name == "main":
         write_feed(jobs)
         write_site(None, "startups")   # the startups page also shows the small biotech companies
+
+
+def _compact(jobs):
+    """A smaller form of one company's jobs for the big startups page (index.html expands it again):
+    the web address every job shares is stored once ("u"), "first seen" only when it differs from the
+    posting date, short department names and rounded map points."""
+    import os.path as _p
+    urls = [j.get("url") or "" for j in jobs]
+    pre = _p.commonprefix(urls) if len(urls) > 1 else ""
+    pre = pre[:pre.rfind("/") + 1] if "/" in pre else ""
+    out = []
+    for j in jobs:
+        k = {"title": j.get("title"), "location": j.get("location"), "url": (j.get("url") or "")[len(pre):]}
+        if j.get("posted"):
+            k["posted"] = j["posted"]
+        if j.get("first_seen") and j.get("first_seen") != j.get("posted"):
+            k["first_seen"] = j["first_seen"]
+        if j.get("department"):
+            k["department"] = j["department"][:40]
+        if j.get("geo"):
+            k["geo"] = [[round(a, 2), round(b, 2)] for a, b in j["geo"]]
+        out.append(k)
+    return {"u": pre, "jobs": out} if len(pre) > 12 else {"jobs": out}
 
 
 def _with_small_biotech(companies, jobs):

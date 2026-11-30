@@ -199,19 +199,27 @@ is only "United States" can't be placed and appear only in state searches. To te
 
 A second page lists jobs at US startups and small companies in every field (engineering, sales,
 marketing, operations, finance, science and more). It has its own company list, `data/startups.json`,
-built monthly by the **Find startups** workflow (`crawler/startups.py`) from:
-- Y Combinator's public company directory (the open [yc-oss](https://github.com/yc-oss/api) copy):
-  every active company that is hiring, found through a job-board link on its website or its YC name;
-- [Common Crawl](https://commoncrawl.org)'s open web index: every public board on Greenhouse, Lever,
-  Ashby, Workable, BambooHR, Recruitee and Breezy;
-- `crawler/startup_candidates.txt`: companies you add (`Name|website`, one per line).
+built monthly by the **Find startups** workflow (`crawler/startups.py`):
+
+1. One job per job-board system (Greenhouse, Lever, Ashby, Workable, BambooHR, Recruitee, Breezy,
+   Rippling, Gem), all running at once. Each reads its system's part of
+   [Common Crawl](https://commoncrawl.org)'s open web index for the two latest crawls (up to 200
+   minutes, starting at a different place each month), adds the boards remembered from earlier runs
+   in `data/boards/`, and checks every board.
+2. A final job adds Y Combinator's active companies (the open [yc-oss](https://github.com/yc-oss/api)
+   copy of its directory) and `crawler/startup_candidates.txt` (`Name|website`, one per line), merges
+   everything and starts a crawl.
 
 A company is kept if it has a US job and at most 100 openings in all (set the repository variable
 `STARTUP_MAX_JOBS` to change that), and it isn't a large company on the biotech list. The small
-companies on the biotech list appear on the startups page too. The daily crawl reads the startup
-boards after the biotech ones (`crawl.py --list startups`); a problem there never holds up the biotech
-page. `crawler/make_startups_page.py` writes `startups/index.html` from `index.html`, so edit only
-`index.html`; the field list for the startups page is in that script.
+companies on the biotech list appear on the startups page too.
+
+The daily crawl reads the startup boards after the biotech ones (`crawl.py --list startups`); a
+problem there never holds up the biotech page. Requests to each job-board system are limited
+(`HOST_LIMITS` in `crawler/crawl.py`) and retried after a "too many requests" answer, so the systems
+don't start refusing. The startups data is stored in a compact form (`_compact` in `crawl.py`) that
+the page expands. `crawler/make_startups_page.py` writes `startups/index.html` from `index.html`, so
+edit only `index.html`; the startups page's field list is in that script.
 
 ## Finding more companies
 

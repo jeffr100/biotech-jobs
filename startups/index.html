@@ -438,6 +438,8 @@ function load(d){
   for(const [name,c] of Object.entries(d.companies)){
     const m=meta[name]||{};
     for(const j of c.jobs){
+      if(c.u)j.url=c.u+j.url;                       // compact form (startups page): shared address prefix
+      if(!j.first_seen)j.first_seen=j.posted||FIRST;  // and "first seen" left out when it equals the posting date
       const lv=level(j.title);
       ALL.push({...j,co:name,size:m.size||'small',yc:m.yc||'',from:j.source==='aggregator'?'aggregator':'board',reg:region(j.location||''),lv,
         fld:FIELDS.map((f,i)=>f.rx.test(j.title+' '+(j.department||''))?i:-1).filter(i=>i>=0),

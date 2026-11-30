@@ -1,48 +1,74 @@
 name: Find startups
 # Builds the company list for the /startups/ page: US startups and small companies in every field.
 # Runs on the 3rd of each month, or by hand (Actions > Find startups > Run workflow).
-#  - Y Combinator's public company directory: every active company that is hiring
-#  - Common Crawl's open web index: every public job board on Greenhouse, Lever, Ashby, Workable,
-#    BambooHR, Recruitee and Breezy, keeping employers with US jobs and at most 100 openings
-#  - crawler/startup_candidates.txt: companies you add by hand (Name|website)
-# Then it starts the daily crawl so the new companies' jobs appear right away.
+#  1. One job per job-board system, all at once: reads that system's part of Common Crawl's open web
+#     index (its two latest crawls), adds the boards remembered from earlier runs (data/boards/),
+#     and keeps employers with a US job and at most 100 openings.
+#  2. A final job adds Y Combinator's active companies and crawler/startup_candidates.txt, merges
+#     everything into data/startups.json, and starts the daily crawl so the new jobs appear today.
 on:
   schedule:
     - cron: "41 7 3 * *"
   workflow_dispatch:
     inputs:
-      index:
-        description: "Also take every board from Common Crawl's web index (adds an hour or two)"
-        type: boolean
-        default: true
       limit:
-        description: "Check at most this many companies/boards per source (blank = all; for a quick test)"
+        description: "Check at most this many boards/companies per source (blank = all; for a quick test)"
         type: string
         default: ""
 permissions:
   contents: write
   actions: write
-concurrency: { group: discover, cancel-in-progress: false }
+concurrency: { group: find-startups, cancel-in-progress: false }
 jobs:
-  find:
+  boards:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        system: [greenhouse, lever, ashby, workable, bamboohr, recruitee, breezy, rippling, gem]
     env:
       STARTUP_MAX_JOBS: ${{ vars.STARTUP_MAX_JOBS }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
-      - name: Find startups and small companies
+      - name: Find small US employers on ${{ matrix.system }}
         run: >
-          python3 crawler/startups.py
-          ${{ (github.event_name == 'schedule' || inputs.index) && '--index' || '' }}
-          ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
+          mkdir -p found &&
+          python3 crawler/startups.py --boards ${{ matrix.system }} --out found/${{ matrix.system }}.json
+          --minutes 200 ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: found-${{ matrix.system }}
+          path: |
+            found/
+            data/boards/${{ matrix.system }}.txt
+          if-no-files-found: ignore
+  merge:
+    needs: boards
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      STARTUP_MAX_JOBS: ${{ vars.STARTUP_MAX_JOBS }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "found-*", path: results, merge-multiple: true }
+      - name: Merge into the startups list (with Y Combinator and your list)
+        run: |
+          mkdir -p data/boards results/found
+          if [ -d results/data/boards ]; then cp results/data/boards/*.txt data/boards/ 2>/dev/null || true; fi
+          python3 crawler/startups.py --merge results/found ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
       - name: Commit the startups list
         run: |
           git config user.name "jobs-crawler"
           git config user.email "jobs-crawler@users.noreply.github.com"
-          git add data/startups.json data/startups-report.json
+          git add data/startups.json data/startups-report.json data/boards/
           git diff --cached --quiet || git commit -m "Update the startups list"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
       - name: Crawl now so the jobs appear today

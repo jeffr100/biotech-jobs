@@ -50,7 +50,7 @@ jobs:
     needs: when
     if: ${{ needs.when.outputs.go == 'true' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 330
     # Each attempt uploads the site under its own name, so re-running a run never leaves
     # two "github-pages" uploads for the publish step to choose between.
     outputs:
@@ -95,9 +95,9 @@ jobs:
       - name: Crawl startup job boards (the /startups/ page)
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
         continue-on-error: true   # a problem here never stops the biotech site from updating
-        timeout-minutes: 90
+        timeout-minutes: 150
         run: |
-          if [ -f data/startups.json ]; then python3 crawler/crawl.py --list startups --workers 24 | tail -n 5
+          if [ -f data/startups.json ]; then python3 crawler/crawl.py --list startups --workers 48 | tail -n 5
           else echo "No startups list yet: run the 'Find startups' workflow."; fi
       - name: Write digest and publish to newsletter / WordPress (if configured)
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
