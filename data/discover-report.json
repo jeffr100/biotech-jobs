@@ -1,333 +1,74 @@
 {
- "boards_found": [
-  {
-   "name": "Direct Biologics",
-   "board": {
-    "platform": "workable",
-    "slug": "direct-biologics"
-   },
-   "us_jobs": 4,
-   "bio_jobs": 2
-  },
-  {
-   "name": "Techcyte",
-   "board": {
-    "platform": "bamboohr",
-    "slug": "techcyte"
-   },
-   "us_jobs": 1,
-   "bio_jobs": 1
-  }
- ],
+ "boards_found": [],
  "added": [
   {
-   "name": "Startresearch",
+   "name": "Allucent",
    "board": {
-    "platform": "bamboohr",
-    "slug": "startresearch"
+    "platform": "workable",
+    "slug": "allucent"
    },
-   "us_jobs": 80,
-   "bio_jobs": 66,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Niramedical",
-   "board": {
-    "platform": "ashby",
-    "slug": "niramedical"
-   },
-   "us_jobs": 18,
-   "bio_jobs": 8,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Pluralis Research",
-   "board": {
-    "platform": "ashby",
-    "slug": "pluralis-research"
-   },
-   "us_jobs": 11,
-   "bio_jobs": 6,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Terrestrialbio",
-   "board": {
-    "platform": "ashby",
-    "slug": "terrestrialbio"
-   },
-   "us_jobs": 13,
-   "bio_jobs": 5,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Proteinsourcesmill",
-   "board": {
-    "platform": "bamboohr",
-    "slug": "proteinsourcesmill"
-   },
-   "us_jobs": 3,
-   "bio_jobs": 3,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Therapycare",
-   "board": {
-    "platform": "bamboohr",
-    "slug": "therapycare"
-   },
-   "us_jobs": 22,
+   "us_jobs": 7,
    "bio_jobs": 20,
    "from": "commoncrawl"
   },
   {
-   "name": "Mintdrugs",
+   "name": "Oicr",
    "board": {
     "platform": "bamboohr",
-    "slug": "mintdrugs"
+    "slug": "oicr"
    },
-   "us_jobs": 20,
-   "bio_jobs": 17,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Bostonanalytical",
-   "board": {
-    "platform": "bamboohr",
-    "slug": "bostonanalytical"
-   },
-   "us_jobs": 12,
-   "bio_jobs": 5,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Loyal",
-   "board": {
-    "platform": "greenhouse",
-    "slug": "loyal36"
-   },
-   "us_jobs": 4,
-   "bio_jobs": 3,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Main Street Health",
-   "board": {
-    "platform": "greenhouse",
-    "slug": "mainstreethealth"
-   },
-   "us_jobs": 11,
-   "bio_jobs": 11,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Knownwell",
-   "board": {
-    "platform": "ashby",
-    "slug": "knownwell"
-   },
-   "us_jobs": 7,
+   "us_jobs": 8,
    "bio_jobs": 4,
    "from": "commoncrawl"
   },
   {
-   "name": "Pharmdondemand",
+   "name": "Awanuiteam",
    "board": {
     "platform": "bamboohr",
-    "slug": "pharmdondemand"
+    "slug": "awanuiteam"
    },
-   "us_jobs": 33,
-   "bio_jobs": 30,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Oxfordbiotherapeutics",
-   "board": {
-    "platform": "bamboohr",
-    "slug": "oxfordbiotherapeutics"
-   },
-   "us_jobs": 4,
+   "us_jobs": 7,
    "bio_jobs": 3,
    "from": "commoncrawl"
   },
   {
-   "name": "Empower Pharmacy",
-   "board": {
-    "platform": "greenhouse",
-    "slug": "empowerpharmacy"
-   },
-   "us_jobs": 56,
-   "bio_jobs": 26,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Genezen",
-   "board": {
-    "platform": "greenhouse",
-    "slug": "genezenlabs"
-   },
-   "us_jobs": 26,
-   "bio_jobs": 10,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Self Financial",
-   "board": {
-    "platform": "greenhouse",
-    "slug": "selffinancial"
-   },
-   "us_jobs": 10,
-   "bio_jobs": 3,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "West Cancer Center",
-   "board": {
-    "platform": "greenhouse",
-    "slug": "westcancercenter"
-   },
-   "us_jobs": 32,
-   "bio_jobs": 10,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Montu Uk",
-   "board": {
-    "platform": "ashby",
-    "slug": "montu-uk"
-   },
-   "us_jobs": 7,
-   "bio_jobs": 14,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Rditrials",
-   "board": {
-    "platform": "workable",
-    "slug": "rditrials"
-   },
-   "us_jobs": 7,
-   "bio_jobs": 5,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Balancetreatment",
+   "name": "Cnas",
    "board": {
     "platform": "bamboohr",
-    "slug": "balancetreatment"
+    "slug": "cnas"
    },
    "us_jobs": 10,
+   "bio_jobs": 4,
+   "from": "commoncrawl"
+  },
+  {
+   "name": "Cardioscan",
+   "board": {
+    "platform": "bamboohr",
+    "slug": "cardioscan"
+   },
+   "us_jobs": 9,
+   "bio_jobs": 4,
+   "from": "commoncrawl"
+  },
+  {
+   "name": "Celcuity",
+   "board": {
+    "platform": "bamboohr",
+    "slug": "celcuity"
+   },
+   "us_jobs": 13,
    "bio_jobs": 8,
    "from": "commoncrawl"
   },
   {
-   "name": "Aisobservers",
+   "name": "Cerula Care",
    "board": {
-    "platform": "bamboohr",
-    "slug": "aisobservers"
-   },
-   "us_jobs": 16,
-   "bio_jobs": 5,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Squadhealth",
-   "board": {
-    "platform": "ashby",
-    "slug": "squadhealth"
-   },
-   "us_jobs": 7,
-   "bio_jobs": 4,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Tct",
-   "board": {
-    "platform": "bamboohr",
-    "slug": "tct"
-   },
-   "us_jobs": 8,
-   "bio_jobs": 3,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Mostdfw",
-   "board": {
-    "platform": "bamboohr",
-    "slug": "mostdfw"
-   },
-   "us_jobs": 8,
-   "bio_jobs": 3,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Deciphex",
-   "board": {
-    "platform": "bamboohr",
-    "slug": "deciphex"
+    "platform": "greenhouse",
+    "slug": "cerulacare"
    },
    "us_jobs": 4,
    "bio_jobs": 4,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Okaneconsultants",
-   "board": {
-    "platform": "bamboohr",
-    "slug": "okaneconsultants"
-   },
-   "us_jobs": 8,
-   "bio_jobs": 3,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Pharmacy1Sthealth",
-   "board": {
-    "platform": "ashby",
-    "slug": "pharmacy1sthealth"
-   },
-   "us_jobs": 29,
-   "bio_jobs": 24,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Headlands Research",
-   "board": {
-    "platform": "greenhouse",
-    "slug": "headlandsresearch"
-   },
-   "us_jobs": 61,
-   "bio_jobs": 47,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Lynx Analytics",
-   "board": {
-    "platform": "greenhouse",
-    "slug": "lynxanalytics"
-   },
-   "us_jobs": 5,
-   "bio_jobs": 3,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Phil",
-   "board": {
-    "platform": "ashby",
-    "slug": "phil"
-   },
-   "us_jobs": 22,
-   "bio_jobs": 10,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Hims And Hers",
-   "board": {
-    "platform": "ashby",
-    "slug": "hims-and-hers"
-   },
-   "us_jobs": 128,
-   "bio_jobs": 55,
    "from": "commoncrawl"
   }
  ],

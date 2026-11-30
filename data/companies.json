@@ -644,6 +644,16 @@
   "website": "allogene.com"
  },
  {
+  "name": "Allucent",
+  "careers": "https://apply.workable.com/allucent/",
+  "ats": {
+   "platform": "workable",
+   "slug": "allucent"
+  },
+  "origin": "commoncrawl",
+  "size": "small"
+ },
+ {
   "name": "ALMA 3-Dx",
   "careers": "",
   "ats": null,
@@ -1561,6 +1571,16 @@
   "careers": "",
   "ats": null,
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "Awanuiteam",
+  "careers": "https://awanuiteam.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "awanuiteam"
+  },
+  "origin": "commoncrawl",
   "size": "small"
  },
  {
@@ -2730,6 +2750,16 @@
   "size": "small"
  },
  {
+  "name": "Cardioscan",
+  "careers": "https://cardioscan.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "cardioscan"
+  },
+  "origin": "commoncrawl",
+  "size": "small"
+ },
+ {
   "name": "Cardurion Pharmaceuticals",
   "careers": "",
   "ats": null,
@@ -2830,6 +2860,16 @@
   "careers": "",
   "ats": null,
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "Celcuity",
+  "careers": "https://celcuity.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "celcuity"
+  },
+  "origin": "commoncrawl",
   "size": "small"
  },
  {
@@ -3034,6 +3074,16 @@
   "careers": "",
   "ats": null,
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "Cerula Care",
+  "careers": "https://job-boards.greenhouse.io/cerulacare",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "cerulacare"
+  },
+  "origin": "commoncrawl",
   "size": "small"
  },
  {
@@ -3274,6 +3324,16 @@
   "careers": "",
   "ats": null,
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "Cnas",
+  "careers": "https://cnas.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "cnas"
+  },
+  "origin": "commoncrawl",
   "size": "small"
  },
  {
@@ -8341,6 +8401,16 @@
   "origin": "clinical-trial-sponsor",
   "size": "small",
   "website": "odysseytx.com"
+ },
+ {
+  "name": "Oicr",
+  "careers": "https://oicr.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "oicr"
+  },
+  "origin": "commoncrawl",
+  "size": "small"
  },
  {
   "name": "Okaneconsultants",
