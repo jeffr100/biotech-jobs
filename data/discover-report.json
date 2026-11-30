@@ -1,74 +1,120 @@
 {
- "boards_found": [],
+ "boards_found": [
+  {
+   "name": "Zymeworks",
+   "board": {
+    "platform": "rippling",
+    "slug": "zymeworks-careers"
+   },
+   "us_jobs": 2,
+   "bio_jobs": 3
+  }
+ ],
  "added": [
   {
-   "name": "Allucent",
+   "name": "Terray Therapeutics",
+   "board": {
+    "platform": "rippling",
+    "slug": "terraytx"
+   },
+   "us_jobs": 6,
+   "bio_jobs": 5
+  },
+  {
+   "name": "Seven Bridges",
    "board": {
     "platform": "workable",
-    "slug": "allucent"
+    "slug": "velsera"
    },
-   "us_jobs": 7,
-   "bio_jobs": 20,
+   "us_jobs": 3,
+   "bio_jobs": 1
+  },
+  {
+   "name": "Function Health",
+   "board": {
+    "platform": "gem",
+    "slug": "function-health"
+   },
+   "us_jobs": 21,
+   "bio_jobs": 1
+  },
+  {
+   "name": "Rancho Biosciences",
+   "board": {
+    "platform": "rippling",
+    "slug": "rancho-biosciences"
+   },
+   "us_jobs": 2,
+   "bio_jobs": 2
+  },
+  {
+   "name": "Secretome Therapeutics",
+   "board": {
+    "platform": "rippling",
+    "slug": "secretome-therapeutics"
+   },
+   "us_jobs": 5,
+   "bio_jobs": 4,
    "from": "commoncrawl"
   },
   {
-   "name": "Oicr",
+   "name": "Mydnainc",
    "board": {
-    "platform": "bamboohr",
-    "slug": "oicr"
+    "platform": "rippling",
+    "slug": "mydnainc"
    },
    "us_jobs": 8,
    "bio_jobs": 4,
    "from": "commoncrawl"
   },
   {
-   "name": "Awanuiteam",
+   "name": "Advanced Medaesthetic Partners Inc",
    "board": {
-    "platform": "bamboohr",
-    "slug": "awanuiteam"
+    "platform": "rippling",
+    "slug": "advanced-medaesthetic-partners-inc"
    },
-   "us_jobs": 7,
+   "us_jobs": 53,
+   "bio_jobs": 52,
+   "from": "commoncrawl"
+  },
+  {
+   "name": "Alto Neuroscience Inc",
+   "board": {
+    "platform": "rippling",
+    "slug": "alto-neuroscience-inc"
+   },
+   "us_jobs": 12,
+   "bio_jobs": 6,
+   "from": "commoncrawl"
+  },
+  {
+   "name": "Nabla Bio",
+   "board": {
+    "platform": "gem",
+    "slug": "nabla-bio"
+   },
+   "us_jobs": 3,
    "bio_jobs": 3,
    "from": "commoncrawl"
   },
   {
-   "name": "Cnas",
+   "name": "Psomagen",
    "board": {
-    "platform": "bamboohr",
-    "slug": "cnas"
+    "platform": "rippling",
+    "slug": "psomagen"
    },
-   "us_jobs": 10,
+   "us_jobs": 5,
    "bio_jobs": 4,
    "from": "commoncrawl"
   },
   {
-   "name": "Cardioscan",
-   "board": {
-    "platform": "bamboohr",
-    "slug": "cardioscan"
-   },
-   "us_jobs": 9,
-   "bio_jobs": 4,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Celcuity",
-   "board": {
-    "platform": "bamboohr",
-    "slug": "celcuity"
-   },
-   "us_jobs": 13,
-   "bio_jobs": 8,
-   "from": "commoncrawl"
-  },
-  {
-   "name": "Cerula Care",
+   "name": "Parallel",
    "board": {
     "platform": "greenhouse",
-    "slug": "cerulacare"
+    "slug": "parallellearning"
    },
-   "us_jobs": 4,
-   "bio_jobs": 4,
+   "us_jobs": 33,
+   "bio_jobs": 12,
    "from": "commoncrawl"
   }
  ],
@@ -1185,7 +1231,6 @@
   "YourChoice Therapeutics",
   "Zenick.lab",
   "Zevra Therapeutics",
-  "Zymeworks",
   "Zymo Research",
   "Castle Biosciences",
   "Exagen",
@@ -1207,12 +1252,10 @@
   "Astellas",
   "BioMarin",
   "EvolutionaryScale",
-  "Terray Therapeutics",
   "Atomwise",
   "Schrodinger",
   "Certara",
   "DNAnexus",
-  "Seven Bridges",
   "Form Bio",
   "Broad Institute",
   "Fred Hutchinson Cancer Center",
@@ -1288,7 +1331,6 @@
   "Sherlock Biosciences",
   "Inflammatix",
   "Prenuvo",
-  "Function Health",
   "Nebula Genomics",
   "Gencove",
   "Regeneron Genetics Center",
@@ -1309,7 +1351,6 @@
   "Aetion",
   "Thread",
   "Saama",
-  "Rancho Biosciences",
   "Basepair",
   "Partek",
   "Genedata",

@@ -366,6 +366,16 @@
   "size": "small"
  },
  {
+  "name": "Advanced Medaesthetic Partners Inc",
+  "careers": "https://ats.rippling.com/advanced-medaesthetic-partners-inc/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "advanced-medaesthetic-partners-inc"
+  },
+  "origin": "commoncrawl",
+  "size": "small"
+ },
+ {
   "name": "AdvanCell",
   "careers": "https://jobs.lever.co/advancell",
   "ats": {
@@ -749,6 +759,16 @@
   "careers": "",
   "ats": null,
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "Alto Neuroscience Inc",
+  "careers": "https://ats.rippling.com/alto-neuroscience-inc/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "alto-neuroscience-inc"
+  },
+  "origin": "commoncrawl",
   "size": "small"
  },
  {
@@ -5055,6 +5075,17 @@
   "size": "small"
  },
  {
+  "name": "Function Health",
+  "careers": "https://jobs.gem.com/function-health",
+  "ats": {
+   "platform": "gem",
+   "slug": "function-health"
+  },
+  "origin": "finder",
+  "website": "functionhealth.com",
+  "size": "small"
+ },
+ {
   "name": "Galatea Bio",
   "careers": "https://jobs.lever.co/galatea",
   "ats": {
@@ -7836,6 +7867,16 @@
   "size": "small"
  },
  {
+  "name": "Mydnainc",
+  "careers": "https://ats.rippling.com/mydnainc/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "mydnainc"
+  },
+  "origin": "commoncrawl",
+  "size": "small"
+ },
+ {
   "name": "MyOme",
   "careers": "https://job-boards.greenhouse.io/myome",
   "ats": {
@@ -7868,6 +7909,16 @@
    "slug": "npowermedicine"
   },
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "Nabla Bio",
+  "careers": "https://jobs.gem.com/nabla-bio",
+  "ats": {
+   "platform": "gem",
+   "slug": "nabla-bio"
+  },
+  "origin": "commoncrawl",
   "size": "small"
  },
  {
@@ -8936,6 +8987,16 @@
   "size": "small"
  },
  {
+  "name": "Parallel",
+  "careers": "https://job-boards.greenhouse.io/parallellearning",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "parallellearning"
+  },
+  "origin": "commoncrawl",
+  "size": "small"
+ },
+ {
   "name": "PAREXEL",
   "careers": "https://www.parexel.com/",
   "ats": null,
@@ -9597,6 +9658,16 @@
   "size": "small"
  },
  {
+  "name": "Psomagen",
+  "careers": "https://ats.rippling.com/psomagen/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "psomagen"
+  },
+  "origin": "commoncrawl",
+  "size": "small"
+ },
+ {
   "name": "PT. Prodia Stem Cell Indonesia",
   "careers": "",
   "ats": null,
@@ -9836,6 +9907,17 @@
   "careers": "",
   "ats": null,
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "Rancho Biosciences",
+  "careers": "https://ats.rippling.com/rancho-biosciences/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "rancho-biosciences"
+  },
+  "origin": "finder",
+  "website": "ranchobiosciences.com",
   "size": "small"
  },
  {
@@ -10526,6 +10608,16 @@
   "size": "small"
  },
  {
+  "name": "Secretome Therapeutics",
+  "careers": "https://ats.rippling.com/secretome-therapeutics/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "secretome-therapeutics"
+  },
+  "origin": "commoncrawl",
+  "size": "small"
+ },
+ {
   "name": "Seed Therapeutics",
   "careers": "",
   "ats": null,
@@ -10657,6 +10749,17 @@
    "slug": "seranbio"
   },
   "origin": "ats-directory",
+  "size": "small"
+ },
+ {
+  "name": "Seven Bridges",
+  "careers": "https://apply.workable.com/velsera/",
+  "ats": {
+   "platform": "workable",
+   "slug": "velsera"
+  },
+  "origin": "finder",
+  "website": "velsera.com",
   "size": "small"
  },
  {
@@ -11667,6 +11770,17 @@
   "careers": "",
   "ats": null,
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "Terray Therapeutics",
+  "careers": "https://ats.rippling.com/terraytx/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "terraytx"
+  },
+  "origin": "finder",
+  "website": "terraytx.com",
   "size": "small"
  },
  {
@@ -12889,8 +13003,11 @@
  },
  {
   "name": "Zymeworks",
-  "careers": "https://www.zymeworks.com/",
-  "ats": null,
+  "careers": "https://ats.rippling.com/zymeworks-careers/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "zymeworks-careers"
+  },
   "origin": "seed",
   "website": "https://www.zymeworks.com/",
   "size": "small"
