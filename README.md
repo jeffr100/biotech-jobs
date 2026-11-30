@@ -195,6 +195,24 @@ Each job's location is turned into map coordinates when the site is built (`craw
 is only "United States" can't be placed and appear only in state searches. To teach it a new metro name
 ("Bay Area", "RTP"), add it to `US_ALIASES` in `crawler/geo.py`.
 
+## Startups page (/startups/)
+
+A second page lists jobs at US startups and small companies in every field (engineering, sales,
+marketing, operations, finance, science and more). It has its own company list, `data/startups.json`,
+built monthly by the **Find startups** workflow (`crawler/startups.py`) from:
+- Y Combinator's public company directory (the open [yc-oss](https://github.com/yc-oss/api) copy):
+  every active company that is hiring, found through a job-board link on its website or its YC name;
+- [Common Crawl](https://commoncrawl.org)'s open web index: every public board on Greenhouse, Lever,
+  Ashby, Workable, BambooHR, Recruitee and Breezy;
+- `crawler/startup_candidates.txt`: companies you add (`Name|website`, one per line).
+
+A company is kept if it has a US job and at most 100 openings in all (set the repository variable
+`STARTUP_MAX_JOBS` to change that), and it isn't a large company on the biotech list. The small
+companies on the biotech list appear on the startups page too. The daily crawl reads the startup
+boards after the biotech ones (`crawl.py --list startups`); a problem there never holds up the biotech
+page. `crawler/make_startups_page.py` writes `startups/index.html` from `index.html`, so edit only
+`index.html`; the field list for the startups page is in that script.
+
 ## Finding more companies
 
 The **Find more companies** workflow runs on the 1st of each month (or by hand from the Actions tab).

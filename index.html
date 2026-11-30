@@ -76,6 +76,9 @@ select{width:100%;height:40px;border:1.5px solid var(--line);background:var(--pa
 .near input{width:100%;height:40px;border:1.5px solid var(--line);background:var(--paper);border-radius:var(--r1);padding:0 10px;font-size:14px}
 .near input:focus{border-color:var(--hem-2);outline:none}
 .nearhint{color:var(--eos);font-size:12.5px;margin:6px 0 0}.nearhint:empty{display:none}
+.hdr-r{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.nav{color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px;border:1.5px solid rgba(255,255,255,.45)}
+.nav:hover{border-color:#fff}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:5px 11px;font-size:13.5px;cursor:pointer;line-height:1.3}
 .chip:hover{border-color:var(--hem-2)}
@@ -199,7 +202,7 @@ footer{padding:24px 0 40px;font-size:13px;color:var(--mut)}
   <div class="wrap">
     <div class="top">
       <a class="brand" href="./"><i aria-hidden="true"></i>Biotech &amp; Genomics Jobs</a>
-      <a class="sub" href="#subscribe">Get email updates</a>
+      <span class="hdr-r"><a class="nav" href="startups/" id="otherpage">Startup jobs</a><a class="sub" href="#subscribe">Get email updates</a></span>
     </div>
     <h1 id="headline">US jobs in genomics, diagnostics and biotech</h1>
     <p class="lede">Read straight from the career pages of genomics, diagnostics, life-science tools and biopharma companies, and checked every day — including jobs that never make it to LinkedIn or Indeed.</p>
@@ -229,7 +232,7 @@ footer{padding:24px 0 40px;font-size:13px;color:var(--mut)}
         <p class="nearhint" id="nearhint" role="status"></p>
         <label class="sw" id="nearremote-wrap" hidden><input type="checkbox" id="nearremote"><span>Also show remote jobs</span></label>
       </div>
-      <div class="fgroup"><h3>Company size</h3>
+      <div class="fgroup" id="sizegroup"><h3>Company size</h3>
         <label class="sw"><input type="checkbox" data-t="large" checked><span>Large companies<small>About 1,000+ employees</small></span></label>
         <label class="sw"><input type="checkbox" data-t="small" checked><span>Startups and mid-size</span></label>
       </div>
@@ -318,6 +321,8 @@ footer{padding:24px 0 40px;font-size:13px;color:var(--mut)}
 <script>
 {
 const C=window.SITE_CONFIG||{};
+// The same page serves /startups/ (see crawler/make_startups_page.py), which sets window.PAGE.
+const PAGE=Object.assign({data:'data/site.json',startups:false,fields:null},window.PAGE||{});
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const fmt=n=>n.toLocaleString('en-US');
@@ -347,7 +352,7 @@ const LV=Object.fromEntries(LEVELS.map(l=>[l.k,l]));
 const LORDER=['intern','entry','mid','senior','lead','exec','postdoc'];
 
 /* ---------- fields ---------- */
-const FIELDS=[["Bioinformatics & data","bioinformatic|computational|data scien|machine learning|\\bml\\b|software|engineer.*data|statistic|biostat|\\bai\\b"],["Research & development","scientist|research|r&d|discovery|assay develop|biolog|chemist"],["Clinical lab","clinical lab|laboratory|\\bclia\\b|molecular pathology|technologist|cytogenet|histotech|phlebotom"],["Clinical development","clinical (trial|research|operations|development)|\\bcra\\b|clinical study|medical monitor|pharmacovigil"],["Genetic counseling","genetic counsel"],["Manufacturing & quality","manufactur|quality|\\bqc\\b|\\bqa\\b|process develop|validation|\\bcmc\\b|bioprocess"],["Regulatory & medical","regulatory|medical affairs|medical science liaison|\\bmsl\\b"],["Sales & field","sales|account (executive|manager)|field application|commercial|market access|reimbursement"]].map(([n,r])=>({n,rx:new RegExp(r,'i')}));
+const FIELDS=(PAGE.fields||[["Bioinformatics & data","bioinformatic|computational|data scien|machine learning|\\bml\\b|software|engineer.*data|statistic|biostat|\\bai\\b"],["Research & development","scientist|research|r&d|discovery|assay develop|biolog|chemist"],["Clinical lab","clinical lab|laboratory|\\bclia\\b|molecular pathology|technologist|cytogenet|histotech|phlebotom"],["Clinical development","clinical (trial|research|operations|development)|\\bcra\\b|clinical study|medical monitor|pharmacovigil"],["Genetic counseling","genetic counsel"],["Manufacturing & quality","manufactur|quality|\\bqc\\b|\\bqa\\b|process develop|validation|\\bcmc\\b|bioprocess"],["Regulatory & medical","regulatory|medical affairs|medical science liaison|\\bmsl\\b"],["Sales & field","sales|account (executive|manager)|field application|commercial|market access|reimbursement"]]).map(([n,r])=>({n,rx:new RegExp(r,'i')}));
 
 /* ---------- US states ---------- */
 const SN={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming',DC:'District of Columbia',PR:'Puerto Rico'};
@@ -363,7 +368,7 @@ const LOCCFG={key:'state',sep:',',all:'All states',plural:'places',unit:'mi',per
 /* ---------- location: several states/areas, and/or near a place ---------- */
 // A job matches if it is in any ticked state/area, or within the distance of the chosen place.
 let PLACES=null,placesP=null;
-const placesURL=((typeof PAGE!=='undefined'&&PAGE.data)||'data/site.json').replace(/site(-all)?\.json$/,'places.json');
+const placesURL=PAGE.data.replace(/site(-[a-z]+)?\.json$/,'places.json');
 function loadPlaces(){return placesP||(placesP=fetch(placesURL).then(r=>r.json()).then(d=>PLACES=d.map(p=>({label:p[0],pt:[p[1],p[2]],low:p[0].toLowerCase(),hay:(p[0]+' '+(p[3]||'')).toLowerCase()}))).catch(()=>PLACES=[]))}
 const km=(a,b)=>{const r=Math.PI/180,dl=(b[0]-a[0])*r,dn=(b[1]-a[1])*r,h=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dn/2)**2;return 12742*Math.asin(Math.sqrt(h))};
 const away=j=>S.nearPt&&j.geo&&j.geo.length?Math.min(...j.geo.map(p=>km(p,S.nearPt)))/LOCCFG.per:null;
@@ -432,7 +437,7 @@ function load(d){
     const m=meta[name]||{};
     for(const j of c.jobs){
       const lv=level(j.title);
-      ALL.push({...j,co:name,size:m.size||'small',from:j.source==='aggregator'?'aggregator':'board',reg:region(j.location||''),lv,
+      ALL.push({...j,co:name,size:m.size||'small',yc:m.yc||'',from:j.source==='aggregator'?'aggregator':'board',reg:region(j.location||''),lv,
         fld:FIELDS.map((f,i)=>f.rx.test(j.title+' '+(j.department||''))?i:-1).filter(i=>i>=0),
         hay:(j.title+' '+name+' '+j.location+' '+(j.department||'')).toLowerCase()});
     }
@@ -516,7 +521,7 @@ function row(j){
   const when=j.posted?'Posted '+j.posted:'First seen '+j.first_seen;
   return `<article class="job"><div class="tick" style="background:${LV[j.lv].color}"></div><div>
     <h4><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h4>
-    <div class="co"><button type="button" data-co="${esc(j.co)}">${esc(j.co)}</button>${j.size==='large'?' <span style="color:var(--mut);font-size:12.5px">· large company</span>':''}${j.from==='aggregator'?` <span style="color:var(--mut);font-size:12.5px">· via ${esc(j.via||'job search')}</span>`:''}</div>
+    <div class="co"><button type="button" data-co="${esc(j.co)}">${esc(j.co)}</button>${j.yc?` <span style="color:var(--mut);font-size:12.5px">· Y Combinator ${esc(j.yc)}</span>`:''}${j.size==='large'?' <span style="color:var(--mut);font-size:12.5px">· large company</span>':''}${j.from==='aggregator'?` <span style="color:var(--mut);font-size:12.5px">· via ${esc(j.via||'job search')}</span>`:''}</div>
     <div class="meta"><span class="tag">${LV[j.lv].name}</span>${j.location?`<span class="tag loc">${esc(j.location.length>60?j.location.slice(0,57)+'…':j.location)}</span>`:''}${S.nearPt&&away(j)!=null&&away(j)<=2*S.within?`<span class="tag loc">${fmtAway(away(j))} away</span>`:''}${covTag(j)}</div>
   </div><div class="side">${isNew?'<div class="new">New</div>':''}<div>${esc(when)}</div></div></article>`;
 }
@@ -581,7 +586,7 @@ $('cq').addEventListener('input',renderCos);$('onlyjobs').addEventListener('chan
 $('ftoggle').addEventListener('click',()=>{const b=$('fbox'),open=b.dataset.open!=='true';b.dataset.open=open;$('ftoggle').setAttribute('aria-expanded',open);$('ftoggle').textContent=open?'Hide filters':'Filters'});
 
 /* ---------- email sign-up ---------- */
-const NL=C.newsletter||{};
+const NL=PAGE.startups?{}:(C.newsletter||{});   // email sign-up and alerts are for the biotech list
 function signupTarget(freq){
   if(NL.provider==='brevo'){const u=(NL.brevoForms||{})[freq];return u?{url:u,fields:{EMAIL:null,email_address_check:'',locale:'en'}}:null}
   if(NL.provider==='custom')return NL.action?{url:NL.action,fields:{[NL.emailField||'email']:null,[NL.frequencyField||'tag']:freq}}:null;
@@ -663,7 +668,7 @@ function ads(){
   }
 }
 
-fetch('data/site.json').then(r=>r.text()).then(t=>JSON.parse(t.replace(/:\s*(-?Infinity|NaN)\b/g,':""'))).then(load).catch(()=>{
+fetch(PAGE.data).then(r=>r.text()).then(t=>JSON.parse(t.replace(/:\s*(-?Infinity|NaN)\b/g,':""'))).then(load).catch(()=>{
   $('count').textContent=location.protocol==='file:'?'Start the local server to load jobs':'Could not load the job data';
   $('empty').hidden=false;$('empty').textContent=location.protocol==='file:'?'This page needs a small local web server to read its data. Double-click start_site.command (Mac) or start_site.bat (Windows), or run "python3 -m http.server 8000" in this folder, then open http://localhost:8000.':'data/site.json is missing or unreadable. Run python3 crawler/crawl.py to create it.';
 });

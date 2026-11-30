@@ -47,6 +47,13 @@ DATA = os.path.join(ROOT, "data")
 UA = "Mozilla/5.0 (biotech-jobs-crawler; weekly; contact: repo owner)"
 TIMEOUT = 30
 MAX_JOBS_PER_COMPANY = 3000  # safety cap for very large employers
+# Two company lists share this crawler: the biotech list (the main page) and the startups list
+# (the /startups/ page, found by startups.py). Each has its own files in data/.
+LISTS = {
+    "main": {"companies": "companies.json", "jobs": "jobs.json", "changes": "changes.json", "site": "site.json"},
+    "startups": {"companies": "startups.json", "jobs": "startup-jobs.json", "changes": "startup-changes.json",
+                 "site": "site-startups.json"},
+}
 
 
 def http_json(url, body=None, headers=None, tries=3):
@@ -418,16 +425,20 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", help="crawl only companies whose name contains this text")
     ap.add_argument("--workers", type=int, default=16)
+    ap.add_argument("--list", default="main", choices=sorted(LISTS), help="which company list to crawl")
     a = ap.parse_args()
+    F = LISTS[a.list]
 
-    companies = json.load(open(os.path.join(DATA, "companies.json")))
-    jobs_path = os.path.join(DATA, "jobs.json")
+    companies = json.load(open(os.path.join(DATA, F["companies"])))
+    jobs_path = os.path.join(DATA, F["jobs"])
     prev = json.load(open(jobs_path)) if os.path.exists(jobs_path) else {"companies": {}}
     today = dt.date.today().isoformat()
 
     todo = [c for c in companies if not a.only or a.only.lower() in c["name"].lower()]
     global SEARCH_ALLOWED
-    if (os.environ.get("JOBSEARCH_PROVIDER") or "").lower() == "jobspy":
+    if a.list != "main":
+        SEARCH_ALLOWED = set()   # the LinkedIn/Indeed search is only for the biotech list
+    elif (os.environ.get("JOBSEARCH_PROVIDER") or "").lower() == "jobspy":
         # JobSpy can only search a limited number of companies per run without being blocked,
         # so take turns: the companies searched longest ago (or never) go first.
         scope = (os.environ.get("JOBSEARCH_SCOPE") or "untracked")
@@ -479,32 +490,37 @@ def main():
     json.dump(nan_safe({"generated": today, "total_jobs": total, "companies": out_companies}),
               open(jobs_path, "w"), indent=0, ensure_ascii=False)
 
-    ch_path = os.path.join(DATA, "changes.json")
+    ch_path = os.path.join(DATA, F["changes"])
     changes = json.load(open(ch_path)) if os.path.exists(ch_path) else []
     if not a.only:
         changes.insert(0, {"date": today, "added": len(added), "removed": len(removed),
                            "added_jobs": added[:500], "removed_jobs": removed[:500]})
         json.dump(changes[:52], open(ch_path, "w"), indent=0, ensure_ascii=False)
-    if os.environ.get("JOBSEARCH_PROVIDER") and (os.environ.get("COVERAGE_CHECK") or "1") != "0":
+    if a.list == "main" and os.environ.get("JOBSEARCH_PROVIDER") and (os.environ.get("COVERAGE_CHECK") or "1") != "0":
         try:
             import coverage_check
             coverage_check.run(DATA, only_new=os.environ.get("COVERAGE_ALL") != "1")
         except Exception as e:
             print("coverage check skipped:", e)
-    write_site(companies)
+    write_site(companies, a.list)
     print(f"\n{total} jobs total; {len(added)} new, {len(removed)} removed since last run.")
 
 
-def write_site(companies=None):
-    """Bundle everything index.html needs into data/site.json."""
+def write_site(companies=None, list_name="main"):
+    """Bundle everything a page needs: data/site.json (biotech) or data/site-startups.json (startups)."""
+    F = LISTS[list_name]
+    if list_name != "main" and not os.path.exists(os.path.join(DATA, F["jobs"])):
+        return   # the startups list hasn't been crawled yet
     if companies is None:
-        companies = json.load(open(os.path.join(DATA, "companies.json")))
-    jobs = json.load(open(os.path.join(DATA, "jobs.json")))
-    ch_path = os.path.join(DATA, "changes.json")
+        companies = json.load(open(os.path.join(DATA, F["companies"])))
+    jobs = json.load(open(os.path.join(DATA, F["jobs"])))
+    if list_name == "startups":
+        companies, jobs = _with_small_biotech(companies, jobs)
+    ch_path = os.path.join(DATA, F["changes"])
     changes = json.load(open(ch_path)) if os.path.exists(ch_path) else []
     first = min((j["first_seen"] for c in jobs["companies"].values() for j in c["jobs"]), default=jobs["generated"])
     meta = [{"name": c["name"], "size": c.get("size", "small"), "careers": c.get("careers", ""),
-             "ats": (c.get("ats") or {}).get("platform", ""),
+             "ats": (c.get("ats") or {}).get("platform", ""), **({"yc": c["yc"]} if c.get("yc") else {}),
              "partial_total": c.get("partial_total") if c.get("partial_total") and len(jobs["companies"].get(c["name"], {}).get("jobs", [])) < c.get("partial_total", 0) else None}
             for c in companies]
     # map coordinates for the "near a place" search, and the list of places that search offers
@@ -515,8 +531,24 @@ def write_site(companies=None):
     slim = {n: {"jobs": c["jobs"]} for n, c in jobs["companies"].items()}
     json.dump(nan_safe({"generated": jobs["generated"], "first_run": first, "meta": meta, "companies": slim,
                "changes": [{k: v for k, v in c.items() if k in ("date", "added", "removed")} for c in changes]}),
-              open(os.path.join(DATA, "site.json"), "w"), separators=(",", ":"), ensure_ascii=False)
-    write_feed(jobs)
+              open(os.path.join(DATA, F["site"]), "w"), separators=(",", ":"), ensure_ascii=False)
+    if list_name == "main":
+        write_feed(jobs)
+        write_site(None, "startups")   # the startups page also shows the small biotech companies
+
+
+def _with_small_biotech(companies, jobs):
+    """Startups list plus the small companies from the biotech list (their jobs are already crawled)."""
+    names = {_norm(c["name"]) for c in companies}
+    main_cos = json.load(open(os.path.join(DATA, "companies.json")))
+    main_jobs = json.load(open(os.path.join(DATA, "jobs.json")))["companies"]
+    companies, out = list(companies), dict(jobs["companies"])
+    for c in main_cos:
+        if c.get("size") == "large" or _norm(c["name"]) in names or not main_jobs.get(c["name"], {}).get("jobs"):
+            continue
+        companies.append(c)
+        out[c["name"]] = {"jobs": [j for j in main_jobs[c["name"]]["jobs"] if j.get("source") != "aggregator"]}
+    return companies, dict(jobs, companies=out)
 
 
 def write_feed(jobs, site_url=None, limit=500):

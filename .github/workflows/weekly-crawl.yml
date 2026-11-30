@@ -92,6 +92,13 @@ jobs:
       - name: Crawl job boards (US jobs only)
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
         run: python3 crawler/crawl.py
+      - name: Crawl startup job boards (the /startups/ page)
+        if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
+        continue-on-error: true   # a problem here never stops the biotech site from updating
+        timeout-minutes: 90
+        run: |
+          if [ -f data/startups.json ]; then python3 crawler/crawl.py --list startups --workers 24 | tail -n 5
+          else echo "No startups list yet: run the 'Find startups' workflow."; fi
       - name: Write digest and publish to newsletter / WordPress (if configured)
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
         run: python3 crawler/publish.py
@@ -117,9 +124,12 @@ jobs:
       - name: Build the public site folder
         run: |
           python3 -c "import sys; sys.path.insert(0, 'crawler'); import crawl; crawl.write_site()"
+          python3 crawler/make_startups_page.py
           rm -rf _site && mkdir -p _site/data
           for f in index.html site.config.js ads.txt; do if [ -f "$f" ]; then cp "$f" _site/; fi; done
           cp data/site.json data/places.json data/feed.xml _site/data/
+          cp -r startups _site/
+          if [ -f data/site-startups.json ]; then cp data/site-startups.json _site/data/; fi
           touch _site/.nojekyll
       - if: ${{ vars.HOSTING != 'netlify' }}
         uses: actions/configure-pages@v5

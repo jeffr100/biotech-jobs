@@ -1,0 +1,50 @@
+name: Find startups
+# Builds the company list for the /startups/ page: US startups and small companies in every field.
+# Runs on the 3rd of each month, or by hand (Actions > Find startups > Run workflow).
+#  - Y Combinator's public company directory: every active company that is hiring
+#  - Common Crawl's open web index: every public job board on Greenhouse, Lever, Ashby, Workable,
+#    BambooHR, Recruitee and Breezy, keeping employers with US jobs and at most 100 openings
+#  - crawler/startup_candidates.txt: companies you add by hand (Name|website)
+# Then it starts the daily crawl so the new companies' jobs appear right away.
+on:
+  schedule:
+    - cron: "41 7 3 * *"
+  workflow_dispatch:
+    inputs:
+      index:
+        description: "Also take every board from Common Crawl's web index (adds an hour or two)"
+        type: boolean
+        default: true
+      limit:
+        description: "Check at most this many companies/boards per source (blank = all; for a quick test)"
+        type: string
+        default: ""
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: discover, cancel-in-progress: false }
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      STARTUP_MAX_JOBS: ${{ vars.STARTUP_MAX_JOBS }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Find startups and small companies
+        run: >
+          python3 crawler/startups.py
+          ${{ (github.event_name == 'schedule' || inputs.index) && '--index' || '' }}
+          ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
+      - name: Commit the startups list
+        run: |
+          git config user.name "jobs-crawler"
+          git config user.email "jobs-crawler@users.noreply.github.com"
+          git add data/startups.json data/startups-report.json
+          git diff --cached --quiet || git commit -m "Update the startups list"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: Crawl now so the jobs appear today
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run "Job crawl" -R "${{ github.repository }}" -f crawl=true || echo "Start the Job crawl by hand to see the new jobs today."
