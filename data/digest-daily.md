@@ -1,6 +1,6 @@
-# 385 new biotech & genomics jobs today
+# 563 new biotech & genomics jobs today
 
-**215** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).
+**255** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).
 
 ## Zenas BioPharma
 - ★ [Regional Account Manager - Albany, NY](https://zenasbio.com/job-opening/?gh_jid=6236116004) — Albany, NY
@@ -50,27 +50,36 @@
 - ★ [Regional Account Manager - Washington, DC](https://zenasbio.com/job-opening/?gh_jid=6236808004) — Washington, DC
 
 ## Abbott Laboratories
-- ★ [Clinical Site Lead](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Texas---Houston/Clinical-Site-Lead_31166252) — United States - Texas - Houston
+- ★ [2027 Winter Engineering Co-Op](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Minnesota---St-Paul/XMLNAME-2027-Winter-Engineering-Co-Op_31161074) — United States - Minnesota - St. Paul; United States > Sunnyvale : 645-647 Almanor Ave; United States - Minnesota - Plymouth; United States > Massachusetts > Westford : 4 Robbins Road; United States - California - Sylmar; United States - Texas - Irving; United States - California - Pleasanton
+- ★ [Assistant Microbiologist (Night Shift, 6:30p to 7:00a; Rotating Weekends) - Tipp City Plant](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Ohio---Tipp-City/Assistant-Microbiologist--Night-Shift--6-30p-to-7-00a--Rotating-Weekends----Tipp-City-Plant_31168577-1) — United States - Ohio - Tipp City
+- ★ [Clinical Sales Specialist, Electrophysiology - LAA (Chicago)](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Illinois---Chicago/Clinical-Sales-Specialist--Electrophysiology---LAA--Chicago-_31158802-1) — United States - Illinois - Chicago
+- ★ [Clinical Sales Specialist, Electrophysiology - LAA (Milwaukee, WI)](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Wisconsin---Milwaukee/Clinical-Sales-Specialist--Electrophysiology---LAA--Milwaukee--WI-_31158799-1) — United States - Wisconsin - Milwaukee
 - ★ [Contract Compliance Analyst III](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Wisconsin---Madison/Contract-Compliance-Analyst-III_31168207-1) — United States - Wisconsin - Madison
 - ★ [Contract Compliance Analyst III](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Wisconsin---Madison/Contract-Compliance-Analyst-III_31168206) — United States - Wisconsin - Madison
 - ★ [Direct Sales Rep](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---California---Sacramento/Direct-Sales-Rep_31158750-1) — United States - California - Sacramento
 - ★ [Director, Human Resources – US & CALA (Canada & Latin America) Commercial](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---California---Pleasanton/Director--Human-Resources---US---CALA--Canada---Latin-America--Commercial_31159175) — United States - California - Pleasanton
+- ★ [Enterprise Account Manager, Toxicology - Nashville, TN](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Tennessee---Nashville/Enterprise-Account-Manager--Toxicology---Nashville--TN_31159854-2) — United States - Tennessee - Nashville
 - ★ [Instrumentation/Automation Service Engineer I](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States--Phoenix--445-North-5th-St/Instrumentation-Automation-Service-Engineer-I_31168482-1) — United States > Phoenix : 445 North 5th St
 - ★ [Manager, Product Quality Engineering](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---California---Alameda/Manager--Product-Quality-Engineering_31158006-1) — United States - California - Alameda
 - ★ [Marketing Manager, HCP Omnichannel](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---California---Alameda/Marketing-Manager--HCP-Omnichannel_31157351-1) — United States - California - Alameda
 - ★ [National Oncology Sales Manager](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States-of-America--Remote/National-Oncology-Sales-Manager_31168286-1) — United States of America : Remote
+- ★ [Principal Quality Engineer](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---California---Alameda/Principal-Quality-Engineer_31157821-1) — United States - California - Alameda
 - ★ [Program Manager, Professional Education](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Texas---Austin/Program-Manager--Professional-Education_31158884-1) — United States - Texas - Austin
+- ★ [Purchasing Coordinator](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Ohio---Columbus/Stockroom-Clerk-1_31168767-2) — United States - Ohio - Columbus
 - ★ [Regional Sales Director](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Florida---Tampa/Regional-Sales-Director_31168403-1) — United States - Florida - Tampa
+- ★ [Regulatory Affairs Manager – Vascular (on-site)](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---California---Santa-Clara/Regulatory-Affairs-Manager---Vascular--on-site-_31145137) — United States - California - Santa Clara
+- ★ [Screening Sales Representative - Summit County, CO](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Colorado---Silverthorne/Screening-Sales-Representative---Summit-County--CO_31167798-2) — United States - Colorado - Silverthorne
 - ★ [Senior Clinical Specialist](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Nevada---Las-Vegas/Senior-Clinical-Specialist_31159130-1) — United States - Nevada - Las Vegas
 - ★ [Senior Continuous Improvement Engineer](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Minnesota---St-Paul/Senior-Continuous-Improvement-Engineer_31158967) — United States - Minnesota - St. Paul
 - ★ [Senior Database Engineer II](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---California---San-Diego/Senior-Database-Engineer-II_31158723-1) — United States - California - San Diego
+- ★ [Senior Electrical Engineer](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Texas---Plano/Senior-Electrical-Engineer_31158331-1) — United States - Texas - Plano
 - ★ [Senior Product Support Engineer](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---California---Sylmar/Senior-Product-Support-Engineer_31159012-1) — United States - California - Sylmar
 - ★ [Senior Trademark Paralegal](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Illinois---Abbott-Park/Senior-Trademark-Paralegal_31146688-1) — United States - Illinois - Abbott Park
 - ★ [Specialist, Regulatory & Quality](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Florida---Lake-Mary/Specialist--Regulatory---Quality_31158249-1) — United States - Florida - Lake Mary
 - ★ [Staff Engineer, Software](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---California---Sylmar/Staff-Engineer--Software_31157575-1) — United States - California - Sylmar
 - ★ [Strategic Account Executive -- Northwest Region](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Washington---Remote/Strategic-Account-Executive----Northwest-Region_31158150-1) — United States - Washington - Remote; United States - Oregon - Bend; United States - Oregon - Beaverton; United States - Oregon - Albany; United States - Oregon - Eugene; United States - Oregon - Portland; United States - Oregon - Gresham; United States - Oregon - Salem; United States - Utah - West Valley City; United States - Oregon- Coos Bay; United States - Oregon - Corvallis; United States - Colorado - Remote; United States - Utah - Layton; United States - Utah - Ogden; United States - Utah - Provo; United States - Utah - Salt Lake City; United States - Oregon - Redmond; United States - Utah - St George
-- [Clinical Sales Specialist, Electrophysiology - LAA (Chicago)](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Illinois---Chicago/Clinical-Sales-Specialist--Electrophysiology---LAA--Chicago-_31158802-1) — United States - Illinois - Chicago
-- [Clinical Sales Specialist, Electrophysiology - LAA (Milwaukee, WI)](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Wisconsin---Milwaukee/Clinical-Sales-Specialist--Electrophysiology---LAA--Milwaukee--WI-_31158799-1) — United States - Wisconsin - Milwaukee
+- [Clinical Associate](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Georgia---Athens/Clinical-Associate_31166955-1) — United States - Georgia - Athens
+- [Complaint Investigation Technician- 2nd Shift](https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---California---Alameda/Complaint-Investigation-Technician--2nd-Shift_31160288-1) — United States - California - Alameda
 
 ## Johnson & Johnson (Janssen)
 - ★ [Account Executive I - Advanced Surgical Instruments (South Dakota) – Johnson & Johnson MedTech, Surgery](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/South-Dakota-Any-City/Account-Executive-I---Advanced-Surgical-Instruments--South-Dakota----Johnson---Johnson-MedTech--Surgery_R-110724-1) — South Dakota (Any City); Sioux Falls, South Dakota, United States
@@ -83,6 +92,7 @@
 - ★ [CNC Machinist](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Raynham-Massachusetts-United-States-of-America/CNC-Machinist_R-110852) — Raynham, Massachusetts, United States of America
 - ★ [Manager, Clinical Project Management](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Titusville-New-Jersey-United-States-of-America/Manager--Clinical-Project-Management_R-110242-2) — Titusville, New Jersey, United States of America; Raritan, New Jersey, United States of America; Spring House, Pennsylvania, United States of America
 - ★ [Navigation Systems V&V Engineering Manager](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Boston-Massachusetts-United-States-of-America/Navigation-Systems-Verification---Validation--V-V--Engineering-Manager_R-076840-1) — Boston, Massachusetts, United States of America; Raynham, Massachusetts, United States of America
+- ★ [Patent Manager, Vision](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Irvine-California-United-States-of-America/Patent-Manager--Vision_R-110917-1) — Irvine, California, United States of America
 - ★ [Principal Laboratory Automation Scientist](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Spring-House-Pennsylvania-United-States-of-America/Principal-Laboratory-Automation-Scientist_R-097615-2) — Spring House, Pennsylvania, United States of America
 - ★ [Program Manager, PSC Operations](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Pittsburgh-Pennsylvania-United-States-of-America/Program-Manager--PSC-Operations_R-113676-1) — Pittsburgh, Pennsylvania, United States of America; Phoenix, Arizona, United States; Orlando, Florida, United States of America; Raleigh, North Carolina, United States; Charlotte, North Carolina, United States; Horsham, Pennsylvania, United States of America; Dallas, Texas, United States
 - ★ [Quality Engineering Manager](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Jacksonville-Florida-United-States-of-America/Quality-Engineering-Manager_R-109314-2) — Jacksonville, Florida, United States of America
@@ -90,6 +100,7 @@
 - ★ [Sales Associate, Trauma (Dallas South, TX) – Johnson & Johnson MedTech, Orthopaedics](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Dallas-Texas-United-States/Sales-Associate--Trauma--Dallas-South--TX----Johnson---Johnson-MedTech--Orthopaedics_R-111697-1) — Dallas, Texas, United States
 - ★ [Sales Associate, Trauma (Dallas South, TX) – Johnson & Johnson MedTech, Orthopaedics](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Dallas-Texas-United-States/Sales-Associate--Trauma--Dallas-South--TX----Johnson---Johnson-MedTech--Orthopaedics_R-111772-1) — Dallas, Texas, United States
 - ★ [Senior Manufacturing Engineer](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Jacksonville-Florida-United-States-of-America/Senior-Manufacturing-Engineer_R-099673-1) — Jacksonville, Florida, United States of America
+- ★ [Sr Specialist, Payer Mktg & Analytics](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Guaynabo-Puerto-Rico-United-States-of-America/Sr-Specialist--Payer-Mktg---Analytics_R-111384-2) — Guaynabo, Puerto Rico, United States of America
 - ★ [Territory Account Manager (Kansas City South) – Johnson & Johnson MedTech - Vision Care](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Kansas-City-Kansas-United-States/Territory-Account-Manager--Kansas-City-South----Johnson---Johnson-MedTech---Vision-Care_R-107505-1) — Kansas City, Kansas, United States; Kansas City, Missouri, United States
 - ★ [VP Quality & Compliance Heart Recovery](https://jj.wd5.myworkdayjobs.com/en-US/JJ/job/Danvers-Massachusetts-United-States-of-America/VP-Quality---Compliance-Heart-Recovery_R-112819-1) — Danvers, Massachusetts, United States of America
 
@@ -103,9 +114,33 @@
 - ★ [Grain Inspector - PT Afternoon](https://jobs.smartrecruiters.com/eurofins/744000164322654) — Council Bluffs, IA, US
 - ★ [Laboratory Technologist I](https://jobs.smartrecruiters.com/eurofins/744000164349049) — Centennial, CO, US
 - ★ [Method Transfer Validation Associate Scientist](https://jobs.smartrecruiters.com/eurofins/744000164344631) — Sanford, NC, US
+- ★ [Pharmaceutical Data Scientist](https://jobs.smartrecruiters.com/eurofins/744000164361102) — Groton, CT, US
 - ★ [QC Analytical - Group Leader](https://jobs.smartrecruiters.com/eurofins/744000164210647) — Sanford, NC, US
 - ★ [QC Chemistry Group Lead](https://jobs.smartrecruiters.com/eurofins/744000164211754) — Sanford, NC, US
 - ★ [Quality Control Analytical Lead Scientist](https://jobs.smartrecruiters.com/eurofins/744000164212372) — Sanford, NC, US
+
+## Merck & Co. (MSD)
+- ★ [Animal Technician - Level 2](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Pennsylvania---West-Point/Animal-Technician---Level-2_R419753-1) — USA - Pennsylvania - West Point
+- ★ [Assoc. Dir, Regulatory Affairs-CMC](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/Assoc-Dir--Regulatory-Affairs-CMC_R412779) — USA - New Jersey - Rahway; USA - Pennsylvania - North Wales (Upper Gwynedd)
+- ★ [Associate Director, Expense Management](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/Associate-Director--Expense-Management_R427328-1) — USA - New Jersey - Rahway; MYS - Kuala Lumpur - Kuala Lumpur; CRI -  Costa Rica - Costa Rica; CZE - Central Bohemian - Prague (IT Riverview); CHE - Lucerne - Lucerne (Rösslimatt)
+- ★ [Director Market Research & Data Analytics](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/Director-Market-Research---Data-Analytics_R425245-1) — USA - New Jersey - Rahway; USA - Pennsylvania - Upper Gwynedd; USA - Pennsylvania - West Point
+- ★ [Director Strategic Planning](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/Director-Strategic-Planning_R421604) — USA - New Jersey - Rahway; USA - Pennsylvania - Upper Gwynedd
+- ★ [Operations Technician (Central Services)](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Kansas---De-Soto/Operations-Technician--Central-Services-_R427383-1) — USA - Kansas - De Soto
+- ★ [Senior Technician, Operations, 1st Shift, Onsite](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Pennsylvania---West-Point/Senior-Technician--Operations--1st-Shift--Onsite_R429167-1) — USA - Pennsylvania - West Point
+- ★ [Specialist, Advanced Strategy and Procurement](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/Specialist--Advanced-Strategy-and-Procurement_R429364-1) — USA - New Jersey - Rahway; USA - Pennsylvania - West Point
+- ★ [Sr. Scientist -  Systems Biology](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Pennsylvania---West-Point/Sr-Scientist----Systems-Biology_R427997-1) — USA - Pennsylvania - West Point
+- ★ [Urology Oncology Key Account Manager– South Central](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Texas---Texas/Urology-Oncology-Key-Account-Manager--South-Central_R428907-1) — USA - Texas - Texas; USA - Arkansas - Arkansas; USA - Kansas - Kansas; USA - Mississippi - Jackson; USA - Missouri - Kansas City; USA - Alabama - Birmingham; USA - Louisiana - Louisiana; USA - Alabama - Mobile; USA - Alabama - Montgomery
+
+## BD Biosciences
+- ★ [Associate Global Product Manager, Acute Dispensing](https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-CA---San-Diego-Bldg-AB/Associate-Global-Product-Manager--Acute-Dispensing_R-558001-1) — USA CA - San Diego Bldg A&B
+- ★ [DME Business Analyst](https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-FL---Stuart-Airport-Road/DME-Business-Analyst_R-560745) — USA FL - Stuart Airport Road
+- ★ [Engineering Manager](https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-CT---Canaan/Engineering-Manager_R-560367) — USA CT - Canaan
+- ★ [ISC E2E Engineering Delivery Leader](https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-UT---Sandy/ISC-E2E-Engineering-Delivery-Leader_R-552117-1) — USA UT - Sandy
+- ★ [ISC E2E Engineering Delivery Leader](https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-UT---Salt-Lake-City/ISC-E2E-Engineering-Delivery-Leader_R-552143-1) — USA UT - Salt Lake City; USA UT - Sandy
+- ★ [Procedural Sales Specialist - N Ohio](https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-OH---Cleveland/Procedural-Sales-Specialist---N-Ohio_R-560987-1) — USA OH - Cleveland
+- ★ [Process Engineer](https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-TX---El-Paso---Northwestern-Dr/Process-Engineer_R-550678) — USA TX - El Paso - Northwestern Dr.
+- ★ [Warehouse Utility - 1st Shift](https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-West/Warehouse-Utility---1st-Shift_R-561124-1) — USA NE - Columbus (West)
+- ★ [Warehouse Utility - Night Shift](https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-West/Warehouse-Utility---Night-Shift_R-561125) — USA NE - Columbus (West)
 
 ## Sanofi
 - ★ [2027 Spring Post Doctoral Fellow for Accelerating Low Level Impurity Identification by LCMS with AI Tools Cambridge, MA](https://sanofi.wd3.myworkdayjobs.com/en-US/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-Spring-Post-Doctoral-Fellow-for-Accelerating-Low-Level-Impurity-Identification-by-LCMS-with-AI-Tools-Cambridge--MA_R2871317) — Cambridge, MA
@@ -121,30 +156,36 @@
 ## Thermo Fisher Scientific
 - ★ [Director/General Manager Ultra Low Temperature Freezer](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Pittsburgh-Pennsylvania-USA/Director-General-Manager-Ultra-Low-Temperature-Freezer_R-01376437) — Pittsburgh, Pennsylvania, USA
 - ★ [Financial Analyst III](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Waltham-Massachusetts-USA/Financial-Analyst-III_R-01376008) — Waltham, Massachusetts, USA
-- ★ [Lead Transportation Coordinator – Distribution](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Bridgewater-New-Jersey-USA/Lead-Transportation-Coordinator---Distribution_R-01361248) — Bridgewater, New Jersey, USA
+- ★ [Inside Sales Representative, Chromatography Consumables](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Remote-Pennsylvania-USA/Inside-Sales-Representative--Chromatography-Consumables_R-01377056) — Remote, Pennsylvania, USA
 - ★ [Manager, GMP Lab - Biopharmaceuticals](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Middleton-Wisconsin-USA/Manager--GMP-Lab---Biopharmaceuticals_R-01363559-1) — Middleton, Wisconsin, USA
 - ★ [Principal Applications Administrator](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Richmond-Virginia-USA/Principal-Applications-Administrator_R-01361414) — Richmond, Virginia, USA
 - ★ [Quality Manager](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Paisley-United-Kingdom/Quality-Manager_R-01374401-1) — Paisley, United Kingdom; Grand Island, New York, USA
 - ★ [Recruiter III](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Remote-Massachusetts-USA/Recruiter-III_R-01376157) — Remote, Massachusetts, USA
-- ★ [Sr. Site Specialist](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/San-Diego-California-USA/Sr-Site-Specialist_R-01376291) — San Diego, California, USA
 - ★ [VP, Medical Science & Strategy - Cardiovascular(Remote U.S)](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Raleigh-North-Carolina-USA/VP--Medical-Science---Strategy---Cardiovascular-Remote-US-_R-01342946) — Raleigh, North Carolina, USA
+- ★ [Warehouseperson - Loader](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Bridgewater-New-Jersey-USA/Warehouseperson---Loader_R-01376812) — Bridgewater, New Jersey, USA
+- [Manager, Client Services](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Indianapolis-Indiana-USA/Manager--Client-Services_R-01377462) — Indianapolis, Indiana, USA
 - [Material Handler II](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Hanover-Park-Illinois-USA/Material-Handler-II_R-01376813) — Hanover Park, Illinois, USA
+- [Project manager/ Trial Lead - FSP](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/Remote-North-Carolina-USA/Project-manager--Trial-Lead---FSP_R-01377208) — Remote, North Carolina, USA
 - [Sr. Inventory Management Specialist](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/South-San-Francisco-California-USA/Sr-Inventory-Management-Specialist_R-01376287) — South San Francisco, California, USA
 - [Sr. Inventory Management Specialist](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/South-San-Francisco-California-USA/Sr-Inventory-Management-Specialist_R-01376292-1) — South San Francisco, California, USA
+- [Sr. Site Specialist](https://thermofisher.wd5.myworkdayjobs.com/en-US/ThermoFisherCareers/job/San-Diego-California-USA/Sr-Site-Specialist_R-01376291) — San Diego, California, USA
 
 ## Labcorp
 - ★ [Animal Care Technician](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Greenfield-IN/Animal-Care-Technician_2642326) — Greenfield, IN
+- ★ [Associate Hospital Lab Director](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Columbia-SC/Associate-Hospital-Lab-Director_2639576) — Columbia SC
 - ★ [Intern - Mergers & Acquisitions Integration](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Durham-NC/Intern---Mergers---Acquisitions-Integration_2640538) — Durham NC
 - ★ [Job Posting Title Billing Coordinator I (Healthcare Billing Specialist HYBRID Role -Pensacola, FL)](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Pensacola-FL/Job-Posting-Title-Billing-Coordinator-I--Healthcare-Billing-Specialist-HYBRID-Role--Pensacola--FL-_2641204) — Pensacola FL; Remote_United States
 - ★ [Job Posting Title Billing Coordinator I (Healthcare Billing Specialist REMOTE)](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Burlington-NC/Job-Posting-Title-Billing-Coordinator-I--Healthcare-Billing-Specialist-REMOTE-_2640186) — Burlington NC; Remote_United States
 - ★ [LC-MS Method Validation Scientist](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Madison-WI/LC-MS-Method-Validation-Scientist_2641746) — Madison WI
 - ★ [Manufacturing Technician](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Durham-NC/Manufacturing-Technician_2634265-1) — Durham NC
 - ★ [Specialty Development Executive - Dallas, TX](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/USA---TX---Dallas---7777-Forest-Lane/Specialty-Development-Executive---Dallas--TX_2637052) — USA - TX - Dallas - 7777 Forest Lane
+- [Clinical Laboratory Technologist](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Johnson-City-TN/Clinical-Laboratory-Technologist_2640698) — Johnson City TN
 - [Clinical Laboratory Technologist - Molecular](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Raritan-NJ/Clinical-Laboratory-Technologist---Molecular_2540128-1) — Raritan NJ
 - [Clinical Laboratory Technologist- Microbiology](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Raritan-NJ/Clinical-Laboratory-Technologist--Microbiology_2638978) — Raritan NJ
 - [Customer Service Representative](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/USA---NY---New-York---65-Broadway/Customer-Service-Representative_2641404) — USA - NY - New York - 65 Broadway; Remote_United States
 - [Float Phlebotomist](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Fort-Worth-TX/Float-Phlebotomist_2630056) — Fort Worth TX
 - [Intern - Clinical Bioinformatics](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/USA---MA---Westborough---3400-Computer-Drive/Intern---Clinical-Bioinformatics_2638560) — USA - MA - Westborough - 3400 Computer Drive; Remote_United States
+- [Lab Assistant](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Overland-Park-KS/Lab-Assistant_2636585) — Overland Park KS
 - [Lab Assistant](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Portland-OR/Lab-Assistant_2636800) — Portland OR
 - [Laboratory Specimen Processor - Per Diem](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Raritan-NJ/Laboratory-Specimen-Processor---Per-Diem_2539224) — Raritan NJ
 - [Phlebotomist](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Edison-NJ/Phlebotomist_2626385-1) — Edison NJ
@@ -152,15 +193,36 @@
 - [Phlebotomist](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Merrillville-IN/Phlebotomist_2633124) — Merrillville IN
 - [Phlebotomist](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Poughkeepsie-NY/Phlebotomist_2629253) — Poughkeepsie NY
 - [Phlebotomist - Rover](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Milwaukee-WI/Phlebotomist---Rover_2642118) — Milwaukee WI; Brookfield WI
+- [Phlebotomist- Per Diem](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Belleville-NJ/Phlebotomist--Per-Diem_268721) — Belleville NJ
 - [Senior Director - Software Engineering](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Durham-NC/Senior-Director---Software-Engineering_2639818) — Durham NC; Remote_United States
+- [Specimen Processor](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/Overland-Park-KS/Specimen-Processor_2627687) — Overland Park KS
 
-## BD Biosciences
-- ★ [Associate Global Product Manager, Acute Dispensing](https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-CA---San-Diego-Bldg-AB/Associate-Global-Product-Manager--Acute-Dispensing_R-558001-1) — USA CA - San Diego Bldg A&B
-- ★ [Engineering Manager](https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-CT---Canaan/Engineering-Manager_R-560367) — USA CT - Canaan
-- ★ [Procedural Sales Specialist - N Ohio](https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-OH---Cleveland/Procedural-Sales-Specialist---N-Ohio_R-560987-1) — USA OH - Cleveland
-- ★ [Process Engineer](https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-TX---El-Paso---Northwestern-Dr/Process-Engineer_R-550678) — USA TX - El Paso - Northwestern Dr.
-- ★ [Warehouse Utility - 1st Shift](https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-West/Warehouse-Utility---1st-Shift_R-561124-1) — USA NE - Columbus (West)
-- ★ [Warehouse Utility - Night Shift](https://bdx.wd1.myworkdayjobs.com/en-US/EXTERNAL_CAREER_SITE_USA/job/USA-NE---Columbus-West/Warehouse-Utility---Night-Shift_R-561125) — USA NE - Columbus (West)
+## AbbVie
+- ★ [Account Specialist - Spasticity and Movement Disorder - South Denver & Grand Junction, CO](https://jobs.smartrecruiters.com/abbvie/3743990017131826) — Denver, CO, US
+- ★ [Associate Director, Materials Management](https://jobs.smartrecruiters.com/abbvie/3743990017130906) — Worcester, MA, US
+- ★ [Associate Director, Organizational Excellence](https://jobs.smartrecruiters.com/abbvie/3743990017131306) — North Chicago, IL, US
+- ★ [Director, Organizational Design](https://jobs.smartrecruiters.com/abbvie/3743990017129776) — North Chicago, IL, US
+- ★ [Project Engineering Lead](https://jobs.smartrecruiters.com/abbvie/3743990017127226) — North Chicago, IL, US
+- ★ [Project Manager, International, Oncology](https://jobs.smartrecruiters.com/abbvie/3743990017131846) — Mettawa, IL, US
+- ★ [Senior Manager, R&D Strategic Resourcing](https://jobs.smartrecruiters.com/abbvie/3743990017129636) — North Chicago, IL, US
+- [Associate Director, Business HR- Commercial Neuroscience](https://jobs.smartrecruiters.com/abbvie/3743990017131566) — Mettawa, IL, US
+- [Associate Director, Skincare R&D Process Compliance](https://jobs.smartrecruiters.com/abbvie/3743990017125636) — Irvine, CA, US
+- [Credentialing Specialist, Allergan Aesthetics, Austin, TX](https://jobs.smartrecruiters.com/abbvie/3743990017129305) — Austin, TX, US
+- [District Manager, Rheumatology - Boston, MA](https://jobs.smartrecruiters.com/abbvie/3743990017124857) — Boston, MA, US
+- [Pathology Associate Scientist II](https://jobs.smartrecruiters.com/abbvie/3743990017131446) — Irvine, CA, US
+- [Senior Coordinator, Clinical Research Nurse](https://jobs.smartrecruiters.com/abbvie/3743990017121216) — North Chicago, IL, US
+- [Senior Site Reliability Engineer](https://jobs.smartrecruiters.com/abbvie/3743990017129676) — Houston, TX, US
+- [Specialty Representative, Gastroenterology - Raleigh, NC](https://jobs.smartrecruiters.com/abbvie/3743990017129574) — Raleigh, NC, US
+- [Specialty Representative, Rheumatology - Syracuse, NY](https://jobs.smartrecruiters.com/abbvie/3743990017126857) — Syracuse, NY, US
+
+## Pfizer
+- ★ [Associate Scientist - Ligand Binding Assay](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---Pearl-River/Associate-Scientist---Ligand-Binding-Assay_4968003-1) — United States - New York - Pearl River
+- ★ [Material Mover](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---Pearl-River/Material-Mover_4968309-2) — United States - New York - Pearl River
+- ★ [Senior Manager, IIS HEM, Adcetris](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Senior-Manager--IIS-HEM--Adcetris_4968071-2) — United States - New York - New York City; United States - Florida - Tampa; United States - Illinois - Lake Forest; United States - Massachusetts - Cambridge; United States - Pennsylvania - Collegeville
+- ★ [Senior Manager, OT & Manufacturing Data Architect](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Senior-Manager--OT---Manufacturing-Data-Architect_4968537-2) — United States - New York - New York City
+- ★ [Senior Oncology Account Specialist Genitourinary Miami, FL](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---Florida---Miami/Senior-Oncology-Account-Specialist-Genitourinary-Miami--FL_4966364-1) — United States - Florida - Miami; United States - Florida - Remote
+- ★ [Senior Principal Scientist, Process Chemistry](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---Washington--Bothell/Senior-Principal-Scientist--Process-Chemistry_4968091-2) — United States - Washington – Bothell
+- ★ [Senior Scientist, Chemical Process and Analytical Development](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---Washington--Bothell/Senior-Scientist--Chemical-Process-and-Analytical-Development_4968094-2) — United States - Washington – Bothell
 
 ## Bristol Myers Squibb
 - ★ [Associate Director of Clinical Science](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/San-Diego---CA---US/Associate-Director-of-Clinical-Science_R1607038-1) — San Diego - CA - US; Princeton - NJ - US
@@ -170,74 +232,15 @@
 - ★ [Senior Bioprocess Associate](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Devens---MA---US/Senior-Bioprocess-Associate_R1606569) — Devens - MA - US
 - ★ [Specialist QA Shop Floor](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Summit-West---NJ---US/Specialist-QA-Shop-Floor_R1608304) — Summit West - NJ - US
 
-## IQVIA
-- ★ [Inventory Control Associate](https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Indianapolis-Indiana-United-States-of-America/Inventory-Control-Associate_R1559144) — Indianapolis, Indiana, United States of America
-- ★ [Medical Director - Dermatology](https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Durham-North-Carolina-United-States-of-America/Medical-Director---Dermatology_R1579466-1) — Durham, North Carolina, United States of America
-- ★ [Senior Director, Customer Delivery Unit (Oncology Portfolio Lead)](https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Durham-North-Carolina-United-States-of-America/Senior-Director--Customer-Delivery-Unit--Oncology-Portfolio-Lead-_R1541532) — Durham, North Carolina, United States of America
-- ★ [Sr. Director IT, Specialty Labs](https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Durham-North-Carolina-United-States-of-America/Sr-Director-IT--Specialty-Labs_R1569482-1) — Durham, North Carolina, United States of America
-- ★ [Therapeutic Strategy Director - Internal Medicine](https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Durham-North-Carolina-United-States-of-America/Therapeutic-Strategy-Director---Internal-Medicine_R1562249) — Durham, North Carolina, United States of America
-
-## Merck & Co. (MSD)
-- ★ [Animal Technician - Level 2](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Pennsylvania---West-Point/Animal-Technician---Level-2_R419753-1) — USA - Pennsylvania - West Point
-- ★ [Assoc. Dir, Regulatory Affairs-CMC](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/Assoc-Dir--Regulatory-Affairs-CMC_R412779) — USA - New Jersey - Rahway; USA - Pennsylvania - North Wales (Upper Gwynedd)
-- ★ [Director Strategic Planning](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---New-Jersey---Rahway/Director-Strategic-Planning_R421604) — USA - New Jersey - Rahway; USA - Pennsylvania - Upper Gwynedd
-- ★ [Senior Technician, Operations, 1st Shift, Onsite](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Pennsylvania---West-Point/Senior-Technician--Operations--1st-Shift--Onsite_R429167-1) — USA - Pennsylvania - West Point
-- ★ [Urology Oncology Key Account Manager– South Central](https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Texas---Texas/Urology-Oncology-Key-Account-Manager--South-Central_R428907-1) — USA - Texas - Texas; USA - Arkansas - Arkansas; USA - Kansas - Kansas; USA - Mississippi - Jackson; USA - Missouri - Kansas City; USA - Alabama - Birmingham; USA - Louisiana - Louisiana; USA - Alabama - Mobile; USA - Alabama - Montgomery
-
-## Pfizer
-- ★ [Associate Scientist - Ligand Binding Assay](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---Pearl-River/Associate-Scientist---Ligand-Binding-Assay_4968003-1) — United States - New York - Pearl River
-- ★ [Material Mover](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---Pearl-River/Material-Mover_4968309-2) — United States - New York - Pearl River
-- ★ [Senior Manager, IIS HEM, Adcetris](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Senior-Manager--IIS-HEM--Adcetris_4968071-2) — United States - New York - New York City; United States - Florida - Tampa; United States - Illinois - Lake Forest; United States - Massachusetts - Cambridge; United States - Pennsylvania - Collegeville
-- ★ [Senior Manager, OT & Manufacturing Data Architect](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Senior-Manager--OT---Manufacturing-Data-Architect_4968537-2) — United States - New York - New York City
-- ★ [Senior Oncology Account Specialist Genitourinary Miami, FL](https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---Florida---Miami/Senior-Oncology-Account-Specialist-Genitourinary-Miami--FL_4966364-1) — United States - Florida - Miami; United States - Florida - Remote
-
-## Regeneron
-- ★ [Associate Director, Resource Management](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/Cambridge/Associate-Director--Resource-Management_R53252) — Cambridge; Warren; TARRYTOWN
-- ★ [Executive Director Global Procurement- Direct](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/RENSS---GLOBAL-VIEW/Executive-Director-Global-Procurement--Direct_R52029) — RENSS - GLOBAL VIEW
-- ★ [Process Development Associate - Purification Development (PMPD)](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/Process-Development-Associate---Purification-Development--PMPD-_R52609) — TARRYTOWN
-- ★ [Senior Manager, Biostatistics - Medical Affairs](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/Warren/Senior-Manager--Biostatistics---Medical-Affairs_R53256) — Warren; SLEEPY HOLLOW; Cambridge
-- [Associate Scientist - Product Biochemistry](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/Associate-Scientist---Product-Biochemistry_R53052) — TARRYTOWN
-- [Sr Scientist, Drug Product Development and Technology (DPDT)](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/Sr-Scientist--Drug-Product-Development-and-Technology--DPDT-_R53276) — TARRYTOWN
-
-## Vertex Pharmaceuticals
-- ★ [Director, Strategic Financial Planning & Analysis](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Director--Strategic-Financial-Planning---Analysis_REQ-30606) — Boston, MA
-- ★ [Financial Planning & Analysis Senior Manager](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Financial-Planning---Analysis-Senior-Manager_REQ-30707) — Boston, MA
-- ★ [Senior Biostatistician II](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Senior-Biostatistician-II_REQ-30737) — Boston, MA
-- ★ [Summer Intern 2027, Pathobiology, Preclinical Safety Assessment](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-Intern-2027--Pathobiology--Preclinical-Safety-Assessment_REQ-31422-1) — Boston, MA
-
-## AbbVie
-- ★ [Director, Organizational Design](https://jobs.smartrecruiters.com/abbvie/3743990017129776) — North Chicago, IL, US
-- ★ [Project Engineering Lead](https://jobs.smartrecruiters.com/abbvie/3743990017127226) — North Chicago, IL, US
-- ★ [Senior Manager, R&D Strategic Resourcing](https://jobs.smartrecruiters.com/abbvie/3743990017129636) — North Chicago, IL, US
-- [Associate Director, Skincare R&D Process Compliance](https://jobs.smartrecruiters.com/abbvie/3743990017125636) — Irvine, CA, US
-- [Credentialing Specialist, Allergan Aesthetics, Austin, TX](https://jobs.smartrecruiters.com/abbvie/3743990017129305) — Austin, TX, US
-- [District Manager, Rheumatology - Boston, MA](https://jobs.smartrecruiters.com/abbvie/3743990017124857) — Boston, MA, US
-- [Senior Coordinator, Clinical Research Nurse](https://jobs.smartrecruiters.com/abbvie/3743990017121216) — North Chicago, IL, US
-- [Senior Site Reliability Engineer](https://jobs.smartrecruiters.com/abbvie/3743990017129676) — Houston, TX, US
-- [Specialty Representative, Gastroenterology - Raleigh, NC](https://jobs.smartrecruiters.com/abbvie/3743990017129574) — Raleigh, NC, US
-- [Specialty Representative, Rheumatology - Syracuse, NY](https://jobs.smartrecruiters.com/abbvie/3743990017126857) — Syracuse, NY, US
-
-## Elanco
-- ★ [Lead Software Engineer - Procurement](https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Indianapolis-IN/Lead-Software-Engineer---Procurement_R0027936-1) — Indianapolis, IN
-- ★ [Research Scientist - Analytical Development](https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Fort-Dodge-IA/Research-Scientist---Product-development_R0026613-1) — Fort Dodge, IA
-- ★ [Senior Analyst - EKS Beef Operations](https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/US---Teleworker/Senior-Analyst---EKS-Beef-Operations_R0028062-2) — US - Teleworker
-- [Analyst - Commercial Operations](https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Indianapolis-IN/Analyst---Commercial-Operations_R0028013-1) — Indianapolis, IN
-
-## Flagship Pioneering
-- ★ [Associate Director, Translational Assay Innovation](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961953002?gh_jid=8961953002) — Cambridge, MA USA
-- ★ [Director/Senior Director, Data Engineering & Platform Technology](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8958415002?gh_jid=8958415002) — Watertown, MA USA
-- ★ [Senior Scientist, Computational Protein Design](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961106002?gh_jid=8961106002) — Cambridge, MA USA
-
-## Memorial Sloan Kettering
-- ★ [Advanced Practice Provider Oncology Fellowship, Hospice and Palliative Care](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Practice-Provider-Oncology-Fellowship--Hospice-and-Palliative-Care_104521-1) — New York, NY
-- ★ [Security Guard I - Monmouth New Jersey (Full-Time Flexible)](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/Monmouth-NJ/Security-Guard-I---Monmouth-New-Jersey--Full-Time-Flexible-_103325-1) — Monmouth, NJ
-- ★ [Senior Driver - Main Campus](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Senior-Driver---Main-Campus_103895) — New York, NY
-
 ## NVIDIA
+- ★ [Manager, Software Engineering - Networking](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Manager--Software-Embedded-Engineering_JR2025294) — US, CA, Santa Clara
+- ★ [Product Marketing Manager - Networking GTM](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Marketing-Manager---Networking-GTM_JR2029262) — US, CA, Santa Clara; US, CA, Remote
 - ★ [Senior Manager, Cloud Services Platform](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--Cloud-Services-Platform_JR2030416) — US, CA, Santa Clara; US, TX, Austin
 - ★ [Senior Manager, Global Trade Compliance Advanced Technologies](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--Global-Trade-Compliance-Advanced-Technologies_JR2029910) — US, CA, Santa Clara
 - ★ [Senior Product Engineer - Datacenter](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Engineer---Datacenter_JR2026069) — US, CA, Santa Clara
+- ★ [Senior Product Manager, Internal AI and Employee Productivity](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Manager--Internal-AI-and-Employee-Productivity_JR2019102) — US, CA, Santa Clara
 - [Interconnect Product Engineer - Manufacturing](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Interconnect-Product-Engineer---Manufacturing_JR2027766) — US, CA, Santa Clara
+- [Senior AI Infrastructure Engineer - EDA Infrastructure](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-AI-infrastructure-engineer---Hardware-Infrastructure-Engineering_JR2024816) — US, CA, Remote; US, MA, Westford; US, TX, Austin; US, WA, Remote; US, NC, Durham
 - [Senior Capacity Planner - Repair Operations](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Capacity-Planner---Repair-Operations_JR2030028) — US, CA, Santa Clara
 - [Senior Interconnect Product Engineer - Manufacturing](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Interconnect-Product-Engineer---Manufacturing_JR2027767) — US, CA, Santa Clara
 - [Senior Inventory Control Program Manager](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-TX-Remote/Senior-Inventory-Control-Program-Manager_JR2026670) — US, TX, Remote
@@ -246,28 +249,76 @@
 - [Senior Product Manager, Distributed Process Simulation](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Product-Manager--Distributed-Process-Simulation_JR2030763) — US, CA, Santa Clara
 - [Senior Security Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Security-Engineer_JR2030615) — US, CA, Remote; US, TX, Remote; US, NY, Remote; US, OR, Remote; US, WA, Remote
 - [Senior SMT Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-SMT-Engineer_JR2029573) — US, CA, Santa Clara
+- [Senior Software Control Integration Engineer - Autonomous Vehicles](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Control-Integration-Engineer---Autonomous-Vehicles_JR2025121) — US, CA, Santa Clara
 - [Senior Supplier Quality Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Supplier-Quality-Engineer_JR2025085) — US, CA, Santa Clara
 - [Senior System Software Engineer, Vulkan Driver](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-System-Software-Engineer--Vulkan-Driver_JR2030501) — US, CA, Santa Clara; US, WA, Seattle
 - [System Test Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Test-Engineer_JR2029021) — US, CA, Santa Clara
 - [System Test Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Test-Engineer_JR2030452) — US, CA, Santa Clara
+
+## IQVIA
+- ★ [Inventory Control Associate](https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Indianapolis-Indiana-United-States-of-America/Inventory-Control-Associate_R1559144) — Indianapolis, Indiana, United States of America
+- ★ [Medical Director - Dermatology](https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Durham-North-Carolina-United-States-of-America/Medical-Director---Dermatology_R1579466-1) — Durham, North Carolina, United States of America
+- ★ [Senior Director, Customer Delivery Unit (Oncology Portfolio Lead)](https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Durham-North-Carolina-United-States-of-America/Senior-Director--Customer-Delivery-Unit--Oncology-Portfolio-Lead-_R1541532) — Durham, North Carolina, United States of America
+- ★ [Sr. Director IT, Specialty Labs](https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Durham-North-Carolina-United-States-of-America/Sr-Director-IT--Specialty-Labs_R1569482-1) — Durham, North Carolina, United States of America
+- ★ [Therapeutic Strategy Director - Internal Medicine](https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Durham-North-Carolina-United-States-of-America/Therapeutic-Strategy-Director---Internal-Medicine_R1562249) — Durham, North Carolina, United States of America
+
+## Amgen
+- ★ [Sales Operations Senior Manager (US-Remote)](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/United-States---Remote/Sales-Operations-Senior-Manager--US-Remote-_R-262001-1) — United States - Remote
+- ★ [Senior Oncology Specialist - EMERALD - Atlanta N, GA](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---Georgia---Atlanta/Senior-Oncology-Specialist---EMERALD---Atlanta-N--GA_R-261868-1) — US - Georgia - Atlanta
+- ★ [Senior Oncology Specialist - EMERALD - Columbia, SC](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---South-Carolina---Columbia/Senior-Oncology-Specialist---EMERALD---Columbia--SC_R-261989) — US - South Carolina - Columbia; US - South Carolina - Charleston
+- ★ [Specialty Representative/Senior Specialty Representative - Cardiovascular - Marietta, GA](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---Georgia---Atlanta/Specialty-Representative-Senior-Specialty-Representative---Cardiovascular---Marietta--GA_R-261943) — US - Georgia - Atlanta
+
+## AstraZeneca
+- ★ [Associate Director, Commercial Data Analytics & AI Products](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Boston---MA/Associate-Director--Commercial-Data-Analytics---AI-Products_R-265333) — US - Boston - MA
+- ★ [Digital Business Process - Integration & Automation Lead](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US--Tarzana--CA/Digital-Business-Process---Integration---Automation-Lead_R-265337-1) — US – Tarzana – CA
+- ★ [Global Commercial Director GI Oncology](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Gaithersburg---MD/Global-Commercial-Director_R-264761-1) — US - Gaithersburg - MD
+- ★ [Sr. Associate Director, PM Strategy – Breast](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Gaithersburg---MD/Sr-Associate-Director--PM-Strategy---Breast_R-263391-1) — US - Gaithersburg - MD
+- [MSL/Sr. MSL – Heart Failure/ATTR - San Francisco](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US/MSL-Sr-MSL---Heart-Failure-ATTR---San-Francisco_R-265113) — US
+
+## Vertex Pharmaceuticals
+- ★ [Director, Strategic Financial Planning & Analysis](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Director--Strategic-Financial-Planning---Analysis_REQ-30606) — Boston, MA
+- ★ [Financial Planning & Analysis Senior Manager](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Financial-Planning---Analysis-Senior-Manager_REQ-30707) — Boston, MA
+- ★ [Senior Biostatistician II](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Senior-Biostatistician-II_REQ-30737) — Boston, MA
+- ★ [Summer Intern 2027, Pathobiology, Preclinical Safety Assessment](https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/Summer-Intern-2027--Pathobiology--Preclinical-Safety-Assessment_REQ-31422-1) — Boston, MA
+
+## Memorial Sloan Kettering
+- ★ [Advanced Practice Provider Oncology Fellowship, Hospice and Palliative Care](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Practice-Provider-Oncology-Fellowship--Hospice-and-Palliative-Care_104521-1) — New York, NY
+- ★ [Security Guard I - Monmouth New Jersey (Full-Time Flexible)](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/Monmouth-NJ/Security-Guard-I---Monmouth-New-Jersey--Full-Time-Flexible-_103325-1) — Monmouth, NJ
+- ★ [Senior Driver - Main Campus](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Senior-Driver---Main-Campus_103895) — New York, NY
+
+## Regeneron
+- ★ [Associate Director, Resource Management](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/Cambridge/Associate-Director--Resource-Management_R53252) — Cambridge; Warren; TARRYTOWN
+- ★ [Executive Director Global Procurement- Direct](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/RENSS---GLOBAL-VIEW/Executive-Director-Global-Procurement--Direct_R52029) — RENSS - GLOBAL VIEW
+- ★ [Process Development Associate - Purification Development (PMPD)](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/Process-Development-Associate---Purification-Development--PMPD-_R52609) — TARRYTOWN
+- [Associate Scientist - Product Biochemistry](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/Associate-Scientist---Product-Biochemistry_R53052) — TARRYTOWN
+- [Senior Manager, Biostatistics - Medical Affairs](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/Warren/Senior-Manager--Biostatistics---Medical-Affairs_R53256) — Warren; SLEEPY HOLLOW; Cambridge
+- [Sr Scientist, Drug Product Development and Technology (DPDT)](https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/TARRYTOWN/Sr-Scientist--Drug-Product-Development-and-Technology--DPDT-_R53276) — TARRYTOWN
+
+## Roche
+- ★ [Automation Implementation Consultant](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Indianapolis/Automation-Implementation-Consultant_202611-130048-1) — Indianapolis
+- ★ [Commercialization Excellence Manager](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Pleasanton/Commercialization-Excellence-Manager_202611-130070-2) — Pleasanton; Indianapolis
+- ★ [Intern- [Site Services/Admin assistant/ Event Management]](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/San-Jose-Costa-Rica/Intern---Site-Services-Admin-assistant--Event-Management-_202610-126493) — San Jose, Costa Rica
 
 ## Sartorius
 - ★ [Field Application Specialist - Bioreactor Technologies- Southeast Region](https://sartorius.wd3.myworkdayjobs.com/en-US/sartoriuscareers/job/Home-Office-North-Carolina/Field-Application-Specialist---Bioreactor-Technologies--Southeast-Region_R42934-1) — Home Office North Carolina
 - ★ [Field Application Specialist - Cambridge, MA Area](https://sartorius.wd3.myworkdayjobs.com/en-US/sartoriuscareers/job/Cambridge-MA-United-States-of-America/Field-Application-Specialist---Cambridge--MA-Area_R42686) — Cambridge, MA, United States of America
 - ★ [Team Lead Quality - Ann Arbor , MI](https://sartorius.wd3.myworkdayjobs.com/en-US/sartoriuscareers/job/Ann-Arbor-MI-United-States-of-America/Team-Lead-Quality---Ann-Arbor---MI_R42836) — Ann Arbor, MI, United States of America
 
-## Amgen
-- ★ [Senior Oncology Specialist - EMERALD - Columbia, SC](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---South-Carolina---Columbia/Senior-Oncology-Specialist---EMERALD---Columbia--SC_R-261989) — US - South Carolina - Columbia; US - South Carolina - Charleston
-- ★ [Specialty Representative/Senior Specialty Representative - Cardiovascular - Marietta, GA](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/US---Georgia---Atlanta/Specialty-Representative-Senior-Specialty-Representative---Cardiovascular---Marietta--GA_R-261943) — US - Georgia - Atlanta
+## Biogen
+- ★ [Associate Medical Director, Nephrology - US Medical Affairs](https://biibhr.wd3.myworkdayjobs.com/en-US/external/job/Cambridge-MA/Associate-Medical-Director--Nephrology---US-Medical-Affairs_REQ24301) — Cambridge, MA
+- ★ [Manufacturing Associate III / IV, Small Scale Purification (Days)](https://biibhr.wd3.myworkdayjobs.com/en-US/external/job/Research-Triangle-Park-NC/Manufacturing-Associate-III---IV--Small-Scale-Purification--Days-_REQ24612) — Research Triangle Park, NC
 
-## AstraZeneca
-- ★ [Associate Director, Commercial Data Analytics & AI Products](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Boston---MA/Associate-Director--Commercial-Data-Analytics---AI-Products_R-265333) — US - Boston - MA
-- ★ [Sr. Associate Director, PM Strategy – Breast](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Gaithersburg---MD/Sr-Associate-Director--PM-Strategy---Breast_R-263391-1) — US - Gaithersburg - MD
-- [MSL/Sr. MSL – Heart Failure/ATTR - San Francisco](https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US/MSL-Sr-MSL---Heart-Failure-ATTR---San-Francisco_R-265113) — US
+## Biosearch Technologies
+- ★ [Director, Global Application Support](https://jobs.smartrecruiters.com/LGCGroup/744000164352651) — Alexandria, MN, US
+- ★ [Supply Planner](https://jobs.smartrecruiters.com/LGCGroup/744000164337750) — Milford, MA, US
 
 ## GSK
 - ★ [Assistant General Counsel, Legal Oncology, Global Product Strategy & Medical](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/USA---Pennsylvania---Philadelphia/Assistant-General-Counsel--Legal-Oncology--Global-Product-Strategy---Medical_452359) — USA - Pennsylvania - Philadelphia; GSK HQ; Belgium-Wavre; Munich Prinzregentenplatz; USA - North Carolina - Durham
 - ★ [Supervisor, Downstream Production Operations](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/USA---Pennsylvania---King-of-Prussia/Supervisor--Downstream-Production-Operations_451686) — USA - Pennsylvania - King of Prussia
+
+## Lunit
+- ★ [Advanced Application Specialist, Breast Imaging Quality and Performance](https://lunitinternational.bamboohr.com/careers/339) — Lynnwood, Washington, United States
+- ★ [Digital Growth Manager (NZ)](https://lunitinternational.bamboohr.com/careers/340) — 
 
 ## Moderna
 - ★ [Data Product Manager, CMC Digital](https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Norwood-Massachusetts/Data-Product-Manager--CMC-Digital_R20248) — Norwood Massachusetts
@@ -285,9 +336,9 @@
 - ★ [Machine Learning Engineer III (Applied Research & Model Development)](https://www.pathai.com/careers/8786343002?gh_jid=8786343002) — Boston (Onsite), New York (Onsite) Preferred, or Remote
 - [Senior/Staff Software Engineer, ML Ops](https://www.pathai.com/careers/8769653002?gh_jid=8769653002) — Boston, MA
 
-## Zoetis
-- ★ [Diagnostics Solutions Consultant](https://zoetis.wd5.myworkdayjobs.com/en-US/zoetis/job/US-MA-Remote/Diagnostics-Solutions-Consultant_JR00020302) — US MA Remote; US RI Remote
-- ★ [Veterinary Clinical Research Associate II](https://zoetis.wd5.myworkdayjobs.com/en-US/zoetis/job/Kalamazoo---Downtown-Portage-Street/Veterinary-Clinical-Research-Associate-II_JR00022234) — Kalamazoo - Downtown Portage Street
+## Relay Therapeutics
+- ★ [Associate Director, Quality Assurance Operations](https://job-boards.greenhouse.io/relaytherapeutics/jobs/6266799004) — Cambridge, MA
+- ★ [Director, Regulatory Affairs](https://job-boards.greenhouse.io/relaytherapeutics/jobs/6268147004) — Cambridge, MA
 
 ## Agilent Technologies
 - ★ [Global Product Strategy, Autonomous Laboratories](https://agilent.wd5.myworkdayjobs.com/en-US/Agilent_Careers/job/US-CA-Santa-Clara/Global-Product-Strategy--Autonomous-Laboratories_4040320) — US-CA-Santa Clara; Option to Work Remote in United States
@@ -298,20 +349,35 @@
 ## Antares Therapeutics
 - ★ [Mission Manager](https://jobs.ashbyhq.com/Antares/ef7c92a1-83ae-4c11-9518-c077a4c8f783) — Los Angeles
 
+## AnthroMed Education (School Services)
+- ★ [Occupational Therapist](https://job-boards.greenhouse.io/anthromededucation/jobs/4526113009) — Lombard, IL
+
 ## Axle
 - ★ [Clinical Research Coordinator](https://job-boards.greenhouse.io/axle/jobs/5283252007) — Bethesda, MD
 
-## Biogen
-- ★ [Manufacturing Associate III / IV, Small Scale Purification (Days)](https://biibhr.wd3.myworkdayjobs.com/en-US/external/job/Research-Triangle-Park-NC/Manufacturing-Associate-III---IV--Small-Scale-Purification--Days-_REQ24612) — Research Triangle Park, NC
-
-## Biosearch Technologies
-- ★ [Supply Planner](https://jobs.smartrecruiters.com/LGCGroup/744000164337750) — Milford, MA, US
+## Danaher
+- ★ [Director Assays R&D](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Eugene-Oregon-United-States/Director-Assays-R-D_R1323979-1) — Eugene, Oregon, United States
 
 ## Disc Medicine
 - ★ [Clinical Safety Medical Director](https://job-boards.greenhouse.io/discmedicine/jobs/5490972008) — Massachusetts - Hybrid
 
+## Eikon Therapeutics
+- ★ [Senior Manager, Clinical Scientist](https://job-boards.greenhouse.io/eikontherapeutics/jobs/5308917007) — Jersey City, NJ; Millbrae, CA
+
+## Elanco
+- ★ [Senior Analyst - EKS Beef Operations](https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/US---Teleworker/Senior-Analyst---EKS-Beef-Operations_R0028062-2) — US - Teleworker
+- [Analyst - Commercial Operations](https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Indianapolis-IN/Analyst---Commercial-Operations_R0028013-1) — Indianapolis, IN
+- [Lead Software Engineer - Procurement](https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Indianapolis-IN/Lead-Software-Engineer---Procurement_R0027936-1) — Indianapolis, IN
+- [Research Scientist - Analytical Development](https://elanco.wd5.myworkdayjobs.com/en-US/External_Career/job/Fort-Dodge-IA/Research-Scientist---Product-development_R0026613-1) — Fort Dodge, IA
+
 ## Everlywell
 - ★ [Genetic Counselors (Contract)](https://jobs.lever.co/everlywell/774adb81-a763-49a8-9eae-d9ef4a1eb289) — United States
+
+## Evotec
+- ★ [SVP; Innovation Partnerships, EMEA - Remote, EU Based](https://evotecgroup.wd3.myworkdayjobs.com/en-US/Evotec_Career_Site/job/Remote---Hamburg/SVP--Strategic-Partnerships_JOBID-13784-1) — Remote - Hamburg; Verona; Toulouse; Alderley Park; Abingdon; Cologne
+
+## Freenome
+- ★ [Senior Software Test Engineer I (Contractor)](https://job-boards.greenhouse.io/freenome/jobs/8955354002) — Brisbane, California
 
 ## Gilead Sciences
 - ★ [Associate Director Field Reimbursement Manager- HIV Prevention - Manhattan NY](https://gilead.wd1.myworkdayjobs.com/en-US/gileadcareers/job/United-States---Field/Associate-Director-Field-Reimbursement-Manager--HIV-Prevention---Manhattan-NY_R0055562) — United States - Field; United States - New York - Manhattan
@@ -319,11 +385,14 @@
 ## Headlands Research
 - ★ [Participant Recruitment Contact Center Manager](https://job-boards.greenhouse.io/headlandsresearch/jobs/4411351009) — Remote
 
-## Integral Molecular
-- ★ [Commercial Operations Specialist](https://job-boards.greenhouse.io/integralmolecular/jobs/5457829008) — Philadelphia, PA
+## Iovance Biotherapeutics
+- ★ [Manager, Manufacturing Services](https://job-boards.greenhouse.io/iovancebiotherapeutics/jobs/5494395008) — Philadelphia, PA
 
 ## Iterative Health
 - ★ [Senior Clinical Research Coordinator - Webster, TX](https://job-boards.greenhouse.io/iterativehealth/jobs/4732022006) — Webster, TX
+
+## Jackson Laboratory
+- ★ [Cellular Biologist II, Global Stem Cell Array](https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/New-York-New-York/Cellular-Biologist-II--Global-Stem-Cell-Array_JR006167) — New York, New York
 
 ## Kodiak Sciences
 - ★ [Operations Specialist](https://job-boards.greenhouse.io/kodiak/jobs/4525955009) — Lancaster, TX
@@ -331,13 +400,8 @@
 ## Kyowa Kirin North America
 - ★ [Senior Manufacturing Operator](https://job-boards.greenhouse.io/kyowakirinusa90/jobs/8159385003) — Sanford, NC
 
-## Legend Biotech
-- ★ [Sr. Cell Therapy Account Specialist, Boston South](https://job-boards.greenhouse.io/legendcareers/jobs/4758774005) — Massachusetts, USA
-- [Sr. Cell Therapy Account Specialist, Tampa](https://job-boards.greenhouse.io/legendcareers/jobs/4758771005) — Florida, USA
-- [Sr. Cell Therapy Clinical Educator](https://job-boards.greenhouse.io/legendcareers/jobs/4758764005) — California, USA
-
-## Lunit
-- ★ [Digital Growth Manager (NZ)](https://lunitinternational.bamboohr.com/careers/340) — 
+## Lakeshore Biotech
+- ★ [Senior Director / Vice President Global Engineering (Onsite)](https://jobs.smartrecruiters.com/lakeshore/744000164353192) — Carson, CA, US
 
 ## Mineralys Therapeutics
 - ★ [Regional Sales Director - Upstate NY](https://job-boards.greenhouse.io/mineralystherapeutics/jobs/5459187008) — US Remote
@@ -348,20 +412,14 @@
 ## Pharmacy1Sthealth
 - ★ [Pharmacist](https://jobs.ashbyhq.com/pharmacy1sthealth/f5dcc063-b54a-4989-ad0f-7bcc7579e551) — Lexington, MO
 
+## Precede Biosciences
+- ★ [Associate Director/Director, Computational Test Development](https://jobs.lever.co/precede/8d245f18-19ef-49f0-942c-67d08d4d1cc2) — Cambridge, MA
+
 ## Rditrials
 - ★ [Proposal Manager - Study Design](https://apply.workable.com/j/D8F97498A4) — Los Angeles, California, United States
 
-## Relay Therapeutics
-- ★ [Associate Director, Quality Assurance Operations](https://job-boards.greenhouse.io/relaytherapeutics/jobs/6266799004) — Cambridge, MA
-
 ## Repligen
 - ★ [Senior Continuous Improvement Manager, Repligen Performance System_USA_BI](https://repligen.wd108.myworkdayjobs.com/en-US/Repligen_Careers/job/Marlborough-MA/Senior-Continuous-Improvement-Manager--Repligen-Performance-System-USA-BI_R-856) — Marlborough, MA
-
-## Revolution Medicines
-- ★ [Senior Director, Assistant Treasurer](https://www.revmed.com/careers-list/?gh_jid=8196610003) — Remote (United States)
-
-## Roche
-- ★ [Intern- [Site Services/Admin assistant/ Event Management]](https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/San-Jose-Costa-Rica/Intern---Site-Services-Admin-assistant--Event-Management-_202610-126493) — San Jose, Costa Rica
 
 ## Summit Therapeutics
 - ★ [Senior Safety Scientist](https://job-boards.greenhouse.io/summittherapeutics/jobs/4522087009) — Remote
@@ -369,11 +427,18 @@
 ## Superluminal Medicines, Inc.
 - ★ [Manager, Payroll & Benefits](https://job-boards.greenhouse.io/superluminalrx/jobs/5494985008) — Boston, MA
 
+## Twist Bioscience
+- ★ [Sr. Staff Program Manager, SAP Production Operations & Business Transformation](https://job-boards.greenhouse.io/twistbioscience/jobs/8357258) — USA - South San Francisco, CA
+
 ## Viatris
 - ★ [Professional (Senior) Sales Representative, Pain - Columbus W, OH](https://viatris.wd5.myworkdayjobs.com/en-US/External/job/United-States-Remote-Office/Professional--Senior--Sales-Representative--Pain---Columbus-W--OH_R5670627) — United States Remote Office; Ohio, USA
 
 ## Worldwide Clinical Trials
 - ★ [Medical Director, Medical Affairs - Pediatric Neurology (US or Canada)](https://worldwide.wd1.myworkdayjobs.com/en-US/External/job/Chicago-Illinois/Medical-Director--Medical-Affairs---Neurology--US-_JR103204-1) — Chicago, Illinois; Portland, Oregon; Alberta, Canada; British Columbia, Canada; Olympia, Washington; Las Vegas, Nevada; Quebec, Canada; Phoenix, Arizona
+
+## Zoetis
+- ★ [Veterinary Clinical Research Associate II](https://zoetis.wd5.myworkdayjobs.com/en-US/zoetis/job/Kalamazoo---Downtown-Portage-Street/Veterinary-Clinical-Research-Associate-II_JR00022234) — Kalamazoo - Downtown Portage Street
+- [Diagnostics Solutions Consultant](https://zoetis.wd5.myworkdayjobs.com/en-US/zoetis/job/US-MA-Remote/Diagnostics-Solutions-Consultant_JR00020302) — US MA Remote; US RI Remote
 
 ## AxoGen
 - [Senior FP&A Analyst (Gross Margin and S&M)](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8939936002) — Tampa, Florida, United States
@@ -381,6 +446,14 @@
 ## BioAgilytix
 - [Corporate Compliance Specialist I](https://jobs.lever.co/bioagilytix/d4a1979c-772d-4ae2-a349-87b9adbc4651) — Durham, NC
 - [Metrology Technician](https://jobs.lever.co/bioagilytix/e01f5046-44dc-4e4d-bfb7-9d24a85a0b2d) — San Diego, CA
+
+## Flagship Pioneering
+- [Associate Director, Translational Assay Innovation](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961953002?gh_jid=8961953002) — Cambridge, MA USA
+- [Director/Senior Director, Data Engineering & Platform Technology](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8958415002?gh_jid=8958415002) — Watertown, MA USA
+- [Senior Scientist, Computational Protein Design](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961106002?gh_jid=8961106002) — Cambridge, MA USA
+
+## Integral Molecular
+- [Commercial Operations Specialist](https://job-boards.greenhouse.io/integralmolecular/jobs/5457829008) — Philadelphia, PA
 
 ## Kriya Therapeutics
 - [Associate Director, Corporate Strategy & Business Development (Contract)](https://kriyatx.pinpointhq.com/postings/bb3dbe27-2b9b-4718-9487-ec5608856d8d?utm_medium=job_board&utm_source=indeed) — Research Triangle Park, NC, USA
@@ -411,6 +484,11 @@
 
 ## Lacar MDX Technologies
 - [Senior Sales Executive - Diagnostics (US, Durham)](https://www.lacar-mdx.com/en/news/38_senior-sales-executive-diagnostics-us-durham) — Durham, NC, USA
+
+## Legend Biotech
+- [Sr. Cell Therapy Account Specialist, Boston South](https://job-boards.greenhouse.io/legendcareers/jobs/4758774005) — Massachusetts, USA
+- [Sr. Cell Therapy Account Specialist, Tampa](https://job-boards.greenhouse.io/legendcareers/jobs/4758771005) — Florida, USA
+- [Sr. Cell Therapy Clinical Educator](https://job-boards.greenhouse.io/legendcareers/jobs/4758764005) — California, USA
 
 ## Locus Biosciences
 - [Development Technologist or Research Technician, Rotational Program](https://www.locus-bio.com/careers/#job-1182801) — Research Triangle Park, NC, USA
@@ -521,8 +599,150 @@
 - [Supervisor, Warehouse *PC 1277](https://recruiting.ultipro.com/MIL1021/JobBoard/f8aa5bf4-ab27-596f-9a7d-4ed2197b270d/OpportunityDetail?opportunityId=0ca0f511-a616-42b2-966b-6c56fc78f3e1&postingId=33c3c750-8f5b-4329-8b7b-3c0052c6df87) — Gaithersburg, MD, USA
 - [Team Lead, Manufacturing Associate *PC 1459](https://recruiting.ultipro.com/MIL1021/JobBoard/f8aa5bf4-ab27-596f-9a7d-4ed2197b270d/OpportunityDetail?opportunityId=0030e17c-e583-4aaa-b59c-09f5e36dc342&postingId=11940953-d30e-40eb-88d7-37e2ebf1f008) — Gaithersburg, MD, USA
 
+## MiraVista Diagnostics
+- [Laboratory Assistant](https://www.indeed.com/viewjob?jk=2ba6c4d55500c2a3) — Indianapolis, IN, USA
+
+## Monte Rosa Therapeutics
+- [Associate Director – Clinical Operations](https://careers-monterosatx.icims.com/jobs/1225/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) — Boston, MA, USA
+- [Clinical Research Associate — I&I or Oncology (In-house)](https://careers-monterosatx.icims.com/jobs/1224/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) — Boston, MA, USA
+- [Clinical Systems Specialist, IT](https://careers-monterosatx.icims.com/jobs/1231/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) — Boston, MA, USA
+- [Clinical Trials Manager, Oncology or I & I](https://careers-monterosatx.icims.com/jobs/1226/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) — Boston, MA, USA
+- [Director, Program Management I & I Full Life Cycle](https://careers-monterosatx.icims.com/jobs/1198/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) — Boston, MA, USA
+- [Director, Regulatory Affairs – Global Regulatory Strategy](https://careers-monterosatx.icims.com/jobs/1161/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) — Boston, MA, USA
+- [Manager, Regulatory Affairs](https://careers-monterosatx.icims.com/jobs/1195/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) — Boston, MA, USA
+- [Research Associate II/Senior Research Associate I – In Vivo](https://careers-monterosatx.icims.com/jobs/1230/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) — Boston, MA, USA
+- [Scientist I/II, Pre-Clinical Pharmacology](https://careers-monterosatx.icims.com/jobs/1233/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) — Boston, MA, USA
+- [Scientist. B-Cell Immunology ( 6 Month Contract)](https://careers-monterosatx.icims.com/jobs/1229/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) — Boston, MA, USA
+- [Senior Director – Quality GCP](https://careers-monterosatx.icims.com/jobs/1221/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) — Boston, MA, USA
+- [Senior HR Operations Generalist / Manager - Human Resources](https://careers-monterosatx.icims.com/jobs/1218/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) — Boston, MA, USA
+- [Senior Manager FP&A](https://careers-monterosatx.icims.com/jobs/1236/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) — Boston, MA, USA
+- [Technology Specialist I/II, IT](https://careers-monterosatx.icims.com/jobs/1222/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) — Boston, MA, USA
+
+## Myriad Genetics
+- [Clinic Interfaces and EMR (Project Manager II)](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/6412) — Salt Lake City, UT, USA
+- [Clinical UX Designer III, Provider Workflow Experience](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/6440) — Salt Lake City, UT, USA
+- [Contract Information Services Tech I](https://jobs.smartrecruiters.com/MyriadGenetics1/743999835249118-contract-information-services-tech-i) — Salt Lake City, UT, USA
+- [Corporate Controller](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/6431) — Salt Lake City, UT, USA
+- [Director Technical Program Management](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/6462) — Salt Lake City, UT, USA
+- [Forecasting and Analytics Sr Director](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/6398) — Salt Lake City, UT, USA
+- [Histopathology Associate I (Histotech in Training)](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/6387) — Salt Lake City, UT, USA
+- [Inside Sales Representative - GeneSight - Onsite, Mason, OH](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/6407) — Cincinnati, OH, USA
+- [Interface Engineer III](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/6413) — Salt Lake City, UT, USA
+- [Key Account Manager - North Texas](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/6368) — Dallas, TX, USA
+- [Lab Technologist II - MRD](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/6389) — Salt Lake City, UT, USA
+- [MRD Sales Consultant - Dallas, Texas](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/6352) — Dallas, TX, USA
+- [Research Associate I](https://jobs.smartrecruiters.com/MyriadGenetics1/743999834085700-research-associate-i) — South San Francisco, CA, USA
+- [Sales Executive - Hereditary Cancer Screening - Wichita, KS](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/6359) — Wichita, KS, USA
+- [Sales Executive - Mental Health/Hereditary Cancer Risk Testing - Northern Wisconsin](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/6419) — Green Bay, WI, USA
+- [Sales Executive - Urology - Hartford, CT](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/6434) — Hartford, CT, USA
+- [Senior Accounting Manager](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/6437) — Salt Lake City, UT, USA
+- [Strategic People Leader (South San Francisco)](https://jobs.smartrecruiters.com/MyriadGenetics1/743999844181134-strategic-people-leader-south-san-francisco-) — Salt Lake City, UT, USA
+
+## NeoGenomics
+- [Accessioning Supervisor, Tues-Sat Overnights](https://app.jobvite.com/CompanyJobs/Job.aspx?j=owjWAfw5&s=Indeed) — Aliso Viejo, CA, USA
+- [Accessioning Technician I (Temp), Evenings](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oiiRyfwJ&s=Indeed) — Fort Myers, FL, USA
+- [Accessioning Technician I, Mon-Fri Evenings](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oOl3Afww&s=Indeed) — Houston, TX, USA
+- [Accounts Payable Processor](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o3T0Afwg&s=Indeed) — Fort Myers, FL, USA
+- [Billing Reimbursement Specialist II (Temporary)](https://app.jobvite.com/CompanyJobs/Job.aspx?j=ogrzAfwA&s=Indeed) — Remote, USA
+- [Certified Coding Specialist I](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oI73Afwc&s=Indeed) — Remote, USA
+- [Client Advocate I](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oJ73Afwd&loc=Cc8IWfwI&s=Indeed) — Carlsbad, CA, USA
+- [Client Reimbursement Specialist II](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oFESAfwv&loc=CQ3MVfwk&s=Indeed) — Remote, USA
+- [Client Success Specialist](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oZv0AfwO&loc=CNlXXfwM&s=Indeed) — Durham, NC, USA
+- [Compensation Analyst](https://app.jobvite.com/CompanyJobs/Job.aspx?j=onWVAfwy&loc=CR3MVfwl&s=Indeed) — Remote, USA
+- [FISH & Cytogenetics Technologist, Tues-Sat](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o2P5Afwg&s=Indeed) — Fort Myers, FL, USA
+- [Hematopathologist](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oUcLAfwb&s=Indeed) — Fort Myers, FL, USA
+- [Histotechnologist - Pharma Services](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oXP5Afwb&s=Indeed) — Aliso Viejo, CA, USA
+- [Histotechnologist, Traveler, Tues-Sat Mornings](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oQP5Afw4&s=Indeed) — Aliso Viejo, CA, USA
+- [Laboratory Assistant I - Histology, Mon-Fri Overnights](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oc6nzfwY&s=Indeed) — Fort Myers, FL, USA
+- [Laboratory Assistant I - Histology, Tues-Sat Days](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oWP5Afwa&s=Indeed) — Ramsey, NJ, USA
+- [Laboratory Assistant I - Histology, Tues-Sat Evenings](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oqarAfwl&s=Indeed) — Fort Myers, FL, USA
+- [Laboratory Assistant I - Histology, Tues-Sat Mornings](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oVP5Afw9&s=Indeed) — Ramsey, NJ, USA
+- [Laboratory Assistant I - Histology, Tues-Sat Overnights](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oMcLAfw3&s=Indeed) — Fort Myers, FL, USA
+- [Laboratory Assistant I - Molecular, Tues-Sat Evenings](https://app.jobvite.com/CompanyJobs/Job.aspx?j=omq4Afwa&s=Indeed) — Fort Myers, FL, USA
+- [Laboratory Assistant I - Pharma Services Histology, Tues-Sat Mornings](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oRP5Afw5&s=Indeed) — Aliso Viejo, CA, USA
+- [Laboratory Assistant l - Histology, Tues-Sat Mornings](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oTcLAfwa&s=Indeed) — Aliso Viejo, CA, USA
+- [Laboratory Technician - MRD, Sun-Thurs Evenings](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o0P5Afwe&s=Indeed) — Durham, NC, USA
+- [Laboratory Technician I - Flow Cytometry, Tues-Sat Mornings](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oh47AfwM&s=Indeed) — Fort Myers, FL, USA
+- [National Account Director](https://app.jobvite.com/CompanyJobs/Job.aspx?j=om0OAfwu&s=Indeed) — Remote, USA
+- [Oncology Sales Specialist- Grand Rapids](https://app.jobvite.com/CompanyJobs/Job.aspx?j=owqZAfwf&s=Indeed) — Remote, USA
+- [Pathology Support Specialist I](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oh9TAfwD&s=Indeed) — Aliso Viejo, CA, USA
+- [People & Culture Coordinator - Temporary Position](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o8r5AfwY&s=Indeed) — Fort Myers, FL, USA
+- [People & Culture Site Operations and IT Business Partner](https://app.jobvite.com/CompanyJobs/Job.aspx?j=ooWVAfwz&s=Indeed) — Fort Myers, FL, USA
+- [People and Culture Coordinator](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o7r5AfwX&s=Indeed) — Aliso Viejo, CA, USA
+- [People and Culture Operations Business Partner](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oit6Afwb&s=Indeed) — Aliso Viejo, CA, USA
+- [Principal Scientist, Bioinformatics](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o4T2zfwi&s=Indeed) — Remote, USA
+- [Project Manager, Product Management](https://app.jobvite.com/CompanyJobs/Job.aspx?j=ooV1AfwE&loc=CQ3MVfwk&s=Indeed) — Remote, USA
+- [Senior Manager IT, Epic Systems](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oxjWAfw6&s=Indeed) — Remote, USA
+- [Specimen Shipping Specialist I](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oi9TAfwE&s=Indeed) — Aliso Viejo, CA, USA
+- [Specimen Transport Specialist](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oDFMAfwo&s=Indeed) — Aliso Viejo, CA, USA
+- [Sr Training Mgr, Commercial Education and Effectiveness](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oshOAfwR&loc=CR3MVfwl&s=Indeed) — Remote, USA
+- [Temp Client Collections Specialist II](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oyqZAfwh&loc=CR3MVfwl&s=Indeed) — Remote, USA
+- [Test Case Coordinator for Oncology Diagnostic Laboratory](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oC86Afwa&s=Indeed) — Fort Myers, FL, USA
+- [Variant Scientist, Tues-Sat](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oOP5Afw2&s=Indeed) — Remote, USA
+
+## Neomorph
+- [Sr. HR Associate - Temporary position](https://ht-jobs.net/cvyf16j?s=in) — San Diego, CA, USA
+
+## New England Biolabs
+- [Executive Assistant II](https://neb.wd5.myworkdayjobs.com/en-US/NEB_Careers/job/Ipswich-MA-United-States/Executive-Assistant-II_1987) — Ipswich, MA, USA
+- [Field Representative - San Francisco](https://neb.wd5.myworkdayjobs.com/en-US/NEB_Careers/job/Home-Office-California/Field-Representative---San-Francisco_1983) — Remote, USA
+- [Paralegal](https://neb.wd5.myworkdayjobs.com/en-US/NEB_Careers/job/Ipswich-MA-United-States/Paralegal_1962) — Ipswich, MA, USA
+- [Postdoctoral Fellow – Mobile Genetic Elements & Molecular Innovation](https://neb.wd5.myworkdayjobs.com/en-US/NEB_Careers/job/Beverly-MA-United-States/Postdoctoral-Fellow---Mobile-Genetic-Elements---Molecular-Innovation_1984) — Beverly, MA, USA
+- [Postdoctoral Fellow, Biochemistry and Microbiology Division](https://neb.wd5.myworkdayjobs.com/en-US/NEB_Careers/job/Ipswich-MA-United-States/Postdoctoral-Fellowship--Biochemistry-and-Microbiology-Division_1980) — Ipswich, MA, USA
+- [Postdoctoral Fellow, Microbial Transcription](https://neb.wd5.myworkdayjobs.com/en-US/NEB_Careers/job/Beverly-MA-United-States/Postdoctoral-Fellow--Microbial-Transcription_1985) — Beverly, MA, USA
+- [Postdoctoral Fellowship, RNA Division](https://neb.wd5.myworkdayjobs.com/en-US/NEB_Careers/job/Beverly-MA-United-States/Postdoctoral-Fellowship--RNA-Division_1967) — Beverly, MA, USA
+
+## NJ Bio
+- [Director, Scientific Affairs](https://www.paycomonline.net/v4/ats/web.php/portal/70D8F248FAD2C63EE857FA639EC6BED4/jobs/299002?source=Indeed) — Princeton, NJ, USA
+- [QC Bioassay Scientist (I/II)](https://www.paycomonline.net/v4/ats/web.php/portal/70D8F248FAD2C63EE857FA639EC6BED4/jobs/296197?source=Indeed) — Princeton, NJ, USA
+- [Senior Director, Business Development](https://www.paycomonline.net/v4/ats/web.php/portal/70D8F248FAD2C63EE857FA639EC6BED4/jobs/289204?source=Indeed) — Bristol, PA, USA
+- [Senior Scientist, Analytical R&D](https://www.paycomonline.net/v4/ats/web.php/portal/70D8F248FAD2C63EE857FA639EC6BED4/jobs/294032?source=Indeed) — Princeton, NJ, USA
+
+## Novocure
+- [Assistant Controller, North America/Global SOX Lead](https://careers.novocure.com/job/Portsmouth-Assistant-Controller%2C-North-AmericaGlobal-SOX-Lead-NH-03801/1411235000/) — Portsmouth, NH, USA
+- [Associate Territory Manager](https://careers.novocure.com/job/Associate-Territory-Manager/1451730800/) — USA
+- [Care Coordinator I](https://careers.novocure.com/job/Portsmouth-Care-Coordinator-I-NH-03801/1451480200/) — Portsmouth, NH, USA
+- [Device Support Specialist- Knoxville & Chattanooga](https://careers.novocure.com/job/Device-Support-Specialist-Knoxville-&-Chattanooga/1429490100/) — USA
+- [Director, Learning and Development](https://careers.novocure.com/job/Wayne-Director%2C-Learning-and-Development-PA-19087/1453205700/) — Wayne, PA, USA
+- [Director, US Care Center](https://careers.novocure.com/job/Portsmouth-Director%2C-US-Care-Center-NH-03801/1448080900/) — Portsmouth, NH, USA
+- [Medical Device Patient Educator - Oncology (Jackson, MS)](https://careers.novocure.com/job/Jackson-Medical-Device-Patient-Educator-Oncology-%28Jackson%2C-MS%29-MS-39056/1442210600/) — Jackson, MS, USA
+- [Medical Science Liaison (CNS) - West Region](https://careers.novocure.com/job/Los-Angeles-Medical-Science-Liaison-%28CNS%29-West-Region-CA-90018/1434577900/) — Los Angeles, CA, USA
+- [New Hampshire Talent Community](https://careers.novocure.com/job/Portsmouth-New-Hampshire-Talent-Community-NH-03801/1376131500/) — Portsmouth, NH, USA
+- [Optune Therapy Manager (Hawaii)](https://careers.novocure.com/job/Honolulu-Optune-Therapy-Manager-%28Hawaii%29-HI-96815/1449795100/) — Honolulu, HI, USA
+- [Regional Device Support Specialist (Tacoma, WA)](https://careers.novocure.com/job/Tacoma-Regional-Device-Support-Specialist-%28Tacoma%2C-WA%29-WA-98402/1442211300/) — Tacoma, WA, USA
+- [Reimbursement Specialist I](https://careers.novocure.com/job/Portsmouth-Reimbursement-Specialist-I-NH-03801/1449040300/) — Portsmouth, NH, USA
+- [Senior Manager, Clinical Patient Support](https://careers.novocure.com/job/Wayne-Senior-Manager%2C-Clinical-Patient-Support-PA-19087/1452149200/) — Wayne, PA, USA
+- [Senior Manager, Enterprise Delivery Strategy](https://careers.novocure.com/job/Wayne-Senior-Manager%2C-Enterprise-Delivery-Strategy-PA-19087/1440372600/) — Wayne, PA, USA
+- [Territory Manager (CNS) - Kentucky](https://careers.novocure.com/job/Louisville-Territory-Manager-%28CNS%29-Kentucky-KY-40201/1448612800/) — Louisville, KY, USA
+- [Territory Manager (TGI) - Portland, OR](https://careers.novocure.com/job/Portland-Territory-Manager-%28TGI%29-Portland%2C-OR-OR-97035/1453350500/) — Portland, OR, USA
+- [Warehouse Operations Specialist](https://careers.novocure.com/job/Portsmouth-Warehouse-Operations-Specialist-NH-03801/1433006700/) — Portsmouth, NH, USA
+
+## NS Pharma
+- [Associate Director, Clinical Research](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1bc3630e-4c2b-4959-a51b-761e2b2e8a89&ccId=9201636093690_3&jobId=715481&jwId=9201636093690_1&source=IN&lang=en_US) — Paramus, NJ, USA
+- [Associate Director, Trade](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1bc3630e-4c2b-4959-a51b-761e2b2e8a89&ccId=9201636093690_3&jobId=751223&jwId=9201636093690_1&source=IN&lang=en_US) — USA
+- [Director, Clinical Research](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1bc3630e-4c2b-4959-a51b-761e2b2e8a89&ccId=9201636093690_3&jobId=706874&jwId=9201636093690_1&source=IN&lang=en_US) — Paramus, NJ, USA
+- [Director, Market Access Marketing Communication](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1bc3630e-4c2b-4959-a51b-761e2b2e8a89&ccId=9201636093690_3&jobId=751001&jwId=9201636093690_1&source=IN&lang=en_US) — USA
+- [Director, Translational Medicine](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1bc3630e-4c2b-4959-a51b-761e2b2e8a89&ccId=9201636093690_3&jobId=694799&jwId=9201636093690_1&source=IN&lang=en_US) — Paramus, NJ, USA
+- [Director/Associate Director, Pharmacometrics](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1bc3630e-4c2b-4959-a51b-761e2b2e8a89&ccId=9201636093690_3&jobId=728478&jwId=9201636093690_1&source=IN&lang=en_US) — Paramus, NJ, USA
+- [Manager, Clinical Research](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1bc3630e-4c2b-4959-a51b-761e2b2e8a89&ccId=9201636093690_3&jobId=727399&jwId=9201636093690_1&source=IN&lang=en_US) — Paramus, NJ, USA
+- [National Account Director Lead](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1bc3630e-4c2b-4959-a51b-761e2b2e8a89&ccId=9201636093690_3&jobId=725480&jwId=9201636093690_1&source=IN&lang=en_US) — USA
+
+## Nuvation Bio
+- [Director, Clinical Business Operations](https://jsco.re/hw6du) — Manhattan, NY, USA
+- [Director, Evidence Generation Strategy and Operations](https://jsco.re/hvhx5) — Manhattan, NY, USA
+- [Director, Regulatory CMC](https://jsco.re/hpyz2) — Manhattan, NY, USA
+- [Executive Director, Clinical Research Physician](https://jsco.re/huond) — Manhattan, NY, USA
+- [Regional Medical Director (Medical Science Liaison)](https://jsco.re/htpma) — Houston, TX, USA
+- [Senior Manager, Medical Information and Medical Capabilities](https://jsco.re/hs157) — Manhattan, NY, USA
+
 ## Oruka Therapeutics
 - [Senior Scientist, Downstream, Process Development and Manufacturing (PD/MFG) (Biologics)](https://job-boards.greenhouse.io/oruka/jobs/5496262008) — Menlo Park, California, United States; Remote; Waltham, Massachusetts, United States
+
+## Priovant Therapeutics
+- [Patient Access Liaison (VA/West VA/DC)](https://job-boards.greenhouse.io/priovant/jobs/6273831004) — Virginia; Washington, DC; West Virginia
+
+## Revolution Medicines
+- [Senior Director, Assistant Treasurer](https://www.revmed.com/careers-list/?gh_jid=8196610003) — Remote (United States)
 
 ## Spear Bio
 - [Product Marketing Manager](https://jobs.ashbyhq.com/spearbio/072dbfe8-ec04-4ed6-8eb0-3957008e940e) — Woburn, MA Headquarters
