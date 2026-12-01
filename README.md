@@ -221,6 +221,20 @@ don't start refusing. The startups data is stored in a compact form (`_compact` 
 the page expands. `crawler/make_startups_page.py` writes `startups/index.html` from `index.html`, so
 edit only `index.html`; the startups page's field list is in that script.
 
+## ZIP code search
+
+Typing a 5-digit ZIP code in the **Near** box searches around that ZIP code. The page loads only the
+small file for that ZIP code's region (`data/zips/0.json` to `9.json`, written from
+`crawler/zips_us.tsv`: US ZIP code centres from GeoNames, CC BY 4.0). Job locations that include a ZIP
+code ("Boston, MA 02115") are placed by it too.
+
+## Search box
+
+Searching matches word roots, so "genome" finds genomic, genomics and genomes, "biologist" finds
+biology and biological, and "engineering" finds engineer. A part-word ("bioinf") matches the start of
+a word, and in longer words one typo is forgiven when the typed word appears nowhere on the site
+("sequncing"). Email alerts use the same matching (`text_match` in `crawler/alerts.py`).
+
 ## Finding more companies
 
 The **Find more companies** workflow runs on the 1st of each month (or by hand from the Actions tab).

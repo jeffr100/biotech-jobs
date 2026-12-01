@@ -582,6 +582,8 @@ def write_site(companies=None, list_name="main"):
     for c in jobs["companies"].values():
         geo.place_jobs(c["jobs"])
     json.dump(geo.anchors(), open(os.path.join(DATA, "places.json"), "w"), separators=(",", ":"), ensure_ascii=False)
+    if list_name == "main":
+        geo.write_zip_files(os.path.join(DATA, "zips"))   # ZIP code search on the website
     slim = {n: {"jobs": c["jobs"]} for n, c in jobs["companies"].items()}
     if list_name == "startups":
         slim = {n: _compact(c["jobs"]) for n, c in jobs["companies"].items()}

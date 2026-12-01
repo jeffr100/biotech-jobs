@@ -39,7 +39,7 @@ window.SITE_CONFIG = {
       side: { slot: "", layoutKey: "" }    // under the sign-up box in the sidebar (desktop)
     },
     feedEvery: 25,               // a text ad after every N jobs
-    showPlaceholders: true,      // while client is blank, show outlines where the ads will go
+    showPlaceholders: false,     // while client is blank, show outlines where the ads will go
     disableOnGithubPages: true   // no ads (or outlines) when the site is served from *.github.io
   }
 };
