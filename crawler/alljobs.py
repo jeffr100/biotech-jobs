@@ -72,7 +72,7 @@ def crawl_slice(shard, of, out, workers):
             if err:
                 errors += 1
             elif jobs:
-                res[name] = [{k: j[k] for k in ("title", "location", "department", "url", "posted") if j.get(k)}
+                res[name] = [{k: j[k] for k in ("title", "location", "department", "url", "posted", "pay", "payn", "wp", "et") if j.get(k)}
                              for j in jobs if j.get("title")]
             if i % 500 == 0:
                 print(f"  {i} employers read, {sum(len(v) for v in res.values()):,} US jobs", flush=True)
@@ -129,6 +129,7 @@ def build(parts_dir, state_in, site_dir, state_out):
         [c for c in prev.get("changes", []) if c.get("date") != TODAY]
     write_json(state_out, {"first_run": first_run, "changes": changes[:60], "companies": now})
 
+    size = 0.0
     for age in (None, 180, 120, 90, 60):
         if age:
             print(f"state files are {size:.0f} MB, over {MAX_SITE_MB:.0f} MB: leaving out jobs first seen more than {age} days ago")
