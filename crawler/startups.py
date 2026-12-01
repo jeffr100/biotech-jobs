@@ -91,8 +91,21 @@ def _cache_path(system):
     return os.path.join(DATA, "boards", f"{system}.txt")
 
 
+def check_board(system, slug):
+    """(ats, US openings, total openings) for one board, or None."""
+    if system == "workday":
+        host, _, site = slug.partition("/")
+        r = d.workday_counts(host, site) if site else None
+    elif system == "smartrecruiters":
+        r = d.try_smartrecruiters(slug)
+    else:
+        r = d.board(system, slug=slug)
+    return (r[0], r[1], r[3]) if r and r[1] else None
+
+
 def boards_for(system, crawls, minutes, workers, limit=0):
-    """Small US employers on one job-board system: [{"ats", "us", "total", "name"}]."""
+    """Every employer with US openings on one job-board system: [{"ats", "us", "total", "name"}].
+    (The startups list keeps the small ones; the all-jobs list keeps them all.)"""
     t0 = time.time()
     slugs = {s for p, s in d.index_slugs(system, crawls=crawls, minutes=minutes)}
     cache = _cache_path(system)
@@ -104,20 +117,18 @@ def boards_for(system, crawls, minutes, workers, limit=0):
     if limit:
         allslugs = allslugs[:limit]
 
-    def check(slug):
-        r = d.board(system, slug=slug)
-        return r if r and small(r[1], r[3]) else None
     hits = []
     with ThreadPoolExecutor(max_workers=workers) as ex:
-        for i, r in enumerate(ex.map(check, allslugs), 1):
+        for i, r in enumerate(ex.map(lambda sl: check_board(system, sl), allslugs), 1):
             if r:
                 hits.append(r)
             if i % 2000 == 0:
-                print(f"  {i} of {len(allslugs)} boards checked, {len(hits)} small US employers", flush=True)
+                print(f"  {i} of {len(allslugs)} boards checked, {len(hits)} US employers", flush=True)
     with ThreadPoolExecutor(max_workers=workers) as ex:
-        names = list(ex.map(lambda r: d.board_name(r[0], r[0]["slug"]), hits))
-    print(f"{system}: {len(hits)} small US employers ({round((time.time() - t0) / 60)} minutes)")
-    return [{"ats": r[0], "us": r[1], "total": r[3], "name": n} for r, n in zip(hits, names)]
+        names = list(ex.map(lambda r: d.board_name(r[0], r[0].get("slug") or r[0].get("tenant", "")), hits))
+    print(f"{system}: {len(hits)} employers with US openings, {sum(1 for r in hits if small(r[1], r[2]))} of them small "
+          f"({sum(r[1] for r in hits):,} US openings; {round((time.time() - t0) / 60)} minutes)")
+    return [{"ats": r[0], "us": r[1], "total": r[2], "name": n} for r, n in zip(hits, names)]
 
 
 # ---------- merge everything into data/startups.json ----------
@@ -157,12 +168,37 @@ def merge(found, workers, limit=0, dry_run=False):
     for f in found:
         keep(f["name"], f["ats"], f["us"], f["total"], {"origin": "commoncrawl"})
     print(f"{by_origin} added from Y Combinator and your list, {len(added) - by_origin} from the web index")
+    write_all_list(found, biotech, list(have.values()), dry_run)
     out = sorted(have.values(), key=lambda c: c["name"].lower())
     print(f"{len(added)} companies added; {len(out)} on the startups list")
     if not dry_run:
         json.dump(out, open(path, "w"), indent=0, ensure_ascii=False)
     json.dump({"added": [{"name": c["name"], "board": c["ats"]} for c in added]},
               open(os.path.join(DATA, "startups-report.json"), "w"), indent=0, ensure_ascii=False)
+
+
+def write_all_list(found, biotech, startups, dry_run=False):
+    """data/allcos.json: every employer with US openings on a readable job board, any size, for the
+    All US jobs page (crawled by alljobs.py). One short line per company."""
+    seen, names, out = set(), set(), []
+    for src in (biotech, startups, found):
+        for c in src:
+            ats = c.get("ats")
+            if not ats or ats.get("platform") not in crawl.ADAPTERS or (src is found and not c.get("us")):
+                continue
+            k = d.board_key(ats)
+            if k in seen:
+                continue
+            seen.add(k)
+            name = c["name"].strip() or ats.get("slug") or ats.get("tenant")
+            if d.norm(name) in names:   # two employers with one name: keep both apart
+                name = f"{name} ({ats.get('slug') or ats.get('tenant')})"
+            names.add(d.norm(name))
+            out.append({"name": name, "ats": ats})
+    print(f"All US jobs list: {len(out)} employers")
+    if not dry_run:
+        with open(os.path.join(DATA, "allcos.json"), "w") as f:
+            f.write("[\n" + ",\n".join(json.dumps(c, ensure_ascii=False, separators=(",", ":")) for c in out) + "\n]\n")
 
 
 def main():

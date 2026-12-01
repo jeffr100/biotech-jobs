@@ -103,6 +103,21 @@ def try_workday(host, site):
     return {"platform": "workday", "host": host, "tenant": tenant, "site": site}, total, total, total
 
 
+WD_US = "bc33aa3152ec42d4995f4791a106ed09"   # Workday's id for the United States
+
+
+def workday_counts(host, site):
+    """(ats, US openings, 0, all openings) for a Workday job site: two small requests, not the whole list."""
+    tenant = host.split(".")[0]
+    api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
+    allj = _json(api, body={"appliedFacets": {}, "limit": 1, "offset": 0, "searchText": ""})
+    if not allj or not allj.get("total"):
+        return None
+    us = _json(api, body={"appliedFacets": {"locationCountry": [WD_US]}, "limit": 1, "offset": 0, "searchText": ""})
+    usn = us.get("total") if us and "total" in us else allj["total"]   # no country filter: the crawl filters by place
+    return {"platform": "workday", "host": host, "tenant": tenant, "site": site}, usn, 0, allj["total"]
+
+
 GUESSABLE = ["greenhouse", "lever", "ashby", "workable", "recruitee", "breezy", "bamboohr"]
 
 
@@ -141,7 +156,6 @@ def scan_site(url):
     if not url:
         return []
     base = url if url.startswith("http") else "https://" + url
-    path = urllib.parse.urlparse(base).path.strip("/")
     root = re.match(r"https?://[^/]+", base).group(0)
     pages = [base] + [root + "/" + p for p in PATHS]
     found, seen = [], set()
@@ -214,7 +228,11 @@ INDEX_PATTERNS = [
     ("breezy", "*.breezy.hr", r"//([a-z0-9-]+)\.breezy\.hr"),
     ("rippling", "ats.rippling.com/*", r"rippling\.com/([a-z0-9_-]+)"),
     ("gem", "jobs.gem.com/*", r"gem\.com/([a-z0-9_-]+)"),
+    ("smartrecruiters", "jobs.smartrecruiters.com/*", r"smartrecruiters\.com/([A-Za-z0-9_-]+)"),
+    # Workday: most large employers. The "slug" kept for these is "host/site".
+    ("workday", "*.myworkdayjobs.com", r"//([a-z0-9-]+\.wd\d+\.myworkdayjobs\.com)/(?:[a-z]{2}-[A-Z]{2}/)?([A-Za-z0-9_-]+)"),
 ]
+_WD_NOT_SITES = {"wday", "login", "job", "jobs", "d", "api", "cxs", "assets", "static"}
 INDEX_TIMEOUT = 240   # seconds; the web index can be slow to answer a big page
 
 
@@ -272,8 +290,14 @@ def index_slugs(only=None, crawls=2, max_pages=0, minutes=0, log=print):
                 read += 1
                 for line in text.splitlines():
                     m = rx.search(line)
-                    if m and m.group(1).lower() not in SKIP_SLUGS:
-                        out.add((platform, m.group(1).lower() if platform != "ashby" else urllib.parse.unquote(m.group(1))))
+                    if not m:
+                        continue
+                    if platform == "workday":
+                        if m.group(2).lower() not in _WD_NOT_SITES:
+                            out.add((platform, m.group(1).lower() + "/" + m.group(2)))
+                    elif m.group(1).lower() not in SKIP_SLUGS:
+                        keep_case = platform in ("ashby", "smartrecruiters")
+                        out.add((platform, urllib.parse.unquote(m.group(1)) if keep_case else m.group(1).lower()))
             log(f"  {c['id']} {pattern}: {len(out) - before} new boards ({read} of {pages} index pages read, {failed} failed)")
     return out
 
@@ -292,6 +316,13 @@ def board_name(ats, fallback):
         d = _json(f"https://apply.workable.com/api/v1/widget/accounts/{ats['slug']}")
         if d and d.get("name"):
             return d["name"]
+    if ats["platform"] == "smartrecruiters":
+        d = _json(f"https://api.smartrecruiters.com/v1/companies/{ats['slug']}/postings?limit=1")
+        c = ((d or {}).get("content") or [{}])[0].get("company") or {}
+        if c.get("name"):
+            return c["name"]
+    if ats["platform"] == "workday":
+        return ats["tenant"].replace("-", " ").replace("_", " ").title()
     return fallback.replace("-", " ").replace("_", " ").title()
 
 

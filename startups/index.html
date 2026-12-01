@@ -77,6 +77,7 @@ select{width:100%;height:40px;border:1.5px solid var(--line);background:var(--pa
 .near{display:grid;grid-template-columns:minmax(0,1fr) 84px;gap:6px;margin-top:8px}
 .near input{width:100%;height:40px;border:1.5px solid var(--line);background:var(--paper);border-radius:var(--r1);padding:0 10px;font-size:14px}
 .near input:focus{border-color:var(--hem-2);outline:none}
+.empty .pick{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
 .nearhint{color:var(--eos);font-size:12.5px;margin:6px 0 0}.nearhint.ok{color:var(--mut)}.nearhint:empty{display:none}
 .hdr-r{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .nav{color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px;border:1.5px solid rgba(255,255,255,.45)}
@@ -121,7 +122,15 @@ select{width:100%;height:40px;border:1.5px solid var(--line);background:var(--pa
 .job .side{text-align:right;font-size:12.5px;color:var(--mut);white-space:nowrap;padding-top:2px}
 .new{display:inline-block;background:var(--eos);color:#fff;font-weight:700;font-size:11.5px;padding:1px 7px;border-radius:4px;margin-bottom:4px}
 .empty{padding:40px 20px;text-align:center;color:var(--mut)}
-.more{display:block;margin:16px auto 0;height:42px;padding:0 20px;border-radius:999px;border:1.5px solid var(--hem);background:var(--card);color:var(--hem);font-weight:600;cursor:pointer}
+.pager{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px;margin:18px 0 0}
+.pager button{min-width:38px;height:38px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.pager button:hover:not(:disabled){border-color:var(--hem);color:var(--hem)}
+.pager button[aria-current="page"]{background:var(--hem);border-color:var(--hem);color:#fff;font-weight:600}
+.pager button:disabled{opacity:.4;cursor:default}
+.pager .gap{color:var(--mut);padding:0 2px}
+.pager .range{flex-basis:100%;text-align:center;color:var(--mut);font-size:13px;margin-top:4px}
+.co-more{color:var(--mut);font-size:13px;margin:10px 0 0}
+@media (max-width:480px){.pager{gap:4px}.pager button{min-width:34px;height:34px;padding:0 9px}.pager .w{display:none}}
 .more:hover{background:var(--hem);color:#fff}
 
 /* ads */
@@ -242,7 +251,7 @@ h1{font-size:clamp(26px,3.3vw,40px);max-width:26ch}
   <div class="wrap">
     <div class="top">
       <a class="brand" href="../"><i aria-hidden="true"></i>Biotech &amp; Genomics Jobs</a>
-      <span class="hdr-r"><a class="nav" href="../" id="otherpage">Biotech jobs</a><a class="sub" href="#subscribe">Get email updates</a></span>
+      <span class="hdr-r"><a class="nav" href="../" id="otherpage">Biotech jobs</a><a class="nav" href="../all/" id="allpage">All US jobs</a><a class="sub" href="#subscribe">Get email updates</a></span>
     </div>
     <h1 id="headline">Jobs at US startups and small companies</h1>
     <p class="lede">Openings at thousands of startups and small companies, in every field from engineering to sales, read straight from their own job boards and checked every morning. Many never reach LinkedIn or Indeed.</p>
@@ -308,7 +317,7 @@ h1{font-size:clamp(26px,3.3vw,40px);max-width:26ch}
     <div class="notice" id="notice" hidden></div>
     <div class="list" id="rows"></div>
     <div class="empty" id="empty" hidden>No jobs match these filters. Try removing a seniority level or field, or clear all filters.</div>
-    <button class="more" id="more" type="button" hidden>Show more</button>
+    <nav class="pager" id="pager" aria-label="Pages of jobs" hidden></nav>
 
     <section class="wide" id="subscribe">
       <div><h2>Get new jobs in your inbox</h2><p>Choose how often. Each email lists the jobs first seen since the last one, with the ones we couldn't find on LinkedIn or Indeed at the top.</p></div>
@@ -362,7 +371,7 @@ h1{font-size:clamp(26px,3.3vw,40px);max-width:26ch}
 {
 const C=window.SITE_CONFIG||{};
 // The same page serves /startups/ (see crawler/make_startups_page.py), which sets window.PAGE.
-const PAGE=Object.assign({data:'data/site.json',startups:false,fields:null},window.PAGE||{});
+const PAGE=Object.assign({data:'data/site.json',startups:false,fields:null,sharded:false,index:'',shards:''},window.PAGE||{});
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
 const fmt=n=>n.toLocaleString('en-US');
@@ -402,8 +411,8 @@ const RX1=new RegExp('(?:,|\\s|-)\\s*('+ABR+')(?:\\b|$)','g'),RX2=new RegExp('\\
 function region(l){const r=new Set();if(/remote/i.test(l))r.add('remote');let m;RX1.lastIndex=0;while((m=RX1.exec(l)))r.add(m[1]);RX2.lastIndex=0;while((m=RX2.exec(l)))r.add(NM2AB[m[1].toLowerCase()]);if(r.size<1||(r.size===1&&r.has('remote'))){const low=l.toLowerCase();for(const c in CITY)if(low.includes(c)){r.add(CITY[c]);break}}return [...r]}
 
 const LOCCFG={zip:true,key:'state',sep:',',all:'All states',plural:'places',unit:'mi',per:1.609344,radii:[10,25,50,100],def:'25',
-  name:s=>s==='remote'?'Remote':(SN[s]||s),
-  order:cnt=>(cnt.remote?['remote']:[]).concat(Object.keys(cnt).filter(s=>s!=='remote'&&SN[s]).sort((a,b)=>SN[a].localeCompare(SN[b]))),
+  name:s=>s==='remote'?'Remote':s==='US'?'US, no state given':(SN[s]||s),
+  order:cnt=>(cnt.remote?['remote']:[]).concat(Object.keys(cnt).filter(s=>s!=='remote'&&SN[s]).sort((a,b)=>SN[a].localeCompare(SN[b])),cnt.US?['US']:[]),
   remote:j=>j.reg.includes('remote')};
 /* ---------- location: several states/areas, and/or near a place ---------- */
 // A job matches if it is in any ticked state/area, or within the distance of the chosen place.
@@ -502,7 +511,8 @@ function textMatch(j,q){
       return j.hay.includes(whole?w:' '+w)||j.hay.startsWith(w)||alts(w).some(a=>j.st.includes(' '+a+(whole?' ':'')))})})}
 
 /* ---------- state ---------- */
-let ALL=[],COS=[],shown=60,HAS_COV=false,LATEST='',FIRST='';
+const PER=25;          // jobs per page
+let ALL=[],COS=[],page=1,HAS_COV=false,LATEST='',FIRST='';
 const S={q:'',locs:new Set(),near:'',nearPt:null,within:LOCCFG.def,nearRemote:false,dt:'',sort:'new',levels:new Set(),fields:new Set(),onlyHere:false,tog:{large:true,small:true,board:true,aggregator:true}};
 const ago=d=>{const t=new Date((LATEST||new Date().toISOString().slice(0,10))+'T12:00:00Z');t.setUTCDate(t.getUTCDate()-d);return t.toISOString().slice(0,10)};
 // Posting-date windows, in days before the latest check ("Today" = posted on the day of the check).
@@ -513,7 +523,7 @@ const dateOf=j=>j.posted?j.posted.slice(0,10):(j.first_seen&&j.first_seen!==FIRS
 const inWindow=(j,w)=>{if(!w)return true;if(w==='new')return j.first_seen===LATEST&&LATEST!==FIRST;const d=dateOf(j);return !!d&&d>=ago(+w-1)};
 
 function load(d){
-  LATEST=d.generated;FIRST=d.first_run;
+  ALL=[];LATEST=d.generated;FIRST=d.first_run;
   const meta=Object.fromEntries((d.meta||[]).map(c=>[c.name,c]));
   for(const [name,c] of Object.entries(d.companies)){
     const m=meta[name]||{};
@@ -521,7 +531,7 @@ function load(d){
       if(c.u)j.url=c.u+j.url;                       // compact form (startups page): shared address prefix
       if(!j.first_seen)j.first_seen=j.posted||FIRST;  // and "first seen" left out when it equals the posting date
       const lv=level(j.title);
-      ALL.push({...j,co:name,size:m.size||'small',yc:m.yc||'',from:j.source==='aggregator'?'aggregator':'board',reg:region(j.location||''),lv,
+      ALL.push({...j,co:name,size:m.size||'small',yc:m.yc||'',from:j.source==='aggregator'?'aggregator':'board',reg:j.r||region(j.location||''),lv,
         fld:FIELDS.map((f,i)=>f.rx.test(j.title+' '+(j.department||''))?i:-1).filter(i=>i>=0),
         hay:(j.title+' '+name+' '+j.location+' '+(j.department||'')).toLowerCase(),
         st:stems(j.title+' '+name+' '+(j.department||''))});
@@ -543,11 +553,12 @@ function load(d){
 
   // states
   const cnt={};for(const j of ALL)for(const s of j.reg)cnt[s]=(cnt[s]||0)+1;
-  renderLocs(cnt);
+  renderLocs(PAGE.sharded&&IDX?IDX.counts:cnt);
 
   const fresh=LATEST!==FIRST?ALL.filter(j=>j.first_seen===LATEST).length:0;
   const withJobs=COS.filter(c=>c.n).length;
-  $('stats').innerHTML=`<span><b>${fmt(withJobs)}</b> companies hiring</span><span><b>${fmt(COS.length)}</b> companies tracked</span>`+(fresh?`<span><b>${fmt(fresh)}</b> new since the last check</span>`:'')+`<span>Last checked <b>${esc(new Date(LATEST+'T12:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}))}</b></span>`;
+  if(PAGE.sharded&&IDX)$('stats').innerHTML=`<span><b>${fmt(IDX.jobs)}</b> US jobs</span><span><b>${fmt(IDX.hiring)}</b> employers hiring</span>`+(LOADED?`<span>Showing <b>${fmt(ALL.length)}</b> in the places you picked</span>`:'')+`<span>Last checked <b>${esc(new Date(IDX.generated+'T12:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}))}</b></span>`;
+  else $('stats').innerHTML=`<span><b>${fmt(withJobs)}</b> companies hiring</span><span><b>${fmt(COS.length)}</b> companies tracked</span>`+(fresh?`<span><b>${fmt(fresh)}</b> new since the last check</span>`:'')+`<span>Last checked <b>${esc(new Date(LATEST+'T12:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}))}</b></span>`;
   $('gen').textContent='';
   const ch=(d.changes||[]).filter(c=>c.added>0);
   $('changes').innerHTML=ch.length?ch.slice(0,12).map(c=>`<li><b>${esc(c.date)}</b>: ${fmt(c.added)} new ${c.added===1?'job':'jobs'}</li>`).join(''):'<li>The first comparison appears after the next check.</li>';
@@ -631,10 +642,21 @@ function render(){
   const r=filt();
   $('count').textContent=`${fmt(r.length)} job${r.length===1?'':'s'}`;
   const every=Math.max(5,(C.adsense&&C.adsense.feedEvery)||25);
-  let h='';r.slice(0,shown).forEach((j,i)=>{h+=row(j);if(i===2&&r.length>3)h+=adHTML('top','adfeed');else if((i+1)%every===0&&i+1<Math.min(shown,r.length))h+=adHTML('feed','adfeed')});
+  const pages=Math.max(1,Math.ceil(r.length/PER));page=Math.min(Math.max(1,page),pages);
+  const from=(page-1)*PER,slice=r.slice(from,from+PER);
+  let h='';slice.forEach((j,i)=>{h+=row(j);if(i===2&&slice.length>3)h+=adHTML('top','adfeed');else if((i+1)%every===0&&i+1<slice.length)h+=adHTML('feed','adfeed')});
   $('rows').innerHTML=h;$('rows').hidden=!r.length;
-  $('empty').hidden=r.length>0;$('more').hidden=r.length<=shown;
-  $('more').textContent=`Show more (${fmt(r.length-shown)} left)`;
+  $('empty').hidden=r.length>0;
+  $('pager').hidden=pages<2;
+  if(pages>1){
+    // 1 … 4 5 [6] 7 8 … 40
+    const k=innerWidth<480?1:2,nums=[...new Set([1,page-k,page-1,page,page+1,page+k,pages])].filter(n=>n>=1&&n<=pages).sort((a,b)=>a-b);
+    let ph=`<button type="button" data-page="${page-1}"${page===1?' disabled':''} aria-label="Previous page">‹<span class="w"> Previous</span></button>`,last=0;
+    for(const n of nums){if(n-last>1)ph+='<span class="gap">…</span>';ph+=`<button type="button" data-page="${n}"${n===page?' aria-current="page"':''}>${fmt(n)}</button>`;last=n}
+    ph+=`<button type="button" data-page="${page+1}"${page===pages?' disabled':''} aria-label="Next page"><span class="w">Next </span>›</button>`;
+    ph+=`<span class="range">${slice.length===1?'Job '+fmt(from+1):`Jobs ${fmt(from+1)}–${fmt(from+slice.length)}`} of ${fmt(r.length)}</span>`;
+    $('pager').innerHTML=ph;
+  }
   if(S.onlyHere&&!HAS_COV){$('notice').hidden=false;$('notice').innerHTML='<b>The LinkedIn/Indeed check hasn\'t run yet</b>, so every job is still shown. It turns on once the crawler has searched LinkedIn and Indeed for these jobs — set <code>JOBSEARCH_PROVIDER</code> to <code>jobspy</code> (free) or to a paid job-search API, as described in the README.'}
   else $('notice').hidden=true;
   for(const b of document.querySelectorAll('[data-lv]'))b.setAttribute('aria-pressed',S.levels.has(b.dataset.lv));
@@ -645,16 +667,71 @@ function renderCos(){
   const q=$('cq').value.toLowerCase().trim(),only=$('onlyjobs').checked;
   const r=COS.filter(c=>S.tog[c.size||'small']&&(!q||c.name.toLowerCase().includes(q))&&(!only||c.n));
   $('ccount').textContent=`${fmt(r.length)} of ${fmt(COS.length)}`;
-  $('cos').innerHTML=r.map(c=>`<div><span>${c.n?`<button type="button" data-co="${esc(c.name)}">${esc(c.name)}</button>`:esc(c.name)}</span><span class="n">${c.n?`${fmt(c.n)} job${c.n===1?'':'s'} · `:''}<a href="${esc(c.careers||'https://www.google.com/search?q='+encodeURIComponent(c.name+' careers'))}" target="_blank" rel="noopener">careers</a></span></div>`).join('');
+  r.sort((a,b)=>(b.n||0)-(a.n||0)||a.name.localeCompare(b.name));
+  const MAXCO=40,more=r.length-MAXCO;
+  $('cos').innerHTML=r.slice(0,MAXCO).map(c=>`<div><span>${c.n?`<button type="button" data-co="${esc(c.name)}">${esc(c.name)}</button>`:esc(c.name)}</span><span class="n">${c.n?`${fmt(c.n)} job${c.n===1?'':'s'} · `:''}<a href="${esc(c.careers||'https://www.google.com/search?q='+encodeURIComponent(c.name+' careers'))}" target="_blank" rel="noopener">careers</a></span></div>`).join('')+(more>0?`<p class="co-more">${fmt(more)} more. Type a name above to find one.</p>`:'');
 }
 
 /* ---------- URL hash keeps filters shareable ---------- */
-function hashStr(){const p=new URLSearchParams();if(S.q)p.set('q',S.q);locHash(p);if(S.dt)p.set('posted',S.dt);if(S.levels.size)p.set('level',[...S.levels].join(','));if(S.fields.size)p.set('field',[...S.fields].join(','));if(S.onlyHere)p.set('only','1');if(S.tog.large!==S.tog.small)p.set('size',S.tog.large?'large':'small');return p.toString()}
+function hashStr(){const p=new URLSearchParams();if(S.q)p.set('q',S.q);locHash(p);if(S.dt)p.set('posted',S.dt);if(S.levels.size)p.set('level',[...S.levels].join(','));if(S.fields.size)p.set('field',[...S.fields].join(','));if(S.onlyHere)p.set('only','1');if(S.tog.large!==S.tog.small)p.set('size',S.tog.large?'large':'small');if(page>1)p.set('page',page);return p.toString()}
 function writeHash(){const h=hashStr();history.replaceState(null,'',h?'#'+h:location.pathname+location.search)}
-function readHash(){const p=new URLSearchParams(location.hash.slice(1));S.q=p.get('q')||'';$('q').value=S.q;readLocHash(p);S.dt=p.get('posted')||'';S.levels=new Set((p.get('level')||'').split(',').filter(k=>LV[k]));S.fields=new Set((p.get('field')||'').split(',').filter(Boolean).map(Number));S.onlyHere=p.get('only')==='1';$('onlyhere').checked=S.onlyHere;const sz=p.get('size');if(sz==='large'||sz==='small'){S.tog.large=sz==='large';S.tog.small=sz==='small';for(const k of ['large','small'])document.querySelector(`[data-t="${k}"]`).checked=S.tog[k]}}
+function readHash(){const p=new URLSearchParams(location.hash.slice(1));page=Math.max(1,+p.get('page')||1);S.q=p.get('q')||'';$('q').value=S.q;readLocHash(p);S.dt=p.get('posted')||'';S.levels=new Set((p.get('level')||'').split(',').filter(k=>LV[k]));S.fields=new Set((p.get('field')||'').split(',').filter(Boolean).map(Number));S.onlyHere=p.get('only')==='1';$('onlyhere').checked=S.onlyHere;const sz=p.get('size');if(sz==='large'||sz==='small'){S.tog.large=sz==='large';S.tog.small=sz==='small';for(const k of ['large','small'])document.querySelector(`[data-t="${k}"]`).checked=S.tog[k]}}
 
 /* ---------- events ---------- */
-const go=()=>{shown=60;render()};
+const go=()=>{page=1;if(PAGE.sharded&&shardsChanged()){writeHash();loadShards();return}render()};
+
+/* ---------- All US jobs page: one file per state, loaded only for the places picked ---------- */
+let IDX=null,LOADED='',EMPTY_TEXT='';
+// The All US jobs files are stored gzip-compressed to stay well inside GitHub Pages' 1 GB limit;
+// the browser unpacks them. (If the server has already unpacked one, it is read as is.)
+async function getJSON(u){
+  const r=await fetch(u);if(!r.ok)throw new Error(r.status);
+  if(!u.endsWith('.gz'))return r.json();
+  const bytes=new Uint8Array(await r.arrayBuffer());
+  if(bytes[0]!==0x1f||bytes[1]!==0x8b)return JSON.parse(new TextDecoder().decode(bytes));
+  if(!('DecompressionStream' in window))throw new Error('This browser is too old to read the job files.');
+  return JSON.parse(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).text())}
+const SHARD_CACHE={};
+function wantedShards(){
+  const w=new Set([...S.locs].filter(s=>IDX&&IDX.counts[s]));
+  if(S.nearPt&&IDX){const km=+S.within*LOCCFG.per,dLat=km/111,dLon=km/(111*Math.cos(S.nearPt[0]*Math.PI/180)||1);
+    for(const [st,b] of Object.entries(IDX.bbox||{}))
+      if(S.nearPt[0]>=b[0]-dLat&&S.nearPt[0]<=b[2]+dLat&&S.nearPt[1]>=b[1]-dLon&&S.nearPt[1]<=b[3]+dLon)w.add(st);
+    if(S.nearRemote&&IDX.counts.remote)w.add('remote')}
+  return [...w].sort()}
+function shardsChanged(){return wantedShards().join(',')!==LOADED}
+function loadShards(){
+  const want=wantedShards();LOADED=want.join(',');
+  EMPTY_TEXT=EMPTY_TEXT||$('empty').textContent;
+  if(!want.length){ALL=[];$('rows').innerHTML='';$('pager').hidden=true;
+    $('count').textContent='Pick a place';$('empty').hidden=false;
+    $('empty').innerHTML='Pick one or more states under <b>Location</b>, or type a town or ZIP code in <b>Near</b>, to see jobs there. '
+      +'<span class="pick">'+LOCCFG.order(IDX.counts).slice(0,60).map(s=>`<button class="chip" type="button" data-pick="${esc(s)}">${esc(LOCCFG.name(s))}<span class="n">${fmt(IDX.counts[s])}</span></button>`).join('')+'</span>';
+    return}
+  $('count').textContent='Loading '+want.map(LOCCFG.name).join(', ')+'…';
+  Promise.all(want.map(st=>SHARD_CACHE[st]||(SHARD_CACHE[st]=getJSON(PAGE.shards+st+'.json.gz')))).then(ds=>{
+    if(want.join(',')!==LOADED)return;            // the picks changed while loading
+    const m={generated:IDX.generated,first_run:IDX.first_run,changes:IDX.changes,meta:[],companies:{}},seenCo=new Set();
+    for(const d of ds){for(const c of d.meta)if(!seenCo.has(c.name)){seenCo.add(c.name);m.meta.push(c)}
+      for(const [n,c] of Object.entries(d.companies)){
+        const jobs=c.jobs.map(j=>c.u?{...j,url:c.u+j.url}:j),t=m.companies[n]||(m.companies[n]={jobs:[]});
+        const have=new Set(t.jobs.map(j=>j.url));for(const j of jobs)if(!have.has(j.url)){have.add(j.url);t.jobs.push(j)}}}
+    $('empty').textContent=EMPTY_TEXT;$('empty').hidden=true;load(m);
+  }).catch(()=>{$('count').textContent='Could not load these jobs';});
+}
+function startAll(){
+  getJSON(PAGE.index).then(ix=>{IDX=ix;
+    readHash();renderLocs(IDX.counts);
+    $('lane').hidden=true;
+    $('stats').innerHTML=`<span><b>${fmt(IDX.jobs)}</b> US jobs</span><span><b>${fmt(IDX.hiring)}</b> employers hiring</span><span><b>${fmt(IDX.tracked)}</b> job boards read</span><span>Last checked <b>${esc(new Date(IDX.generated+'T12:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'}))}</b></span>`;
+    const ch=(IDX.changes||[]).filter(c=>c.added>0);
+    $('changes').innerHTML=ch.length?ch.slice(0,12).map(c=>`<li><b>${esc(c.date)}</b>: ${fmt(c.added)} new ${c.added===1?'job':'jobs'}</li>`).join(''):'<li>The first comparison appears after the next check.</li>';
+    $('empty').addEventListener('click',e=>{const b=e.target.closest('[data-pick]');if(!b)return;S.locs.add(b.dataset.pick);
+      for(const cb of $('loc').querySelectorAll('input'))cb.checked=S.locs.has(cb.value);locSum();go()});
+    loadShards();
+  }).catch(()=>{$('count').textContent='The All US jobs list is being built';$('empty').hidden=false;
+    $('empty').textContent='The first crawl of every US job board hasn\'t finished yet. Check back in a few hours.'});
+}
 document.addEventListener('click',e=>{
   const dtb=e.target.closest('[data-dt]');if(dtb){S.dt=dtb.dataset.dt;go();return}
   const lv=e.target.closest('[data-lv]');if(lv){const k=lv.dataset.lv;S.levels.has(k)?S.levels.delete(k):S.levels.add(k);go();return}
@@ -672,7 +749,10 @@ $('near').addEventListener('change',pickNear);
 $('near').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();pickNear()}});
 $('within').addEventListener('change',e=>{S.within=e.target.value;go()});
 $('nearremote').addEventListener('change',e=>{S.nearRemote=e.target.checked;go()});
-$('more').addEventListener('click',()=>{shown+=120;render()});
+$('pager').addEventListener('click',e=>{const b=e.target.closest('[data-page]');if(!b||b.disabled)return;
+  page=+b.dataset.page;render();
+  const top=$('count').getBoundingClientRect().top+scrollY-12;   // back to the top of the results
+  window.scrollTo({top,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
 $('reset').addEventListener('click',()=>{Object.assign(S,{q:'',dt:'',onlyHere:false});clearLoc();S.levels.clear();S.fields.clear();for(const k in S.tog)S.tog[k]=true;for(const cb of document.querySelectorAll('[data-t]'))cb.checked=true;$('onlyhere').checked=false;$('q').value='';go();renderCos()});
 $('cq').addEventListener('input',renderCos);$('onlyjobs').addEventListener('change',renderCos);
 $('ftoggle').addEventListener('click',()=>{const b=$('fbox'),open=b.dataset.open!=='true';b.dataset.open=open;$('ftoggle').setAttribute('aria-expanded',open);$('ftoggle').textContent=open?'Hide filters':'Filters'});
@@ -760,7 +840,7 @@ function ads(){
   }
 }
 
-fetch(PAGE.data).then(r=>r.text()).then(t=>JSON.parse(t.replace(/:\s*(-?Infinity|NaN)\b/g,':""'))).then(load).catch(()=>{
+if(PAGE.sharded)startAll();else fetch(PAGE.data).then(r=>r.text()).then(t=>JSON.parse(t.replace(/:\s*(-?Infinity|NaN)\b/g,':""'))).then(load).catch(()=>{
   $('count').textContent=location.protocol==='file:'?'Start the local server to load jobs':'Could not load the job data';
   $('empty').hidden=false;$('empty').textContent=location.protocol==='file:'?'This page needs a small local web server to read its data. Double-click start_site.command (Mac) or start_site.bat (Windows), or run "python3 -m http.server 8000" in this folder, then open http://localhost:8000.':'data/site.json is missing or unreadable. Run python3 crawler/crawl.py to create it.';
 });

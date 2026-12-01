@@ -5,3 +5,12 @@ __pycache__/
 _site/
 update/
 us-biotech-jobs/
+# rebuilt on every publish, or kept on the startups-data / all-data branches
+data/site-startups.json
+data/startup-jobs.json
+data/startup-changes.json
+data/zips/
+data/places.json
+all/data/
+parts/
+out/

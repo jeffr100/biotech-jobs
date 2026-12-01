@@ -12,7 +12,7 @@ on:
   # Pushing a change to the page or its settings republishes the site straight away (no crawl).
   push:
     branches: [main]
-    paths: [index.html, site.config.js, ads.txt]
+    paths: [index.html, site.config.js, ads.txt, crawler/make_startups_page.py]
   workflow_dispatch:
     inputs:
       crawl:
@@ -92,13 +92,28 @@ jobs:
       - name: Crawl job boards (US jobs only)
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
         run: python3 crawler/crawl.py
+      # The startups crawl's state (every job with its first-seen date) is big and changes daily, so it
+      # lives on the "startups-data" branch, replaced each run, not in the main branch's history.
+      - name: Startup jobs from the startups-data branch
+        run: |
+          if git fetch -q --depth 1 origin startups-data 2>/dev/null; then
+            git show origin/startups-data:startup-jobs.json.gz | gunzip > data/startup-jobs.json
+            git show origin/startups-data:startup-changes.json > data/startup-changes.json 2>/dev/null || true
+            echo "startup jobs: $(du -h data/startup-jobs.json | cut -f1)"
+          fi
       - name: Crawl startup job boards (the /startups/ page)
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
         continue-on-error: true   # a problem here never stops the biotech site from updating
         timeout-minutes: 150
         run: |
-          if [ -f data/startups.json ]; then python3 crawler/crawl.py --list startups --workers 48 | tail -n 5
-          else echo "No startups list yet: run the 'Find startups' workflow."; fi
+          if [ ! -f data/startups.json ]; then echo "No startups list yet: run the 'Find startups' workflow."; exit 0; fi
+          python3 crawler/crawl.py --list startups --workers 48 | tail -n 5
+          rm -rf /tmp/sd && mkdir -p /tmp/sd
+          gzip -c data/startup-jobs.json > /tmp/sd/startup-jobs.json.gz
+          if [ -f data/startup-changes.json ]; then cp data/startup-changes.json /tmp/sd/; fi
+          cd /tmp/sd && git init -q -b startups-data
+          git add -A && git -c user.name=jobs-crawler -c user.email=jobs-crawler@users.noreply.github.com commit -q -m "Startup jobs $(date -u +%F)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" startups-data
       - name: Write digest and publish to newsletter / WordPress (if configured)
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
         run: python3 crawler/publish.py
@@ -107,6 +122,8 @@ jobs:
         run: |
           git config user.name "jobs-crawler"
           git config user.email "jobs-crawler@users.noreply.github.com"
+          # Files rebuilt on every publish, and the startups state (kept on its own branch), stay out of history.
+          git rm -r -q --cached --ignore-unmatch data/site-startups.json data/startup-jobs.json data/startup-changes.json data/zips data/places.json
           git add data/
           git diff --cached --quiet || git commit -m "Job crawl $(date -u +%Y-%m-%d)"
           # Someone may have pushed while the crawl ran (a code update, the company finder): catch up and retry.
@@ -124,13 +141,23 @@ jobs:
       - name: Build the public site folder
         run: |
           python3 -c "import sys; sys.path.insert(0, 'crawler'); import crawl; crawl.write_site()"
-          python3 crawler/make_startups_page.py
+          python3 crawler/make_startups_page.py   # also writes all/index.html
           rm -rf _site && mkdir -p _site/data
           for f in index.html site.config.js ads.txt; do if [ -f "$f" ]; then cp "$f" _site/; fi; done
           cp data/site.json data/places.json data/feed.xml _site/data/
           cp -r startups _site/
           if [ -d data/zips ]; then cp -r data/zips _site/data/; fi
           if [ -f data/site-startups.json ]; then cp data/site-startups.json _site/data/; fi
+          # The All US jobs page: its per-state files live on the all-data branch (see all-jobs.yml).
+          mkdir -p _site/all/data && cp all/index.html _site/all/
+          if git fetch -q --depth 1 origin all-data 2>/dev/null; then
+            mkdir -p /tmp/alldata && git archive origin/all-data site | tar -x -C /tmp/alldata
+            cp /tmp/alldata/site/*.json.gz _site/all/data/   # kept compressed; the page unpacks them
+            echo "All US jobs: $(ls _site/all/data | wc -l) files, $(du -sh _site/all/data | cut -f1)"
+          fi
+          # GitHub Pages allows a site of up to 1 GB.
+          mb=$(du -sm _site | cut -f1); echo "Whole site: ${mb} MB of GitHub Pages' 1,024 MB"
+          if [ "$mb" -gt 900 ]; then echo "::warning::The site is ${mb} MB, close to GitHub Pages' 1 GB limit (see README: Staying under 1 GB)."; fi
           touch _site/.nojekyll
       - if: ${{ vars.HOSTING != 'netlify' }}
         uses: actions/configure-pages@v5

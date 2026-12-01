@@ -1,5 +1,6 @@
 name: Find startups
-# Builds the company list for the /startups/ page: US startups and small companies in every field.
+# Builds the company lists for the /startups/ page (small employers) and the /all/ page (every US
+# employer whose job board can be read: data/allcos.json).
 # Runs on the 3rd of each month, or by hand (Actions > Find startups > Run workflow).
 #  1. One job per job-board system, all at once: reads that system's part of Common Crawl's open web
 #     index (its two latest crawls), adds the boards remembered from earlier runs (data/boards/),
@@ -26,7 +27,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        system: [greenhouse, lever, ashby, workable, bamboohr, recruitee, breezy, rippling, gem]
+        system: [greenhouse, lever, ashby, workable, bamboohr, recruitee, breezy, rippling, gem, smartrecruiters, workday]
     env:
       STARTUP_MAX_JOBS: ${{ vars.STARTUP_MAX_JOBS }}
     steps:
@@ -68,9 +69,11 @@ jobs:
         run: |
           git config user.name "jobs-crawler"
           git config user.email "jobs-crawler@users.noreply.github.com"
-          git add data/startups.json data/startups-report.json data/boards/
+          git add data/startups.json data/startups-report.json data/allcos.json data/boards/
           git diff --cached --quiet || git commit -m "Update the startups list"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
       - name: Crawl now so the jobs appear today
         env: { GH_TOKEN: "${{ github.token }}" }
-        run: gh workflow run "Job crawl" -R "${{ github.repository }}" -f crawl=true || echo "Start the Job crawl by hand to see the new jobs today."
+        run: |
+          gh workflow run "Job crawl" -R "${{ github.repository }}" -f crawl=true || echo "Start the Job crawl by hand to see the new jobs today."
+          gh workflow run "All US jobs" -R "${{ github.repository }}" || echo "Start the All US jobs crawl by hand."

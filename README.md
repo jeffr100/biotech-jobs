@@ -195,6 +195,47 @@ Each job's location is turned into map coordinates when the site is built (`craw
 is only "United States" can't be placed and appear only in state searches. To teach it a new metro name
 ("Bay Area", "RTP"), add it to `US_ALIASES` in `crawler/geo.py`.
 
+## All US jobs page (/all/)
+
+Every US opening on every employer job board the crawler can read, any size, any field. The
+**Find startups** workflow (monthly) also lists every employer with US openings on Greenhouse, Lever,
+Ashby, Workable, BambooHR, Recruitee, Breezy, Rippling, Gem, SmartRecruiters and Workday (most large
+employers) into `data/allcos.json`.
+
+The **All US jobs** workflow (daily, `crawler/alljobs.py`) reads them in 12 slices at once, then merges
+them, keeps each job's "first seen" date, and writes one file per state (plus "remote" and "US, no state
+given"). Those files and the state are kept on the `all-data` branch, which is replaced each day, so the
+main branch's history stays small; if a slice fails, its employers keep yesterday's jobs. The publish
+step copies the state files into the site. The page (`all/index.html`, written by
+`crawler/make_startups_page.py`) loads only the states someone picks, or the states near the town or
+ZIP code they type.
+
+Unlike the biotech page, these jobs aren't checked against LinkedIn and Indeed one by one: there are
+far too many. They come straight from employers' own job boards, which is where jobs that never reach
+those sites are found.
+
+## Staying under 1 GB
+
+GitHub Pages allows a published site of up to 1 GB, and the All US jobs files are by far the biggest
+part. Three things keep the site inside that:
+
+- **Compressed files.** The All US jobs state files are published gzip-compressed (`*.json.gz`), and
+  the page unpacks them in the browser. Job data compresses about 8 times, and visitors download the
+  same amount either way, because GitHub compresses files in transit anyway.
+- **A size guard.** If the compressed state files would pass 850 MB (repository variable
+  `ALLJOBS_MAX_MB`), the build leaves out the oldest postings first: jobs first seen more than 180
+  days ago, then 120, 90 and 60. The saved crawl state keeps them all, so they come back once there's
+  room. The run log says when this happens.
+- **A size report.** Every publish prints the whole site's size, with a warning above 900 MB.
+
+The main branch also stays small: the daily crawl doesn't commit files rebuilt at every publish, and
+the startups and All US jobs crawl states live on the `startups-data` and `all-data` branches, which
+are replaced each run instead of adding to history.
+
+If the site still outgrows GitHub Pages, the state files can move to Cloudflare R2 (10 GB free, no
+charge for downloads) with the page staying on GitHub: set `PAGE.shards` in
+`crawler/make_startups_page.py` to the R2 address and upload `out/site/` there in `all-jobs.yml`.
+
 ## Startups page (/startups/)
 
 A second page lists jobs at US startups and small companies in every field (engineering, sales,

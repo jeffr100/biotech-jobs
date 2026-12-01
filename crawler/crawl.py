@@ -461,8 +461,6 @@ def crawl_company(c):
         jobs, _ = merge_aggregator(c, jobs)
         if US_ONLY:
             jobs = [j for j in jobs if is_us(j["location"])]
-        if US_ONLY:
-            jobs = [j for j in jobs if is_us(j["location"])]
         # de-duplicate on URL
         seen, uniq = set(), []
         for j in jobs:

@@ -1,0 +1,219 @@
+#!/usr/bin/env python3
+"""The All US jobs page (/all/): every opening in the US on every job board the crawler can read,
+from data/allcos.json (built by startups.py). Far too many jobs for one file, so the page loads one
+file per state.
+
+The "All US jobs" workflow runs this in two steps:
+
+    # 1. several crawl jobs at once, each reading one slice of the employers
+    python3 crawler/alljobs.py crawl --shard 3 --of 12 --out part-3.json.gz
+    # 2. merge the slices, keep each job's "first seen" date, write the page's files
+    python3 crawler/alljobs.py build --parts parts/ --state state.json.gz --site out/site --state-out out/state.json.gz
+
+The state (every job with the date it was first seen) is kept on the repository's "all-data" branch,
+which is replaced every day, so the main branch's history doesn't grow by hundreds of megabytes a day.
+If one crawl slice fails, its employers keep yesterday's jobs.
+"""
+import argparse
+import datetime
+import glob
+import gzip
+import json
+import os
+import re
+import sys
+import zlib
+from concurrent.futures import ThreadPoolExecutor
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+os.environ.setdefault("WD_DETAILS_MAX", "60")   # opening multi-site Workday jobs: a few per employer per day
+import crawl  # noqa: E402
+import discover as d  # noqa: E402
+import geo  # noqa: E402
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DATA = os.path.join(os.path.dirname(HERE), "data")
+TODAY = datetime.date.today().isoformat()
+# GitHub Pages allows a 1 GB site. If the (compressed) state files would pass this, the oldest postings
+# are left out until they fit: first those first seen more than 180 days ago, then 120, 90, 60.
+MAX_SITE_MB = float(os.environ.get("ALLJOBS_MAX_MB") or "850")
+_REMOTE = re.compile(r"\bremote\b|work from home|\bwfh\b|anywhere in the u", re.I)
+_ST_ABBR = re.compile(r"(?<![A-Za-z])(" + "|".join(k for k in geo.ST if k != "US") + r")(?![A-Za-z])")
+_ST_NAME = re.compile(r"\b(" + "|".join(v for v in geo.ST.values()) + r")\b", re.I)
+_NAME_TO = {v.lower(): k for k, v in geo.ST.items()}
+
+
+def slice_of(ats, n):
+    return zlib.crc32(d.board_key(ats).encode()) % n
+
+
+def read_json(path):
+    op = gzip.open if path.endswith(".gz") else open
+    with op(path, "rt", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def write_json(path, obj):
+    os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
+    op = gzip.open if path.endswith(".gz") else open
+    with op(path, "wt", encoding="utf-8") as f:
+        json.dump(obj, f, separators=(",", ":"), ensure_ascii=False)
+
+
+# ---------- 1. crawl one slice ----------
+
+def crawl_slice(shard, of, out, workers):
+    crawl.SEARCH_ALLOWED = set()   # no LinkedIn/Indeed searches here
+    cos = [c for c in read_json(os.path.join(DATA, "allcos.json")) if slice_of(c["ats"], of) == shard]
+    print(f"slice {shard} of {of}: {len(cos)} employers")
+    res, errors = {}, 0
+    with ThreadPoolExecutor(max_workers=workers) as ex:
+        for i, (name, jobs, err) in enumerate(ex.map(crawl.crawl_company, cos), 1):
+            if err:
+                errors += 1
+            elif jobs:
+                res[name] = [{k: j[k] for k in ("title", "location", "department", "url", "posted") if j.get(k)}
+                             for j in jobs if j.get("title")]
+            if i % 500 == 0:
+                print(f"  {i} employers read, {sum(len(v) for v in res.values()):,} US jobs", flush=True)
+    print(f"slice {shard}: {len(res)} employers hiring, {sum(len(v) for v in res.values()):,} US jobs, {errors} boards unreadable")
+    write_json(out, {"shard": shard, "of": of, "date": TODAY, "companies": res})
+
+
+# ---------- 2. build the page's files ----------
+
+def regions(j, recs):
+    """State codes for a job, plus "remote"; "US" when it names no state."""
+    loc = j.get("location") or ""
+    st = {r[4] for r in recs if r[4] in geo.ST}
+    st |= {m for m in _ST_ABBR.findall(loc)}
+    st |= {_NAME_TO[m.lower()] for m in _ST_NAME.findall(loc) if m.lower() in _NAME_TO}
+    out = sorted(st)
+    if _REMOTE.search(loc):
+        out.append("remote")
+    return out or ["US"]
+
+
+def build(parts_dir, state_in, site_dir, state_out):
+    allcos = read_json(os.path.join(DATA, "allcos.json"))
+    by_name = {c["name"]: c for c in allcos}
+    parts = [read_json(p) for p in sorted(glob.glob(os.path.join(parts_dir, "**", "*.json.gz"), recursive=True))]
+    of = parts[0]["of"] if parts else 12
+    got = {p["shard"] for p in parts}
+    prev = read_json(state_in) if state_in and os.path.exists(state_in) else {}
+    prev_jobs = prev.get("companies", {})
+    first_run = prev.get("first_run") or TODAY
+    now = {}
+    for p in parts:
+        now.update(p["companies"])
+    # a slice that failed today: its employers keep yesterday's jobs
+    kept = 0
+    for name, jobs in prev_jobs.items():
+        c = by_name.get(name)
+        if c and slice_of(c["ats"], of) not in got and name not in now:
+            now[name] = jobs
+            kept += 1
+    if len(got) < of:
+        print(f"{of - len(got)} crawl slices missing; {kept} employers keep yesterday's jobs")
+
+    # first-seen dates
+    added = removed = 0
+    for name, jobs in now.items():
+        old = {j.get("url") or j["title"]: j.get("first_seen") for j in prev_jobs.get(name, [])}
+        for j in jobs:
+            fs = old.get(j.get("url") or j["title"])
+            j["first_seen"] = fs or TODAY
+            added += fs is None and bool(prev_jobs)
+        removed += len(set(old) - {j.get("url") or j["title"] for j in jobs})
+    changes = ([{"date": TODAY, "added": added, "removed": removed}] if prev_jobs else []) + \
+        [c for c in prev.get("changes", []) if c.get("date") != TODAY]
+    write_json(state_out, {"first_run": first_run, "changes": changes[:60], "companies": now})
+
+    for age in (None, 180, 120, 90, 60):
+        if age:
+            print(f"state files are {size:.0f} MB, over {MAX_SITE_MB:.0f} MB: leaving out jobs first seen more than {age} days ago")
+        size = write_site_files(now if age is None else _newer_than(now, age), by_name, allcos, first_run, changes, site_dir)
+        if size <= MAX_SITE_MB:
+            break
+    print(f"state files: {size:.1f} MB compressed (limit {MAX_SITE_MB:.0f} MB)")
+
+
+def _newer_than(now, days):
+    cut = (datetime.date.fromisoformat(TODAY) - datetime.timedelta(days=days)).isoformat()
+    out = {}
+    for name, jobs in now.items():
+        keep = [j for j in jobs if (j.get("first_seen") or TODAY) >= cut]
+        if keep:
+            out[name] = keep
+    return out
+
+
+def write_site_files(now, by_name, allcos, first_run, changes, site_dir):
+    """One compressed file per state, plus the index. Returns their total size in MB."""
+    added = (changes[0]["added"] if changes and changes[0].get("date") == TODAY else 0)
+    shards, bbox, counts = {}, {}, {}
+    for name, jobs in now.items():
+        geo.place_jobs(jobs)
+        prefer = {}
+        for j in jobs:
+            for r in geo._records(j.get("location")):
+                prefer[r[4]] = prefer.get(r[4], 0) + 1
+        prefer = sorted(prefer, key=lambda s: -prefer[s])
+        for j in jobs:
+            regs = regions(j, geo._records(j.get("location"), None, prefer))
+            j["r"] = regs
+            for st in regs:
+                shards.setdefault(st, {}).setdefault(name, []).append(j)
+                counts[st] = counts.get(st, 0) + 1
+                for lat, lon in j.get("geo") or []:
+                    b = bbox.setdefault(st, [lat, lon, lat, lon])
+                    b[0], b[1], b[2], b[3] = min(b[0], lat), min(b[1], lon), max(b[2], lat), max(b[3], lon)
+    os.makedirs(site_dir, exist_ok=True)
+    for f in glob.glob(os.path.join(site_dir, "*.json*")):
+        os.remove(f)
+    for st, cos in shards.items():
+        meta = []
+        for name in cos:
+            c = by_name.get(name, {})
+            ats = c.get("ats") or {}
+            meta.append({"name": name, "size": "small", "ats": ats.get("platform", ""),
+                         "careers": d.careers_url(ats) if ats.get("platform") else ""})
+        comp = {}
+        for name, jobs in cos.items():
+            k = crawl._compact(jobs)
+            for kj, j in zip(k["jobs"], jobs):
+                kj["r"] = j["r"]
+            comp[name] = k
+        write_json(os.path.join(site_dir, f"{st}.json.gz"),
+                   {"generated": TODAY, "first_run": first_run, "meta": meta, "companies": comp})
+    total = sum(len(v) for v in now.values())
+    write_json(os.path.join(site_dir, "index.json.gz"), {
+        "generated": TODAY, "first_run": first_run, "jobs": total, "hiring": len(now), "tracked": len(allcos),
+        "counts": counts, "bbox": {k: [round(x, 2) for x in v] for k, v in bbox.items()}, "changes": changes[:30]})
+    print(f"{total:,} US jobs at {len(now):,} employers ({len(allcos):,} tracked); {len(shards)} state files; "
+          f"{added:,} new today")
+    return sum(os.path.getsize(f) for f in glob.glob(os.path.join(site_dir, "*.json.gz"))) / 1e6
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    c = sub.add_parser("crawl")
+    c.add_argument("--shard", type=int, required=True)
+    c.add_argument("--of", type=int, required=True)
+    c.add_argument("--out", required=True)
+    c.add_argument("--workers", type=int, default=48)
+    b = sub.add_parser("build")
+    b.add_argument("--parts", required=True)
+    b.add_argument("--state", default="")
+    b.add_argument("--site", required=True)
+    b.add_argument("--state-out", required=True)
+    a = ap.parse_args()
+    if a.cmd == "crawl":
+        crawl_slice(a.shard, a.of, a.out, a.workers)
+    else:
+        build(a.parts, a.state, a.site, a.state_out)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,75 @@
+name: All US jobs
+# Daily crawl for the /all/ page: every US opening on every job board in data/allcos.json
+# (built monthly by "Find startups"). 12 crawl jobs read one slice of the employers each, at the same
+# time; a build job merges them and keeps the result on the "all-data" branch, which is replaced each
+# day (so the main branch's history doesn't grow), then asks "Job crawl" to republish the site.
+on:
+  schedule:
+    - cron: "23 13 * * *"     # after the morning biotech crawl
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency: { group: all-jobs, cancel-in-progress: false }
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      have: ${{ steps.c.outputs.have }}
+    steps:
+      - uses: actions/checkout@v5
+        with: { sparse-checkout: data/allcos.json, sparse-checkout-cone-mode: false }
+      - id: c
+        run: |
+          if [ -s data/allcos.json ]; then echo "have=true" >> "$GITHUB_OUTPUT"
+          else echo "have=false" >> "$GITHUB_OUTPUT"; echo "No data/allcos.json yet: the 'Find startups' workflow builds it (and then starts this one)."; fi
+  crawl:
+    needs: check
+    if: ${{ needs.check.outputs.have == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Crawl slice ${{ matrix.shard }} of 12
+        run: |
+          mkdir -p parts && python3 crawler/alljobs.py crawl --shard ${{ matrix.shard }} --of 12 --out parts/part-${{ matrix.shard }}.json.gz
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.shard }}", path: parts/, retention-days: 2 }
+  build:
+    needs: [check, crawl]
+    # build even if a slice failed (its employers keep yesterday's jobs), but not if every slice failed
+    if: ${{ always() && needs.check.outputs.have == 'true' && needs.crawl.result != 'cancelled' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "part-*", path: parts, merge-multiple: true }
+      - name: Yesterday's jobs (for "first seen" dates)
+        run: |
+          if git fetch -q --depth 1 origin all-data 2>/dev/null; then git show origin/all-data:state.json.gz > state.json.gz; fi
+          ls -la state.json.gz 2>/dev/null || echo "first run"
+      - name: Build the state files
+        env: { ALLJOBS_MAX_MB: "${{ vars.ALLJOBS_MAX_MB }}" }
+        run: |
+          if ! ls parts/*.json.gz >/dev/null 2>&1; then echo "::error::No crawl slice finished; keeping yesterday's jobs."; exit 1; fi
+          python3 crawler/alljobs.py build --parts parts --state state.json.gz --site out/site --state-out out/state.json.gz
+      - name: Replace the all-data branch
+        run: |
+          cd out
+          git init -q -b all-data
+          git config user.name "jobs-crawler"
+          git config user.email "jobs-crawler@users.noreply.github.com"
+          git add -A && git commit -q -m "All US jobs $(date -u +%F)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" all-data
+      - name: Republish the site
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run "Job crawl" -R "${{ github.repository }}" -f crawl=false
