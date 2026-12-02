@@ -9,7 +9,9 @@
 3y-health
 9-mothers
 9fin
+AI
 ARQ
+Abode
 Abode Money
 Abridge
 Adaptive
@@ -19,21 +21,27 @@ AlephAlpha
 Anagram
 Anori
 Antares
+Anthos
 Anthos Capital
 Arlo
+Army
 Ashby
 AstralisFoundation
 Aven
 Bastion
 Bifrost
+Blackpoint
 Blackpoint Cyber
 Blossom-Health
 Blue-Raincoat-Music
 BranchInsurance
 CUBE
+Capital
+Careers
 ChartHop
 Chromatic
 Citizen
+Civic
 Civic Roundtable
 ClassDojo
 Clera
@@ -43,19 +51,24 @@ Coder
 Cohere
 Commons
 Commure
+Contradict
 Contradict Capital
 Crusoe
+Cyber
 Dandy
 Deel
 Deepgram
 Deepnote
 Diagrid
 Directive
+Dominion
 Dominion Dynamics
 Doppel
 DoubleZero
+Dynamics
 ElevenLabs
 Elveo
+Energy
 Epistemix
 Eragon
 Etched
@@ -66,10 +79,13 @@ Fab2
 FamiliarMachines
 FleetWorks
 FloatMe
+Flock
 Flock Safety
 Fonio
 Formance
+Fort
 Fort Health
+Foundational
 Foundational Industries
 Fourier
 Frontier-Radiology
@@ -85,27 +101,39 @@ GoVenti
 Goldsky
 Graphitehq
 GravityClimate
+Gray
 Gray Swan AI
 HUMAN
 Harmonic
 Hatch
 Headway
+Health
 HighlightTA
 Hiive
+Humanity
+Hyperliquid
 Hyperliquid Labs
 Hyperscience
+Inc
+Industries
 Inferact
+Infusion
 InscribeAI
+Insights
+Intelligence
 Intellistack
 Irregular
+Jasper
 Jasper AI
 Jerry.ai
 KAYAK
+Kobalt
 Kobalt Labs
 Kojo
 Komodo-claims-us
 Kustomer
 LIV-Golf
+Labs
 Lapel
 LatchBio
 LeanTech
@@ -113,15 +141,19 @@ Levelpath
 Lightfield
 Lime
 LiquidStudios.ai
+Local
 Local Infusion
 Luminovo
 M-KOPA
 MUBI
 Mapbox
+Merge
 Merge Labs
 MioDottore
 Molg
 Mollie
+Money
+Multitude
 Multitude Insights
 Nash
 Neuromorphic-Labs
@@ -148,8 +180,11 @@ Peec
 Perk
 Perplexity
 Phinitylabs
+Planet
+Platform
 Plaud
 Playlab
+Pocket
 Pocket Worlds
 Preference-Model
 PrimeIntellect
@@ -158,6 +193,7 @@ Promise
 REGENT
 Ramp
 Reaktor
+Redesign
 Redesign Health
 Redis
 Relling
@@ -165,15 +201,21 @@ Renuity
 Replicant
 Replit
 Revecore
+Ricursive
 Ricursive Intelligence
+Robotics
 Rogo
 Rothys
+Roundtable
 Runbook
 SASH
+Safety
 SageOx
 Sahara
+Scale
 Scale Army Careers
 Second-Front-Systems
+Security
 Serval
 Sierra
 Silver
@@ -185,13 +227,16 @@ Solvd
 Solvea
 Sona
 Sondermind
+Spectral
 Spectral Labs
 Spoton
 StandInsurance
 StandardBots
 Stepful
 SunnyData
+Superhuman
 Superhuman Platform Inc
+Swan
 Tabs
 Talos-Trading
 Taxo
@@ -199,22 +244,29 @@ TerraFirma-Inc
 The-Flex
 ThinkingMachines
 Toku
+Tools
 Tools for Humanity
 Transfr
 Trener-Robotics
 TyraBiosciences
 Unlearn
 Valon
+Verne
 Verne Robotics
 Vetcove
+Vibrant
 Vibrant Planet
 Vogel
+Voya
 Voya Energy
+Vytalize
 Vytalize Health
 WRITER
 Watershed
 Wonderful
+Worlds
 Zania
+Zip
 Zip Security
 a-place-for-mom
 a-team
@@ -243,6 +295,7 @@ agent
 agentio
 agi-inc
 agiholdings
+ai
 aibidia
 aim-solutions
 airapps
@@ -328,6 +381,7 @@ arena
 arena-magazine
 arketa
 armadin
+army
 arq
 arqu
 arrakis
@@ -422,11 +476,13 @@ billups
 binti
 bio
 bioptimizers
+biotechnology
 bitcoin-talent-co
 bite
 bjakcareer
 black-forest-labs
 blackbird-labs-inc
+blackpoint
 blackpoint cyber
 blacksemiconductor
 blacksmith
@@ -474,6 +530,7 @@ cape
 capsule
 cardboard
 cardless
+careers
 careers.azx.io
 careers.mural
 careerstrengo
@@ -580,6 +637,7 @@ cubic3
 cursor
 cuspai
 cybcube
+cyber
 cyberhaven
 cylake-inc
 cytix
@@ -613,6 +671,7 @@ delphi
 delplayagroup
 demandbase
 denari
+dental
 depthfirst
 develop-health
 dewarmte
@@ -729,6 +788,7 @@ flagstone
 flashpoint.io
 flint
 flowengineering
+flowgen
 flowgen labs
 flowhub
 flox
@@ -738,6 +798,7 @@ fnatic
 focus
 fonio
 fonzi
+for
 forerunner
 forgd-ai
 forgepoint
@@ -800,6 +861,7 @@ granular-energy.com
 gratia
 gravie
 gravity
+gray
 gray swan ai
 graymatter-robotics
 greatsky
@@ -834,6 +896,7 @@ hauler-hero
 havocai
 hcompany
 headway
+health
 healthleap
 heidihealth.com.au
 heirloomcarbon
@@ -882,6 +945,7 @@ hyphenate
 i3d
 iSpeedToLead
 ibotta
+ideal
 ideal dental
 idler
 illumio
@@ -893,12 +957,14 @@ imprint
 impulse
 inato
 inbeat-agency
+inc
 inductive-automation-llc
 inductive-bio
 infinite
 infinitefield
 infinity-constellation
 influxdata
+infusion
 insitro
 instructure
 interaction
@@ -910,6 +976,7 @@ irbc
 irestore
 ironcladhq
 ispeedtolead
+it
 it labs
 ivo-inc
 iwoca.co.uk
@@ -966,6 +1033,7 @@ kubera-health
 kunin
 kuro
 kyra
+labs
 laelaps
 lambda
 lancedb
@@ -1005,6 +1073,7 @@ litellm
 lithosquare
 livekit
 lm-studio
+local
 local infusion
 long-lake
 loot-labs
@@ -1106,6 +1175,7 @@ n1
 n8n
 nansen
 natcast
+nautilus
 nautilus biotechnology
 nava-benefits
 neara
@@ -1214,6 +1284,7 @@ palladio
 palo-it
 panacea
 pano-ai
+par
 par technology
 paradigm
 paradigmai
@@ -1258,6 +1329,7 @@ plaid
 plain
 planera
 plasmidsaurus
+platform
 platformed
 playground
 playson
@@ -1421,6 +1493,7 @@ sarvam
 sash
 satispay
 sauna.ai
+scale
 scale army careers
 scaled-cognition
 scarlet
@@ -1517,9 +1590,11 @@ suno
 supabase
 super.com
 superdial
+superhuman
 superhuman platform inc
 superpilot-labs
 superpower
+swan
 swans
 swarmaero
 sxaler
@@ -1541,6 +1616,7 @@ tavus
 taxfix.com
 teal-health
 teamworks
+technology
 tekion
 teleskope
 telus-digital
@@ -1668,6 +1744,7 @@ voodoo
 voyfai
 vultr
 vynca
+vytalize
 vytalize health
 wafer
 wagmo
