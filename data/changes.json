@@ -1,6 +1,1465 @@
 [
 {
 "date": "2026-12-01",
+"added": 227,
+"removed": 63,
+"added_jobs": [
+{
+"company": "4D Molecular Therapeutics",
+"title": "Senior Recruiter (Contract)",
+"url": "https://4dmoleculartherapeutics.com/careers/?gh_jid=4749890005"
+},
+{
+"company": "AbbVie",
+"title": "2027 AIMS BioARD Intern",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017174976"
+},
+{
+"company": "AbbVie",
+"title": "2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017174936"
+},
+{
+"company": "AbbVie",
+"title": "Virtual Sales Rep I - Pharma",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017173546"
+},
+{
+"company": "AbbVie",
+"title": "Associate Director, Contract & Field Marketing Insights",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017173067"
+},
+{
+"company": "AbbVie",
+"title": "Project Engineering Manager",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017172986"
+},
+{
+"company": "AbbVie",
+"title": "Field Reimbursement Manager - Oral Migraine",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017172936"
+},
+{
+"company": "AbbVie",
+"title": "Field Reimbursement Manager - Oral Migraine",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017172906"
+},
+{
+"company": "AbbVie",
+"title": "Associate Director, Corporate Social Media – Strategy and Content",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017172476"
+},
+{
+"company": "AbbVie",
+"title": "Director I, Pipeline Market Access (PMAX) - Neuroimmunology",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017172246"
+},
+{
+"company": "AbbVie",
+"title": "Director I, Pipeline Market Access (PMAX) - Psychiatry",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017172216"
+},
+{
+"company": "AbbVie",
+"title": "Director I, Pipeline Market Access (PMAX) - Migraine",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017172126"
+},
+{
+"company": "AbbVie",
+"title": "Director I, Pipeline Market Access (PMAX) - Migraine",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017171721"
+},
+{
+"company": "AbbVie",
+"title": "Director I, Pipeline Market Access (PMAX) - Psychiatry",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017172026"
+},
+{
+"company": "AbbVie",
+"title": "Director I, Pipeline Market Access (PMAX) - Neuroimmunology",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017171986"
+},
+{
+"company": "AbbVie",
+"title": "Associate Director, Global RWD Strategy & Sourcing",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017170836"
+},
+{
+"company": "AbbVie",
+"title": "Associate Director, Global RWD Strategy & Sourcing",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017170806"
+},
+{
+"company": "AbbVie",
+"title": "Associate Director, Global RWD Strategy & Sourcing",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017170766"
+},
+{
+"company": "AbbVie",
+"title": "Associate Director, Global RWD Strategy & Sourcing",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017170716"
+},
+{
+"company": "AbbVie",
+"title": "Principal Strategic Nonclinical Writer",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017170236"
+},
+{
+"company": "AbbVie",
+"title": "Finance Lead, TPM",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017170166"
+},
+{
+"company": "AbbVie",
+"title": "Senior Medical Director, Early Pipeline Immunology, GPS",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017169996"
+},
+{
+"company": "AbbVie",
+"title": "Manager, Systems Operations",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017169144"
+},
+{
+"company": "AbbVie",
+"title": "Warehouse Management Systems Engineer",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017169226"
+},
+{
+"company": "Alnylam Pharmaceuticals",
+"title": "Assoc Medical Director, Global Safety Medical Review",
+"url": "https://job-boards.greenhouse.io/alnylampharmaceuticals/jobs/4514719009"
+},
+{
+"company": "Arc Institute",
+"title": "Senior Research Associate, Cell Line Screening (Fixed-Term Contract)",
+"url": "https://job-boards.greenhouse.io/arcinstitute/jobs/6276544004"
+},
+{
+"company": "Awanuiteam",
+"title": "Medical Laboratory Technician – Biochemistry",
+"url": "https://awanuiteam.bamboohr.com/careers/1153"
+},
+{
+"company": "AxoGen",
+"title": "Contract Analyst - Consignment and Pricing Agreements",
+"url": "https://www.axogeninc.com/about-axogen/careers/?gh_jid=8958374002"
+},
+{
+"company": "CareDx",
+"title": "Senior Talent Acquisition Partner",
+"url": "https://job-boards.greenhouse.io/caredxinc/jobs/4523199009"
+},
+{
+"company": "Cytokinetics",
+"title": "Medical Director, Clinical Research Cardiovascular",
+"url": "https://cytokinetics.wd1.myworkdayjobs.com/en-US/Cytokinetics/job/South-San-Francisco-California/Medical-Director--Clinical-Research-Cardiovascular_R738"
+},
+{
+"company": "Cytokinetics",
+"title": "Senior Manager, Scientific Communications",
+"url": "https://cytokinetics.wd1.myworkdayjobs.com/en-US/Cytokinetics/job/South-San-Francisco-California/Senior-Manager--Scientific-Communications_R737"
+},
+{
+"company": "Disc Medicine",
+"title": "Senior Director, Head of Clinical Trial Optimization",
+"url": "https://job-boards.greenhouse.io/discmedicine/jobs/5496582008"
+},
+{
+"company": "Dyne Therapeutics",
+"title": "Director, Quality Assurance Computerized Systems",
+"url": "https://job-boards.greenhouse.io/dynetherapeutics/jobs/6255832004"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Sales Executive Account Manager - Eurofins Built Environment Testing - $8K Sign-on Bonus available - Los Angeles Area",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164712414"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Sales Executive Account Manager - Eurofins Built Environment Testing - $8K Sign-on Bonus available - Pacific Northwest",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164713788"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Production Technician (Production Line Operator) Carrollton, TX",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164670749"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Sample Control Technician - Sample Receiving (M-F 1pm-10pm) - Eurofins Environment Testing, Calscience, Tustin, CA",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164669129"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Sample Control Technician - Sample Prep / Splitting  (M-F 11a-8p) - Eurofins Environment Testing Southwest, Calscience, Tustin, CA",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164668079"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Bioassay Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164665264"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Downstream Process Scientist - Viral Vector Manufacturing",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164662049"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Laboratory Technician I - 2nd Shift (Tuesday-Saturday)",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164661899"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Biochemist (Biophysical Characterization)",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164656919"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Facilities Maintenance Manager (Experienced Trade) - Eurofins Environment Testing Southeast - Pensacola, FL",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164654989"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Environmental Monitoring Specialist (Weekends)",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164652474"
+},
+{
+"company": "Forge Biologics",
+"title": "Associate Scientist I, QC Analytical (2nd shift)",
+"url": "https://boards.greenhouse.io/forgebiologics/jobs/6266500004?gh_jid=6266500004"
+},
+{
+"company": "Forge Biologics",
+"title": "GMP Technician I, Downstream (2nd Shift)",
+"url": "https://boards.greenhouse.io/forgebiologics/jobs/6251861004?gh_jid=6251861004"
+},
+{
+"company": "GenScript ProBio",
+"title": "Associate Scientist, Oligo",
+"url": "https://job-boards.greenhouse.io/genscript/jobs/5313532007"
+},
+{
+"company": "Hims And Hers",
+"title": "Lead Facilities Technician, Sterile Compounding",
+"url": "https://jobs.ashbyhq.com/hims-and-hers/c9b8effd-cf70-4413-85bf-615b407854cd"
+},
+{
+"company": "Hims And Hers",
+"title": "Product Manager, EMR Platform",
+"url": "https://jobs.ashbyhq.com/hims-and-hers/aac209a3-493c-4e90-b1e6-d7437a54bd1b"
+},
+{
+"company": "Immunome",
+"title": "Senior Director, Development Quality Assurance – Good Pharmacovigilance Practices",
+"url": "https://job-boards.greenhouse.io/immunomeinc/jobs/5497932008"
+},
+{
+"company": "Iovance Biotherapeutics",
+"title": "Executive Director, Clinical Science",
+"url": "https://job-boards.greenhouse.io/iovancebiotherapeutics/jobs/5497909008"
+},
+{
+"company": "Kodiak Sciences",
+"title": "DevOps Engineer - Infrastructure",
+"url": "https://job-boards.greenhouse.io/kodiak/jobs/4529841009"
+},
+{
+"company": "Komodo Health",
+"title": "Senior Customer Enablement Manager",
+"url": "https://job-boards.greenhouse.io/komodohealth/jobs/8967589002"
+},
+{
+"company": "Lila Sciences",
+"title": "Automation Engineer I/II, Sustaining Engineering & Lab Operations (2nd shift)",
+"url": "https://job-boards.greenhouse.io/lilasciences/jobs/4414378009"
+},
+{
+"company": "Lila Sciences",
+"title": "Engineer II/ Senior Automation Engineer, Sustaining Engineering & Lab Operations",
+"url": "https://job-boards.greenhouse.io/lilasciences/jobs/4414551009"
+},
+{
+"company": "Natera",
+"title": "Lab Genetic Counselor",
+"url": "https://job-boards.greenhouse.io/natera/jobs/6268215004"
+},
+{
+"company": "Natera",
+"title": "Principal Software Engineer in Test",
+"url": "https://job-boards.greenhouse.io/natera/jobs/6250652004"
+},
+{
+"company": "Pacific Biosciences",
+"title": "Inside Sales Representative I",
+"url": "https://pacbio.wd12.myworkdayjobs.com/en-US/PacBio-/job/US---Connecticut---Remote/Inside-Sales-Representative-I_JR100914"
+},
+{
+"company": "Pegasus Laboratories, Inc.",
+"title": "Global Product Manager",
+"url": "https://job-boards.greenhouse.io/pegasuslaboratoriesinc/jobs/5285550007"
+},
+{
+"company": "Probio",
+"title": "Discovery Business Development Manager, East Coast",
+"url": "https://job-boards.greenhouse.io/probio/jobs/5313899007"
+},
+{
+"company": "Rditrials",
+"title": "SVP of Finance and Operations",
+"url": "https://apply.workable.com/j/855F9134BB"
+},
+{
+"company": "Roivant Sciences",
+"title": "Head of IT Portfolio Management Office",
+"url": "https://job-boards.greenhouse.io/roivantsciences/jobs/8435352"
+},
+{
+"company": "Samsung Semiconductor",
+"title": "Intern, AI Storage Systems Engineering",
+"url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003"
+},
+{
+"company": "Serán BioScience",
+"title": "Quality Control Quality Systems Specialist",
+"url": "https://jobs.lever.co/seranbio/fca44cb9-53f5-4b83-b3c0-fad6e84611e2"
+},
+{
+"company": "Spring Fertility",
+"title": "Director of AI Transformation & Digital Patient Experience",
+"url": "https://job-boards.greenhouse.io/springfertility/jobs/4753300005"
+},
+{
+"company": "Spring Fertility",
+"title": "Medical Assistant",
+"url": "https://job-boards.greenhouse.io/springfertility/jobs/4759782005"
+},
+{
+"company": "Strive Pharmacy",
+"title": "Pharmacy Customer Care Supervisor",
+"url": "https://job-boards.greenhouse.io/strivepharmacy/jobs/5313582007"
+},
+{
+"company": "Summit Therapeutics",
+"title": "Sr. Director of Clinical Pharmacology & DMPK",
+"url": "https://job-boards.greenhouse.io/summittherapeutics/jobs/4464675009"
+},
+{
+"company": "The Pharmacy Hub",
+"title": "Runner - Shipping Department",
+"url": "https://job-boards.greenhouse.io/thepharmacyhub/jobs/5388592008"
+},
+{
+"company": "Triana Biomedicines",
+"title": "Sr. Director, Business Development",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4373439/TRIANA-Biomedicines/Sr-Director-Business-Development?source=Indeed_Feed"
+},
+{
+"company": "United Therapeutics",
+"title": "Data Scientist, Computational Biology",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Silver-Spring-MD/Data-Scientist--Computational-Biology_R05427"
+},
+{
+"company": "United Therapeutics",
+"title": "Director, Health Policy and Reimbursement Strategy",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/RTP-NC/Director--Health-Policy-and-Reimbursement-Strategy_R05429"
+},
+{
+"company": "United Therapeutics",
+"title": "Lead Infrastructure Engineer, System Operations",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Silver-Spring-MD/Lead-Infrastructure-Engineer--System-Operations_R05424"
+},
+{
+"company": "United Therapeutics",
+"title": "Senior Auditor, Global GCP Audits",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/North-Carolina-Remote/Senior-Auditor--Global-GCP-Audits_R05430"
+},
+{
+"company": "United Therapeutics",
+"title": "Senior Research Associate, Stem Cell Research",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Boston-MA/Senior-Research-Associate--Stem-Cell-Research_R05423"
+},
+{
+"company": "United Therapeutics",
+"title": "Associate I, API Production/Synthetic Chemistry",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Silver-Spring-MD/Associate-I--API-Production-Synthetic-Chemistry_R05425"
+},
+{
+"company": "United Therapeutics",
+"title": "Packaging Graphic Designer, Labeling and Artwork",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/RTP-NC/Packaging-Graphic-Designer--Labeling-and-Artwork_R05421-1"
+},
+{
+"company": "United Therapeutics",
+"title": "Assembly Technician II - Scaffold Production",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Medford-MA/Assembly-Technician-II---Scaffold-Production_R05383"
+},
+{
+"company": "United Therapeutics",
+"title": "Senior Scientist – Cell Production & Tissue Engineering",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Medford-MA/Senior-Scientist---Cell-Production---Tissue-Engineering_R05379-1"
+},
+{
+"company": "United Therapeutics",
+"title": "Associate VP, Risk Management",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Silver-Spring-MD/Associate-VP--Risk-Management_R05406"
+},
+{
+"company": "United Therapeutics",
+"title": "Lead Environmental, Health, Safety and Sustainability (EHSS) Engineer",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Silver-Spring-MD/Lead-EHSS-Engineer_R05391-2"
+},
+{
+"company": "United Therapeutics",
+"title": "Senior Talent Acquisition Partner",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Silver-Spring-MD/Senior-Talent-Acquisition-Partner_R05396-1"
+},
+{
+"company": "United Therapeutics",
+"title": "Associate Director, Training & Resource Development - Patient Solutions",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Morrisville-NC--UT-Cares/Associate-Director--Training---Resource-Development---Patient-Solutions_R05389"
+},
+{
+"company": "United Therapeutics",
+"title": "QA/QC Manager - DPF - Stewartville",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Stewartville-MN/QA-QC-Manager---DPF---Stewartville_R05374"
+},
+{
+"company": "United Therapeutics",
+"title": "Senior Analytical Specialist, iPSC",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Silver-Spring-MD/Senior-Analytical-Specialist--iPSC_R05369"
+},
+{
+"company": "United Therapeutics",
+"title": "Senior Cell Manufacturing Associate (iPSC)",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Silver-Spring-MD/Senior-Cell-Manufacturing-Associate--iPSC-_R05366"
+},
+{
+"company": "United Therapeutics",
+"title": "Cell Manufacturing Associate I/II (iPSC)",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Silver-Spring-MD/Cell-Manufacturing-Associate-I-II--iPSC-_R05368"
+},
+{
+"company": "United Therapeutics",
+"title": "GxP Systems Analyst, Operational Technology",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/RTP-NC/GxP-Systems-Analyst--Operational-Technology_R05360"
+},
+{
+"company": "United Therapeutics",
+"title": "Director, DPF Operations - Christiansburg",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Christiansburg-VA/Director--DPF-Operations---Christiansburg_R05361"
+},
+{
+"company": "United Therapeutics",
+"title": "Senior Specialist, Payroll",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Silver-Spring-MD/Senior-Specialist--Payroll_R05359"
+},
+{
+"company": "United Therapeutics",
+"title": "Executive Director, Patient Solutions Operations",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/RTP-NC/Executive-Director--Patient-Solutions-Operations_R05335"
+},
+{
+"company": "United Therapeutics",
+"title": "Animal Technician I / Animal Technician II (Houston, TX)",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Houston-TX/Animal-Technician-I---Animal-Technician-II--Houston--TX-_R05349"
+},
+{
+"company": "United Therapeutics",
+"title": "Supervisor, Reprogramming (iPSC)",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Silver-Spring-MD/Supervisor--Reprogramming--iPSC-_R05351"
+},
+{
+"company": "United Therapeutics",
+"title": "Controls Engineer II, Operational Technology / Senior Controls Engineer, Operational Technology (Silver Spring, MD)",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Silver-Spring-MD/Controls-Engineer-II--Operational-Technology---Senior-Controls-Engineer--Operational-Technology--Silver-Spring--MD-_R05339"
+},
+{
+"company": "United Therapeutics",
+"title": "Senior Controls Engineer - Operational Technology (Durham, NC)",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/RTP-NC/Senior-Controls-Engineer---Operational-Technology--Durham--NC-_R05338"
+},
+{
+"company": "United Therapeutics",
+"title": "Access & Support Specialist II",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Melbourne-FL/Access---Support-Specialist-II_R05337-1"
+},
+{
+"company": "United Therapeutics",
+"title": "Analyst I, Materials Planning",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/RTP-NC/Analyst-I--Materials-Planning_R05329"
+},
+{
+"company": "United Therapeutics",
+"title": "Materials Manager",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Houston-TX/Materials-Manager_R05322"
+},
+{
+"company": "United Therapeutics",
+"title": "Regional Transplant Center & OPO Liaison",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Silver-Spring-MD/Regional-Transplant-Center---OPO-Liaison_R05308"
+},
+{
+"company": "United Therapeutics",
+"title": "Animal Technician I (Christiansburg, VA)",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Christiansburg-VA/Animal-Technician-I--Christiansburg--VA-_R05311"
+},
+{
+"company": "United Therapeutics",
+"title": "Senior Product Complaint Operations Specialist",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/RTP-NC/Senior-Product-Complaint-Operations-Specialist_R05299"
+},
+{
+"company": "United Therapeutics",
+"title": "Associate Director, Global PV Product Complaint Management & Oversight",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/RTP-NC/Associate-Director--Global-PV-Product-Complaint-Management---Oversight_R05303"
+},
+{
+"company": "United Therapeutics",
+"title": "Director, Analytical Development",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Cambridge-MA---Thymmune/Director--Analytical-Development_R05248"
+},
+{
+"company": "United Therapeutics",
+"title": "Mechanic II, Maintenance (DPI)",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/RTP-NC/Mechanic-II--Maintenance--DPI-_R05200-1"
+},
+{
+"company": "United Therapeutics",
+"title": "Regional Field Director, Therapy Access (Remote - Northeast)",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Massachusetts-Remote/Regional-Field-Director--Therapy-Access_R05198"
+},
+{
+"company": "United Therapeutics",
+"title": "Senior Treasury Operations Analyst",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Silver-Spring-MD/Senior-Treasury-Operations-Analyst_R05141"
+},
+{
+"company": "United Therapeutics",
+"title": "GMP Maintenance Technician II (DPI)/ Senior GMP Maintenance Technician (DPI)",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/RTP-NC/GMP-Maintenance-Technician-II--DPI---Senior-GMP-Maintenance-Technician--DPI-_R05131"
+},
+{
+"company": "United Therapeutics",
+"title": "Patient Navigator, Patient Support Operations",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Morrisville-NC--UT-Cares/Patient-Navigator--Patient-Support-Operations_R05143"
+},
+{
+"company": "United Therapeutics",
+"title": "Co-op - Computational Lab",
+"url": "https://vhr-unither.wd5.myworkdayjobs.com/en-US/External/job/Silver-Spring-MD/Co-op---Computational-Lab_R04721"
+},
+{
+"company": "Vanda Pharmaceuticals",
+"title": "Associate, Marketing Programs",
+"url": "https://recruiting.ultipro.com/VAN1011VANP/JobBoard/71a647a6-b80b-48a6-b60f-7159443cfd30/OpportunityDetail?opportunityId=c0a59860-0a7d-430c-986f-a9eb86b41d18&postingId=2ed78c1c-f98c-42c0-8e41-e3a30227b53a"
+},
+{
+"company": "Vanda Pharmaceuticals",
+"title": "Neuroscience Account Manager (Psychiatry) - Pittsbugh, PA North",
+"url": "https://recruiting.ultipro.com/VAN1011VANP/JobBoard/71a647a6-b80b-48a6-b60f-7159443cfd30/OpportunityDetail?opportunityId=f087c6de-45ef-4242-9aea-98730380e110&postingId=488cd8f7-c9db-4fa0-989c-7bc5b2be2fe4"
+},
+{
+"company": "Vanda Pharmaceuticals",
+"title": "Neuroscience Account Manager (Psychiatry) - Boise/MT",
+"url": "https://recruiting.ultipro.com/VAN1011VANP/JobBoard/71a647a6-b80b-48a6-b60f-7159443cfd30/OpportunityDetail?opportunityId=292eae54-40aa-4698-bae4-87b9ab581a54&postingId=ceb7ffa1-dee2-43f7-8b12-e0873d76b790"
+},
+{
+"company": "Vanda Pharmaceuticals",
+"title": "Neurology Account Manager - Boston, MA",
+"url": "https://recruiting.ultipro.com/VAN1011VANP/JobBoard/71a647a6-b80b-48a6-b60f-7159443cfd30/OpportunityDetail?opportunityId=728bfdb5-983d-4c62-b255-d1c1e9997e1b&postingId=daf6427a-ee91-4572-9593-0d24fcc4def0"
+},
+{
+"company": "Vanda Pharmaceuticals",
+"title": "Clinical",
+"url": "https://recruiting.ultipro.com/VAN1011VANP/JobBoard/71a647a6-b80b-48a6-b60f-7159443cfd30/OpportunityDetail?opportunityId=9045be1a-d187-4258-b8de-d79b911be28a&postingId=876fce59-733a-406a-9ea2-21a55b3caacb"
+},
+{
+"company": "Vanda Pharmaceuticals",
+"title": "Cloud Infrastructure Engineer",
+"url": "https://recruiting.ultipro.com/VAN1011VANP/JobBoard/71a647a6-b80b-48a6-b60f-7159443cfd30/OpportunityDetail?opportunityId=e1314a52-9802-42e8-a797-9875fb89a6ef&postingId=0490b5ed-d29f-4f11-b73a-af5f63b0d81d"
+},
+{
+"company": "Vanda Pharmaceuticals",
+"title": "Neuroscience Account Manager (Psychiatry) - Worcester, MA",
+"url": "https://recruiting.ultipro.com/VAN1011VANP/JobBoard/71a647a6-b80b-48a6-b60f-7159443cfd30/OpportunityDetail?opportunityId=a2e619e4-3304-4533-a7ee-e37b992642ac&postingId=552ff803-0850-4d92-8d8f-326d69f10fff"
+},
+{
+"company": "Vanda Pharmaceuticals",
+"title": "Neuroscience Account Manager (Psychiatry) - Baltimore, MD",
+"url": "https://recruiting.ultipro.com/VAN1011VANP/JobBoard/71a647a6-b80b-48a6-b60f-7159443cfd30/OpportunityDetail?opportunityId=ca3519f3-0708-4715-8b27-89888fd4bb1a&postingId=8f7c6d2f-e51b-4f1a-b538-181d81ec2169"
+},
+{
+"company": "Vanda Pharmaceuticals",
+"title": "Front End Developer",
+"url": "https://recruiting.ultipro.com/VAN1011VANP/JobBoard/71a647a6-b80b-48a6-b60f-7159443cfd30/OpportunityDetail?opportunityId=e4bd9efe-3f83-4db0-b6d0-bb282abc7c63&postingId=0209ecd7-5898-434b-bb55-92e6e49c5221"
+},
+{
+"company": "Vanda Pharmaceuticals",
+"title": "Back End Developer",
+"url": "https://recruiting.ultipro.com/VAN1011VANP/JobBoard/71a647a6-b80b-48a6-b60f-7159443cfd30/OpportunityDetail?opportunityId=9771afd8-4e4d-451e-a3d7-ebfe6c05de21&postingId=088d604d-7471-4813-b3c6-9f1322da31a2"
+},
+{
+"company": "Vanda Pharmaceuticals",
+"title": "M.D./PhD Clinical Research",
+"url": "https://recruiting.ultipro.com/VAN1011VANP/JobBoard/71a647a6-b80b-48a6-b60f-7159443cfd30/OpportunityDetail?opportunityId=abaa438e-feec-4a19-82ff-0b312f9fe74f&postingId=e9382dc2-6918-4141-8431-becf5bf63ac9"
+},
+{
+"company": "Vanda Pharmaceuticals",
+"title": "Medical Affairs Communications Manager",
+"url": "https://recruiting.ultipro.com/VAN1011VANP/JobBoard/71a647a6-b80b-48a6-b60f-7159443cfd30/OpportunityDetail?opportunityId=5bda282f-b5e6-4975-8b39-f11be7f1b4ae&postingId=af2c0a4f-34a5-4a8e-92a8-8d1241996d33"
+},
+{
+"company": "Vanda Pharmaceuticals",
+"title": "Neuroscience District Sales Manager (Psychiatry) - Gulf Coast District",
+"url": "https://recruiting.ultipro.com/VAN1011VANP/JobBoard/71a647a6-b80b-48a6-b60f-7159443cfd30/OpportunityDetail?opportunityId=d9f3ddb4-995d-40ee-bff4-6cd3f718928a&postingId=4e443588-ce46-4089-b8cd-0b7f375d2b8d"
+},
+{
+"company": "Vanda Pharmaceuticals",
+"title": "Sr. Tax Analyst",
+"url": "https://recruiting.ultipro.com/VAN1011VANP/JobBoard/71a647a6-b80b-48a6-b60f-7159443cfd30/OpportunityDetail?opportunityId=96b7e13b-602b-4139-8963-e8c05ed111c6&postingId=48cccd42-a46d-4b92-a969-75c65c2ff879"
+},
+{
+"company": "Vector Laboratories",
+"title": "Production Supervisor",
+"url": "https://www.indeed.com/viewjob?jk=5a523e4459e33594"
+},
+{
+"company": "Veeva Systems",
+"title": "Post-Implementation Consultant - Sales Territory Software (Remote)",
+"url": "https://jobs.lever.co/veeva/3b0ee4a4-10b2-4c26-ac2a-cc6db2334912"
+},
+{
+"company": "Veeva Systems",
+"title": "Post-Implementation Consultant - Sales Territory Software (Remote)",
+"url": "https://jobs.lever.co/veeva/3e1462d4-c92a-4460-a61f-177bf7e462b5"
+},
+{
+"company": "Veeva Systems",
+"title": "Post-Implementation Consultant - Sales Territory Software (Remote)",
+"url": "https://jobs.lever.co/veeva/5488a4c9-5758-4f17-b3c2-a3a9aa7d6416"
+},
+{
+"company": "Veeva Systems",
+"title": "Senior Consultant - CRM Data Software",
+"url": "https://jobs.lever.co/veeva/002eb252-88f6-4cd8-9431-1add8f34635b"
+},
+{
+"company": "Veeva Systems",
+"title": "Senior Consultant - CRM Data Software",
+"url": "https://jobs.lever.co/veeva/20cdffee-1e26-43ef-ad33-7913a6fa2518"
+},
+{
+"company": "Veeva Systems",
+"title": "Senior Consultant - CRM Data Software",
+"url": "https://jobs.lever.co/veeva/bb661822-d8c6-414f-91a7-be30f9e539dd"
+},
+{
+"company": "Veeva Systems",
+"title": "Senior Consultant - Data Analytics",
+"url": "https://jobs.lever.co/veeva/ba944f7c-7f5d-4ef3-9750-0454cb64f987"
+},
+{
+"company": "Veeva Systems",
+"title": "Senior Consultant - Master Data Management (Remote)",
+"url": "https://jobs.lever.co/veeva/71c549a9-cfc2-43a1-b6e6-08dd9449f85e"
+},
+{
+"company": "Veeva Systems",
+"title": "Senior Technical Consultant - Front-end Development",
+"url": "https://jobs.lever.co/veeva/3bb62c90-0494-40fc-b5d6-38555d309eaa"
+},
+{
+"company": "Veeva Systems",
+"title": "Senior Technical Consultant - Front-end Development",
+"url": "https://jobs.lever.co/veeva/b74fc15e-5253-406c-a9d0-9fb63ac90780"
+},
+{
+"company": "Velsera",
+"title": "Global Controller",
+"url": "https://apply.workable.com/j/523E9FC52F"
+},
+{
+"company": "Velsera",
+"title": "Principal AI Engineer",
+"url": "https://apply.workable.com/j/F382012B91"
+},
+{
+"company": "Velsera",
+"title": "VP, Software Engineering",
+"url": "https://apply.workable.com/j/3B33C5EFFB"
+},
+{
+"company": "Veracyte",
+"title": "Associate Director, EHR Integrations",
+"url": "https://veracyte.com/job-detail?gh_jid=5296926007"
+},
+{
+"company": "Veracyte",
+"title": "Receptionist",
+"url": "https://veracyte.com/job-detail?gh_jid=5302557007"
+},
+{
+"company": "Vericel",
+"title": "Account Manager, Burn Care",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=958470&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Director, Regulatory Affairs",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=958435&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Associate Director, Employee Health and Safety",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=958345&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Director, Quality Assurance Operations",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=958294&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Territory Development Representative - Pittsburgh, PA",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=958251&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Materials Associate",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=958249&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Director of Payer Strategy",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=958253&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Territory Development Representative - Tampa/Orlando, FL",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=958168&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Business Development Director",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=958154&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Digital Marketing Operations Specialist",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=958140&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Director, Investor Relations",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=958051&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Joint Restoration Territory Manager",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=958092&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Field Reimbursement Manager",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=957907&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Senior Technician, Cell Therapy Manufacturing",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=592108&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Manager, Training",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=592067&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Director, Regulatory Affairs - Biologics",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=592071&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "HR Operations & Total Rewards Manager",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=591792&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Associate I, Cell Therapy Manufacturing",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=591428&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Customer Care Associate I",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=590921&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "Director, Facilities & Engineering",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=589560&source=IN&lang=en_US"
+},
+{
+"company": "Vericel",
+"title": "CRM Systems Manager, IT",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=589082&source=IN&lang=en_US"
+},
+{
+"company": "Viking Therapeutics",
+"title": "Quality Management Systems Manager (QMS Manager)",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4653513/VIKING-THERAPEUTICS-INC/Quality-Management-Systems-Manager-QMS-Manager?source=Indeed_Feed"
+},
+{
+"company": "Viking Therapeutics",
+"title": "Medical Science Liaison, Obesity",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4642833/VIKING-THERAPEUTICS-INC/Medical-Science-Liaison-Obesity?source=Indeed_Feed"
+},
+{
+"company": "Viking Therapeutics",
+"title": "Program Manager, CMC",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4606157/VIKING-THERAPEUTICS-INC/Program-Manager-CMC?source=Indeed_Feed"
+},
+{
+"company": "Viking Therapeutics",
+"title": "Director, Clinical Quality",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4605810/VIKING-THERAPEUTICS-INC/Director-Clinical-Quality?source=Indeed_Feed"
+},
+{
+"company": "Viking Therapeutics",
+"title": "Associate Medical Director",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4546920/VIKING-THERAPEUTICS-INC/Associate-Medical-Director?source=Indeed_Feed"
+},
+{
+"company": "Viking Therapeutics",
+"title": "Manager, GMP Quality Operations",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4479997/VIKING-THERAPEUTICS-INC/Manager-GMP-Quality-Operations?source=Indeed_Feed"
+},
+{
+"company": "Viking Therapeutics",
+"title": "Director, Regulatory Affairs",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4445937/VIKING-THERAPEUTICS-INC/Director-Regulatory-Affairs?source=Indeed_Feed"
+},
+{
+"company": "Viking Therapeutics",
+"title": "Senior Clinical Trial Manager",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4443283/VIKING-THERAPEUTICS-INC/Senior-Clinical-Trial-Manager?source=Indeed_Feed"
+},
+{
+"company": "Viking Therapeutics",
+"title": "Associate Director, Medical Writing & Scientific Communications",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4387069/VIKING-THERAPEUTICS-INC/Associate-Director-Medical-Writing-Scientific-Communications?source=Indeed_Feed"
+},
+{
+"company": "Viking Therapeutics",
+"title": "Engineer, Device Development",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4379788/VIKING-THERAPEUTICS-INC/Engineer-Device-Development?source=Indeed_Feed"
+},
+{
+"company": "Viking Therapeutics",
+"title": "Director/Senior Director, Preclinical Pharmacology/Toxicology",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4273600/VIKING-THERAPEUTICS-INC/DirectorSenior-Director-Preclinical-PharmacologyToxicology?source=Indeed_Feed"
+},
+{
+"company": "Vividion Therapeutics",
+"title": "Research Associate I/II, In Vivo Pharmacology (Contractor)",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4680575/Vividion-Therapeutics-Inc/Research-Associate-III-In-Vivo-Pharmacology-Contractor?source=Indeed_Feed"
+},
+{
+"company": "Vividion Therapeutics",
+"title": "Scientist, Biology (Contractor)",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4670593/Vividion-Therapeutics-Inc/Scientist-Biology-Contractor?source=Indeed_Feed"
+},
+{
+"company": "Vividion Therapeutics",
+"title": "Project and Regulatory Toxicologist",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4663027/Vividion-Therapeutics-Inc/Project-and-Regulatory-Toxicologist?source=Indeed_Feed"
+},
+{
+"company": "Vividion Therapeutics",
+"title": "Scientist I / Scientist II / Senior Scientist, DMPK (Modeling & Simulation)",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4657323/Vividion-Therapeutics-Inc/Scientist-I-Scientist-II-Senior-Scientist-DMPK-Modeling-Simulation?source=Indeed_Feed"
+},
+{
+"company": "Vividion Therapeutics",
+"title": "Senior Scientist / Principal Scientist, Clinical Computational Biology",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4657454/Vividion-Therapeutics-Inc/Senior-Scientist-Principal-Scientist-Clinical-Computational-Biology?source=Indeed_Feed"
+},
+{
+"company": "Vividion Therapeutics",
+"title": "Associate Director, Accounting",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4500079/Vividion-Therapeutics-Inc/Associate-Director-Accounting?source=Indeed_Feed"
+},
+{
+"company": "Vividion Therapeutics",
+"title": "Principal Scientist, Chemical Development",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4491813/Vividion-Therapeutics-Inc/Principal-Scientist-Chemical-Development?source=Indeed_Feed"
+},
+{
+"company": "Vividion Therapeutics",
+"title": "Senior Scientist / Principal Scientist / Associate Director, Biotransformation",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4483193/Vividion-Therapeutics-Inc/Senior-Scientist-Principal-Scientist-Associate-Director-Biotransformation?source=Indeed_Feed"
+},
+{
+"company": "Vivus",
+"title": "Inside Sales Specialist",
+"url": "https://apply.clearcompany.com/vivus?jobId=83977ad4-e071-80d1-9b10-6762eaaadfeb&source=JB-1014"
+},
+{
+"company": "X4 Pharmaceuticals",
+"title": "Vice President, CMC & Technical Development",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8b4a0326-4150-427f-961d-993715e5c0b8&ccId=19000101_000001&jobId=625011&source=IN&lang=en_US"
+},
+{
+"company": "X4 Pharmaceuticals",
+"title": "Director, Statistical Programming",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8b4a0326-4150-427f-961d-993715e5c0b8&ccId=19000101_000001&jobId=624623&source=IN&lang=en_US"
+},
+{
+"company": "Xencor",
+"title": "Sr. Manager, Supply Chain Distribution",
+"url": "https://jobs.dayforcehcm.com/en-US/xencor/EXTERNALCANDIDATEPORTAL/jobs/1007"
+},
+{
+"company": "Zevra Therapeutics",
+"title": "Senior Manager, Patient Services",
+"url": "https://ats.rippling.com/zevra/jobs/cd34559e-947b-4c24-ad5d-6e92156a0f03?jobSite=Indeed"
+},
+{
+"company": "Zevra Therapeutics",
+"title": "Senior / Principal Medical Science Liaison (MSL) - Central US Region",
+"url": "https://ats.rippling.com/zevra/jobs/2a63bdcb-edcf-4032-921e-bed7c6a59f0b?jobSite=Indeed"
+},
+{
+"company": "Zevra Therapeutics",
+"title": "Senior Director, Commercial Effectiveness",
+"url": "https://ats.rippling.com/zevra/jobs/1df3d795-9dd4-4d3a-8f0e-7c763c4c8287?jobSite=Indeed"
+},
+{
+"company": "Zevra Therapeutics",
+"title": "Director, People & Culture",
+"url": "https://ats.rippling.com/zevra/jobs/50291350-0be3-4ae6-a8e5-da516a205a5b?jobSite=Indeed"
+},
+{
+"company": "Zevra Therapeutics",
+"title": "Medical Director (Pharmacovigilance)",
+"url": "https://ats.rippling.com/zevra/jobs/94bc8d7f-659a-421a-a276-dd4f5dd45e46?jobSite=Indeed"
+},
+{
+"company": "Zevra Therapeutics",
+"title": "Director, Medical Excellence & Strategic Operations",
+"url": "https://ats.rippling.com/zevra/jobs/d9816491-2503-485e-91cb-5bfe253b756a?jobSite=Indeed"
+},
+{
+"company": "Zevra Therapeutics",
+"title": "Senior Administrative Assistant (HR & Legal)",
+"url": "https://ats.rippling.com/zevra/jobs/9cc7bf07-53c9-44f2-9939-2adb1d137b46?jobSite=Indeed"
+},
+{
+"company": "Zevra Therapeutics",
+"title": "Project Management Specialist",
+"url": "https://ats.rippling.com/zevra/jobs/c4a6f3a5-1d6a-4483-bac5-34461005c819?jobSite=Indeed"
+},
+{
+"company": "Zevra Therapeutics",
+"title": "Senior Medical Director (U.S. Medical Affairs)",
+"url": "https://ats.rippling.com/zevra/jobs/f78b04e2-e9d6-4b4f-9d81-05b4173fb368?jobSite=Indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Research Technician – Environmental Microbiomics",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/126946-research-technician-environmental-microbiomics?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Process Engineer, Microbial Fermentation (Contract)",
+"url": "https://www.zymoresearch.com/pages/career-process-engineer-microbial-fermentation-contract"
+},
+{
+"company": "Zymo Research",
+"title": "Chemical Engineer, Fermentation and Protein Manufacturing (Contract)",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/126566-chemical-engineer-fermentation-and-protein-manufacturing-contract?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Mechanical Engineer, Microbial Fermentation (Contract)",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/126567-mechanical-engineer-microbial-fermentation-contract?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Creative & Brand Design Manager",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/126255-creative-brand-design-manager?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Graphic Designer (Contract)",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/126236-graphic-designer-contract?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Marketing Manager",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/126235-marketing-manager?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Research Associate – Probes Enrichment and DNA Methylation",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/126124-research-associate-probes-enrichment-and-dna-methylation?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Post-Doctoral Research Scientist – Molecular Assay Development and Epigenetics",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/126121-post-doctoral-research-scientist-molecular-assay-development-and-epigenetics?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Post-Doctoral Research Scientist – Probes Enrichment and DNA Methylation",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/126123-post-doctoral-research-scientist-probes-enrichment-and-dna-methylation?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Bioinformatics Scientist – Epigenomics and Computational Methods",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/126120-bioinformatics-scientist-epigenomics-and-computational-methods?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Post-Doctoral Research Scientist – NGS Methods Development and Cancer Genomics",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/126122-post-doctoral-research-scientist-ngs-methods-development-and-cancer-genomics?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Director, Marketing Services and Operations",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/125740-director-marketing-services-and-operations?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Digital Channel Manager",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/125669-digital-channel-manager?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Sr. Manager, Performance Marketing & Digital Growth",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/125671-sr-manager-performance-marketing-digital-growth?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Partnership Manager, Business Development",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/125531-partnership-manager-business-development?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Commercialization Manager",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/124963-commercialization-manager?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Research Technician - Chemistry (Contract)",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/124899-research-technician-chemistry-contract?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Research Associate - Protein",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/124802-research-associate-protein?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Director, Product Commercialization",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/124541-director-product-commercialization?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Research Associate - Chemistry (Contract)",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/124116-research-associate-chemistry-contract?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Product Assembler/Manufacturing Associate",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/124104-product-assembler-manufacturing-associate?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Veterinary Sales Representative",
+"url": "https://www.zymoresearch.com/pages/career-veterinary-sales-representative"
+},
+{
+"company": "Zymo Research",
+"title": "Account Manager – Life Sciences PA, NJ, MD & DC",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/123072-account-manager-life-sciences-pa-nj-md-dc?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Junior Full Stack Web Developer (contract)",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/122030-junior-full-stack-web-developer-contract?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Scientist I- Microbiome/MiDog",
+"url": "https://www.zymoresearch.com/pages/career-scientist-i-microbiome-midog"
+},
+{
+"company": "Zymo Research",
+"title": "Technical Product/Commercialization Manager - Sample Collection",
+"url": "https://www.zymoresearch.com/pages/career-commercial-strategy-manager"
+},
+{
+"company": "Zymo Research",
+"title": "Technical Marketing Associate – Sample Prep",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/119250-technical-marketing-associate-sample-prep?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Software Engineer - Lab Automation Instrument (On-Device Systems) / Temp-to-Hire",
+"url": "https://www.zymoresearch.com/pages/career-software-engineer-lab-automation-instrument-on-device-systems-temp-to-hire"
+},
+{
+"company": "Zymo Research",
+"title": "Associate Commercialization Manager",
+"url": "https://www.zymoresearch.com/pages/associate-portfolio-commercialization-manager"
+},
+{
+"company": "Zymo Research",
+"title": "Technical Product/Commercialization Manager- NGS",
+"url": "https://www.zymoresearch.com/pages/commercialization-manager-ngs"
+},
+{
+"company": "Zymo Research",
+"title": "Scientific Collaboration Manager (Business Development)",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/116201-scientific-collaboration-manager-business-development?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Commercial and Innovation Strategist (Sr. Portfolio Manager)",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/115742-commercial-and-innovation-strategist-sr-portfolio-manager?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Commercialization Manager- NGS",
+"url": "https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/115382-commercialization-manager-ngs?source=indeed"
+},
+{
+"company": "Zymo Research",
+"title": "Director Segment Marketing",
+"url": "https://www.zymoresearch.com/pages/director-segment-marketing"
+}
+],
+"removed_jobs": [
+{
+"company": "AbbVie",
+"title": "Agentic AI Security Engineer",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017167454"
+},
+{
+"company": "AbbVie",
+"title": "2027 AIMS BioARD Intern",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017155756"
+},
+{
+"company": "AbbVie",
+"title": "2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017154430"
+},
+{
+"company": "AbbVie",
+"title": "District Manager, HCV - Mid Atlantic South",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017143317"
+},
+{
+"company": "AbbVie",
+"title": "Sr. Data Science Analyst, Business Intelligence",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017038986"
+},
+{
+"company": "AbbVie",
+"title": "Director, Consumer Marketing – Botox",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016970746"
+},
+{
+"company": "AbbVie",
+"title": "Senior Medical Director, Early Pipeline Immunology, GPS",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016952266"
+},
+{
+"company": "AbbVie",
+"title": "Associate Director, Consumer Marketing – JUVÉDERM",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016893106"
+},
+{
+"company": "AbbVie",
+"title": "Postdoctoral Fellow, Peptide Process Development",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016769386"
+},
+{
+"company": "AbbVie",
+"title": "Senior Manager, Marketing Analytics- Gastroenterology",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016728366"
+},
+{
+"company": "AbbVie",
+"title": "Senior Manager, Pricing - Plastic Regenerative Medicine",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016628736"
+},
+{
+"company": "AbbVie",
+"title": "Manager, Field Tools - COE",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016480376"
+},
+{
+"company": "AbbVie",
+"title": "Field Reimbursement Manager, Psychiatry",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016459906"
+},
+{
+"company": "AbbVie",
+"title": "Associate Director, Brand Marketing",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016098302"
+},
+{
+"company": "AbbVie",
+"title": "Manager, Business Systems - IT Warehousing Capabilities",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990015845076"
+},
+{
+"company": "Alta Resource Technologies, Inc.",
+"title": "Scientist I/II, Adsorbent Chemistry",
+"url": "https://job-boards.greenhouse.io/altaresourcetechnologiesinc/jobs/4456636009"
+},
+{
+"company": "Axle",
+"title": "Patient Care Coordinator",
+"url": "https://job-boards.greenhouse.io/axle/jobs/5277582007"
+},
+{
+"company": "Axle",
+"title": "TAC Scientist",
+"url": "https://job-boards.greenhouse.io/axle/jobs/5300166007"
+},
+{
+"company": "Benchling",
+"title": "Product Support Analyst",
+"url": "https://jobs.ashbyhq.com/benchling/ab7ea47a-c9af-4d2d-9ba3-002a556a7686"
+},
+{
+"company": "CareDx",
+"title": "Clinical Trial Manager",
+"url": "https://job-boards.greenhouse.io/caredxinc/jobs/4261560009"
+},
+{
+"company": "CareDx",
+"title": "Sr. Clinical Research Associate",
+"url": "https://job-boards.greenhouse.io/caredxinc/jobs/4449235009"
+},
+{
+"company": "Empower Pharmacy",
+"title": "Director, Formulation Development (R&D)",
+"url": "https://careers.empowerpharmacy.com/jobs/?gh_jid=4426539009"
+},
+{
+"company": "Empower Pharmacy",
+"title": "GxP Training Specialist",
+"url": "https://careers.empowerpharmacy.com/jobs/?gh_jid=4366858009"
+},
+{
+"company": "Empower Pharmacy",
+"title": "Senior Product and Labeling Inspector",
+"url": "https://careers.empowerpharmacy.com/jobs/?gh_jid=4401979009"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Sample Control Technician - Sample Prep / Splitting  (M-F 11a-8p) - Eurofins Environment Testing Southwest, Calscience, Tustin, CA",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000163776919"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Sales Executive Account Manager - Eurofins Built Environment Testing - $8K Sign-on Bonus available - Pacific Northwest",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000163773499"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Sales Executive Account Manager - Eurofins Built Environment Testing - $8K Sign-on Bonus available - Los Angeles Area",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000163772409"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Laboratory Group Lead",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000163306749"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Laboratory Technician I - 2nd Shift (Tuesday-Saturday)",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000162622499"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Sample Control Technician - Sample Receiving (M-F 1pm-10pm) - Eurofins Environment Testing, Calscience, Tustin, CA",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000162612079"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Production Technician (Production Line Operator) Carrollton, TX",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000162426134"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Facilities Maintenance Manager - Eurofins Environment Testing Southeast - Pensacola, FL",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000156636803"
+},
+{
+"company": "Flagship Pioneering",
+"title": "Executive Assistant, Investor Relations and Legal",
+"url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8941258002?gh_jid=8941258002"
+},
+{
+"company": "Freenome",
+"title": "Quality Control Specialist I (Contractor)",
+"url": "https://job-boards.greenhouse.io/freenome/jobs/8868428002"
+},
+{
+"company": "Freenome",
+"title": "Quality Control Specialist II (Contractor)",
+"url": "https://job-boards.greenhouse.io/freenome/jobs/8868470002"
+},
+{
+"company": "Function Health",
+"title": "VP, Communications",
+"url": "https://jobs.gem.com/function-health/am9icG9zdDqDkk8EFKWfWTP7VXl96LJs"
+},
+{
+"company": "Generate Biomedicines",
+"title": "Senior Manager, Clinical Trial Liaison",
+"url": "https://generatebiomedicines.com/open-positions?gh_jid=4725354006"
+},
+{
+"company": "Insmed",
+"title": "Executive Director, Regulatory Affairs, Labeling, Advertising & Promotion",
+"url": "https://insmed.wd504.myworkdayjobs.com/en-US/EXTERNAL/job/NJ-Corporate-Headquarters/Executive-Director--Regulatory-Affairs--Labeling--Advertising---Promotion_R3868-1"
+},
+{
+"company": "Insmed",
+"title": "Summer Intern – Protein Engineering",
+"url": "https://insmed.wd504.myworkdayjobs.com/en-US/EXTERNAL/job/Research-Development-Lab---New-Hampshire/Summer-Intern---Protein-Engineering_R3802"
+},
+{
+"company": "Kodiak Sciences",
+"title": "Data Scientist",
+"url": "https://job-boards.greenhouse.io/kodiak/jobs/4511215009"
+},
+{
+"company": "Kodiak Sciences",
+"title": "Fullstack Engineer, UI Tools",
+"url": "https://job-boards.greenhouse.io/kodiak/jobs/4320932009"
+},
+{
+"company": "Komodo Health",
+"title": "Senior Corporate IT Security Engineer",
+"url": "https://job-boards.greenhouse.io/komodohealth/jobs/8922346002"
+},
+{
+"company": "Komodo Health",
+"title": "Senior Security Engineer, Product Security",
+"url": "https://job-boards.greenhouse.io/komodohealth/jobs/8929044002"
+},
+{
+"company": "Kura Oncology",
+"title": "Assoc Director/Director, Enterprise Technology & AI Strategy",
+"url": "https://job-boards.greenhouse.io/kuraoncology/jobs/6268830004"
+},
+{
+"company": "Lila Sciences",
+"title": "Senior ML Scientist, Biological Systems",
+"url": "https://job-boards.greenhouse.io/lilasciences/jobs/4395725009"
+},
+{
+"company": "Mineralys Therapeutics",
+"title": "Regional Sales Director - St. Louis",
+"url": "https://job-boards.greenhouse.io/mineralystherapeutics/jobs/5459186008"
+},
+{
+"company": "Natera",
+"title": "AP Specialist",
+"url": "https://job-boards.greenhouse.io/natera/jobs/6275623004"
+},
+{
+"company": "Natera",
+"title": "IOP/PSC Team Lead - CO",
+"url": "https://job-boards.greenhouse.io/natera/jobs/6270359004"
+},
+{
+"company": "Natera",
+"title": "Senior Scientist, R&D Design Transfer & Product Development",
+"url": "https://job-boards.greenhouse.io/natera/jobs/6185497004"
+},
+{
+"company": "Natera",
+"title": "Senior Scientist, R&D Design Transfer & Product Development",
+"url": "https://job-boards.greenhouse.io/natera/jobs/6014230004"
+},
+{
+"company": "Oruka Therapeutics",
+"title": "Senior Manager, Clinical Supply Chain – Biologics",
+"url": "https://job-boards.greenhouse.io/oruka/jobs/5442522008"
+},
+{
+"company": "Revolution Medicines",
+"title": "Manager, AI Learning Enablement & Coaching",
+"url": "https://www.revmed.com/careers-list/?gh_jid=7813398003"
+},
+{
+"company": "Spring Fertility",
+"title": "Medical Assistant",
+"url": "https://job-boards.greenhouse.io/springfertility/jobs/4750564005"
+},
+{
+"company": "Starling Oncology",
+"title": "Oncology Billing Manager",
+"url": "https://job-boards.greenhouse.io/theoncologyinstitute/jobs/8211053003"
+},
+{
+"company": "Summit Therapeutics",
+"title": "Sr. Manager, Clinical Quality Assurance",
+"url": "https://job-boards.greenhouse.io/summittherapeutics/jobs/4394920009"
+},
+{
+"company": "Telix Pharmaceuticals (AMER)",
+"title": "Territory Account Manager - Indianapolis",
+"url": "https://telixpharma.com/careers/find-a-job/?region=telixus&gh_jid=4623694006"
+},
+{
+"company": "Tr1X",
+"title": "Director, Medical & Regulatory Writing",
+"url": "https://job-boards.greenhouse.io/tr1x/jobs/4720849006"
+},
+{
+"company": "Treeline Biosciences",
+"title": "Director, Analytical Development & Quality Control",
+"url": "https://job-boards.greenhouse.io/treelinebiosciences/jobs/6166602004"
+},
+{
+"company": "Veeva Systems",
+"title": "Senior Consultant - MDM Software",
+"url": "https://jobs.lever.co/veeva/1eee5e64-55a9-47ed-abbe-f44d0b815797"
+},
+{
+"company": "Veeva Systems",
+"title": "Senior Consultant - MDM Software",
+"url": "https://jobs.lever.co/veeva/34bd89e1-d14e-4723-8b3b-cd9e20982ae2"
+},
+{
+"company": "Veeva Systems",
+"title": "Senior Consultant - MDM Software",
+"url": "https://jobs.lever.co/veeva/b0a21a00-d5c3-4ede-b043-510ddf958e9b"
+},
+{
+"company": "West Cancer Center",
+"title": "PreCert Specialist - Full-Time - Germantown, TN",
+"url": "https://job-boards.greenhouse.io/westcancercenter/jobs/8937135002"
+},
+{
+"company": "ZBiotics Company",
+"title": "Senior Experiential Marketing Manager",
+"url": "https://job-boards.greenhouse.io/zbioticscompany/jobs/4463096009"
+}
+]
+},
+{
+"date": "2026-12-01",
 "added": 376,
 "removed": 196,
 "added_jobs": [
