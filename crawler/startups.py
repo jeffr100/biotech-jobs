@@ -22,6 +22,7 @@ system's part of the index and checks its boards), then a final job merges them:
     python3 crawler/startups.py --index                                  # everything in one go (slow)
 """
 import argparse
+import datetime
 import glob
 import json
 import os
@@ -52,21 +53,25 @@ def _board_names_match(ats, name):
     return not own or d.norm(own) == d.norm(name) or d.norm(name) in d.norm(own)
 
 
+NAMED_MINUTES = float(os.environ.get("STARTUP_NAMED_MINUTES") or "150")   # time budget for named companies
+_T0 = time.time()
+
+
 def probe(c):
-    """(ats, us, total) for a named company's job board, or None."""
-    found = d.scan_site(c.get("careers") or c.get("website") or "")
-    for ats, us, bio, total in found:
-        if us:
-            return ats, us, total
-    if found:
-        return None
-    for s in dict.fromkeys([c.get("slug") or ""] + d.slugs(c["name"], c.get("website") or "")):
+    """(ats, us, total) for a named company's job board, None if none, or "skip" when out of time.
+    Cheapest first: the company's own names on the job-board systems, then a quick look at its website."""
+    if time.time() - _T0 > NAMED_MINUTES * 60:
+        return "skip"
+    for s in dict.fromkeys([c.get("slug") or ""] + d.slugs(c["name"], c.get("website") or "")[:2]):
         if len(s) < 3:
             continue
         for p in GUESS:
             r = d.board(p, slug=s)
             if r and r[1] and _board_names_match(r[0], c["name"]):
                 return r[0], r[1], r[3]
+    for ats, us, bio, total in d.scan_site(c.get("careers") or c.get("website") or "", quick=True):
+        if us:
+            return ats, us, total
     return None
 
 
@@ -157,13 +162,29 @@ def merge(found, workers, limit=0, dry_run=False):
     # named companies first, so they keep their YC label
     named = yc_companies() + [dict(c, origin="list") for c in d.read_candidates(os.path.join(HERE, "startup_candidates.txt"))]
     named = [c for c in named if d.norm(c["name"]) not in names and d.norm(c["name"]) not in taken_names]
+    # companies checked recently with no board found aren't checked again for 45 days
+    miss_path = os.path.join(DATA, "boards", "named-not-found.json")
+    missed = json.load(open(miss_path)) if os.path.exists(miss_path) else {}
+    today = datetime.date.today()
+    recent = {k for k, v in missed.items() if (today - datetime.date.fromisoformat(v)).days < 45}
+    named = [c for c in named if d.norm(c["name"]) not in recent]
     if limit:
         named = named[:limit]
-    print(f"looking for the job boards of {len(named)} named companies")
-    with ThreadPoolExecutor(max_workers=workers) as ex:
+    print(f"looking for the job boards of {len(named)} named companies ({len(recent)} checked recently without one)")
+    skipped = 0
+    with ThreadPoolExecutor(max_workers=max(workers, 64)) as ex:
         for c, r in zip(named, ex.map(probe, named)):
-            if r:
+            if r == "skip":
+                skipped += 1
+            elif r:
                 keep(c["name"], r[0], r[1], r[2], {k: c[k] for k in ("website", "yc", "origin") if c.get(k)})
+            else:
+                missed[d.norm(c["name"])] = today.isoformat()
+    if skipped:
+        print(f"time budget reached: {skipped} named companies left for next month")
+    if not dry_run:
+        os.makedirs(os.path.dirname(miss_path), exist_ok=True)
+        json.dump(missed, open(miss_path, "w"), indent=0)
     by_origin = len(added)
     for f in found:
         keep(f["name"], f["ats"], f["us"], f["total"], {"origin": "commoncrawl"})
@@ -221,7 +242,7 @@ def main():
     if a.merge:
         for f in sorted(glob.glob(os.path.join(a.merge, "**", "*.json"), recursive=True)):
             found += json.load(open(f))
-        print(f"{len(found)} small US employers from {len(glob.glob(os.path.join(a.merge, '**', '*.json'), recursive=True))} job-board systems")
+        print(f"{len(found)} employers with US openings from {len(glob.glob(os.path.join(a.merge, '**', '*.json'), recursive=True))} job-board systems")
     elif a.index:
         for system in SYSTEMS:
             found += boards_for(system, a.crawls, a.minutes, a.workers, a.limit)

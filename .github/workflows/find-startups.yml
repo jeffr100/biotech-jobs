@@ -51,7 +51,7 @@ jobs:
     needs: boards
     if: always()
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 330   # named companies get at most 150 minutes, so the list is always saved
     env:
       STARTUP_MAX_JOBS: ${{ vars.STARTUP_MAX_JOBS }}
     steps:

@@ -151,13 +151,17 @@ SKIP_SLUGS = {"www", "api", "app", "careers", "jobs", "embed", "static", "assets
 PATHS = ["", "careers", "careers/", "jobs", "company/careers", "about/careers", "join-us", "join", "work-with-us", "open-positions"]
 
 
-def scan_site(url):
-    """Every readable job board linked from a company's careers page or website."""
+def scan_site(url, quick=False):
+    """Every readable job board linked from a company's careers page or website.
+    quick: only the home page and the two commonest careers addresses."""
     if not url:
         return []
     base = url if url.startswith("http") else "https://" + url
-    root = re.match(r"https?://[^/]+", base).group(0)
-    pages = [base] + [root + "/" + p for p in PATHS]
+    m = re.match(r"https?://[^/]+", base)
+    if not m:
+        return []
+    root = m.group(0)
+    pages = [base] + [root + "/" + p for p in (["careers", "jobs"] if quick else PATHS)]
     found, seen = [], set()
     for u in dict.fromkeys(pages):
         html = _text(u)

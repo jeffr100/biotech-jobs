@@ -84,6 +84,7 @@ jobs:
       WP_STATUS: ${{ secrets.WP_STATUS }}
     steps:
       - uses: actions/checkout@v5
+        with: { ref: "${{ github.event.repository.default_branch }}" }   # the latest data, not the commit the run started from
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - name: Install JobSpy (only used when JOBSEARCH_PROVIDER is jobspy)
@@ -127,12 +128,19 @@ jobs:
           git add data/
           git diff --cached --quiet || git commit -m "Job crawl $(date -u +%Y-%m-%d)"
           # Someone may have pushed while the crawl ran (a code update, the company finder): catch up and retry.
-          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          for i in 1 2 3; do
+            if git pull --rebase -X theirs -q; then git push -q && break
+            else git rebase --abort 2>/dev/null || true; fi
+            sleep 5
+          done
+          if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then git rebase --abort || true; fi
       # Only the public files go on the website (not the crawler or the raw job file).
       - name: Check today's crawl finished
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
         run: |
-          got=$(python3 -c "import json;print(json.load(open('data/site.json')).get('generated',''))")
+          if ! got=$(python3 -c "import json;print(json.load(open('data/site.json')).get('generated',''))" 2>&1); then
+            echo "::error::data/site.json can't be read: $got"; exit 1
+          fi
           if [ "$got" != "$(date +%Y-%m-%d)" ]; then
             echo "::error::The site data is dated $got, not today. The crawl did not finish; see the steps above."
             exit 1
@@ -140,7 +148,14 @@ jobs:
           echo "Site data is from today ($got)."
       - name: Build the public site folder
         run: |
+          # The startups page's data lives on the startups-data branch: fetch it again here, so nothing
+          # earlier in the run (a catch-up with newer commits) can leave the page without it.
+          if git fetch -q --depth 1 origin startups-data 2>/dev/null; then
+            git show origin/startups-data:startup-jobs.json.gz | gunzip > data/startup-jobs.json
+            git show origin/startups-data:startup-changes.json > data/startup-changes.json 2>/dev/null || true
+          fi
           python3 -c "import sys; sys.path.insert(0, 'crawler'); import crawl; crawl.write_site()"
+          if [ -f data/startups.json ] && [ ! -f data/site-startups.json ]; then echo "::warning::The startups page has no data this time."; fi
           python3 crawler/make_startups_page.py   # also writes all/index.html
           rm -rf _site && mkdir -p _site/data
           for f in index.html site.config.js ads.txt; do if [ -f "$f" ]; then cp "$f" _site/; fi; done
