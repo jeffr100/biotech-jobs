@@ -2,33 +2,43 @@
  "boards_found": [],
  "added": [
   {
-   "name": "Phasecraft 1",
+   "name": "Avaloq",
    "board": {
-    "platform": "workable",
-    "slug": "phasecraft-1"
+    "platform": "smartrecruiters",
+    "slug": "Avaloq1"
    },
-   "us_jobs": 5,
-   "bio_jobs": 10,
+   "us_jobs": 9,
+   "bio_jobs": 4,
    "from": "commoncrawl"
   },
   {
-   "name": "Blink Health",
+   "name": "Ergomed",
    "board": {
-    "platform": "greenhouse",
-    "slug": "blinkhealth"
+    "platform": "smartrecruiters",
+    "slug": "Ergomed"
    },
-   "us_jobs": 53,
-   "bio_jobs": 21,
+   "us_jobs": 6,
+   "bio_jobs": 4,
    "from": "commoncrawl"
   },
   {
-   "name": "Oula",
+   "name": "Sobi",
    "board": {
-    "platform": "greenhouse",
-    "slug": "oulahealth"
+    "platform": "smartrecruiters",
+    "slug": "Sobi"
    },
    "us_jobs": 26,
-   "bio_jobs": 8,
+   "bio_jobs": 17,
+   "from": "commoncrawl"
+  },
+  {
+   "name": "SGS",
+   "board": {
+    "platform": "smartrecruiters",
+    "slug": "SGS"
+   },
+   "us_jobs": 347,
+   "bio_jobs": 106,
    "from": "commoncrawl"
   }
  ],
@@ -319,6 +329,7 @@
   "Celon Pharma",
   "CEN Biotech",
   "Centogene",
+  "Cepheid",
   "Certis Oncology Solutions",
   "CFD Research",
   "CGBio",
@@ -501,6 +512,7 @@
   "GeneCker",
   "GeneCradle",
   "GeneMatrix",
+  "Genentech (Roche)",
   "Genes2Me",
   "Genesee Scientific",
   "Geneverify",
@@ -1155,6 +1167,7 @@
   "Berkeley Lights",
   "Codex DNA",
   "Azenta Life Sciences",
+  "Labcorp Drug Development",
   "Medpace",
   "ICON plc",
   "Fortrea",
@@ -1162,6 +1175,7 @@
   "National Resilience",
   "BioNTech",
   "Genentech",
+  "Merck",
   "Johnson & Johnson Innovative Medicine",
   "Astellas",
   "BioMarin",
@@ -1250,6 +1264,7 @@
   "Regeneron Genetics Center",
   "Variantyx",
   "Genoox",
+  "Emedgene",
   "Golden Helix",
   "Twinstrand Biosciences",
   "Burning Rock",

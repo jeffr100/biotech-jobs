@@ -1545,6 +1545,16 @@
   "size": "small"
  },
  {
+  "name": "Avaloq",
+  "careers": "https://jobs.smartrecruiters.com/Avaloq1",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "Avaloq1"
+  },
+  "origin": "commoncrawl",
+  "size": "small"
+ },
+ {
   "name": "Avalyn Pharma",
   "careers": "https://job-boards.greenhouse.io/avalynpharma",
   "ats": {
@@ -4619,6 +4629,16 @@
    "slug": "erasca"
   },
   "origin": "clinical-trial-sponsor",
+  "size": "small"
+ },
+ {
+  "name": "Ergomed",
+  "careers": "https://jobs.smartrecruiters.com/Ergomed",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "Ergomed"
+  },
+  "origin": "commoncrawl",
   "size": "small"
  },
  {
@@ -10793,6 +10813,16 @@
   "size": "small"
  },
  {
+  "name": "SGS",
+  "careers": "https://jobs.smartrecruiters.com/SGS",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "SGS"
+  },
+  "origin": "commoncrawl",
+  "size": "large"
+ },
+ {
   "name": "Shaanxi Micot Pharmaceutical Technology",
   "careers": "",
   "ats": null,
@@ -11007,6 +11037,16 @@
   "careers": "",
   "ats": null,
   "origin": "clinical-trial-sponsor",
+  "size": "small"
+ },
+ {
+  "name": "Sobi",
+  "careers": "https://jobs.smartrecruiters.com/Sobi",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "Sobi"
+  },
+  "origin": "commoncrawl",
   "size": "small"
  },
  {
