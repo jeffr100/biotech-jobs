@@ -37,6 +37,7 @@ TODAY = datetime.date.today().isoformat()
 # GitHub Pages allows a 1 GB site. If the (compressed) state files would pass this, the oldest postings
 # are left out until they fit: first those first seen more than 180 days ago, then 120, 90, 60.
 MAX_SITE_MB = float(os.environ.get("ALLJOBS_MAX_MB") or "850")
+MAX_AGE_DAYS = int(os.environ.get("ALLJOBS_MAX_DAYS") or "31")   # only jobs posted (or first seen) in the past month
 _REMOTE = re.compile(r"\bremote\b|work from home|\bwfh\b|anywhere in the u", re.I)
 _ST_ABBR = re.compile(r"(?<![A-Za-z])(" + "|".join(k for k in geo.ST if k != "US") + r")(?![A-Za-z])")
 _ST_NAME = re.compile(r"\b(" + "|".join(v for v in geo.ST.values()) + r")\b", re.I)
@@ -130,20 +131,23 @@ def build(parts_dir, state_in, site_dir, state_out):
     write_json(state_out, {"first_run": first_run, "changes": changes[:60], "companies": now})
 
     size = 0.0
-    for age in (None, 180, 120, 90, 60):
-        if age:
-            print(f"state files are {size:.0f} MB, over {MAX_SITE_MB:.0f} MB: leaving out jobs first seen more than {age} days ago")
-        size = write_site_files(now if age is None else _newer_than(now, age), by_name, allcos, first_run, changes, site_dir)
+    for age in [MAX_AGE_DAYS] + [d for d in (21, 14, 7) if d < MAX_AGE_DAYS]:
+        if age != MAX_AGE_DAYS:
+            print(f"site files are {size:.0f} MB, over {MAX_SITE_MB:.0f} MB: keeping only jobs from the past {age} days")
+        kept = _newer_than(now, age)
+        print(f"jobs from the past {age} days: {sum(map(len, kept.values())):,} of {sum(map(len, now.values())):,}")
+        size = write_site_files(kept, by_name, allcos, first_run, changes, site_dir)
         if size <= MAX_SITE_MB:
             break
-    print(f"state files: {size:.1f} MB compressed (limit {MAX_SITE_MB:.0f} MB)")
+    print(f"site files: {size:.1f} MB compressed (limit {MAX_SITE_MB:.0f} MB)")
 
 
 def _newer_than(now, days):
     cut = (datetime.date.fromisoformat(TODAY) - datetime.timedelta(days=days)).isoformat()
     out = {}
     for name, jobs in now.items():
-        keep = [j for j in jobs if (j.get("first_seen") or TODAY) >= cut]
+        # the posting date when the job board gives one, otherwise the day we first saw it
+        keep = [j for j in jobs if min(j.get("posted") or "9999", j.get("first_seen") or TODAY) >= cut]
         if keep:
             out[name] = keep
     return out

@@ -95,14 +95,14 @@ make("startups", {"startups": True, "data": "../data/site-startups.json", "field
      "Startup jobs in the US: openings at startups and small companies",
      "Jobs at thousands of US startups and small companies, in every field, read straight from their own job boards and checked every day.",
      "Jobs at US startups and small companies",
-     "Openings at thousands of startups and small companies, in every field from engineering to sales, read straight "
+     "Openings from the past month at thousands of startups and small companies, in every field from engineering to sales, read straight "
      "from their own job boards and checked every morning. Many never reach LinkedIn or Indeed.")
 make("all", {"startups": True, "sharded": True, "data": "../data/site.json", "index": "data/index.json.gz", "shards": "data/",
              "fields": ALL_FIELDS},
      '<a class="nav" href="../" id="otherpage">Biotech jobs</a><a class="nav" href="../startups/" id="allpage">Startup jobs</a>',
-     "All US jobs, straight from employers' own job boards",
-     "Every US opening on tens of thousands of employers' own job boards, in every field, checked every day. Search by state, town or ZIP code.",
+     "All US jobs from the past month, straight from employers' own job boards",
+     "US openings posted in the past month on tens of thousands of employers' own job boards, in every field, checked every day. Search by state, town or ZIP code.",
      "Every US job, straight from the employer",
      "Openings read directly from the job boards of tens of thousands of US employers, large and small, in every "
-     "field, and checked every day, including many that never reach LinkedIn or Indeed. Pick a state, or type a "
+     "field, posted in the past month and checked every day, including many that never reach LinkedIn or Indeed. Pick a state, or type a "
      "town or ZIP code, to see the jobs there.")

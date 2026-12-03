@@ -45,7 +45,7 @@ def collect(since_days=None):
         keep = lambda j: j["first_seen"] == latest and latest != first
     out = {}
     for name, c in jobs["companies"].items():
-        sel = [j for j in c["jobs"] if keep(j)]
+        sel = [j for j in c["jobs"] if keep(j) and not j.get("old")]   # "old": listed over a month ago
         if sel:
             out[name] = sel
     return latest, out
