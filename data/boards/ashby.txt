@@ -102,7 +102,6 @@ Goldsky
 Graphitehq
 GravityClimate
 Gray
-Gray Swan AI
 HUMAN
 Harmonic
 Hatch
@@ -154,7 +153,6 @@ Molg
 Mollie
 Money
 Multitude
-Multitude Insights
 Nash
 Neuromorphic-Labs
 New-Story-Schools-PA
@@ -185,7 +183,6 @@ Platform
 Plaud
 Playlab
 Pocket
-Pocket Worlds
 Preference-Model
 PrimeIntellect
 Profound
@@ -194,7 +191,6 @@ REGENT
 Ramp
 Reaktor
 Redesign
-Redesign Health
 Redis
 Relling
 Renuity
@@ -202,7 +198,6 @@ Replicant
 Replit
 Revecore
 Ricursive
-Ricursive Intelligence
 Robotics
 Rogo
 Rothys
@@ -213,7 +208,6 @@ Safety
 SageOx
 Sahara
 Scale
-Scale Army Careers
 Second-Front-Systems
 Security
 Serval
@@ -228,14 +222,12 @@ Solvea
 Sona
 Sondermind
 Spectral
-Spectral Labs
 Spoton
 StandInsurance
 StandardBots
 Stepful
 SunnyData
 Superhuman
-Superhuman Platform Inc
 Swan
 Tabs
 Talos-Trading
@@ -245,22 +237,17 @@ The-Flex
 ThinkingMachines
 Toku
 Tools
-Tools for Humanity
 Transfr
 Trener-Robotics
 TyraBiosciences
 Unlearn
 Valon
 Verne
-Verne Robotics
 Vetcove
 Vibrant
-Vibrant Planet
 Vogel
 Voya
-Voya Energy
 Vytalize
-Vytalize Health
 WRITER
 Watershed
 Wonderful
@@ -977,7 +964,6 @@ irestore
 ironcladhq
 ispeedtolead
 it
-it labs
 ivo-inc
 iwoca.co.uk
 jack-jill-external-ats
@@ -1074,7 +1060,6 @@ lithosquare
 livekit
 lm-studio
 local
-local infusion
 long-lake
 loot-labs
 lorikeet
@@ -1285,7 +1270,6 @@ palo-it
 panacea
 pano-ai
 par
-par technology
 paradigm
 paradigmai
 paradino
@@ -1494,7 +1478,6 @@ sash
 satispay
 sauna.ai
 scale
-scale army careers
 scaled-cognition
 scarlet
 scribdinc
@@ -1591,7 +1574,6 @@ supabase
 super.com
 superdial
 superhuman
-superhuman platform inc
 superpilot-labs
 superpower
 swan
@@ -1745,7 +1727,6 @@ voyfai
 vultr
 vynca
 vytalize
-vytalize health
 wafer
 wagmo
 wallbit
