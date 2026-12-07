@@ -28,6 +28,7 @@ Those jobs are stored with "source": "aggregator" and "via": "LinkedIn" etc.
 """
 import argparse
 import datetime as dt
+import html
 import json
 import os
 import re
@@ -825,10 +826,141 @@ def oracle(ats):
     return out
 
 
+
+# ---- any careers site that marks its job pages up for Google (schema.org JobPosting) ----
+
+JSONLD_MAX_PAGES = int(os.environ.get("JSONLD_MAX_PAGES") or "150")
+JSONLD_DAYS = int(os.environ.get("JSONLD_DAYS") or "60")
+_JOBLIKE = re.compile(r"/(?:jobs?|careers?|positions?|openings?|opportunit(?:y|ies)|vacanc(?:y|ies)|requisitions?|"
+                      r"job-?details?|jobdetail|posting|role)s?/[^?#]*[a-z0-9]", re.I)
+_LD = re.compile(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', re.S | re.I)
+
+
+def _sitemap_urls(root, limit=4000):
+    """(url, lastmod) pairs from a site's sitemaps (robots.txt's Sitemap lines, else /sitemap.xml)."""
+    maps = []
+    try:
+        maps = re.findall(r"(?im)^\s*sitemap:\s*(\S+)", http_text(root + "/robots.txt", tries=1))
+    except Exception:
+        pass
+    maps = maps or [root + "/sitemap.xml"]
+    out, seen = [], set()
+    while maps and len(seen) < 12:
+        m = maps.pop(0)
+        if m in seen:
+            continue
+        seen.add(m)
+        try:
+            x = http_text(m, tries=1)
+        except Exception:
+            continue
+        if "<sitemapindex" in x:
+            kids = re.findall(r"<loc>\s*(.*?)\s*</loc>", x)
+            # job sitemaps first
+            maps += sorted(kids, key=lambda u: 0 if re.search(r"job|career|position|posting", u, re.I) else 1)[:20]
+            continue
+        for block in re.findall(r"<url>(.*?)</url>", x, re.S):
+            loc = re.search(r"<loc>\s*(.*?)\s*</loc>", block)
+            mod = re.search(r"<lastmod>\s*(.*?)\s*</lastmod>", block)
+            if loc:
+                out.append((html.unescape(loc.group(1)), (mod.group(1)[:10] if mod else "")))
+        if len(out) >= limit:
+            break
+    return out
+
+
+def _postings(page):
+    """Every JobPosting object in a page's JSON-LD blocks."""
+    found = []
+
+    def walk(o):
+        if isinstance(o, list):
+            for x in o:
+                walk(x)
+        elif isinstance(o, dict):
+            t = o.get("@type")
+            if t == "JobPosting" or (isinstance(t, list) and "JobPosting" in t):
+                found.append(o)
+            for k in ("@graph", "mainEntity", "itemListElement", "item"):
+                if k in o:
+                    walk(o[k])
+    for block in _LD.findall(page or ""):
+        try:
+            walk(json.loads(block.strip()))
+        except ValueError:
+            try:
+                walk(json.loads(re.sub(r"[\x00-\x1f]", " ", block.strip())))
+            except ValueError:
+                continue
+    return found
+
+
+def _ld_place(p):
+    a = (p or {}).get("address") or {}
+    if isinstance(a, str):
+        return a
+    c = a.get("addressCountry")
+    c = c.get("name") if isinstance(c, dict) else c
+    return _place(a.get("addressLocality"), a.get("addressRegion"), c)
+
+
+def posting_job(o, url):
+    """A crawler job from one schema.org JobPosting."""
+    locs = o.get("jobLocation") or []
+    locs = locs if isinstance(locs, list) else [locs]
+    where = "; ".join(dict.fromkeys(x for x in (_ld_place(l) for l in locs) if x))
+    remote = "TELECOMMUTE" in str(o.get("jobLocationType") or "").upper()
+    if not where and remote:
+        req = o.get("applicantLocationRequirements") or {}
+        req = req[0] if isinstance(req, list) and req else req
+        where = "Remote, " + (req.get("name") if isinstance(req, dict) and req.get("name") else "")
+    pay, payn = "", None
+    sal = o.get("baseSalary") or {}
+    if isinstance(sal, dict):
+        v = sal.get("value") or {}
+        if isinstance(v, dict) and (v.get("maxValue") or v.get("value")):
+            pay, payn = fmt_pay(v.get("minValue") or v.get("value"), v.get("maxValue") or v.get("value"),
+                                sal.get("currency") or "USD", (v.get("unitText") or "year").lower())
+    et = o.get("employmentType")
+    et = " ".join(et) if isinstance(et, list) else (et or "")
+    return job(html.unescape(str(o.get("title") or "")).strip(), where.strip(", "),
+               str(o.get("occupationalCategory") or o.get("industry") or "")[:80], o.get("url") or url,
+               str(o.get("datePosted") or "")[:10], pay=pay, payn=payn, wp="remote" if remote else "",
+               et=norm_et(et.replace("_", " ")), desc=o.get("description"))
+
+
+def jsonld(ats):
+    # ats: {"platform": "jsonld", "slug": "https://careers.example.com"} — the job pages listed in the site's
+    # sitemap, newest first, read for their JobPosting data.
+    root = re.match(r"https?://[^/]+", ats["slug"] if "://" in ats["slug"] else "https://" + ats["slug"]).group(0)
+    import datetime as _dt
+    cut = (_dt.date.today() - _dt.timedelta(days=JSONLD_DAYS)).isoformat()
+    pages = [(u, m) for u, m in _sitemap_urls(root) if _JOBLIKE.search(u) and (not m or m >= cut)]
+    pages.sort(key=lambda x: x[1], reverse=True)
+    out, misses = [], 0
+    for u, _ in pages[:JSONLD_MAX_PAGES]:
+        try:
+            found = _postings(http_text(u, tries=1))
+        except Exception:
+            found = []
+        if not found:
+            misses += 1
+            if misses >= 15 and not out:
+                break          # these pages don't carry job data
+            continue
+        for o in found:
+            if str(o.get("validThrough") or "9999")[:10] < _dt.date.today().isoformat():
+                continue       # closed
+            j = posting_job(o, u)
+            if j["title"]:
+                out.append(j)
+    return out
+
+
 ADAPTERS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby,
             "smartrecruiters": smartrecruiters, "workday": workday, "workable": workable, "bamboohr": bamboohr, "recruitee": recruitee, "breezy": breezy, "rippling": rippling, "gem": gem,
             "comeet": comeet, "pinpoint": pinpoint, "personio": personio, "teamtailor": teamtailor,
-            "icims": icims, "oracle": oracle}
+            "icims": icims, "oracle": oracle, "jsonld": jsonld}
 
 
 def crawl_company(c):
@@ -923,8 +1055,11 @@ def main():
         out_companies[name] = entry
 
     import keywords
-    keywords.build(out_companies)   # search words from this run's job descriptions (descriptions not saved)
+    keywords.build(out_companies)   # search words and requirements from this run's job descriptions
     slim_old(out_companies)
+    if a.list == "main":
+        # the descriptions themselves, for the job pages (kept on the desc-data branch, not in this history)
+        print(f"descriptions saved for {keywords.save_descriptions(os.path.join(DATA, 'desc.json.gz'), out_companies):,} jobs")
     total = sum(len(v["jobs"]) for v in out_companies.values())
     json.dump(nan_safe({"generated": today, "total_jobs": total, "companies": out_companies}),
               open(jobs_path, "w"), indent=0, ensure_ascii=False)
@@ -1029,8 +1164,19 @@ def write_site(companies=None, list_name="main"):
         geo.write_zip_files(os.path.join(DATA, "zips"))   # ZIP code search on the website
     recent = recent_only(jobs["companies"])
     import keywords
-    slim = {n: {"jobs": keywords.strip(c["jobs"])} for n, c in recent.items()}
+    slim = {n: compact_site_jobs(c["jobs"]) for n, c in recent.items()}
     extra = {}
+    if list_name == "main" and page_fields.main_fields():
+        # each job's level and fields worked out here, so visitors' browsers don't have to
+        for c in slim.values():
+            for j in c["jobs"]:
+                lv = page_fields.level(j.get("title"))
+                if lv != "mid":
+                    j["lv"] = lv
+                fl = page_fields.main_fields_of(j.get("title"), j.get("department"))
+                if fl:
+                    j["f"] = fl
+        extra = {"pre": 1}
     if list_name == "startups":
         slim = {n: _compact(c["jobs"]) for n, c in recent.items()}
         extra = {"pre": 1}   # jobs carry their level ("lv") and fields ("f")
@@ -1048,6 +1194,36 @@ def write_site(companies=None, list_name="main"):
 
 
 import page_fields  # noqa: E402  (fields and levels for the startups page)
+
+
+_COV_KEYS = ("linkedin", "indeed", "glassdoor", "google")
+
+
+def compact_site_jobs(jobs):
+    """The website's copy of a company's jobs, made smaller: the web address every job shares is stored once
+    ("u"), "first seen" only when it differs from the posting date, the LinkedIn/Indeed check as four letters
+    ("cv": 1 = found, 0 = not found, - = not checked), and no "source" for jobs read from the employer's board.
+    The page puts it all back (see load() in index.html)."""
+    urls = [j.get("url") or "" for j in jobs]
+    pre = os.path.commonprefix(urls) if len(urls) > 1 else ""
+    pre = pre[:pre.rfind("/") + 1] if pre else ""
+    out = []
+    for j in jobs:
+        k = {}
+        for f, v in j.items():
+            if f in ("kw", "coverage") or (f == "source" and v == "board") or \
+                    (v in (None, "", []) and f not in ("title", "location", "url")):
+                continue
+            if f == "first_seen" and v == j.get("posted"):
+                continue
+            k[f] = v
+        if pre:
+            k["url"] = (j.get("url") or "")[len(pre):]
+        cov = j.get("coverage")
+        if isinstance(cov, dict) and any(cov.get(x) is not None for x in _COV_KEYS):
+            k["cv"] = "".join("-" if cov.get(x) is None else "1" if cov.get(x) else "0" for x in _COV_KEYS)
+        out.append(k)
+    return {"u": pre, "jobs": out} if len(pre) > 12 else {"jobs": out}
 
 
 def _compact(jobs):
@@ -1069,9 +1245,11 @@ def _compact(jobs):
             k["department"] = j["department"][:40]
         if j.get("geo"):
             k["geo"] = [[round(a, 2), round(b, 2)] for a, b in j["geo"]]
-        for f in ("pay", "payn", "wp", "et"):
+        for f in ("pay", "payn", "wp", "et", "deg", "vs", "clr"):
             if j.get(f):
                 k[f] = j[f]
+        if j.get("yx") is not None:
+            k["yx"] = j["yx"]
         # level and fields worked out here, so the page needn't test 60,000 titles in the browser
         lv = page_fields.level(j.get("title"))
         if lv != "mid":

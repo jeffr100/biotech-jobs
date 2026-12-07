@@ -57,25 +57,57 @@ def fields(title, dept, which):
     lst = FIELDS if which == "startups" else ALL_FIELDS
     rx = _FIELD_RX.get(which)
     if rx is None:
-        rx = _FIELD_RX[which] = [re.compile(r, re.I) for _, r in lst]
+        rx = _FIELD_RX[which] = [re.compile(r, re.I | re.A) for _, r in lst]
     s = (title or "") + " " + (dept or "")
     return [i for i, r in enumerate(rx) if r.search(s)]
+
+
+def _rs(p, t, flags=0):
+    return re.search(p, t, flags | re.A)   # ASCII word boundaries, as in JavaScript
+
+
+def _rsub(p, r, t, flags=0):
+    return re.sub(p, r, t, flags=flags | re.A)
 
 
 def level(t):
     """Seniority from a job title; the same rule as level() in index.html."""
     t = t or ""
-    if re.search(r"\b(intern(ship)?|co-?op|student|summer associate|trainee|apprentice)\b", t, re.I):
+    if _rs(r"\b(intern(ship)?|co-?op|student|summer associate|trainee|apprentice)\b", t, re.I):
         return "intern"
-    if re.search(r"\b(post-?doc(toral)?|postdoctoral|fellowship)\b", t, re.I):
+    if _rs(r"\b(post-?doc(toral)?|postdoctoral|fellowship)\b", t, re.I):
         return "postdoc"
-    if re.search(r"\b(director|head of|vice president|vp|svp|evp|chief|president|general manager)\b", t, re.I):
+    if _rs(r"\b(director|head of|vice president|vp|svp|evp|chief|president|general manager)\b", t, re.I):
         return "exec"
-    t2 = re.sub(r"\b(account|territory|key account|regional account|area sales|district sales|sales) manager\b", "", t, flags=re.I)
-    if re.search(r"\b(principal|manager|team lead|group lead|lead|supervisor|staff scientist)\b", t2, re.I):
+    t2 = _rsub(r"\b(account|territory|key account|regional account|area sales|district sales|sales) manager\b", "", t, flags=re.I)
+    if _rs(r"\b(principal|manager|team lead|group lead|lead|supervisor|staff scientist)\b", t2, re.I):
         return "lead"
-    if re.search(r"\b(senior|sr)\b|\bstaff\b", t, re.I) or re.search(r"\b(III|IV|V)\b", t):
+    if _rs(r"\b(senior|sr)\b|\bstaff\b", t, re.I) or _rs(r"\b(III|IV|V)\b", t):
         return "senior"
-    if re.search(r"\b(entry|junior|jr|associate|assistant|technician|new grad|graduate|level 1)\b", t, re.I) or re.search(r"\bI\b", t):
+    if _rs(r"\b(entry|junior|jr|associate|assistant|technician|new grad|graduate|level 1)\b", t, re.I) or _rs(r"\bI\b", t):
         return "entry"
     return "mid"
+
+
+_MAIN = None
+
+
+def main_fields():
+    """The main biotech page's job fields, as written in index.html ([name, pattern] pairs), compiled."""
+    global _MAIN
+    if _MAIN is None:
+        import json
+        import os
+        try:
+            src = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "index.html"),
+                       encoding="utf-8").read()
+            m = re.search(r"const FIELDS=\(PAGE\.fields\|\|(\[\[.*?\]\])\)", src, re.S)
+            _MAIN = [re.compile(r, re.I | re.A) for _, r in json.loads(m.group(1))] if m else []
+        except (OSError, ValueError):
+            _MAIN = []
+    return _MAIN
+
+
+def main_fields_of(title, dept):
+    s = (title or "") + " " + (dept or "")
+    return [i for i, r in enumerate(main_fields()) if r.search(s)]

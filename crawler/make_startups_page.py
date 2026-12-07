@@ -54,6 +54,9 @@ def make(folder, page, nav, title, description, h1, lede):
          # every company here is shown the same way and every job is from its own job board
          '<style>#sizegroup,#srcgroup{display:none}</style>')
     swap('href="data/feed.xml"', 'href="../data/feed.xml"')
+    # start downloading this page's own job list early (the All page loads its parts as needed instead)
+    pre = '<link rel="preload" href="data/site.json" as="fetch" crossorigin="anonymous" id="predata">\n'
+    swap(pre, "" if page.get("sharded") else pre.replace('href="data/site.json"', f'href="{page["data"]}"'))
     swap('<a class="brand" href="./">', '<a class="brand" href="../">')
     swap('<a class="nav" href="startups/" id="otherpage">Startup jobs</a><a class="nav" href="all/" id="allpage">All US jobs</a>', nav)
     between("<title>", "</title>", f"<title>{title}</title>")

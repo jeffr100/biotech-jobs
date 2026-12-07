@@ -28,6 +28,7 @@ from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 os.environ.setdefault("WD_DETAILS_MAX", "60")   # opening multi-site Workday jobs: a few per employer per day
 import crawl  # noqa: E402
+import keywords  # noqa: E402
 import discover as d  # noqa: E402
 import geo  # noqa: E402
 
@@ -78,7 +79,11 @@ def crawl_slice(shard, of, out, workers):
                 errors += 1
                 failed.append(name)
             elif jobs:
-                res[name] = [{k: j[k] for k in ("title", "location", "department", "url", "posted", "pay", "payn", "wp", "et") if j.get(k)}
+                for j in jobs:   # requirements (degree, years, visa, clearance) from the description, when read
+                    if j.get("_d"):
+                        j.update(keywords.requirements(j.pop("_d")))
+                res[name] = [{k: j[k] for k in ("title", "location", "department", "url", "posted", "pay", "payn", "wp", "et",
+                                                 "deg", "vs", "clr", "yx") if j.get(k) or (k == "yx" and j.get(k) == 0)}
                              for j in jobs if j.get("title")]
             if i % 500 == 0:
                 print(f"  {i} employers read, {sum(len(v) for v in res.values()):,} US jobs", flush=True)

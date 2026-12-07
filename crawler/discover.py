@@ -187,6 +187,17 @@ def scan_site(url, quick=False):
                     found.append(r)
         if found:
             break
+    if not found and not quick:
+        # no known job-board system: maybe the careers site marks up its own job pages for Google
+        careers = root
+        for u in pages[1:]:
+            h = _text(u)
+            if h and re.search(r"job|career|position", h[:20000], re.I):
+                careers = re.match(r"https?://[^/]+", u).group(0)
+                break
+        r = board("jsonld", slug=careers)
+        if r and r[3]:
+            found.append(r)
     return found
 
 
