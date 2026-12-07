@@ -36,10 +36,14 @@ DATA = os.path.join(os.path.dirname(HERE), "data")
 TODAY = datetime.date.today().isoformat()
 # GitHub Pages allows a 1 GB site. If the (compressed) state files would pass this, the oldest postings
 # are left out until they fit: first those first seen more than 180 days ago, then 120, 90, 60.
-MAX_SITE_MB = float(os.environ.get("ALLJOBS_MAX_MB") or "850")
+MAX_SITE_MB = float(os.environ.get("ALLJOBS_MAX_MB") or "760")   # leaves room for the job pages and the rest of the site
 MAX_AGE_DAYS = int(os.environ.get("ALLJOBS_MAX_DAYS") or "31")   # only jobs posted (or first seen) in the past month
 _REMOTE = re.compile(r"\bremote\b|work from home|\bwfh\b|anywhere in the u", re.I)
-_ST_ABBR = re.compile(r"(?<![A-Za-z])(" + "|".join(k for k in geo.ST if k != "US") + r")(?![A-Za-z])")
+# Two-letter state codes. Ones that are also English words ("US OR Canada", "Remote IN …") count only
+# at the end of a place: before a comma, a ZIP code, a bracket or the end of the text.
+_WORDY = {"OR", "IN", "ME", "OK", "HI", "DE", "AS"}
+_ST_ABBR = re.compile(r"(?<![A-Za-z])(" + "|".join(k for k in geo.ST if k not in ("US",) and k not in _WORDY) + r")(?![A-Za-z])"
+                      r"|(?<![A-Za-z])(" + "|".join(k for k in geo.ST if k in _WORDY) + r")(?=\s*(?:$|[,;)/|]|\d{5}))")
 _ST_NAME = re.compile(r"\b(" + "|".join(v for v in geo.ST.values()) + r")\b", re.I)
 _NAME_TO = {v.lower(): k for k, v in geo.ST.items()}
 
@@ -67,18 +71,19 @@ def crawl_slice(shard, of, out, workers):
     crawl.SEARCH_ALLOWED = set()   # no LinkedIn/Indeed searches here
     cos = [c for c in read_json(os.path.join(DATA, "allcos.json")) if slice_of(c["ats"], of) == shard]
     print(f"slice {shard} of {of}: {len(cos)} employers")
-    res, errors = {}, 0
+    res, errors, failed = {}, 0, []
     with ThreadPoolExecutor(max_workers=workers) as ex:
         for i, (name, jobs, err) in enumerate(ex.map(crawl.crawl_company, cos), 1):
             if err:
                 errors += 1
+                failed.append(name)
             elif jobs:
                 res[name] = [{k: j[k] for k in ("title", "location", "department", "url", "posted", "pay", "payn", "wp", "et") if j.get(k)}
                              for j in jobs if j.get("title")]
             if i % 500 == 0:
                 print(f"  {i} employers read, {sum(len(v) for v in res.values()):,} US jobs", flush=True)
     print(f"slice {shard}: {len(res)} employers hiring, {sum(len(v) for v in res.values()):,} US jobs, {errors} boards unreadable")
-    write_json(out, {"shard": shard, "of": of, "date": TODAY, "companies": res})
+    write_json(out, {"shard": shard, "of": of, "date": TODAY, "companies": res, "failed": failed})
 
 
 # ---------- 2. build the page's files ----------
@@ -87,7 +92,7 @@ def regions(j, recs):
     """State codes for a job, plus "remote"; "US" when it names no state."""
     loc = j.get("location") or ""
     st = {r[4] for r in recs if r[4] in geo.ST}
-    st |= {m for m in _ST_ABBR.findall(loc)}
+    st |= {a or b for a, b in _ST_ABBR.findall(loc)}
     st |= {_NAME_TO[m.lower()] for m in _ST_NAME.findall(loc) if m.lower() in _NAME_TO}
     out = sorted(st)
     if _REMOTE.search(loc):
@@ -104,18 +109,20 @@ def build(parts_dir, state_in, site_dir, state_out):
     prev = read_json(state_in) if state_in and os.path.exists(state_in) else {}
     prev_jobs = prev.get("companies", {})
     first_run = prev.get("first_run") or TODAY
-    now = {}
+    now, failed = {}, set()
     for p in parts:
         now.update(p["companies"])
+        failed.update(p.get("failed", []))
     # a slice that failed today: its employers keep yesterday's jobs
     kept = 0
     for name, jobs in prev_jobs.items():
         c = by_name.get(name)
-        if c and slice_of(c["ats"], of) not in got and name not in now:
+        # also an employer whose board couldn't be read today (rather than vanishing and coming back "new")
+        if c and name not in now and (slice_of(c["ats"], of) not in got or name in failed):
             now[name] = jobs
             kept += 1
-    if len(got) < of:
-        print(f"{of - len(got)} crawl slices missing; {kept} employers keep yesterday's jobs")
+    if len(got) < of or failed:
+        print(f"{of - len(got)} crawl slices missing, {len(failed)} boards unreadable; {kept} employers keep yesterday's jobs")
 
     # first-seen dates
     added = removed = 0

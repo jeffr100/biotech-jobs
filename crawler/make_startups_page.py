@@ -8,53 +8,28 @@ after editing index.html; the publish workflow also runs it, so the two pages al
 """
 import json
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCE = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
 s = SOURCE
 
-# Job fields on the startups page: every kind of work. A job can be in more than one.
-FIELDS = [
-    ["Software engineering", r"software|developer|front.?end|back.?end|full.?stack|devops|\bsre\b|site reliability|"
-                             r"platform engineer|infrastructure engineer|mobile|\bios\b|android|web engineer|"
-                             r"engineering manager|cloud engineer|security engineer|\bqa\b|test automation|founding engineer"],
-    ["Data & AI", r"data (scien|engineer|analy|platform)|machine learning|\bml\b|\bai\b|artificial intelligence|\bllm|"
-                  r"analytics|research (scientist|engineer)|applied scientist|computer vision|\bnlp\b|deep learning"],
-    ["Hardware & engineering", r"hardware|electrical|mechanical|firmware|embedded|robotic|aerospace|avionic|manufactur|"
-                               r"process engineer|systems engineer|technician|civil engineer|chemical engineer|"
-                               r"\brf\b|asic|fpga|battery|propulsion"],
-    ["Product", r"product manag|product owner|product lead|head of product|program manag|technical program"],
-    ["Design", r"design(er)?\b(?!.{0,15}engineer)|\bux\b|\bui\b|user research|brand"],
-    ["Sales & business development", r"sales|account executive|\bsdr\b|\bbdr\b|business development|partnership|"
-                                     r"account manag|revenue|go.?to.?market"],
-    ["Marketing & content", r"marketing|growth|content|social media|communications|\bpr\b|\bseo\b|copywrit|"
-                            r"community|editor|writer"],
-    ["Customer success & support", r"customer (success|support|experience|service)|support (engineer|specialist)|"
-                                   r"solutions? (engineer|architect|consultant)|implementation|onboarding|technical account"],
-    ["Operations", r"operations|\bops\b|logistics|supply chain|procurement|project manag|chief of staff|"
-                   r"office manag|facilities|executive assistant|strategy"],
-    ["Finance, legal & admin", r"financ|accounting|accountant|controller|\bfp&a\b|\btax\b|legal|counsel|attorney|"
-                               r"paralegal|compliance|payroll|bookkeep"],
-    ["People & recruiting", r"recruit|talent|\bpeople\b|human resources|\bhr\b"],
-    ["Science, biotech & health", r"scientist|biolog|chemist|research associate|laborator|clinical|nurse|physician|"
-                                  r"medical|pharmac|genom|bioinformat|assay|therap|health"],
-]
+# Job fields: kept in page_fields.py so the crawler can use them too.
+from page_fields import FIELDS, ALL_FIELDS  # noqa: E402
 
 
-# The All US jobs page covers every kind of work, so it adds fields for jobs outside offices.
-ALL_FIELDS = [f for f in FIELDS if f[0] != "Science, biotech & health"] + [
-    ["Science & biotech", r"scientist|biolog|chemist|research associate|laborator|genom|bioinformat|assay|biotech"],
-    ["Healthcare & nursing", r"nurse|\brn\b|\blpn\b|\bcna\b|physician|medical assistant|clinic|patient|therap|pharmac|"
-                             r"dental|hygienist|radiolog|sonograph|phlebotom|caregiver|home health|behavioral health|counselor"],
-    ["Skilled trades & maintenance", r"electrician|plumber|\bhvac\b|mechanic|technician|maintenance|welder|carpenter|"
-                                     r"machinist|installer|lineman|construction|foreman|journeyman|apprentice"],
-    ["Warehouse, logistics & driving", r"warehouse|forklift|picker|packer|material handler|driver|\bcdl\b|delivery|courier|"
-                                       r"dispatch|shipping|receiving|fulfillment|loader"],
-    ["Retail, food & hospitality", r"retail|store|cashier|sales associate|barista|cook|chef|server|bartender|host(ess)?\b|"
-                                   r"housekeep|front desk|hotel|restaurant|crew member|team member"],
-    ["Education & childcare", r"teacher|tutor|instructor|professor|lecturer|school|education|child ?care|preschool|para(professional|educator)"],
-    ["Government & public service", r"police|firefighter|correction|public safety|social worker|caseworker|city of|county"],
-]
+def sync_share_tags(html):
+    """Link previews (Slack, WhatsApp …) show the page's own title and description."""
+    import re as _re
+    t = _re.search(r"<title>(.*?)</title>", html, _re.S)
+    d = _re.search(r'<meta name="description" content="(.*?)">', html)
+    if t:
+        html = _re.sub(r'<meta property="og:title" content=".*?">', lambda m: f'<meta property="og:title" content="{t.group(1)}">', html)
+    if d:
+        html = _re.sub(r'<meta property="og:description" content=".*?">', lambda m: f'<meta property="og:description" content="{d.group(1)}">', html)
+    return html
 
 
 def swap(a, b):
@@ -86,7 +61,7 @@ def make(folder, page, nav, title, description, h1, lede):
     between('<h1 id="headline">', "</h1>", f'<h1 id="headline">{h1}</h1>')
     between('<p class="lede">', "</p>", f'<p class="lede">{lede}</p>')
     os.makedirs(os.path.join(ROOT, folder), exist_ok=True)
-    open(os.path.join(ROOT, folder, "index.html"), "w", encoding="utf-8").write(s)
+    open(os.path.join(ROOT, folder, "index.html"), "w", encoding="utf-8").write(sync_share_tags(s))
     print(f"wrote {folder}/index.html")
 
 

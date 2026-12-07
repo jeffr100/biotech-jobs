@@ -39,21 +39,33 @@ _CITY = re.compile(r"\b(" + CITIES + r")\b", re.I)
 _FOREIGN = re.compile(r"\b(" + FOREIGN + r")\b", re.I)
 
 
+# Foreign names that are also US towns: with a US state next to them they mean the US town.
+_SHARED = {"dublin", "paris", "ontario", "vancouver", "london", "richmond", "cambridge", "birmingham", "manchester",
+           "berlin", "athens", "toledo", "florence", "naples", "rome", "milan", "warsaw", "lisbon", "madrid", "geneva"}
+_US_WEAK2 = re.compile(r"[a-z]\s(" + ABBR + r")(\b|$)")        # "Cambridge MA (3 Locations)"
+_PARTS = re.compile(r"\s*(?:;|\||/|\n|•)\s*|\s+(?:or|and)\s+")   # lower-case "or", so "Salem OR" stays whole
+
+
+def _part_us(p):
+    if _US.search(p):
+        return True
+    foreign = [m.group(0).lower() for m in _FOREIGN.finditer(p)]
+    if _US_WEAK.search(p) or _US_WEAK2.search(p):
+        # "Dublin, CA" or "Paris, TX" are US; "Bangalore, IN" (India) isn't
+        return not foreign or all(f in _SHARED for f in foreign)
+    if foreign:
+        return False
+    return bool(_CITY.search(p))
+
+
 def is_us(location, default_remote=True):
-    """True if the location is in the US. Multi-country strings count if any part is US.
-    A bare 'Remote' (no country) counts as US when default_remote is True."""
+    """True if the location is in the US. Multi-place strings ("Boston, MA; London, UK") count if any
+    part is in the US. A bare 'Remote' (no country) counts as US when default_remote is True."""
     loc = (location or "").strip()
     if not loc:
         return default_remote
-    if _US.search(loc):
-        return True
-    if _FOREIGN.search(loc):
-        return False
-    if _CITY.search(loc):
-        return True
-    if _FOREIGN.search(loc):
-        return False
-    if _US_WEAK.search(loc):
+    parts = [x for x in _PARTS.split(loc) if x and x.strip()] or [loc]
+    if any(_part_us(x) for x in parts):
         return True
     if re.fullmatch(r"(fully |100% )?remote( - anywhere)?|anywhere|hybrid|\d+ locations?|multiple locations", loc, re.I):
         return default_remote

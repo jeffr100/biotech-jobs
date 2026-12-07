@@ -27,7 +27,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        system: [greenhouse, lever, ashby, workable, bamboohr, recruitee, breezy, rippling, gem, smartrecruiters, workday]
+        system: [greenhouse, lever, ashby, workable, bamboohr, recruitee, breezy, rippling, gem, smartrecruiters, workday, pinpoint, personio, teamtailor, comeet, icims, oracle]
     env:
       STARTUP_MAX_JOBS: ${{ vars.STARTUP_MAX_JOBS }}
     steps:

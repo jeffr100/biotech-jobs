@@ -133,7 +133,7 @@ jobs:
           git config user.name "jobs-crawler"
           git config user.email "jobs-crawler@users.noreply.github.com"
           # Files rebuilt on every publish, and the startups state (kept on its own branch), stay out of history.
-          git rm -r -q --cached --ignore-unmatch data/site-startups.json data/startup-jobs.json data/startup-changes.json data/zips data/places.json data/site.json data/feed.xml
+          git rm -r -q --cached --ignore-unmatch data/site-startups.json data/startup-jobs.json data/startup-changes.json data/zips data/places.json data/site.json data/feed.xml data/kw.json data/kw-startups.json data/kw-all.json
           git add data/
           git diff --cached --quiet || git commit -m "Job crawl $(date -u +%Y-%m-%d)"
           # Someone may have pushed while the crawl ran (a code update, the company finder): catch up and retry.
@@ -169,6 +169,7 @@ jobs:
           rm -rf _site && mkdir -p _site/data
           for f in index.html site.config.js ads.txt; do if [ -f "$f" ]; then cp "$f" _site/; fi; done
           cp data/site.json data/places.json data/feed.xml _site/data/
+          for f in data/kw.json data/kw-startups.json; do if [ -f "$f" ]; then cp "$f" _site/data/; fi; done
           cp -r startups _site/
           if [ -d data/zips ]; then cp -r data/zips _site/data/; fi
           if [ -f data/site-startups.json ]; then cp data/site-startups.json _site/data/; fi
@@ -182,6 +183,10 @@ jobs:
           # GitHub Pages allows a site of up to 1 GB.
           mb=$(du -sm _site | cut -f1); echo "Whole site: ${mb} MB of GitHub Pages' 1,024 MB"
           if [ "$mb" -gt 900 ]; then echo "::warning::The site is ${mb} MB, close to GitHub Pages' 1 GB limit (see README: Staying under 1 GB)."; fi
+          # one page per job (for Google job search), sitemap.xml and robots.txt
+          python3 crawler/make_job_pages.py --out _site --site-url "$SITE_URL" --name "Biotech & Genomics Jobs" --country US --pages startups/,all/ || echo "::warning::job pages not built"
+          mb=$(du -sm _site | cut -f1); echo "With job pages: ${mb} MB"
+          if [ "$mb" -gt 1000 ]; then rm -rf _site/jobs; echo "::warning::Job pages left out this time to stay under 1 GB."; fi
           touch _site/.nojekyll
       - if: ${{ vars.HOSTING != 'netlify' }}
         uses: actions/configure-pages@v5

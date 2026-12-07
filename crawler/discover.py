@@ -145,9 +145,18 @@ LINKS = [
     (r"ats\.rippling\.com/([a-z0-9_-]+)", lambda m: board("rippling", slug=m[0].lower())),
     (r"jobs\.gem\.com/([a-z0-9_-]+)", lambda m: board("gem", slug=m[0].lower())),
     (r"([a-z0-9-]+\.wd\d+\.myworkdayjobs\.com)/(?:[a-z]{2}-[A-Z]{2}/)?([A-Za-z0-9_-]+)", lambda m: try_workday(m[0], m[1])),
+    (r"([a-z0-9-]+)\.pinpointhq\.com", lambda m: board("pinpoint", slug=m[0].lower())),
+    (r"([a-z0-9-]+)\.jobs\.personio\.(?:de|com)", lambda m: board("personio", slug=m[0].lower())),
+    (r"([a-z0-9-]+)\.teamtailor\.com", lambda m: board("teamtailor", slug=m[0].lower())),
+    (r"comeet\.(?:com|co)/jobs/([a-z0-9_.-]+)/([0-9A-F]{2}\.[0-9A-F]{3})", lambda m: board("comeet", slug=m[0].lower() + "/" + m[1].upper())),
+    (r"//([a-z0-9-]+)\.icims\.com", lambda m: board("icims", slug=m[0].lower())),
+    (r"//([a-z0-9-]+\.fa\.[a-z0-9-]+\.oraclecloud\.com)/hcmUI/CandidateExperience/[a-z]{2}(?:-[A-Z]{2})?/sites/(CX(?:_\d+)?)",
+     lambda m: board("oracle", slug=m[0].lower() + "/" + m[1])),
 ]
 LINKS = [(re.compile(rx, re.I), fn) for rx, fn in LINKS]
-SKIP_SLUGS = {"www", "api", "app", "careers", "jobs", "embed", "static", "assets", "cdn", "help", "support"}
+SKIP_SLUGS = {"www", "api", "app", "careers", "jobs", "embed", "static", "assets", "cdn", "help", "support",
+              "career", "partner", "status", "developers", "docs", "blog", "login", "workwithus", "demo",
+              "community", "hrjobs", "cdn-static", "www2", "talent", "my", "accounts"}
 PATHS = ["", "careers", "careers/", "jobs", "company/careers", "about/careers", "join-us", "join", "work-with-us", "open-positions"]
 
 
@@ -235,6 +244,15 @@ INDEX_PATTERNS = [
     ("smartrecruiters", "jobs.smartrecruiters.com/*", r"smartrecruiters\.com/([A-Za-z0-9_-]+)"),
     # Workday: most large employers. The "slug" kept for these is "host/site".
     ("workday", "*.myworkdayjobs.com", r"//([a-z0-9-]+\.wd\d+\.myworkdayjobs\.com)/(?:[a-z]{2}-[A-Z]{2}/)?([A-Za-z0-9_-]+)"),
+    ("pinpoint", "*.pinpointhq.com", r"//([a-z0-9-]+)\.pinpointhq\.com"),
+    ("personio", "*.jobs.personio.de", r"//([a-z0-9-]+)\.jobs\.personio\.de"),
+    ("personio", "*.jobs.personio.com", r"//([a-z0-9-]+)\.jobs\.personio\.com"),
+    ("teamtailor", "*.teamtailor.com", r"//([a-z0-9-]+)\.teamtailor\.com"),
+    # Comeet: the "slug" kept is "company/uid".
+    ("comeet", "www.comeet.com/jobs/*", r"comeet\.com/jobs/([a-z0-9_.-]+)/([0-9A-F]{2}\.[0-9A-F]{3})"),
+    ("icims", "*.icims.com", r"//([a-z0-9-]+)\.icims\.com/jobs"),
+    # Oracle: the "slug" kept is "host/CX_n" (the careers site number).
+    ("oracle", "*.oraclecloud.com", r"//([a-z0-9-]+\.fa\.[a-z0-9-]+\.oraclecloud\.com)/hcmUI/CandidateExperience/[a-z]{2}(?:-[A-Z]{2})?/sites/(CX(?:_\d+)?)"),
 ]
 _WD_NOT_SITES = {"wday", "login", "job", "jobs", "d", "api", "cxs", "assets", "static"}
 INDEX_TIMEOUT = 240   # seconds; the web index can be slow to answer a big page
@@ -299,6 +317,10 @@ def index_slugs(only=None, crawls=2, max_pages=0, minutes=0, log=print):
                     if platform == "workday":
                         if m.group(2).lower() not in _WD_NOT_SITES:
                             out.add((platform, m.group(1).lower() + "/" + m.group(2)))
+                    elif platform == "comeet":
+                        out.add((platform, m.group(1).lower() + "/" + m.group(2).upper()))
+                    elif platform == "oracle":
+                        out.add((platform, m.group(1).lower() + "/" + m.group(2)))
                     elif m.group(1).lower() not in SKIP_SLUGS:
                         keep_case = platform in ("ashby", "smartrecruiters")
                         out.add((platform, urllib.parse.unquote(m.group(1)) if keep_case else m.group(1).lower()))
@@ -327,6 +349,21 @@ def board_name(ats, fallback):
             return c["name"]
     if ats["platform"] == "workday":
         return ats["tenant"].replace("-", " ").replace("_", " ").title()
+    if ats["platform"] == "icims":
+        # the portal's page title: "Job Listings at EMCOR Group Inc" / "Careers at …"
+        t = _text(f"https://{ats['slug']}.icims.com/jobs/search")
+        m = re.search(r"<title>\s*(?:Job Listings at|Careers at|Jobs at|Search Jobs at)?\s*(.*?)\s*(?:\||-|</title>)", t or "", re.S | re.I)
+        if m and m.group(1).strip():
+            return m.group(1).strip()
+        fallback = re.sub(r"^(?:careers|jobs|uscareers|career|external)-|-careers$", "", fallback)
+    if ats["platform"] == "oracle":
+        host, _, site = ats["slug"].partition("/")
+        d = _json(f"https://{host}/hcmRestApi/resources/latest/recruitingCESites?onlyData=true&finder=SiteByNumberFinder;SiteNumber={site}")
+        name = (((d or {}).get("items") or [{}])[0]).get("SiteName") or ""
+        name = re.sub(r"\s*(?:external\s+)?(?:careers?|career site|jobs|job search)\s*$", "", name, flags=re.I).strip()
+        if name:
+            return name
+        fallback = host.split(".")[0]
     return fallback.replace("-", " ").replace("_", " ").title()
 
 
