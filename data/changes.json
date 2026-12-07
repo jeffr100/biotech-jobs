@@ -1,6 +1,445 @@
 [
 {
 "date": "2026-12-06",
+"added": 56,
+"removed": 30,
+"added_jobs": [
+{
+"company": "Crown Bioscience",
+"title": "Bioinformatics Scientist",
+"url": "https://crownbio.wd504.myworkdayjobs.com/Crown_Bioscience/job/USA--NC--Kannapolis/Bioinformatics-Scientist_R00000109"
+},
+{
+"company": "Crown Bioscience",
+"title": "Research Associate I/II, In Vivo",
+"url": "https://crownbio.wd504.myworkdayjobs.com/Crown_Bioscience/job/USA---CA---San-Diego/Research-Associate-I-II--In-Vivo_R00000081-1"
+},
+{
+"company": "Crown Bioscience",
+"title": "Research Associate I, In Vivo",
+"url": "https://crownbio.wd504.myworkdayjobs.com/Crown_Bioscience/job/USA--NC--Kannapolis/Research-Associate-I--In-Vivo_R00000015"
+},
+{
+"company": "Crown Bioscience",
+"title": "Research Associate II/III, In Vivo",
+"url": "https://crownbio.wd504.myworkdayjobs.com/Crown_Bioscience/job/USA--NC--Kannapolis/Research-Associate-II-III--In-Vivo_R00000012"
+},
+{
+"company": "Cytiva",
+"title": "Production Associate - DPM 1st Shift 6:00am-2:30pm",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Logan-Utah-United-States/Production-Associate---DPM-1st-Shift-6-00am-2-30pm_R1320112"
+},
+{
+"company": "Cytiva",
+"title": "Data Steward",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Duncan-South-Carolina-United-States/Data-Steward_R1323500"
+},
+{
+"company": "Cytiva",
+"title": "Master Scheduler and Finished Goods Planner",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Duncan-South-Carolina-United-States/Master-Scheduler-and-Finished-Goods-Planner_R1323076"
+},
+{
+"company": "Cytiva",
+"title": "Field Service Engineer- Boston",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Boston-Massachusetts-United-States/Field-Service-Engineer--Boston_R1321332"
+},
+{
+"company": "Cytiva",
+"title": "Production Operator II - 12hr/day",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Pensacola-Florida-United-States/Production-Operator-II---12hr-day_R1322814"
+},
+{
+"company": "Cytiva",
+"title": "Production Operator II - 12hr/nights",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Pensacola-Florida-United-States/Production-Operator-II---12hr-nights_R1322812"
+},
+{
+"company": "Cytiva",
+"title": "Bioprocess Regional Leader - East and Canada",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/New-York-New-York-United-States/Bioprocess-Regional-Leader---East-and-Canada_R1321671"
+},
+{
+"company": "Cytiva",
+"title": "Production Operator II - (12 hr/Nights/PTFE)",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Pensacola-Florida-United-States/Production-Operator-II----12-hr-Nights-PTFE-_R1321426"
+},
+{
+"company": "Cytiva",
+"title": "Production Associate O1 (SVLM) 3rd Shift, Sun - Thurs, 10:00pm - 6:30am",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Logan-Utah-United-States/Production-Associate-O1--SVLM--3rd-Shift--Sun---Thurs--10-00pm---6-30am_R1323224"
+},
+{
+"company": "Cytiva",
+"title": "Process Maintenance Technician Shift 2 (Monday-Friday 2:00pm - 10:30pm)",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Logan-Utah-United-States/Process-Maintenance-Technician-Shift-2--Monday-Friday-2-00pm---10-30pm-_R1319997"
+},
+{
+"company": "Cytiva",
+"title": "Maintenance Mechanic",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Muskegon-Michigan-United-States/Maintenance-Mechanic_R1321892"
+},
+{
+"company": "Cytiva",
+"title": "Production Operator II - Belts (12-hr Nights)",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Pensacola-Florida-United-States/Production-Operator-II---Belts--12-hr-Nights-_R1319563"
+},
+{
+"company": "Cytiva",
+"title": "Production Associate O1 (LVLM) 1st Shift, Mon - Fri, 6:00am - 2:30pm",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Logan-Utah-United-States/Production-Associate-O1--LVLM--1st-Shift--Mon---Fri--6-00am---2-30pm_R1321586"
+},
+{
+"company": "Cytiva",
+"title": "Production Operator 1 - (2nd Shift - 2:00pm to 10:30pm M/F)",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Duncan-South-Carolina-United-States/Production-Operator-1----2nd-Shift---2-00pm-to-10-30pm-M-F-_R1318178"
+},
+{
+"company": "Cytiva",
+"title": "Support Scientist I - AKTA",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/USA---Remote/Support-Scientist-I---AKTA_R1317272"
+},
+{
+"company": "Cytiva",
+"title": "Facilities Technician II",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Fajardo-Puerto-Rico/Facilities-Technician-II_R1321455"
+},
+{
+"company": "Cytiva",
+"title": "Production Associate O1 - LVLM (2nd Shift, M/F, 2pm - 10:30 pm)",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Logan-Utah-United-States/Production-Associate-O1---LVLM--2nd-Shift---M-F--2pm---10-30-pm-_R1320252"
+},
+{
+"company": "Cytiva",
+"title": "Production Supervisor (Night Shift) - Belts",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Pensacola-Florida-United-States/Production-Supervisor--Night-Shift----Belts_R1314192-1"
+},
+{
+"company": "Cytiva",
+"title": "Preventative Maintenance Technician - 2/2/3 Pittman Schedule",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Pensacola-Florida-United-States/Preventative-Maintenance-Technician---2-2-3-Pittman-Schedule_R1321663"
+},
+{
+"company": "Cytiva",
+"title": "Executive Assistant (Onsite: Logan, UT)",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Logan-Utah-United-States/Executive-Assistant--Onsite--Logan--UT-or-Marlborough--MA-_R1321520"
+},
+{
+"company": "Cytiva",
+"title": "Medical OEM Territory Manager",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Chicago-Illinois-United-States/Medical-OEM-Territory-Manager_R1321003"
+},
+{
+"company": "Cytiva",
+"title": "Maintenance Technician I - 2nd Shift",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Duncan-South-Carolina-United-States/Maintenance-Technician-I---1st-Shift_R1313279"
+},
+{
+"company": "Cytiva",
+"title": "Production Team Lead 2nd shift Grey Room CR6-7",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Duncan-South-Carolina-United-States/Production-Team-Lead-2nd-shift-Grey-Room-CR6-7_R1319944"
+},
+{
+"company": "Cytiva",
+"title": "Senior Mechanistic Modeling Specialist - REMOTE",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/USA---Remote/Senior-Mechanistic-Modeling-Specialist---REMOTE_R1322389"
+},
+{
+"company": "Cytiva",
+"title": "Filtration Sales Specialist- GA, FL, Puerto Rico",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Atlanta-Georgia-United-States/Filtration-Sales-Specialist--GA--FL--Puerto-Rico_R1321146"
+},
+{
+"company": "Cytiva",
+"title": "Discovery Imaging Sales Specialist",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Boston-Massachusetts-United-States/Discovery-Imaging-Sales-Specialist_R1312758"
+},
+{
+"company": "Cytiva",
+"title": "Maintenance Technician-Adv. Eng.",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Pensacola-Florida-United-States/Engineering-Technician-Adv-Eng_R1318126-1"
+},
+{
+"company": "Cytiva",
+"title": "Discovery AKTA Sales Specialist",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/San-Francisco-California-United-States/Discovery-AKTA-Sales-Specialist_R1315253"
+},
+{
+"company": "Cytiva",
+"title": "Production Supervisor",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Duncan-South-Carolina-United-States/Production-Supervisor_R1321001"
+},
+{
+"company": "Cytiva",
+"title": "Custom Products Technical Quote Specialist",
+"url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Marlborough-Massachusetts-United-States/Custom-Products-Technical-Quote-Specialist_R1316300"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Associate Director, Labeling",
+"url": "https://careers.daiichisankyo.com/job/Associate-Director%2C-Labeling/2682-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Global Head of Center for Data Governance",
+"url": "https://careers.daiichisankyo.com/job/Global-Head-of-Center-for-Data-Governance/2702-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Head of Portfolio Intelligence",
+"url": "https://careers.daiichisankyo.com/job/Head-of-Portfolio-Intelligence/2698-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Oncology Territory Manager, Oncology Hematology - New Orleans",
+"url": "https://careers.daiichisankyo.com/job/Oncology-Territory-Manager%2C-Oncology-Hematology-New-Orleans/1990-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Director, Clinical Development",
+"url": "https://careers.daiichisankyo.com/job/Director%2C-Clinical-Development/2491-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Director, Early Phase Biostatistics",
+"url": "https://careers.daiichisankyo.com/job/Director%2C-Early-Phase-Biostatistics/2451-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Associate Director, Oncology Account Management - Ohio",
+"url": "https://careers.daiichisankyo.com/job/Associate-Director%2C-Oncology-Account-Management-Ohio/2384-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Head, Global Oncology Medical Affairs, Clinical Trial Management, Resources, Operations & Governance",
+"url": "https://careers.daiichisankyo.com/job/Head%2C-Global-Oncology-Medical-Affairs%2C-Clinical-Trial-Management%2C-Resources%2C-Operations-&-Governance/2057-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Medical Science Liaison, Breast Oncology - GA/Northern FL",
+"url": "https://careers.daiichisankyo.com/job/Medical-Science-Liaison%2C-Breast-Oncology-GANorthern-FL/1886-en_US"
+},
+{
+"company": "Deciphera Pharmaceuticals",
+"title": "Associate Director, Clinical Pharmacology",
+"url": "https://jobs.smartrecruiters.com/DecipheraPharmaceuticals1/744000164861519-associate-director-clinical-pharmacology"
+},
+{
+"company": "Deciphera Pharmaceuticals",
+"title": "Senior Manager, Clinical Pharmacology",
+"url": "https://jobs.smartrecruiters.com/DecipheraPharmaceuticals1/744000164861449-senior-manager-clinical-pharmacology"
+},
+{
+"company": "Deciphera Pharmaceuticals",
+"title": "Director, Clinical Pharmacology",
+"url": "https://jobs.smartrecruiters.com/DecipheraPharmaceuticals1/744000164862518-director-clinical-pharmacology"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Associate Scientist, Bioassay Development",
+"url": "https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/South-San-Francisco/Associate-Scientist--Bioassay-Development_R-1757"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Scientist, Quantitative Pharmacology",
+"url": "https://dnli.wd1.myworkdayjobs.com/Development/job/South-San-Francisco/Scientist--Quantitative-Pharmacology_R-1718"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Senior Manager, Distribution & Trade Operations",
+"url": "https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/South-San-Francisco/Senior-Manager--Distribution---Trade-Operations_R-1751"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Senior Manager, Quality Assurance",
+"url": "https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/Salt-Lake-City/Senior-Manager--Quality-Assurance_R-1748"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Director, GxP Computer Systems Validation",
+"url": "https://dnli.wd1.myworkdayjobs.com/Corporate_Positions/job/South-San-Francisco/Director--GxP-Computer-Systems-Validation_R-1747"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Senior Director, External Quality Operations",
+"url": "https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/South-San-Francisco/Senior-Director--External-Quality-Operations_R-1705"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Senior Director, Clinical Quality",
+"url": "https://dnli.wd1.myworkdayjobs.com/Development/job/South-San-Francisco/Senior-Director--Clinical-Quality_R-1674"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Principal Scientist, Analytical Development, Oligonucleotide & Small Molecule CMC",
+"url": "https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/South-San-Francisco/Principal-Scientist--Analytical-Development--Oligonucleotide---Small-Molecule-CMC_R-1691"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Executive Director & Site Quality Head",
+"url": "https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/Salt-Lake-City/Executive-Director---Site-Quality-Lead_R-1639"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Principal Scientist, CMC Analytical Development - Commercial Products",
+"url": "https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/South-San-Francisco/Principal-Scientist--CMC-Analytical-Development---Commercial-Products_R-1616"
+}
+],
+"removed_jobs": [
+{
+"company": "Axsome Therapeutics",
+"title": "",
+"url": "https://job-boards.greenhouse.io/axsometherapeutics/jobs/5749961004"
+},
+{
+"company": "Axsome Therapeutics",
+"title": "",
+"url": "https://job-boards.greenhouse.io/axsometherapeutics/jobs/6186394004"
+},
+{
+"company": "Crinetics Pharmaceuticals",
+"title": "Medical Director, Clinical Research, Endocrinology",
+"url": "https://crinetics.wd12.myworkdayjobs.com/en-US/CrineticsCareers/job/Remote/Medical-Director--Clinical-Research--Endocrinology_JR000693"
+},
+{
+"company": "Crinetics Pharmaceuticals",
+"title": "Senior Clinical Scientist",
+"url": "https://crinetics.wd12.myworkdayjobs.com/en-US/CrineticsCareers/job/Remote/Senior-Clinical-Scientist_JR000601"
+},
+{
+"company": "Crown Bioscience",
+"title": "Research Associate II/III, In Vivo",
+"url": "https://crownbio.wd504.myworkdayjobs.com/en-US/Crown_Bioscience/job/USA---CA---San-Diego/Research-Associate-II-III--In-Vivo_R00000076"
+},
+{
+"company": "Crown Bioscience",
+"title": "Research Associate I/II, In Vivo",
+"url": "https://crownbio.wd504.myworkdayjobs.com/Crown_Bioscience/job/USA---CA---San-Diego/Research-Associate-I-II--In-Vivo_R00000079"
+},
+{
+"company": "Crown Bioscience",
+"title": "Research Associate I, In Vivo",
+"url": "https://crownbio.wd504.myworkdayjobs.com/en-US/Crown_Bioscience/job/USA--NC--Kannapolis/Research-Associate-I--In-Vivo_R00000015"
+},
+{
+"company": "Cytek Biosciences",
+"title": "Systems Administrator",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a21467f2-5c74-46bf-bd5c-61cdb598d8b3&ccId=19000101_000001&jobId=572195&source=IN&lang=en_US"
+},
+{
+"company": "Cytek Biosciences",
+"title": "Information Security Specialist",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a21467f2-5c74-46bf-bd5c-61cdb598d8b3&ccId=19000101_000001&jobId=572194&source=IN&lang=en_US"
+},
+{
+"company": "Cytrellis Biosystems",
+"title": "Customer Service & Sales Administrator",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689491/Cytrellis-Biosystems/Customer-Service-Sales-Administrator?source=Indeed_Feed"
+},
+{
+"company": "Cytrellis Biosystems",
+"title": "Clinical Project Manager",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4656951/Cytrellis-Biosystems/Clinical-Project-Manager?source=Indeed_Feed"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Senior Analyst, Statistical Programming",
+"url": "https://careers.daiichisankyo.com/job/Senior-Analyst%2C-Statistical-Programming/2623-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Manager, Talent & Workforce Analytics, Global Strategic Workforce Planning",
+"url": "https://careers.daiichisankyo.com/job/Manager%2C-Talent-&-Workforce-Analytics%2C-Global-Strategic-Workforce-Planning/2572-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Director, Global Strategic Workforce Planning, Workforce Analytics",
+"url": "https://careers.daiichisankyo.com/job/Director%2C-Global-Strategic-Workforce-Planning%2C-Workforce-Analytics/2571-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Manager, Global Oncology Medical Affairs Governance",
+"url": "https://careers.daiichisankyo.com/job/Manager%2C-Global-Oncology-Medical-Affairs-Governance/2204-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Oncology Territory Manager, Hematology - San Diego",
+"url": "https://careers.daiichisankyo.com/job/Oncology-Territory-Manager%2C-Hematology-San-Diego/2273-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Medical Science Liaison, Breast Oncology - Northeast",
+"url": "https://careers.daiichisankyo.com/job/Medical-Science-Liaison%2C-Breast-Oncology-Northeast/2250-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Associate Director, US Clinical Supply Business Management, GCSO",
+"url": "https://careers.daiichisankyo.com/job/Associate-Director%2C-US-Clinical-Supply-Business-Management%2C-GCSO/2195-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Manager, QA System Management",
+"url": "https://careers.daiichisankyo.com/job/Manager%2C-QA-System-Management/2112-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Associate Director, Oncology Account Management - NJ",
+"url": "https://careers.daiichisankyo.com/job/Associate-Director%2C-Oncology-Account-Management-NJ/2120-en_US"
+},
+{
+"company": "Daiichi Sankyo",
+"title": "Director of Strategic Communication & External Engagement",
+"url": "https://careers.daiichisankyo.com/job/Director-of-Strategic-Communication-&-External-Engagement/2131-en_US"
+},
+{
+"company": "Denali Therapeutics",
+"title": "QA Specialist (Weekend)",
+"url": "https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/Salt-Lake-City/QA-Specialist--Weekend-_R-1732"
+},
+{
+"company": "Denali Therapeutics",
+"title": "QC Chemist (Chromatography)",
+"url": "https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/Salt-Lake-City/QC-Chemist--Chromatography-_R-1726"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Associate Director, Healthcare Compliance",
+"url": "https://dnli.wd1.myworkdayjobs.com/Corporate_Positions/job/South-San-Francisco/Associate-Director--Healthcare-Compliance_R-1697"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Associate Director Global Health Economic and Outcomes Research Scientist",
+"url": "https://dnli.wd1.myworkdayjobs.com/Development/job/South-San-Francisco/Associate-Director-Global-Health-Economic-and-Outcomes-Research-Scientist_R-1653"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Associate Scientist, Cell Line Development",
+"url": "https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/South-San-Francisco/Associate-Scientist--Cell-Line-Development_R-1699"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Postdoctoral Fellow, PD and Rare Disease",
+"url": "https://dnli.wd1.myworkdayjobs.com/Discovery/job/South-San-Francisco/Postdoctoral-Fellow--PD-and-Rare-Disease_R-1694"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Senior Scientist, Computational Biology",
+"url": "https://dnli.wd1.myworkdayjobs.com/Discovery/job/South-San-Francisco/Senior-Scientist--Computational-Biology_R-1658"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Principal Scientist, Translational Medicine",
+"url": "https://dnli.wd1.myworkdayjobs.com/Development/job/South-San-Francisco/Principal-Scientist--Translational-Medicine_R-1611"
+},
+{
+"company": "Denali Therapeutics",
+"title": "Associate Director, HR Site Lead & Business Partner, SLC",
+"url": "https://dnli.wd1.myworkdayjobs.com/Corporate_Positions/job/Salt-Lake-City/Associate-Director--HR-Site-Lead---Business-Partner--SLC_R-1578"
+}
+]
+},
+{
+"date": "2026-12-06",
 "added": 758,
 "removed": 636,
 "added_jobs": [

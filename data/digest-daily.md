@@ -1,6 +1,6 @@
-# 722 new biotech & genomics jobs today
+# 778 new biotech & genomics jobs today
 
-**351** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).
+**409** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).
 
 ## Eurofins Scientific
 - ★ [2nd shift Entry Level Associate Scientist - Cell & Molecular Biology](https://jobs.smartrecruiters.com/eurofins/744000165045350) — Lancaster, PA, US
@@ -92,7 +92,7 @@
 - ★ [Specialty Account Manager, AUVELITY (Butte, MT)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277581004) — Butte, MT
 - ★ [Specialty Account Manager, AUVELITY (Carlsbad, CA)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277584004) — Carlsbad, CA
 - ★ [Specialty Account Manager, AUVELITY (Charleston, WV)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277588004) — Charleston, WV
-- ★ [Specialty Account Manager, AUVELITY (Chattanooga NW, TN)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277590004) — Chattanooga NW, TN
+- ★ [Specialty Account Manager, AUVELITY (Chattanooga NW, TN)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277590004) — Chattanooga, TN
 - ★ [Specialty Account Manager, AUVELITY (Columbia, SC)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277591004) — Columbia, SC
 - ★ [Specialty Account Manager, AUVELITY (Cookeville, TN)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277602004) — Cookeville, TN
 - ★ [Specialty Account Manager, AUVELITY (Corpus Christi, TX)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277603004) — Corpus Christi, TX
@@ -108,11 +108,11 @@
 - ★ [Specialty Account Manager, AUVELITY (Kansas City, KS)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277653004) — Kansas City, KS
 - ★ [Specialty Account Manager, AUVELITY (Keller, TX)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277654004) — Keller, TX
 - ★ [Specialty Account Manager, AUVELITY (Lakeland, FL)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277659004) — Lakeland, FL
-- ★ [Specialty Account Manager, AUVELITY (Las Vegas N, NV)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277660004) — Las Vegas N, NV
+- ★ [Specialty Account Manager, AUVELITY (Las Vegas N, NV)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277660004) — Las Vegas, NV
 - ★ [Specialty Account Manager, AUVELITY (Laurel, MD)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277782004) — Laurel, MD
 - ★ [Specialty Account Manager, AUVELITY (Louisville, KY)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277784004) — Louisville, KY
 - ★ [Specialty Account Manager, AUVELITY (McAllen, TX)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277785004) — McAllen, TX
-- ★ [Specialty Account Manager, AUVELITY (Mobile W, AL)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277787004) — Mobile W, AL
+- ★ [Specialty Account Manager, AUVELITY (Mobile W, AL)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277787004) — Mobile, AL
 - ★ [Specialty Account Manager, AUVELITY (Oakland, CA)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277789004) — Oakland, CA
 - ★ [Specialty Account Manager, AUVELITY (Ocala, FL)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277794004) — Ocala, FL
 - ★ [Specialty Account Manager, AUVELITY (Parkersburg, WV)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277799004) — Parkersburg, WV
@@ -122,16 +122,16 @@
 - ★ [Specialty Account Manager, AUVELITY (Rolla, MO)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277919004) — Rolla, MO
 - ★ [Specialty Account Manager, AUVELITY (Round Rock, TX)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277920004) — Round Rock, TX
 - ★ [Specialty Account Manager, AUVELITY (Saint Joseph, MO)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277942004) — Saint Joseph, MO
-- ★ [Specialty Account Manager, AUVELITY (San Antonio SW, TX)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277943004) — San Antonio SW, TX
+- ★ [Specialty Account Manager, AUVELITY (San Antonio SW, TX)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277943004) — San Antonio, TX
 - ★ [Specialty Account Manager, AUVELITY (San Bernardino, CA)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277949004) — San Bernardino, CA
 - ★ [Specialty Account Manager, AUVELITY (Seattle, WA)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277952004) — Seattle, WA
 - ★ [Specialty Account Manager, AUVELITY (Springfield, MA)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277958004) — Springfield, MA
 - ★ [Specialty Account Manager, AUVELITY (Sugar Land, TX)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277962004) — Sugar Land, TX
 - ★ [Specialty Account Manager, AUVELITY (Summerville, SC)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277966004) — Summerville, SC
-- ★ [Specialty Account Manager, AUVELITY (Syracuse N, NY)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277970004) — Syracuse N, NY
+- ★ [Specialty Account Manager, AUVELITY (Syracuse N, NY)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277970004) — Syracuse, NY
 - ★ [Specialty Account Manager, AUVELITY (Tallahassee, FL)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277974004) — Tallahassee, FL
 - ★ [Specialty Account Manager, AUVELITY (Tucson, AZ)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277978004) — Tucson, AZ
-- ★ [Specialty Account Manager, AUVELITY (Tulsa S, OK)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277982004) — Tulsa S, OK
+- ★ [Specialty Account Manager, AUVELITY (Tulsa S, OK)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277982004) — Tulsa, OK
 - ★ [Specialty Account Manager, AUVELITY (Tupelo, MS)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277984004) — Tupelo, MS
 - ★ [Specialty Account Manager, AUVELITY (Venice, FL)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6277987004) — Venice, FL
 - ★ [Specialty Account Manager, AUVELITY (Wichita Falls, TX)](https://job-boards.greenhouse.io/axsometherapeutics/jobs/6278088004) — Wichita Falls, TX
@@ -347,22 +347,29 @@
 - ★ [Supply Planner](https://jobs.smartrecruiters.com/LGCGroup/744000165250455) — Milford, MA, US
 - ★ [Upstream Production Chemist I](https://jobs.smartrecruiters.com/LGCGroup/744000165308408) — Manchester, NH, US
 
-## Revolution Medicines
-- ★ [Associate Director, Clinical Supply Chain](https://www.revmed.com/careers-list/?gh_jid=8225220003) — Redwood City, California, United States
-- ★ [Director, Global Corporate Digital Strategy & Content](https://www.revmed.com/careers-list/?gh_jid=8209767003) — Redwood City, California, United States
-- ★ [Director, Global Scientific Communications, Market Publications Lead](https://www.revmed.com/careers-list/?gh_jid=8217133003) — Redwood City, California, United States
-- ★ [Director, Global Scientific Communications, Omnichannel Scientific Publications and Communications Strategy](https://www.revmed.com/careers-list/?gh_jid=8217127003) — Redwood City, California, United States
-- ★ [Executive Director, Clinical Scientist, Early-Stage Clinical Development](https://www.revmed.com/careers-list/?gh_jid=8225788003) — Remote (United States)
-- ★ [Executive Director, Clinical Supply Chain](https://www.revmed.com/careers-list/?gh_jid=8225769003) — Redwood City, California, United States
-- ★ [Senior Director, Global CMC Lead](https://www.revmed.com/careers-list/?gh_jid=8225222003) — Redwood City, California, United States
-- ★ [Senior Director, Global Scientific Communications, Publications Excellence Counsel](https://www.revmed.com/careers-list/?gh_jid=8217135003) — Redwood City, California, United States
-- ★ [Senior Director, Global Thought Leader Strategy Engagement NSCLC](https://www.revmed.com/careers-list/?gh_jid=8225619003) — Redwood City, California, United States
-- ★ [Senior Director, Privacy, Americas](https://www.revmed.com/careers-list/?gh_jid=8003612003) — Redwood City, California, United States
-- ★ [Senior Scientist II, Analytical Development & QC](https://www.revmed.com/careers-list/?gh_jid=8217137003) — Redwood City, California, United States
-- ★ [Senior Scientist II, Analytical Development & Quality Control](https://www.revmed.com/careers-list/?gh_jid=8225886003) — Redwood City, California, United States
-- [Director, HEOR/RWE, GI](https://www.revmed.com/careers-list/?gh_jid=8224049003) — Remote (United States)
-- [Vice President, Global Policy](https://www.revmed.com/careers-list/?gh_jid=8208322003) — Remote (United States)
-- [Vice President, Global Public Affairs](https://www.revmed.com/careers-list/?gh_jid=8208318003) — Remote (United States)
+## West Cancer Center
+- ★ [Certified or Board Eligible Medical Physicist - Full Time - Germantown, TN](https://job-boards.greenhouse.io/westcancercenter/jobs/8971828002) — Germantown, TN
+- ★ [Chemotherapy Prep Tech - PRN - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971820002) — Germantown, TN
+- ★ [Chemotherapy Prep Tech- Float - Full Time - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971819002) — Germantown, TN
+- ★ [CT Technologist - PRN - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971821002) — Germantown, TN
+- ★ [Data Coordinator - Full Time - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971822002) — Germantown, TN
+- ★ [Medical Assistant - Full Time - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971825002) — Germantown, TN
+- ★ [Registered Nurse - Interventional Radiology - PRN - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971823002) — Germantown, TN
+- ★ [Revenue Cycle Manager - Full Time - Germantown, TN](https://job-boards.greenhouse.io/westcancercenter/jobs/8971829002) — Germantown, TN
+- ★ [Specialty Rx Certified Pharmacy Technician - Full Time - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971830002) — Germantown, TN
+- ★ [Ultrasound Tech - Full Time - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971831002) — Germantown, TN
+- ★ [Ultrasound Tech - Part Time & PRN - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971832002) — Germantown, TN
+- [Patient Access Coordinator - Full Time - Paris](https://job-boards.greenhouse.io/westcancercenter/jobs/8942640002) — Paris, TN
+
+## Hims And Hers
+- ★ [Area Manager, Maintenance Facilities](https://jobs.ashbyhq.com/hims-and-hers/7dec637e-237b-4b83-ac49-f1b3ffa97908) — New Albany, Ohio
+- ★ [Compounding Lab Manager](https://jobs.ashbyhq.com/hims-and-hers/3a00b336-545b-4bc7-ad18-def4a2479dba) — New Albany, Ohio
+- ★ [Lead Strategist, Care Operations](https://jobs.ashbyhq.com/hims-and-hers/32179bfb-3119-4613-81b1-ef72f624e748) — US - Remote
+- ★ [Manager, Analytical Chemist, Sterile](https://jobs.ashbyhq.com/hims-and-hers/1a7cce58-7be4-4069-93e6-e9cbfe57e0a3) — Los Alamitos, California
+- ★ [Manager, R&D Formulation Scientist, Sterile](https://jobs.ashbyhq.com/hims-and-hers/37f220ce-6076-4515-ad48-930950d6ea4a) — Los Alamitos, California
+- ★ [Principal, Program Strategy, Diagnostics and Devices](https://jobs.ashbyhq.com/hims-and-hers/730a2b70-e4b4-46c0-8068-565182be7623) — US - Remote
+- ★ [Senior Process Scientist, R&D Technology Transfer (Sterile Injectables)](https://jobs.ashbyhq.com/hims-and-hers/8a80bb45-7b9e-4ec5-ab4e-003f7cf373c0) — Los Alamitos, California
+- ★ [Sr. Software Engineer (Fullstack/Backend)](https://jobs.ashbyhq.com/hims-and-hers/89b79149-e97a-48b8-b411-3fbf01274bb5) — US - Remote
 
 ## Definium Therapeutics US
 - ★ [Director, Patient Services Financial Assistance and Reimbursement](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6279498004) — Remote
@@ -381,19 +388,31 @@
 - ★ [Patient Access Manager](https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/MA---Waltham---Office/Patient-Access-Manager_JR_000969-1) — MA - Waltham - Office
 - ★ [Patient Access Manager](https://madrigalpharma.wd501.myworkdayjobs.com/en-US/Madrigal/job/MA---Waltham---Office/Patient-Access-Manager_JR_000968-1) — MA - Waltham - Office
 
-## Natera
-- ★ [EHR Training and Enablement](https://job-boards.greenhouse.io/natera/jobs/6266954004) — US Remote
-- ★ [Manager, Clinical Laboratory](https://job-boards.greenhouse.io/natera/jobs/6276969004) — Austin, TX
-- ★ [Senior Software Engineer, Test Automation](https://job-boards.greenhouse.io/natera/jobs/6272204004) — US Remote
-- ★ [Sr Director, Software Engineering](https://job-boards.greenhouse.io/natera/jobs/6279869004) — US Remote
-- ★ [Sr Product Manager](https://job-boards.greenhouse.io/natera/jobs/6225774004) — US Remote
-- ★ [Staff Pathologist](https://job-boards.greenhouse.io/natera/jobs/6267456004) — San Carlos, CA
-- [Clinical Biospecimen Operations Associate](https://job-boards.greenhouse.io/natera/jobs/6277992004) — Austin, TX
-- [Clinical Study Monitor](https://job-boards.greenhouse.io/natera/jobs/6242431004) — US Remote
-- [IT Helpdesk Specialist 2](https://job-boards.greenhouse.io/natera/jobs/6266803004) — Austin, TX
-- [Medical Science Liaison - Gulf](https://job-boards.greenhouse.io/natera/jobs/6277418004) — US Remote
-- [Patient Coordinator](https://job-boards.greenhouse.io/natera/jobs/6270328004) — US Remote
-- [Sr Product Manager](https://job-boards.greenhouse.io/natera/jobs/6250660004) — US Remote
+## Revolution Medicines
+- ★ [Director, Global Scientific Communications, Market Publications Lead](https://www.revmed.com/careers-list/?gh_jid=8217133003) — Redwood City, California, United States
+- ★ [Director, Global Scientific Communications, Omnichannel Scientific Publications and Communications Strategy](https://www.revmed.com/careers-list/?gh_jid=8217127003) — Redwood City, California, United States
+- ★ [Executive Director, Clinical Scientist, Early-Stage Clinical Development](https://www.revmed.com/careers-list/?gh_jid=8225788003) — Remote (United States)
+- ★ [Senior Director, Global Scientific Communications, Publications Excellence Counsel](https://www.revmed.com/careers-list/?gh_jid=8217135003) — Redwood City, California, United States
+- ★ [Senior Scientist II, Analytical Development & QC](https://www.revmed.com/careers-list/?gh_jid=8217137003) — Redwood City, California, United States
+- ★ [Senior Scientist II, Analytical Development & Quality Control](https://www.revmed.com/careers-list/?gh_jid=8225886003) — Redwood City, California, United States
+- [Associate Director, Clinical Supply Chain](https://www.revmed.com/careers-list/?gh_jid=8225220003) — Redwood City, California, United States
+- [Director, Global Corporate Digital Strategy & Content](https://www.revmed.com/careers-list/?gh_jid=8209767003) — Redwood City, California, United States
+- [Director, HEOR/RWE, GI](https://www.revmed.com/careers-list/?gh_jid=8224049003) — Remote (United States)
+- [Executive Director, Clinical Supply Chain](https://www.revmed.com/careers-list/?gh_jid=8225769003) — Redwood City, California, United States
+- [Senior Director, Global CMC Lead](https://www.revmed.com/careers-list/?gh_jid=8225222003) — Redwood City, California, United States
+- [Senior Director, Global Thought Leader Strategy Engagement NSCLC](https://www.revmed.com/careers-list/?gh_jid=8225619003) — Redwood City, California, United States
+- [Senior Director, Privacy, Americas](https://www.revmed.com/careers-list/?gh_jid=8003612003) — Redwood City, California, United States
+- [Vice President, Global Policy](https://www.revmed.com/careers-list/?gh_jid=8208322003) — Remote (United States)
+- [Vice President, Global Public Affairs](https://www.revmed.com/careers-list/?gh_jid=8208318003) — Remote (United States)
+
+## SGS
+- ★ [Environmental Senior Account Manager – Central & Upstate New York](https://jobs.smartrecruiters.com/SGS/744000165114229) — Central & Upstate NY, NY, US
+- ★ [Operator Trainee, MPR](https://jobs.smartrecruiters.com/SGS/744000165140989) — Alvin, TX, US
+- ★ [Part-Time/ Casual Driver](https://jobs.smartrecruiters.com/SGS/744000165281624) — Bellevue, WA, US
+- ★ [Part-Time/ Casual Driver](https://jobs.smartrecruiters.com/SGS/744000165276975) — Milpitas, CA, US
+- ★ [Senior Director, Quality Assurance NAM - Pharmaceutical](https://jobs.smartrecruiters.com/SGS/744000165264746) — Fairfield, NJ, US
+- ★ [Senior Manager, Chemistry Lab](https://jobs.smartrecruiters.com/SGS/744000165128519) — Lincolnshire, IL, US
+- [Field Technician](https://jobs.smartrecruiters.com/SGS/744000165113659) — Deer Park, TX, US
 
 ## Axle
 - ★ [Radiochemist](https://job-boards.greenhouse.io/axle/jobs/5316629007) — Rockville, MD
@@ -416,6 +435,16 @@
 - ★ [Field Reimbursement Manager, Florida - Cardiovascular](https://job-boards.greenhouse.io/bridgebio/jobs/5307376007) — Field Based - United States
 - ★ [Manager, Marketing Operations](https://job-boards.greenhouse.io/bridgebio/jobs/5316205007) — San Francisco - 1800 Owens
 
+## Insmed
+- ★ [Associate Director, Commercial Forecasting, Respiratory](https://insmed.wd504.myworkdayjobs.com/en-US/EXTERNAL/job/NJ-Corporate-Headquarters/Associate-Director--Commercial-Forecasting--Respiratory_R3634) — NJ Corporate Headquarters
+- ★ [Field Access Manager](https://insmed.wd504.myworkdayjobs.com/en-US/EXTERNAL/job/NJ-Corporate-Headquarters/Field-Access-Manager_R3940) — NJ Corporate Headquarters
+- ★ [Regional Sales Director, Upstate Region](https://insmed.wd504.myworkdayjobs.com/en-US/EXTERNAL/job/Syracuse-NY/Regional-Sales-Director--Upstate-Region_R3954) — Syracuse, NY; Hudson Valley, NY; Albany, NY; Manchester, NH; Portland N, ME; Yonkers, NY; Portland S, ME
+
+## Laronde
+- ★ [Research Associate II, Drug Substance Process Development](https://job-boards.greenhouse.io/sendabiosciences/jobs/8970054002) — Cambridge, MA
+- ★ [Scientist II, Drug Product Process Development](https://job-boards.greenhouse.io/sendabiosciences/jobs/8970551002) — Cambridge, MA
+- ★ [Sr. Scientist, Drug Substance Process Development](https://job-boards.greenhouse.io/sendabiosciences/jobs/8970568002) — Cambridge, MA
+
 ## Leap Therapeutics
 - ★ [Lead Recruiter](https://jobs.ashbyhq.com/leap/931f30cf-993a-4829-8f24-998e897375ae) — US (Remote)
 - ★ [People Operations Lead](https://jobs.ashbyhq.com/leap/6f9c295d-8133-4928-9c86-08ad3c7bc164) — US (Remote)
@@ -430,6 +459,25 @@
 - [Project Manager Contractor](https://job-boards.greenhouse.io/legendcareers/jobs/4760673005) — Somerset, New Jersey, United States; United States
 - [Project Manager, External Engagement (Contractor)](https://job-boards.greenhouse.io/legendcareers/jobs/4761039005) — Bridgewater, New Jersey, United States
 
+## Natera
+- ★ [EHR Training and Enablement](https://job-boards.greenhouse.io/natera/jobs/6266954004) — US Remote
+- ★ [Manager, Clinical Laboratory](https://job-boards.greenhouse.io/natera/jobs/6276969004) — Austin, TX
+- ★ [Senior Software Engineer, Test Automation](https://job-boards.greenhouse.io/natera/jobs/6272204004) — US Remote
+- [Clinical Biospecimen Operations Associate](https://job-boards.greenhouse.io/natera/jobs/6277992004) — Austin, TX
+- [Clinical Study Monitor](https://job-boards.greenhouse.io/natera/jobs/6242431004) — US Remote
+- [IT Helpdesk Specialist 2](https://job-boards.greenhouse.io/natera/jobs/6266803004) — Austin, TX
+- [Medical Science Liaison - Gulf](https://job-boards.greenhouse.io/natera/jobs/6277418004) — US Remote
+- [Patient Coordinator](https://job-boards.greenhouse.io/natera/jobs/6270328004) — US Remote
+- [Sr Director, Software Engineering](https://job-boards.greenhouse.io/natera/jobs/6279869004) — US Remote
+- [Sr Product Manager](https://job-boards.greenhouse.io/natera/jobs/6250660004) — US Remote
+- [Sr Product Manager](https://job-boards.greenhouse.io/natera/jobs/6225774004) — US Remote
+- [Staff Pathologist](https://job-boards.greenhouse.io/natera/jobs/6267456004) — San Carlos, CA
+
+## Zenas BioPharma
+- ★ [Director, Patient & Nurse Marketing, Obexelimab](https://zenasbio.com/job-opening/?gh_jid=6280650004) — Waltham, MA
+- ★ [Senior Director, Commercial Systems](https://zenasbio.com/job-opening/?gh_jid=6280648004) — Waltham, MA
+- ★ [Senior Director, Corporate Communications](https://zenasbio.com/job-opening/?gh_jid=6280655004) — Waltham, MA
+
 ## Acadia Pharmaceuticals
 - ★ [Executive Neuroscience Sales Specialist - Portland, OR](https://acadia.com/en-us/careers/job-board/8967975002?gh_jid=8967975002) — Oregon - Remote
 - ★ [Executive Neuroscience Sales Specialist, Ft. Worth, TX](https://acadia.com/en-us/careers/job-board/8973372002?gh_jid=8973372002) — Texas - Remote
@@ -439,14 +487,13 @@
 - ★ [Aesthetic Injector- NP/PA- Clearwater, FL](https://ats.rippling.com/advanced-medaesthetic-partners-inc/jobs/2ae568bf-6383-4733-98e5-fe3cc2dccb68) — Dallas, TX; Clearwater, FL
 - ★ [Director of Stores- Heyday- NY](https://ats.rippling.com/advanced-medaesthetic-partners-inc/jobs/eb7c151e-f955-42b0-80ae-8ace6c053d31) — Wilmington, DE; New York, NY
 
-## Amylyx Pharmaceuticals
-- ★ [Regional Scientific Director (MSL), Central](https://job-boards.greenhouse.io/amylyx/jobs/6275446004) — Minnesota or Wisconsin
-- ★ [Regional Scientific Director (MSL), Northeast](https://job-boards.greenhouse.io/amylyx/jobs/6275422004) — New York
-- [Regional Scientific Director (MSL), Mid-South](https://job-boards.greenhouse.io/amylyx/jobs/6275437004) — Tennessee or Louisiana
-
 ## Beeline Medicines
 - ★ [Associate Director, Clinical Operations](https://job-boards.greenhouse.io/beelinemedicines/jobs/4534293009) — United States
 - ★ [Associate Director, Clinical Operations - Pipeline](https://job-boards.greenhouse.io/beelinemedicines/jobs/4534334009) — United States
+
+## Benchling
+- ★ [Inside Sales Representative](https://jobs.ashbyhq.com/benchling/50470418-cab8-4adb-bfaa-092b42871570) — San Francisco, CA
+- ★ [Product Support Analyst](https://jobs.ashbyhq.com/benchling/409d13ad-3572-45c2-92a4-b8c71d12d358) — San Francisco, CA
 
 ## BillionToOne
 - ★ [Development Associate, Oncology](https://job-boards.greenhouse.io/billiontoone/jobs/4761093005) — Menlo Park, CA
@@ -474,14 +521,26 @@
 - [Courier](https://job-boards.greenhouse.io/certifiedgroup/jobs/4535278009) — Phoenix, AZ
 - [Courier](https://job-boards.greenhouse.io/certifiedgroup/jobs/4532157009) — Amarillo, TX
 
+## City Therapeutics
+- ★ [Associate Director, Regulatory Operations](https://job-boards.greenhouse.io/citytherapeutics/jobs/5500198008) — Cambridge, Massachusetts, United States
+- ★ [Manager/Sr. Manager, Supply Chain](https://job-boards.greenhouse.io/citytherapeutics/jobs/5500169008) — Cambridge, MA
+
 ## Flatiron Health
 - ★ [Associate Research Scientist, Statistical Programming (Contractor)](https://flatiron.com/careers/open-positions/job?gh_jid=8429475) — Durham office
 - ★ [Lead Product Design Manager, Clinical Workflows](https://flatiron.com/careers/open-positions/job?gh_jid=8385868) — NY office
 
+## Iovance Biotherapeutics
+- ★ [Quality Assurance Specialist, Compliance](https://job-boards.greenhouse.io/iovancebiotherapeutics/jobs/5492817008) — Remote
+- ★ [Regulatory Affairs Specialist, Labeling](https://job-boards.greenhouse.io/iovancebiotherapeutics/jobs/5499692008) — Remote
+
 ## Oula
-- ★ [Medical Assistant](https://job-boards.greenhouse.io/oulahealth/jobs/5503190008) — Norwalk, Connecticut
 - ★ [Medical Assistant](https://job-boards.greenhouse.io/oulahealth/jobs/5503195008) — Greenwich, Connecticut, United States
+- ★ [Medical Assistant](https://job-boards.greenhouse.io/oulahealth/jobs/5503190008) — Norwalk, Connecticut
 - [Registered Nurse](https://job-boards.greenhouse.io/oulahealth/jobs/5503121008) — Brooklyn, New York, United States
+
+## Rditrials
+- ★ [Physician Liaison - Clinical Research Sites](https://apply.workable.com/j/864B4F1C6E) — Van Nuys, California, United States
+- ★ [SVP of Strategy and Operations](https://apply.workable.com/j/48A594D79A) — Van Nuys, California, United States
 
 ## Repligen
 - ★ [Process Engineer II](https://repligen.wd108.myworkdayjobs.com/en-US/Repligen_Careers/job/Marlborough-MA/Process-Engineer-II_R-993) — Marlborough, MA
@@ -494,8 +553,17 @@
 - ★ [Staff Application Engineer, CMOS Image Sensor](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8220104003) — San Jose, California, United States
 - [Senior Application Engineer, SSD](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8223589003) — San Jose, California, United States
 
+## UniQure Biopharma
+- ★ [Associate Director, Statistical Programming](https://www.uniqure.com/culture-careers/job-opportunities?utm_source=forethought-chat&gh_jid=5058573101) — US - Lexington
+- ★ [Regulatory Operations Systems Manage](https://www.uniqure.com/culture-careers/job-opportunities?utm_source=forethought-chat&gh_jid=5057545101) — US - Lexington
+
 ## Aisobservers
 - ★ [Marine Biologist - New Bedford, MA](https://aisobservers.bamboohr.com/careers/217) — 
+
+## Amylyx Pharmaceuticals
+- ★ [Regional Scientific Director (MSL), Northeast](https://job-boards.greenhouse.io/amylyx/jobs/6275422004) — New York
+- [Regional Scientific Director (MSL), Central](https://job-boards.greenhouse.io/amylyx/jobs/6275446004) — Minnesota or Wisconsin
+- [Regional Scientific Director (MSL), Mid-South](https://job-boards.greenhouse.io/amylyx/jobs/6275437004) — Tennessee or Louisiana
 
 ## Awanuiteam
 - ★ [Trainee Medical Laboratory](https://awanuiteam.bamboohr.com/careers/1154) — 
@@ -506,8 +574,17 @@
 - [Helpdesk Support Technician (part-time/20 hours per week)](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8958962002) — Burleson, Texas, United States
 - [Regional Sales Director - NYC Region](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8967128002) — New York, United States
 
+## Beam Therapeutics
+- ★ [Vice President, Commercial Operations and Analytics](https://job-boards.greenhouse.io/beamtherapeutics/jobs/8970742002) — Cambridge, MA
+
+## Blink Health
+- ★ [Pharmacy Quality Improvement Specialist | Onsite - Pittsburgh](https://job-boards.greenhouse.io/blinkhealth/jobs/8971230002) — Pittsburgh, PA
+
 ## Celcuity
 - ★ [Senior Manager, Clinical Supply](https://celcuity.bamboohr.com/careers/173) — United States
+
+## Cerus
+- ★ [Sr. Quality Assurance Associate](https://www.cerus.com/careers/job-board?gh_jid=5312883007) — Concord, California
 
 ## Colossal Biosciences
 - ★ [Facilities Manager](https://colossal.com/careers/?gh_jid=6265060004) — Dallas, TX
@@ -515,16 +592,35 @@
 ## Dyne Therapeutics
 - ★ [Director, US Commercial Business Operations](https://job-boards.greenhouse.io/dynetherapeutics/jobs/6278435004) — Waltham, MA
 
+## Entrada Therapeutics
+- ★ [Associate Director, Drug Substance Development & Manufacturing](https://job-boards.greenhouse.io/entradatherapeutics/jobs/5316272007) — Boston, MA
+
 ## Flagship Pioneering
 - ★ [AI Research Scientist](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968702002?gh_jid=8968702002) — Cambridge, MA USA
 - [Associate Scientist/Scientist I, Molecular Biology](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8956846002?gh_jid=8956846002) — Cambridge, MA USA
 - [Vice President, Head of Biology](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8968617002?gh_jid=8968617002) — Cambridge, MA USA
+
+## Forge Biologics
+- ★ [Associate Manager, QA Operations - AAV Manufacturing (2nd shift)](https://boards.greenhouse.io/forgebiologics/jobs/6278294004?gh_jid=6278294004) — Columbus, Ohio
+- [Specialist I, QA Operations (2nd shift)](https://boards.greenhouse.io/forgebiologics/jobs/6279560004?gh_jid=6279560004) — Columbus, Ohio
 
 ## GeneDx
 - ★ [Payor Credentialing Specialist II](https://genedx.com/careers/openings?gh_jid=4760828005) — Remote
 
 ## Generate Biomedicines
 - ★ [Laboratory IT System Engineer– Sr. Engineer I](https://generatebiomedicines.com/open-positions?gh_jid=4733822006) — Somerville, MA
+
+## GenScript ProBio
+- ★ [Quality Control (QC) Intern](https://job-boards.greenhouse.io/genscript/jobs/5316104007) — Seattle, Washington, United States
+
+## GRAIL
+- ★ [Automation Engineer 2 #4550](https://jobs.lever.co/grailbio/24468d62-109e-491a-9286-a4ecc40d3467) — Sunnyvale, CA
+
+## IDEAYA Biosciences
+- ★ [Senior Oncology Account Manager (OAM) – South Region-Remote-Nashville, Tennessee](https://ideayabio.wd501.myworkdayjobs.com/en-US/External/job/Remote---Tennessee/Senior-Oncology-Account-Manager--OAM----South-Region-Remote-Nashville--Tennessee_2026Budget-059) — Remote - Tennessee
+
+## Immunome
+- ★ [Senior Associate Scientist, ADC Technologies](https://job-boards.greenhouse.io/immunomeinc/jobs/5499084008) — Bothell, Washington, United States
 
 ## Isomorphic Labs
 - ★ [Staff Software Engineer (Agentic Platform), Cambridge, MA](https://job-boards.greenhouse.io/isomorphiclabs/jobs/6280663004) — Cambridge, MA
@@ -536,9 +632,21 @@
 ## Kiniksa Pharmaceuticals International
 - ★ [Director, Compliance Operations](https://job-boards.greenhouse.io/kiniksapharmaceuticals/jobs/4535010009) — Lexington, MA
 
+## Komodo Health
+- ★ [Senior Data Platform Engineer](https://job-boards.greenhouse.io/komodohealth/jobs/8970672002) — San Francisco, CA
+
+## Kura Oncology
+- ★ [CTL/Senior Clinical Trial Leader](https://job-boards.greenhouse.io/kuraoncology/jobs/6278464004) — Boston, MA, remote
+
+## Mineralys Therapeutics
+- ★ [Sr. Medical Science Liaisons (MSL) -Cardiovascular, Central CA](https://job-boards.greenhouse.io/mineralystherapeutics/jobs/5501788008) — US Remote
+
 ## Modena Allergy + Asthma
 - ★ [Senior Software Engineer (Backend) - Remote Europe/International](https://job-boards.greenhouse.io/modenaallergyasthma/jobs/4534661009) — Remote
 - [Senior Backend Engineer, Security](https://job-boards.greenhouse.io/modenaallergyasthma/jobs/4532366009) — San Diego, CA
+
+## Montu Uk
+- ★ [Clinical Assessment Nurse (Remote)](https://jobs.ashbyhq.com/montu-uk/c503f0e1-b9f5-497e-b911-9644b2791ad9) — Remote
 
 ## Oicr
 - ★ [Research Technician II](https://oicr.bamboohr.com/careers/478) — 
@@ -550,15 +658,55 @@
 - ★ [Genomics Lab Technician (Single Cell Sequencing)](https://boards.greenhouse.io/parsebiosciences/jobs/8225742003?gh_jid=8225742003) — Seattle, WA
 - [Product Marketing Manager (Remote)](https://boards.greenhouse.io/parsebiosciences/jobs/8223827003?gh_jid=8223827003) — Seattle, WA
 
+## Praxis Precision Medicines
+- ★ [Movement Disorders Therapeutic Area Lead, Medical Affairs](https://job-boards.greenhouse.io/praxisprecisionmedicines/jobs/5487159008) — United States - Remote
+
 ## Precision Medicine Group
 - ★ [Inventory Associate II](https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6280921004) — Frederick, MD, USA
 - [Copy Supervisor - Healthcare Advertising](https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6279591004) — Remote, United States
 
+## Premier Research
+- ★ [Executive Director, Medical Affairs](https://premierresearch.wd12.myworkdayjobs.com/en-US/PremierResearch/job/United-States-of-America/Executive-Director--Medical-Affairs_R6295) — United States of America
+- [Statistical Scientist Director](https://premierresearch.wd12.myworkdayjobs.com/en-US/PremierResearch/job/United-Kingdom/Statistical-Scientist-Director_R7206) — United Kingdom; Morrisville, NC; Italy; Spain; Argentina; Germany; France; Portugal
+
 ## Rancho Biosciences
 - ★ [Data Curation Specialist](https://ats.rippling.com/rancho-biosciences/jobs/b02beddd-6d45-43a6-8ead-5698bb4b4608) — Remote (United States)
 
+## Schrödinger
+- ★ [Quality Assurance Engineer](https://job-boards.greenhouse.io/schrdinger/jobs/8209472003) — Portland
+
+## Seven Bridges
+- ★ [VP, Software Engineering- Clinical](https://apply.workable.com/j/0BAAB9A22B) — United States
+
+## South Texas Spine Hospital
+- ★ [Full Time RN - Surgical services/OR](https://job-boards.greenhouse.io/southtexasspinehospital/jobs/4532238009) — San Antonio, Texas, United States
+
+## Spring Fertility
+- ★ [Medical Assistant/Front Desk Coordinator](https://job-boards.greenhouse.io/springfertility/jobs/4760879005) — Redwood City, CA
+- [Front Desk Coordinator](https://job-boards.greenhouse.io/springfertility/jobs/4760641005) — Sunnyvale, California
+- [IVF Nurse Coordinator (RN)](https://job-boards.greenhouse.io/springfertility/jobs/4760443005) — Portland, OR
+- [Medical Assistant](https://job-boards.greenhouse.io/springfertility/jobs/4760447005) — Sunnyvale, CA
+- [Patient Navigator](https://job-boards.greenhouse.io/springfertility/jobs/4760446005) — Oakland, CA
+- [Registered Nurse (Outpatient Surgery Center)](https://job-boards.greenhouse.io/springfertility/jobs/4760877005) — Portland, OR
+
+## Starling Oncology
+- ★ [Hematologist Oncologist SIGN ON BONUS $100,000 Los Angeles & Montebello CA](https://job-boards.greenhouse.io/theoncologyinstitute/jobs/8218480003) — Los Angeles, California, United States
+- [Front Office Associate Outpatient Oncology Bilingual](https://job-boards.greenhouse.io/theoncologyinstitute/jobs/8223046003) — San Bernardino, California, United States
+- [Medical Assistant Outpatient Oncology Bilingual](https://job-boards.greenhouse.io/theoncologyinstitute/jobs/8223051003) — Los Alamitos, California, United States
+- [Medical Assistant Outpatient Oncology Bilingual](https://job-boards.greenhouse.io/theoncologyinstitute/jobs/8223049003) — San Gabriel, California, United States
+- [Nurse Practitioner or Physician Assistant Oncology Downtown LA](https://job-boards.greenhouse.io/theoncologyinstitute/jobs/8221071003) — Los Angeles, California, United States
+
 ## Startresearch
 - ★ [Clinical Research Coordinator](https://startresearch.bamboohr.com/careers/391) — 
+
+## Stoke Therapeutics
+- ★ [Vice President, Translational Cell Biology](https://www.stoketherapeutics.com/careers/job-opportunities/?gh_jid=4733614006) — Bedford, Massachusetts, United States
+- [Associate Director, Biostatistics](https://www.stoketherapeutics.com/careers/job-opportunities/?gh_jid=4733611006) — Bedford, Massachusetts, United States
+- [Manager, Regulatory Affairs, CMC](https://www.stoketherapeutics.com/careers/job-opportunities/?gh_jid=4733613006) — Bedford, Massachusetts, United States
+
+## Strive Pharmacy
+- ★ [Facility Development Coordinator](https://job-boards.greenhouse.io/strivepharmacy/jobs/5317273007) — Remote
+- [Senior Territory Sales Manager (Fort Lauderdale)](https://job-boards.greenhouse.io/strivepharmacy/jobs/5302523007) — Remote
 
 ## Summit Therapeutics
 - ★ [Senior Supply Chain Analyst](https://job-boards.greenhouse.io/summittherapeutics/jobs/4532257009) — Princeton, NJ
@@ -569,8 +717,14 @@
 ## Ultragenyx Pharmaceutical
 - ★ [Co-op, Vector Engineering R&D](https://job-boards.greenhouse.io/ultragenyxpharmaceutical/jobs/4761055005?gh_jid=4761055005) — Somerville, MA
 
+## Veeva Systems
+- ★ [Master Class - Business Consultant - Life Sciences Consulting](https://jobs.lever.co/veeva/cb1d8f67-a813-4f96-9df9-c295cd1aebe9) — Massachusetts - Boston
+
 ## Verastem Oncology
 - ★ [Vice President, Clinical Development](https://verastem.bamboohr.com/careers/327) — 
+
+## Welcome to the Tarsanet Internal Career Center!
+- ★ [Director, Evidence Generation](https://job-boards.greenhouse.io/itcss/jobs/6280474004) — Irvine, California, United States
 
 ## Allucent
 - [Head of Global Study Activation](https://apply.workable.com/j/9735E73A4A) — Cary, North Carolina, United States
@@ -581,18 +735,8 @@
 ## August Bioservices
 - [Filling/Formulation Manufacturing Technician Team (Weekend Night Shift)](https://jobs.lever.co/AugustBioservices/1119f9b8-863f-4e49-986a-10e4e987a48d) — United States
 
-## Beam Therapeutics
-- [Vice President, Commercial Operations and Analytics](https://job-boards.greenhouse.io/beamtherapeutics/jobs/8970742002) — Cambridge, MA
-
-## Benchling
-- [Inside Sales Representative](https://jobs.ashbyhq.com/benchling/50470418-cab8-4adb-bfaa-092b42871570) — San Francisco, CA
-- [Product Support Analyst](https://jobs.ashbyhq.com/benchling/409d13ad-3572-45c2-92a4-b8c71d12d358) — San Francisco, CA
-
 ## Bicycle Therapeutics
 - [Senior Clinical Trial Associate](https://jobs.smartrecruiters.com/bicycletherapeutics/744000165097359) — Lexington, MA, US
-
-## Blink Health
-- [Pharmacy Quality Improvement Specialist | Onsite - Pittsburgh](https://job-boards.greenhouse.io/blinkhealth/jobs/8971230002) — Pittsburgh, PA
 
 ## Bruker
 - [Associate Manufacturing Engineer (Temp)](https://uscareers-bruker.icims.com/jobs/21546/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f) — Eden Prairie, MN, USA
@@ -680,9 +824,6 @@
 ## Certis Oncology Solutions
 - [Study Director: Translational Oncology](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713422/Certis-Oncology-Solutions-Inc/Study-Director-Translational-Oncology?source=Indeed_Feed) — San Diego, CA, USA
 
-## Cerus
-- [Sr. Quality Assurance Associate](https://www.cerus.com/careers/job-board?gh_jid=5312883007) — Concord, California
-
 ## CFD Research
 - [Branch Lead - Biosystems](https://grnh.se/vaeb2bnj9us) — Huntsville, AL, USA
 - [Computational Scientist](https://grnh.se/dta6s7rv9us) — Huntsville, AL, USA
@@ -717,10 +858,6 @@
 - [TEMP Packing Assembler](https://jobs.criver.com/job/24267309/temp-packing-assembler-raleigh-nc/) — Raleigh, NC, USA
 - [Viral Safety Specialist](https://jobs.criver.com/job/24219135/viral-safety-specialist-wayne-pa/) — Wayne, PA, USA
 
-## City Therapeutics
-- [Associate Director, Regulatory Operations](https://job-boards.greenhouse.io/citytherapeutics/jobs/5500198008) — Cambridge, Massachusetts, United States
-- [Manager/Sr. Manager, Supply Chain](https://job-boards.greenhouse.io/citytherapeutics/jobs/5500169008) — Cambridge, MA
-
 ## Cogstate
 - [Manager, Rater Services](https://job-boards.greenhouse.io/cogstateinc/jobs/5492908008) — Remote - United States
 
@@ -730,9 +867,75 @@
 ## Corcept Therapeutics
 - [Senior Medical Director, Endocrinology](https://www.corcept.com/careers/current-opportunities/?gh_jid=6280078004) — Redwood City, California, United States
 
+## Crown Bioscience
+- [Bioinformatics Scientist](https://crownbio.wd504.myworkdayjobs.com/Crown_Bioscience/job/USA--NC--Kannapolis/Bioinformatics-Scientist_R00000109) — Kannapolis, NC, USA
+- [Research Associate I, In Vivo](https://crownbio.wd504.myworkdayjobs.com/Crown_Bioscience/job/USA--NC--Kannapolis/Research-Associate-I--In-Vivo_R00000015) — Kannapolis, NC, USA
+- [Research Associate I/II, In Vivo](https://crownbio.wd504.myworkdayjobs.com/Crown_Bioscience/job/USA---CA---San-Diego/Research-Associate-I-II--In-Vivo_R00000081-1) — San Diego, CA, USA
+- [Research Associate II/III, In Vivo](https://crownbio.wd504.myworkdayjobs.com/Crown_Bioscience/job/USA--NC--Kannapolis/Research-Associate-II-III--In-Vivo_R00000012) — Kannapolis, NC, USA
+
+## Cytiva
+- [Bioprocess Regional Leader - East and Canada](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/New-York-New-York-United-States/Bioprocess-Regional-Leader---East-and-Canada_R1321671) — New York, NY, USA
+- [Custom Products Technical Quote Specialist](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Marlborough-Massachusetts-United-States/Custom-Products-Technical-Quote-Specialist_R1316300) — Marlborough, MA, USA
+- [Data Steward](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Duncan-South-Carolina-United-States/Data-Steward_R1323500) — Duncan, SC, USA
+- [Discovery AKTA Sales Specialist](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/San-Francisco-California-United-States/Discovery-AKTA-Sales-Specialist_R1315253) — San Francisco, CA, USA
+- [Discovery Imaging Sales Specialist](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Boston-Massachusetts-United-States/Discovery-Imaging-Sales-Specialist_R1312758) — Boston, MA, USA
+- [Executive Assistant (Onsite: Logan, UT)](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Logan-Utah-United-States/Executive-Assistant--Onsite--Logan--UT-or-Marlborough--MA-_R1321520) — Logan, UT, USA
+- [Facilities Technician II](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Fajardo-Puerto-Rico/Facilities-Technician-II_R1321455) — PR, USA
+- [Field Service Engineer- Boston](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Boston-Massachusetts-United-States/Field-Service-Engineer--Boston_R1321332) — Boston, MA, USA
+- [Filtration Sales Specialist- GA, FL, Puerto Rico](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Atlanta-Georgia-United-States/Filtration-Sales-Specialist--GA--FL--Puerto-Rico_R1321146) — Atlanta, GA, USA
+- [Maintenance Mechanic](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Muskegon-Michigan-United-States/Maintenance-Mechanic_R1321892) — Muskegon, MI, USA
+- [Maintenance Technician I - 2nd Shift](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Duncan-South-Carolina-United-States/Maintenance-Technician-I---1st-Shift_R1313279) — Duncan, SC, USA
+- [Maintenance Technician-Adv. Eng.](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Pensacola-Florida-United-States/Engineering-Technician-Adv-Eng_R1318126-1) — Pensacola, FL, USA
+- [Master Scheduler and Finished Goods Planner](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Duncan-South-Carolina-United-States/Master-Scheduler-and-Finished-Goods-Planner_R1323076) — Duncan, SC, USA
+- [Medical OEM Territory Manager](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Chicago-Illinois-United-States/Medical-OEM-Territory-Manager_R1321003) — Chicago, IL, USA
+- [Preventative Maintenance Technician - 2/2/3 Pittman Schedule](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Pensacola-Florida-United-States/Preventative-Maintenance-Technician---2-2-3-Pittman-Schedule_R1321663) — Pensacola, FL, USA
+- [Process Maintenance Technician Shift 2 (Monday-Friday 2:00pm - 10:30pm)](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Logan-Utah-United-States/Process-Maintenance-Technician-Shift-2--Monday-Friday-2-00pm---10-30pm-_R1319997) — Logan, UT, USA
+- [Production Associate - DPM 1st Shift 6:00am-2:30pm](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Logan-Utah-United-States/Production-Associate---DPM-1st-Shift-6-00am-2-30pm_R1320112) — Logan, UT, USA
+- [Production Associate O1 (LVLM) 1st Shift, Mon - Fri, 6:00am - 2:30pm](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Logan-Utah-United-States/Production-Associate-O1--LVLM--1st-Shift--Mon---Fri--6-00am---2-30pm_R1321586) — Logan, UT, USA
+- [Production Associate O1 (SVLM) 3rd Shift, Sun - Thurs, 10:00pm - 6:30am](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Logan-Utah-United-States/Production-Associate-O1--SVLM--3rd-Shift--Sun---Thurs--10-00pm---6-30am_R1323224) — Logan, UT, USA
+- [Production Associate O1 - LVLM (2nd Shift, M/F, 2pm - 10:30 pm)](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Logan-Utah-United-States/Production-Associate-O1---LVLM--2nd-Shift---M-F--2pm---10-30-pm-_R1320252) — Logan, UT, USA
+- [Production Operator 1 - (2nd Shift - 2:00pm to 10:30pm M/F)](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Duncan-South-Carolina-United-States/Production-Operator-1----2nd-Shift---2-00pm-to-10-30pm-M-F-_R1318178) — Duncan, SC, USA
+- [Production Operator II - (12 hr/Nights/PTFE)](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Pensacola-Florida-United-States/Production-Operator-II----12-hr-Nights-PTFE-_R1321426) — Pensacola, FL, USA
+- [Production Operator II - 12hr/day](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Pensacola-Florida-United-States/Production-Operator-II---12hr-day_R1322814) — Pensacola, FL, USA
+- [Production Operator II - 12hr/nights](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Pensacola-Florida-United-States/Production-Operator-II---12hr-nights_R1322812) — Pensacola, FL, USA
+- [Production Operator II - Belts (12-hr Nights)](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Pensacola-Florida-United-States/Production-Operator-II---Belts--12-hr-Nights-_R1319563) — Pensacola, FL, USA
+- [Production Supervisor](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Duncan-South-Carolina-United-States/Production-Supervisor_R1321001) — Duncan, SC, USA
+- [Production Supervisor (Night Shift) - Belts](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Pensacola-Florida-United-States/Production-Supervisor--Night-Shift----Belts_R1314192-1) — Pensacola, FL, USA
+- [Production Team Lead 2nd shift Grey Room CR6-7](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/Duncan-South-Carolina-United-States/Production-Team-Lead-2nd-shift-Grey-Room-CR6-7_R1319944) — Duncan, SC, USA
+- [Senior Mechanistic Modeling Specialist - REMOTE](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/USA---Remote/Senior-Mechanistic-Modeling-Specialist---REMOTE_R1322389) — Remote, USA
+- [Support Scientist I - AKTA](https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs/job/USA---Remote/Support-Scientist-I---AKTA_R1317272) — Remote, USA
+
+## Daiichi Sankyo
+- [Associate Director, Labeling](https://careers.daiichisankyo.com/job/Associate-Director%2C-Labeling/2682-en_US) — Basking Ridge, NJ, USA
+- [Associate Director, Oncology Account Management - Ohio](https://careers.daiichisankyo.com/job/Associate-Director%2C-Oncology-Account-Management-Ohio/2384-en_US) — Columbus, OH, USA
+- [Director, Clinical Development](https://careers.daiichisankyo.com/job/Director%2C-Clinical-Development/2491-en_US) — Basking Ridge, NJ, USA
+- [Director, Early Phase Biostatistics](https://careers.daiichisankyo.com/job/Director%2C-Early-Phase-Biostatistics/2451-en_US) — Basking Ridge, NJ, USA
+- [Global Head of Center for Data Governance](https://careers.daiichisankyo.com/job/Global-Head-of-Center-for-Data-Governance/2702-en_US) — Basking Ridge, NJ, USA
+- [Head of Portfolio Intelligence](https://careers.daiichisankyo.com/job/Head-of-Portfolio-Intelligence/2698-en_US) — Basking Ridge, NJ, USA
+- [Head, Global Oncology Medical Affairs, Clinical Trial Management, Resources, Operations & Governance](https://careers.daiichisankyo.com/job/Head%2C-Global-Oncology-Medical-Affairs%2C-Clinical-Trial-Management%2C-Resources%2C-Operations-&-Governance/2057-en_US) — Basking Ridge, NJ, USA
+- [Medical Science Liaison, Breast Oncology - GA/Northern FL](https://careers.daiichisankyo.com/job/Medical-Science-Liaison%2C-Breast-Oncology-GANorthern-FL/1886-en_US) — Jacksonville, FL, USA
+- [Oncology Territory Manager, Oncology Hematology - New Orleans](https://careers.daiichisankyo.com/job/Oncology-Territory-Manager%2C-Oncology-Hematology-New-Orleans/1990-en_US) — New Orleans, LA, USA
+
 ## Debut Biotech
 - [Research Associate II - Downstream Process Development](https://job-boards.greenhouse.io/debutbiotech25/jobs/5316111007) — San Diego, CA
 - [Senior Scientist - Downstream Process](https://job-boards.greenhouse.io/debutbiotech25/jobs/5316124007) — San Diego, CA
+
+## Deciphera Pharmaceuticals
+- [Associate Director, Clinical Pharmacology](https://jobs.smartrecruiters.com/DecipheraPharmaceuticals1/744000164861519-associate-director-clinical-pharmacology) — Waltham, MA, USA
+- [Director, Clinical Pharmacology](https://jobs.smartrecruiters.com/DecipheraPharmaceuticals1/744000164862518-director-clinical-pharmacology) — Waltham, MA, USA
+- [Senior Manager, Clinical Pharmacology](https://jobs.smartrecruiters.com/DecipheraPharmaceuticals1/744000164861449-senior-manager-clinical-pharmacology) — Waltham, MA, USA
+
+## Denali Therapeutics
+- [Associate Scientist, Bioassay Development](https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/South-San-Francisco/Associate-Scientist--Bioassay-Development_R-1757) — South San Francisco, CA, USA
+- [Director, GxP Computer Systems Validation](https://dnli.wd1.myworkdayjobs.com/Corporate_Positions/job/South-San-Francisco/Director--GxP-Computer-Systems-Validation_R-1747) — South San Francisco, CA, USA
+- [Executive Director & Site Quality Head](https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/Salt-Lake-City/Executive-Director---Site-Quality-Lead_R-1639) — Salt Lake City, UT, USA
+- [Principal Scientist, Analytical Development, Oligonucleotide & Small Molecule CMC](https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/South-San-Francisco/Principal-Scientist--Analytical-Development--Oligonucleotide---Small-Molecule-CMC_R-1691) — South San Francisco, CA, USA
+- [Principal Scientist, CMC Analytical Development - Commercial Products](https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/South-San-Francisco/Principal-Scientist--CMC-Analytical-Development---Commercial-Products_R-1616) — South San Francisco, CA, USA
+- [Scientist, Quantitative Pharmacology](https://dnli.wd1.myworkdayjobs.com/Development/job/South-San-Francisco/Scientist--Quantitative-Pharmacology_R-1718) — South San Francisco, CA, USA
+- [Senior Director, Clinical Quality](https://dnli.wd1.myworkdayjobs.com/Development/job/South-San-Francisco/Senior-Director--Clinical-Quality_R-1674) — South San Francisco, CA, USA
+- [Senior Director, External Quality Operations](https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/South-San-Francisco/Senior-Director--External-Quality-Operations_R-1705) — South San Francisco, CA, USA
+- [Senior Manager, Distribution & Trade Operations](https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/South-San-Francisco/Senior-Manager--Distribution---Trade-Operations_R-1751) — South San Francisco, CA, USA
+- [Senior Manager, Quality Assurance](https://dnli.wd1.myworkdayjobs.com/Technical_Operations_Manufacturing/job/Salt-Lake-City/Senior-Manager--Quality-Assurance_R-1748) — Salt Lake City, UT, USA
 
 ## Eikon Therapeutics
 - [Talent Acquisition Partner - Contractor](https://job-boards.greenhouse.io/eikontherapeutics/jobs/5313663007) — Remote
@@ -750,25 +953,12 @@
 - [Sterile Manufacturing Operator - 2nd Shift](https://careers.empowerpharmacy.com/jobs/?gh_jid=4531670009) — Houston, TX
 - [Sterile Manufacturing Operator - 3rd Shift](https://careers.empowerpharmacy.com/jobs/?gh_jid=4531676009) — Houston, TX
 
-## Entrada Therapeutics
-- [Associate Director, Drug Substance Development & Manufacturing](https://job-boards.greenhouse.io/entradatherapeutics/jobs/5316272007) — Boston, MA
-
 ## Ergomed
 - [Senior Clinical Research Associate (Pediatrics experience required)](https://jobs.smartrecruiters.com/Ergomed/744000165091279) — New York, NY, US
 - [Senior Clinical Research Associate (Pediatrics experience required)](https://jobs.smartrecruiters.com/Ergomed/744000165091119) — Washington, DC, US
 - [Senior Clinical Research Associate (Pediatrics experience required)](https://jobs.smartrecruiters.com/Ergomed/744000165090908) — Boston, MA, US
 - [Senior Clinical Research Associate (Pediatrics experience required)](https://jobs.smartrecruiters.com/Ergomed/744000165090491) — Raleigh, NC, US
 - [Senior Vice President, Business Development, CRO (East Coast based)](https://jobs.smartrecruiters.com/Ergomed/744000165222554) — Raleigh, NC, US
-
-## Forge Biologics
-- [Associate Manager, QA Operations - AAV Manufacturing (2nd shift)](https://boards.greenhouse.io/forgebiologics/jobs/6278294004?gh_jid=6278294004) — Columbus, Ohio
-- [Specialist I, QA Operations (2nd shift)](https://boards.greenhouse.io/forgebiologics/jobs/6279560004?gh_jid=6279560004) — Columbus, Ohio
-
-## GenScript ProBio
-- [Quality Control (QC) Intern](https://job-boards.greenhouse.io/genscript/jobs/5316104007) — Seattle, Washington, United States
-
-## GRAIL
-- [Automation Engineer 2 #4550](https://jobs.lever.co/grailbio/24468d62-109e-491a-9286-a4ecc40d3467) — Sunnyvale, CA
 
 ## Greenbrook Medical
 - [Front Office Medical Assistant](https://job-boards.greenhouse.io/greenbrookmedical/jobs/5503432008) — Hudson, FL
@@ -779,45 +969,9 @@
 - [Clinical Research Coordinator II](https://job-boards.greenhouse.io/headlandsresearch/jobs/4532766009) — Escondido, California
 - [Laboratory Technician](https://job-boards.greenhouse.io/headlandsresearch/jobs/4532979009) — San Diego, California
 
-## Hims And Hers
-- [Area Manager, Maintenance Facilities](https://jobs.ashbyhq.com/hims-and-hers/7dec637e-237b-4b83-ac49-f1b3ffa97908) — New Albany, Ohio
-- [Compounding Lab Manager](https://jobs.ashbyhq.com/hims-and-hers/3a00b336-545b-4bc7-ad18-def4a2479dba) — New Albany, Ohio
-- [Lead Strategist, Care Operations](https://jobs.ashbyhq.com/hims-and-hers/32179bfb-3119-4613-81b1-ef72f624e748) — US - Remote
-- [Manager, Analytical Chemist, Sterile](https://jobs.ashbyhq.com/hims-and-hers/1a7cce58-7be4-4069-93e6-e9cbfe57e0a3) — Los Alamitos, California
-- [Manager, R&D Formulation Scientist, Sterile](https://jobs.ashbyhq.com/hims-and-hers/37f220ce-6076-4515-ad48-930950d6ea4a) — Los Alamitos, California
-- [Principal, Program Strategy, Diagnostics and Devices](https://jobs.ashbyhq.com/hims-and-hers/730a2b70-e4b4-46c0-8068-565182be7623) — US - Remote
-- [Senior Process Scientist, R&D Technology Transfer (Sterile Injectables)](https://jobs.ashbyhq.com/hims-and-hers/8a80bb45-7b9e-4ec5-ab4e-003f7cf373c0) — Los Alamitos, California
-- [Sr. Software Engineer (Fullstack/Backend)](https://jobs.ashbyhq.com/hims-and-hers/89b79149-e97a-48b8-b411-3fbf01274bb5) — US - Remote
-
-## IDEAYA Biosciences
-- [Senior Oncology Account Manager (OAM) – South Region-Remote-Nashville, Tennessee](https://ideayabio.wd501.myworkdayjobs.com/en-US/External/job/Remote---Tennessee/Senior-Oncology-Account-Manager--OAM----South-Region-Remote-Nashville--Tennessee_2026Budget-059) — Remote - Tennessee
-
-## Immunome
-- [Senior Associate Scientist, ADC Technologies](https://job-boards.greenhouse.io/immunomeinc/jobs/5499084008) — Bothell, Washington, United States
-
-## Insmed
-- [Associate Director, Commercial Forecasting, Respiratory](https://insmed.wd504.myworkdayjobs.com/en-US/EXTERNAL/job/NJ-Corporate-Headquarters/Associate-Director--Commercial-Forecasting--Respiratory_R3634) — NJ Corporate Headquarters
-- [Field Access Manager](https://insmed.wd504.myworkdayjobs.com/en-US/EXTERNAL/job/NJ-Corporate-Headquarters/Field-Access-Manager_R3940) — NJ Corporate Headquarters
-- [Regional Sales Director, Upstate Region](https://insmed.wd504.myworkdayjobs.com/en-US/EXTERNAL/job/Syracuse-NY/Regional-Sales-Director--Upstate-Region_R3954) — Syracuse, NY; Hudson Valley, NY; Albany, NY; Manchester, NH; Portland N, ME; Yonkers, NY; Portland S, ME
-
-## Iovance Biotherapeutics
-- [Quality Assurance Specialist, Compliance](https://job-boards.greenhouse.io/iovancebiotherapeutics/jobs/5492817008) — Remote
-- [Regulatory Affairs Specialist, Labeling](https://job-boards.greenhouse.io/iovancebiotherapeutics/jobs/5499692008) — Remote
-
-## Komodo Health
-- [Senior Data Platform Engineer](https://job-boards.greenhouse.io/komodohealth/jobs/8970672002) — San Francisco, CA
-
-## Kura Oncology
-- [CTL/Senior Clinical Trial Leader](https://job-boards.greenhouse.io/kuraoncology/jobs/6278464004) — Boston, MA, remote
-
 ## Kymera Therapeutics
 - [Director or Senior Director, Development Program Management](https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=8223363003#open-positions) — Watertown, MA
 - [Research Associate or Research Associate II, Compound Management](https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=8225752003#open-positions) — Watertown, MA
-
-## Laronde
-- [Research Associate II, Drug Substance Process Development](https://job-boards.greenhouse.io/sendabiosciences/jobs/8970054002) — Cambridge, MA
-- [Scientist II, Drug Product Process Development](https://job-boards.greenhouse.io/sendabiosciences/jobs/8970551002) — Cambridge, MA
-- [Sr. Scientist, Drug Substance Process Development](https://job-boards.greenhouse.io/sendabiosciences/jobs/8970568002) — Cambridge, MA
 
 ## Latent Labs
 - [Experimental Biology Lead (Wet Lab Lead)](https://jobs.ashbyhq.com/latentlabs/bb93cf24-0c75-455f-a02e-5482902e54fd) — San Francisco
@@ -829,14 +983,8 @@
 ## Medra
 - [Research Associate - Autonomous Platform (Night Shift)](https://jobs.ashbyhq.com/medraai/7b2fba8b-4074-4a38-9453-1ff9ef6ee259) — San Francisco
 
-## Mineralys Therapeutics
-- [Sr. Medical Science Liaisons (MSL) -Cardiovascular, Central CA](https://job-boards.greenhouse.io/mineralystherapeutics/jobs/5501788008) — US Remote
-
 ## Mirai Bio
 - [Associate Scientist/Scientist I, Molecular Biology](https://job-boards.greenhouse.io/miraibio/jobs/8971853002) — Cambridge, MA
-
-## Montu Uk
-- [Clinical Assessment Nurse (Remote)](https://jobs.ashbyhq.com/montu-uk/c503f0e1-b9f5-497e-b911-9644b2791ad9) — Remote
 
 ## Multiply Labs
 - [Advanced Systems Integration Engineer](https://jobs.lever.co/multiplylabs/1a6cf0ff-dcf9-4199-9637-c56f93255f7d) — San Francisco
@@ -852,15 +1000,8 @@
 ## Pharmdondemand
 - [Human Resources Specialist](https://pharmdondemand.bamboohr.com/careers/704) — 
 
-## Praxis Precision Medicines
-- [Movement Disorders Therapeutic Area Lead, Medical Affairs](https://job-boards.greenhouse.io/praxisprecisionmedicines/jobs/5487159008) — United States - Remote
-
 ## Precision for Medicine
 - [Inventory Associate II](https://job-boards.greenhouse.io/pfm/jobs/6280927004) — Frederick, MD, USA
-
-## Premier Research
-- [Executive Director, Medical Affairs](https://premierresearch.wd12.myworkdayjobs.com/en-US/PremierResearch/job/United-States-of-America/Executive-Director--Medical-Affairs_R6295) — United States of America
-- [Statistical Scientist Director](https://premierresearch.wd12.myworkdayjobs.com/en-US/PremierResearch/job/United-Kingdom/Statistical-Scientist-Director_R7206) — United Kingdom; Morrisville, NC; Italy; Spain; Argentina; Germany; France; Portugal
 
 ## Prime Medicine
 - [Senior Manager, Guide RNA Chemistry](https://job-boards.greenhouse.io/primemedicine/jobs/6280645004) — Watertown, Ma
@@ -878,10 +1019,6 @@
 ## QuidelOrtho
 - [Software Release Manager](https://orthoclinical.wd1.myworkdayjobs.com/en-US/Search/job/US---CA---San-Diego---Summers-Ridge/Software-Release-Manager_R0017071) — US - CA - San Diego - Summers Ridge
 
-## Rditrials
-- [Physician Liaison - Clinical Research Sites](https://apply.workable.com/j/864B4F1C6E) — Van Nuys, California, United States
-- [SVP of Strategy and Operations](https://apply.workable.com/j/48A594D79A) — Van Nuys, California, United States
-
 ## REGENXBIO
 - [Gene Therapy Manufacturing (GTM) Lead](https://jobs.lever.co/regenxbio/3151febb-f87c-4d46-9869-5c1a5940da9d) — Maryland
 
@@ -892,21 +1029,6 @@
 ## Samsung Research America
 - [Chief of Staff, Strategic Engagements](https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8973120002) — 665 Clyde Avenue, Mountain View,  CA, USA
 - [Senior Specialist, Strategic Engagements](https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8973046002) — 665 Clyde Avenue, Mountain View,  CA, USA
-
-## Schrödinger
-- [Quality Assurance Engineer](https://job-boards.greenhouse.io/schrdinger/jobs/8209472003) — Portland
-
-## Seven Bridges
-- [VP, Software Engineering- Clinical](https://apply.workable.com/j/0BAAB9A22B) — United States
-
-## SGS
-- [Environmental Senior Account Manager – Central & Upstate New York](https://jobs.smartrecruiters.com/SGS/744000165114229) — Central & Upstate NY, NY, US
-- [Field Technician](https://jobs.smartrecruiters.com/SGS/744000165113659) — Deer Park, TX, US
-- [Operator Trainee, MPR](https://jobs.smartrecruiters.com/SGS/744000165140989) — Alvin, TX, US
-- [Part-Time/ Casual Driver](https://jobs.smartrecruiters.com/SGS/744000165281624) — Bellevue, WA, US
-- [Part-Time/ Casual Driver](https://jobs.smartrecruiters.com/SGS/744000165276975) — Milpitas, CA, US
-- [Senior Director, Quality Assurance NAM - Pharmaceutical](https://jobs.smartrecruiters.com/SGS/744000165264746) — Fairfield, NJ, US
-- [Senior Manager, Chemistry Lab](https://jobs.smartrecruiters.com/SGS/744000165128519) — Lincolnshire, IL, US
 
 ## Shields Health Solutions
 - [Pharmacy Technician Pharmacotherapy Support](https://job-boards.greenhouse.io/shieldshealthsolutions/jobs/8223631003) — Spokane, WA
@@ -919,36 +1041,9 @@
 - [Sterility Assurance Validation Associate](https://job-boards.greenhouse.io/simtrabps/jobs/5286240007) — Bloomington, Indiana, United States
 - [Warehouse Coordinator (1st Shift)](https://job-boards.greenhouse.io/simtrabps/jobs/5286341007) — Bloomington, Indiana, United States
 
-## South Texas Spine Hospital
-- [Full Time RN - Surgical services/OR](https://job-boards.greenhouse.io/southtexasspinehospital/jobs/4532238009) — San Antonio, Texas, United States
-
-## Spring Fertility
-- [Front Desk Coordinator](https://job-boards.greenhouse.io/springfertility/jobs/4760641005) — Sunnyvale, California
-- [IVF Nurse Coordinator (RN)](https://job-boards.greenhouse.io/springfertility/jobs/4760443005) — Portland, OR
-- [Medical Assistant](https://job-boards.greenhouse.io/springfertility/jobs/4760447005) — Sunnyvale, CA
-- [Medical Assistant/Front Desk Coordinator](https://job-boards.greenhouse.io/springfertility/jobs/4760879005) — Redwood City, CA
-- [Patient Navigator](https://job-boards.greenhouse.io/springfertility/jobs/4760446005) — Oakland, CA
-- [Registered Nurse (Outpatient Surgery Center)](https://job-boards.greenhouse.io/springfertility/jobs/4760877005) — Portland, OR
-
-## Starling Oncology
-- [Front Office Associate Outpatient Oncology Bilingual](https://job-boards.greenhouse.io/theoncologyinstitute/jobs/8223046003) — San Bernardino, California, United States
-- [Hematologist Oncologist SIGN ON BONUS $100,000 Los Angeles & Montebello CA](https://job-boards.greenhouse.io/theoncologyinstitute/jobs/8218480003) — Los Angeles, California, United States
-- [Medical Assistant Outpatient Oncology Bilingual](https://job-boards.greenhouse.io/theoncologyinstitute/jobs/8223051003) — Los Alamitos, California, United States
-- [Medical Assistant Outpatient Oncology Bilingual](https://job-boards.greenhouse.io/theoncologyinstitute/jobs/8223049003) — San Gabriel, California, United States
-- [Nurse Practitioner or Physician Assistant Oncology Downtown LA](https://job-boards.greenhouse.io/theoncologyinstitute/jobs/8221071003) — Los Angeles, California, United States
-
-## Stoke Therapeutics
-- [Associate Director, Biostatistics](https://www.stoketherapeutics.com/careers/job-opportunities/?gh_jid=4733611006) — Bedford, Massachusetts, United States
-- [Manager, Regulatory Affairs, CMC](https://www.stoketherapeutics.com/careers/job-opportunities/?gh_jid=4733613006) — Bedford, Massachusetts, United States
-- [Vice President, Translational Cell Biology](https://www.stoketherapeutics.com/careers/job-opportunities/?gh_jid=4733614006) — Bedford, Massachusetts, United States
-
 ## Streck
 - [Alliance Manager](https://jobs.lever.co/streck/5315fe10-35ce-4a77-ba30-ebf1131a6334) — La Vista, Nebraska
 - [Senior Product Manager - Molecular Innovations](https://jobs.lever.co/streck/423493e6-4510-4883-bc19-042353cdc68a) — La Vista, Nebraska
-
-## Strive Pharmacy
-- [Facility Development Coordinator](https://job-boards.greenhouse.io/strivepharmacy/jobs/5317273007) — Remote
-- [Senior Territory Sales Manager (Fort Lauderdale)](https://job-boards.greenhouse.io/strivepharmacy/jobs/5302523007) — Remote
 
 ## Tarsus Pharmaceuticals
 - [Clinical Trial Associate II](https://tarsusrx.com/careers/apply/?gh_jid=6257286004) — Irvine, California, United States
@@ -966,40 +1061,11 @@
 ## Treeline Biosciences
 - [Scientist / Senior Scientist, Biophysics](https://job-boards.greenhouse.io/treelinebiosciences/jobs/6281286004) — Watertown, Massachusetts, United States
 
-## UniQure Biopharma
-- [Associate Director, Statistical Programming](https://www.uniqure.com/culture-careers/job-opportunities?utm_source=forethought-chat&gh_jid=5058573101) — US - Lexington
-- [Regulatory Operations Systems Manage](https://www.uniqure.com/culture-careers/job-opportunities?utm_source=forethought-chat&gh_jid=5057545101) — US - Lexington
-
 ## Vaxcyte
 - [Associate Scientist II, Critical Reagent Management](https://boards.greenhouse.io/vaxcyte/jobs/5499227008?gh_jid=5499227008) — San Carlos, California, United States
 
-## Veeva Systems
-- [Master Class - Business Consultant - Life Sciences Consulting](https://jobs.lever.co/veeva/cb1d8f67-a813-4f96-9df9-c295cd1aebe9) — Massachusetts - Boston
-
 ## Vera Therapeutics, Inc.
 - [Rare Disease Sales Specialist (Long Island/Queens)](https://job-boards.greenhouse.io/veratherapeuticsinc/jobs/4534778009) — Remote
-
-## Welcome to the Tarsanet Internal Career Center!
-- [Director, Evidence Generation](https://job-boards.greenhouse.io/itcss/jobs/6280474004) — Irvine, California, United States
-
-## West Cancer Center
-- [Certified or Board Eligible Medical Physicist - Full Time - Germantown, TN](https://job-boards.greenhouse.io/westcancercenter/jobs/8971828002) — Germantown, TN
-- [Chemotherapy Prep Tech - PRN - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971820002) — Germantown, TN
-- [Chemotherapy Prep Tech- Float - Full Time - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971819002) — Germantown, TN
-- [CT Technologist - PRN - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971821002) — Germantown, TN
-- [Data Coordinator - Full Time - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971822002) — Germantown, TN
-- [Medical Assistant - Full Time - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971825002) — Germantown, TN
-- [Patient Access Coordinator - Full Time - Paris](https://job-boards.greenhouse.io/westcancercenter/jobs/8942640002) — Paris, TN
-- [Registered Nurse - Interventional Radiology - PRN - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971823002) — Germantown, TN
-- [Revenue Cycle Manager - Full Time - Germantown, TN](https://job-boards.greenhouse.io/westcancercenter/jobs/8971829002) — Germantown, TN
-- [Specialty Rx Certified Pharmacy Technician - Full Time - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971830002) — Germantown, TN
-- [Ultrasound Tech - Full Time - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971831002) — Germantown, TN
-- [Ultrasound Tech - Part Time & PRN - Wolf River](https://job-boards.greenhouse.io/westcancercenter/jobs/8971832002) — Germantown, TN
-
-## Zenas BioPharma
-- [Director, Patient & Nurse Marketing, Obexelimab](https://zenasbio.com/job-opening/?gh_jid=6280650004) — Waltham, MA
-- [Senior Director, Commercial Systems](https://zenasbio.com/job-opening/?gh_jid=6280648004) — Waltham, MA
-- [Senior Director, Corporate Communications](https://zenasbio.com/job-opening/?gh_jid=6280655004) — Waltham, MA
 
 ## Zymeworks
 - [Clinical Contracts & Budgets Specialist (12-month contract)](https://ats.rippling.com/zymeworks-careers/jobs/66fcd215-1179-4726-b138-c5f045781813) — Swords, Ireland; Bellevue, WA
