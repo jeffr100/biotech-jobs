@@ -60,6 +60,8 @@ def make(folder, page, nav, title, description, h1, lede):
     swap('<a class="brand" href="./">', '<a class="brand" href="../">')
     swap('<a class="nav" href="startups/" id="otherpage">Startup jobs</a><a class="nav" href="all/" id="allpage">All US jobs</a>'
          '<a class="nav" href="https://internships.myjobspotter.com/" id="internpage">Internships</a>', nav)
+    if page.get("brand_name"):
+        swap('<i aria-hidden="true"></i>Biotech &amp; Genomics Jobs</a>', f'<i aria-hidden="true"></i>{page["brand_name"]}</a>')
     if page.get("home"):   # served on its own address: say so to search engines, and send visitors there
         swap("<title>", f'<link rel="canonical" href="{page["home"]}">\n<script>if(/(^|\\.)myjobspotter\\.com$/.test(location.hostname)'
              f'&&location.origin+"/"!=={json.dumps(page["home"])})location.replace({json.dumps(page["home"])}+location.search+location.hash)</script>\n<title>')
@@ -91,7 +93,7 @@ make("all", {"startups": True, "sharded": True, "data": "../data/site.json", "in
      "field, posted in the past month and checked every day, including many that never reach LinkedIn or Indeed. Pick a state, or type a "
      "town or ZIP code, to see the jobs there.")
 make("internships", {"startups": True, "data": "../data/site-internships.json", "fields": ALL_FIELDS,
-                     "home": "https://internships.myjobspotter.com/",
+                     "home": "https://internships.myjobspotter.com/", "brand_name": "My Job Spotter Internships",
                      "alerts": {"form": "https://mail.myjobspotter.com/alert", "filtersField": "INTERN_ALERT",
                                 "freqField": "INTERN_ALERT_FREQ"}},
      '<a class="nav" href="https://myjobspotter.com/" id="otherpage">Biotech jobs</a>'
