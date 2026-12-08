@@ -31,7 +31,7 @@ export default {
     };
     const item = {
       at: new Date().toISOString(),
-      from: h("From") || message.from,
+      from: cleanFrom(h("From") || message.from),
       to: message.to,
       subject: h("Subject") || "(no subject)",
       snippet: snippet(raw).slice(0, 400),
@@ -206,12 +206,31 @@ function snippet(raw) {
     const i = raw.search(/\r?\n\r?\n/);
     headers = raw.slice(0, i);
     part = i >= 0 ? raw.slice(i) : "";
-    if (/Content-Type:\s*text\/html/i.test(headers)) part = part.replace(/<style[\s\S]*?<\/style>/gi, "").replace(/<[^>]+>/g, " ");
+    if (/Content-Type:\s*text\/html/i.test(headers)) part = htmlText(part);
   }
   let text = part;
   try {
     if (/Content-Transfer-Encoding:\s*base64/i.test(headers)) text = new TextDecoder().decode(Uint8Array.from(atob(part.replace(/\s+/g, "")), (c) => c.charCodeAt(0)));
     else if (/Content-Transfer-Encoding:\s*quoted-printable/i.test(headers)) text = new TextDecoder().decode(qpBytes(part));
   } catch (e) { /* keep as is */ }
-  return text.replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
+  if (/<(p|div|td|br|h\d|a)\b/i.test(text)) text = htmlText(text);   // an HTML-only message
+  // one line: paragraphs, headings and buttons separated by " · " instead of running together
+  return entities(text).replace(/[ \t\r\n\f\v]+/g, " ").split(/\u2029/).map((x) => x.trim()).filter(Boolean).join(" · ");
+}
+function htmlText(h) {
+  return h.replace(/<(style|script|head)[\s\S]*?<\/\1>/gi, "")
+    .replace(/<\/?(p|div|tr|td|th|li|ul|ol|table|h\d|br|a|hr)\b[^>]*>/gi, "\u2029")
+    .replace(/<[^>]+>/g, " ");
+}
+function entities(t) {
+  const named = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", rsquo: "’", lsquo: "‘",
+                  rdquo: "”", ldquo: "“", ndash: "–", mdash: "—", hellip: "…", middot: "·" };
+  return t.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => {
+    if (e[0] === "#") { const n = e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10);
+      try { return String.fromCodePoint(n); } catch (x) { return m; } }
+    return named[e.toLowerCase()] ?? m;
+  });
+}
+function cleanFrom(f) {   // "My Job Spotter" <jobs@…>  ->  My Job Spotter <jobs@…>
+  return String(f || "").replace(/^"(.*)"(\s*<)/, "$1$2");
 }
