@@ -1,0 +1,183 @@
+// My Job Spotter mail helper (Cloudflare Worker)
+//
+// 1. Mail to jobs@myjobspotter.com (Cloudflare Email Routing -> this Worker) is saved for a day.
+// 2. Once a day, Brevo emails one summary of that mail to DIGEST_TO (nothing is sent on days with no mail).
+// 3. POST /alert takes a job-alert sign-up from the websites (same fields the Brevo form took:
+//    EMAIL plus BIO_ALERT / BIO_ALERT_FREQ, or IL_ALERT / IL_ALERT_FREQ) and asks Brevo to send a
+//    confirm-your-email message; the contact joins the alert list only after confirming.
+//
+// Settings: BREVO_API_KEY (secret), DIGEST_TO, DOI_TEMPLATE, SENDER_EMAIL, SENDER_NAME, KV binding MAIL.
+
+const SITES = {
+  BIO_ALERT: { freq: "BIO_ALERT_FREQ", list: 12, home: "https://myjobspotter.com/" },
+  IL_ALERT: { freq: "IL_ALERT_FREQ", list: 13, home: "https://il.myjobspotter.com/" },
+};
+const ORIGINS = ["https://myjobspotter.com", "https://www.myjobspotter.com", "https://il.myjobspotter.com",
+                 "https://jeffr100.github.io"];
+const FREQS = ["daily", "weekly", "monthly"];
+const KEEP_DAYS = 14;   // mail not yet summarised is kept at most this long
+
+export default {
+  async email(message, env, ctx) {
+    let raw = "";
+    try { raw = await new Response(message.raw).text(); } catch (e) { raw = ""; }
+    const head = raw.split(/\r?\n\r?\n/)[0] || "";
+    const h = (name) => {
+      const m = head.match(new RegExp("^" + name + ":[ \\t]*([^\\r\\n]*(?:\\r?\\n[ \\t][^\\r\\n]*)*)", "im"));
+      return m ? decodeWords(m[1].replace(/\r?\n[ \t]+/g, " ").trim()) : "";
+    };
+    const item = {
+      at: new Date().toISOString(),
+      from: h("From") || message.from,
+      to: message.to,
+      subject: h("Subject") || "(no subject)",
+      snippet: snippet(raw).slice(0, 400),
+      size: message.rawSize,
+    };
+    const key = "m:" + item.at + ":" + Math.random().toString(36).slice(2, 8);
+    await env.MAIL.put(key, JSON.stringify(item), { expirationTtl: KEEP_DAYS * 86400 });
+  },
+
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(sendDigest(env));
+  },
+
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    const origin = request.headers.get("Origin") || "";
+    const cors = {
+      "Access-Control-Allow-Origin": ORIGINS.includes(origin) ? origin : ORIGINS[0],
+      "Access-Control-Allow-Methods": "POST, OPTIONS",
+      "Access-Control-Allow-Headers": "Content-Type",
+      "Vary": "Origin",
+    };
+    if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+    if (url.pathname === "/alert" && request.method === "POST") {
+      const r = await alertSignup(request, env);
+      return new Response(JSON.stringify(r.body), { status: r.status, headers: { ...cors, "Content-Type": "application/json" } });
+    }
+    if (url.pathname === "/health") {
+      const n = (await env.MAIL.list({ prefix: "m:" })).keys.length;
+      return new Response(JSON.stringify({ ok: true, waiting: n, key: !!env.BREVO_API_KEY }), { headers: { "Content-Type": "application/json" } });
+    }
+    return new Response("My Job Spotter mail helper", { status: 404 });
+  },
+};
+
+async function alertSignup(request, env) {
+  let f;
+  try {
+    const ct = request.headers.get("Content-Type") || "";
+    if (ct.includes("application/json")) f = new Map(Object.entries(await request.json()));
+    else f = await request.formData();
+  } catch (e) { return { status: 400, body: { ok: false, error: "unreadable form" } }; }
+  const get = (k) => String(f.get(k) || "").trim();
+  if (get("email_address_check")) return { status: 200, body: { ok: true } };   // a bot filled the hidden field
+  const email = get("EMAIL").toLowerCase();
+  if (!/^[^\s@]{1,64}@[^\s@]{1,190}\.[a-z]{2,}$/i.test(email)) return { status: 400, body: { ok: false, error: "email" } };
+  const attr = Object.keys(SITES).find((k) => f.get(k) !== null && f.get(k) !== undefined);
+  if (!attr) return { status: 400, body: { ok: false, error: "which site" } };
+  const site = SITES[attr];
+  const filters = get(attr).slice(0, 900);
+  let freq = get(site.freq).toLowerCase();
+  if (!FREQS.includes(freq)) freq = "daily";
+  if (!env.BREVO_API_KEY) return { status: 503, body: { ok: false, error: "not set up yet" } };
+  const res = await fetch("https://api.brevo.com/v3/contacts/doubleOptinConfirmation", {
+    method: "POST",
+    headers: { "api-key": env.BREVO_API_KEY, "Content-Type": "application/json", "Accept": "application/json" },
+    body: JSON.stringify({
+      email,
+      attributes: { [attr]: filters, [site.freq]: freq },
+      includeListIds: [site.list],
+      templateId: Number(env.DOI_TEMPLATE),
+      redirectionUrl: site.home + "?alerts=confirmed",
+    }),
+  });
+  if (res.ok) return { status: 200, body: { ok: true } };
+  const t = await res.text();
+  console.log("brevo alert signup failed", res.status, t.slice(0, 300));
+  return { status: 502, body: { ok: false, error: "brevo " + res.status } };
+}
+
+async function sendDigest(env) {
+  const keys = [];
+  let cursor;
+  do {
+    const page = await env.MAIL.list({ prefix: "m:", cursor });
+    keys.push(...page.keys.map((k) => k.name));
+    cursor = page.list_complete ? undefined : page.cursor;
+  } while (cursor);
+  if (!keys.length) return;
+  const items = [];
+  for (const k of keys.sort()) {
+    const v = await env.MAIL.get(k);
+    if (v) items.push(JSON.parse(v));
+  }
+  if (!items.length) return;
+  const esc = (s) => String(s || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const when = (iso) => new Date(iso).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+  const rows = items.map((m) => `<tr><td style="padding:10px 0;border-bottom:1px solid #e3e8ec;font-size:14px;line-height:20px">
+      <div style="color:#5b6b78;font-size:12px">${esc(when(m.at))} &middot; to ${esc(m.to)}</div>
+      <div><b>${esc(m.subject)}</b></div>
+      <div>From: ${esc(m.from)}</div>
+      <div style="color:#3d4b57">${esc(m.snippet)}</div></td></tr>`).join("");
+  const html = `<!DOCTYPE html><html><body style="margin:0;padding:16px;font-family:Arial,Helvetica,sans-serif;color:#1d2a35">
+    <p style="font-size:16px">${items.length} message${items.length === 1 ? "" : "s"} came to jobs@myjobspotter.com since the last summary.</p>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px">${rows}</table>
+    <p style="font-size:12px;color:#5b6b78">Only a short preview is kept, for up to ${KEEP_DAYS} days. Nothing was forwarded.</p></body></html>`;
+  const res = await fetch("https://api.brevo.com/v3/smtp/email", {
+    method: "POST",
+    headers: { "api-key": env.BREVO_API_KEY, "Content-Type": "application/json", "Accept": "application/json" },
+    body: JSON.stringify({
+      sender: { email: env.SENDER_EMAIL, name: env.SENDER_NAME },
+      to: [{ email: env.DIGEST_TO }],
+      subject: `jobs@myjobspotter.com: ${items.length} message${items.length === 1 ? "" : "s"}`,
+      htmlContent: html,
+      tags: ["jobs-inbox-digest"],
+    }),
+  });
+  if (!res.ok) { console.log("digest send failed", res.status, (await res.text()).slice(0, 300)); return; }
+  for (const k of keys) await env.MAIL.delete(k);
+}
+
+// ---- small mail helpers ----
+function decodeWords(s) {
+  return s.replace(/=\?([^?]+)\?([bqBQ])\?([^?]*)\?=/g, (all, cs, enc, txt) => {
+    try {
+      const bytes = enc.toUpperCase() === "B"
+        ? Uint8Array.from(atob(txt), (c) => c.charCodeAt(0))
+        : qpBytes(txt.replace(/_/g, " "));
+      return new TextDecoder(cs.toLowerCase()).decode(bytes);
+    } catch (e) { return all; }
+  });
+}
+function qpBytes(s) {
+  const out = [];
+  s = s.replace(/=\r?\n/g, "");
+  for (let i = 0; i < s.length; i++) {
+    if (s[i] === "=" && /^[0-9A-F]{2}$/i.test(s.substr(i + 1, 2))) { out.push(parseInt(s.substr(i + 1, 2), 16)); i += 2; }
+    else out.push(s.charCodeAt(i) & 255);
+  }
+  return new Uint8Array(out);
+}
+function snippet(raw) {
+  // the first text/plain part (or the body of a simple message), decoded, as one line
+  let part = raw, headers = "";
+  const m = raw.match(/Content-Type:\s*text\/plain[\s\S]*?\r?\n\r?\n([\s\S]*?)(?:\r?\n--|$)/i);
+  if (m) {
+    const start = raw.lastIndexOf("Content-Type", raw.indexOf(m[0]) + 12);
+    headers = raw.slice(start, raw.indexOf(m[1], start));
+    part = m[1];
+  } else {
+    const i = raw.search(/\r?\n\r?\n/);
+    headers = raw.slice(0, i);
+    part = i >= 0 ? raw.slice(i) : "";
+    if (/Content-Type:\s*text\/html/i.test(headers)) part = part.replace(/<style[\s\S]*?<\/style>/gi, "").replace(/<[^>]+>/g, " ");
+  }
+  let text = part;
+  try {
+    if (/Content-Transfer-Encoding:\s*base64/i.test(headers)) text = new TextDecoder().decode(Uint8Array.from(atob(part.replace(/\s+/g, "")), (c) => c.charCodeAt(0)));
+    else if (/Content-Transfer-Encoding:\s*quoted-printable/i.test(headers)) text = new TextDecoder().decode(qpBytes(part));
+  } catch (e) { /* keep as is */ }
+  return text.replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
+}
