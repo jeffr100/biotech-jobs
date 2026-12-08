@@ -1,12 +1,13 @@
 // My Job Spotter mail helper (Cloudflare Worker)
 //
-// 1. Mail to jobs@myjobspotter.com (Cloudflare Email Routing -> this Worker) is saved for a day.
+// 1. Mail to jobs@myjobspotter.com (Cloudflare Email Routing -> this Worker) is passed on to the Brevo
+//    inbox (FORWARD_TO), and a short preview is kept for the daily summary.
 // 2. Once a day, Brevo emails one summary of that mail to DIGEST_TO (nothing is sent on days with no mail).
 // 3. POST /alert takes a job-alert sign-up from the websites (same fields the Brevo form took:
 //    EMAIL plus BIO_ALERT / BIO_ALERT_FREQ, or IL_ALERT / IL_ALERT_FREQ) and asks Brevo to send a
 //    confirm-your-email message; the contact joins the alert list only after confirming.
 //
-// Settings: BREVO_API_KEY (secret), DIGEST_TO, DOI_TEMPLATE, SENDER_EMAIL, SENDER_NAME, KV binding MAIL.
+// Settings: BREVO_API_KEY (secret), DIGEST_TO, FORWARD_TO, DOI_TEMPLATE, SENDER_EMAIL, SENDER_NAME, KV binding MAIL.
 
 const SITES = {
   BIO_ALERT: { freq: "BIO_ALERT_FREQ", list: 12, home: "https://myjobspotter.com/" },
@@ -36,6 +37,8 @@ export default {
     };
     const key = "m:" + item.at + ":" + Math.random().toString(36).slice(2, 8);
     await env.MAIL.put(key, JSON.stringify(item), { expirationTtl: KEEP_DAYS * 86400 });
+    // the full message still goes to the Brevo inbox (a verified Cloudflare destination), to read and reply there
+    if (env.FORWARD_TO) await message.forward(env.FORWARD_TO);
   },
 
   async scheduled(event, env, ctx) {
@@ -124,7 +127,7 @@ async function sendDigest(env) {
   const html = `<!DOCTYPE html><html><body style="margin:0;padding:16px;font-family:Arial,Helvetica,sans-serif;color:#1d2a35">
     <p style="font-size:16px">${items.length} message${items.length === 1 ? "" : "s"} came to jobs@myjobspotter.com since the last summary.</p>
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:640px">${rows}</table>
-    <p style="font-size:12px;color:#5b6b78">Only a short preview is kept, for up to ${KEEP_DAYS} days. Nothing was forwarded.</p></body></html>`;
+    <p style="font-size:12px;color:#5b6b78">The full messages are in your Brevo inbox (Conversations). Previews are kept here for up to ${KEEP_DAYS} days.</p></body></html>`;
   const res = await fetch("https://api.brevo.com/v3/smtp/email", {
     method: "POST",
     headers: { "api-key": env.BREVO_API_KEY, "Content-Type": "application/json", "Accept": "application/json" },
