@@ -83,11 +83,22 @@ async function alertSignup(request, env) {
   const site = SITES[attr];
   const filters = get(attr).slice(0, 900);
   let freq = get(site.freq).toLowerCase();
-  if (!FREQS.includes(freq)) freq = "daily";
   if (!env.BREVO_API_KEY) return { status: 503, body: { ok: false, error: "not set up yet" } };
+  const H = { "api-key": env.BREVO_API_KEY, "Content-Type": "application/json", "Accept": "application/json" };
+  if (filters === "stop" || freq === "off") {
+    // "Stop my alert": clear the saved filters and leave the alert list (no confirmation needed)
+    const res = await fetch("https://api.brevo.com/v3/contacts/" + encodeURIComponent(email), {
+      method: "PUT", headers: H,
+      body: JSON.stringify({ attributes: { [attr]: "stop", [site.freq]: "off" }, unlinkListIds: [site.list] }),
+    });
+    if (res.ok || res.status === 404) return { status: 200, body: { ok: true, stopped: true } };
+    console.log("brevo alert stop failed", res.status, (await res.text()).slice(0, 300));
+    return { status: 502, body: { ok: false, error: "brevo " + res.status } };
+  }
+  if (!FREQS.includes(freq)) freq = "daily";
   const res = await fetch("https://api.brevo.com/v3/contacts/doubleOptinConfirmation", {
     method: "POST",
-    headers: { "api-key": env.BREVO_API_KEY, "Content-Type": "application/json", "Accept": "application/json" },
+    headers: H,
     body: JSON.stringify({
       email,
       attributes: { [attr]: filters, [site.freq]: freq },
