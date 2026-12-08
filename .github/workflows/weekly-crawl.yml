@@ -151,7 +151,13 @@ jobs:
           git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" desc-data
       - name: Write digest and publish to newsletter / WordPress (if configured)
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
-        run: python3 crawler/publish.py
+        env:
+          BREVO_INTERN_ALERT_LIST: ${{ vars.BREVO_INTERN_ALERT_LIST || '16' }}
+        run: |
+          python3 crawler/publish.py
+          # internships (internships.myjobspotter.com): today's list from all three crawls, then its alerts
+          if git fetch -q --depth 1 origin all-data 2>/dev/null; then git show origin/all-data:state.json.gz > data/all-state.json.gz || true; fi
+          python3 crawler/make_internships.py && python3 crawler/make_internships.py --alerts
       - name: Commit updated data
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
         run: |
@@ -190,12 +196,15 @@ jobs:
           fi
           python3 -c "import sys; sys.path.insert(0, 'crawler'); import crawl; crawl.write_site()"
           if [ -f data/startups.json ] && [ ! -f data/site-startups.json ]; then echo "::warning::The startups page has no data this time."; fi
-          python3 crawler/make_startups_page.py   # also writes all/index.html
+          python3 crawler/make_startups_page.py   # also writes all/index.html and internships/index.html
+          # the internships site: every internship from the biotech, startups and All US jobs crawls
+          if [ ! -s data/all-state.json.gz ] && git fetch -q --depth 1 origin all-data 2>/dev/null; then git show origin/all-data:state.json.gz > data/all-state.json.gz || true; fi
+          python3 crawler/make_internships.py
           rm -rf _site && mkdir -p _site/data
           for f in index.html site.config.js ads.txt; do if [ -f "$f" ]; then cp "$f" _site/; fi; done
           cp data/site.json data/places.json data/feed.xml _site/data/
-          for f in data/kw.json data/kw-startups.json; do if [ -f "$f" ]; then cp "$f" _site/data/; fi; done
-          cp -r startups _site/
+          for f in data/kw.json data/kw-startups.json data/kw-internships.json data/site-internships.json; do if [ -f "$f" ]; then cp "$f" _site/data/; fi; done
+          cp -r startups internships _site/
           if [ -d data/zips ]; then cp -r data/zips _site/data/; fi
           if [ -f data/site-startups.json ]; then cp data/site-startups.json _site/data/; fi
           # The All US jobs page: its per-state files live on the all-data branch (see all-jobs.yml).

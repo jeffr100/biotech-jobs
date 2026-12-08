@@ -21,3 +21,8 @@ data/feed.xml
 data/kw*.json
 # full job descriptions: kept on the desc-data branch
 data/desc.json.gz
+# the internships site: rebuilt on every publish
+data/site-internships.json
+data/internship-jobs.json
+data/all-state.json.gz
+internships/sitemap.xml

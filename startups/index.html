@@ -282,7 +282,7 @@ h1{font-size:clamp(26px,3.3vw,40px);max-width:26ch}
   <div class="wrap">
     <div class="top">
       <a class="brand" href="../"><i aria-hidden="true"></i>Biotech &amp; Genomics Jobs</a>
-      <span class="hdr-r"><a class="nav" href="../" id="otherpage">Biotech jobs</a><a class="nav" href="../all/" id="allpage">All US jobs</a><a class="sub" href="#subscribe">Get email updates</a></span>
+      <span class="hdr-r"><a class="nav" href="../" id="otherpage">Biotech jobs</a><a class="nav" href="../all/" id="allpage">All US jobs</a><a class="nav" href="https://internships.myjobspotter.com/" id="internpage">Internships</a><a class="sub" href="#subscribe">Get email updates</a></span>
     </div>
     <h1 id="headline">Jobs at US startups and small companies</h1>
     <p class="lede">Openings from the past month at thousands of startups and small companies, in every field from engineering to sales, read straight from their own job boards and checked every morning. Many never reach LinkedIn or Indeed.</p>
@@ -965,7 +965,7 @@ if(PAGE.data==='data/site.json'&&$('coaz'))$('coaz').hidden=false;   // company 
 $('ftoggle').addEventListener('click',()=>{const b=$('fbox'),open=b.dataset.open!=='true';b.dataset.open=open;$('ftoggle').setAttribute('aria-expanded',open);$('ftoggle').textContent=open?'Hide filters':'Filters'});
 
 /* ---------- email sign-up ---------- */
-const NL=PAGE.startups?{}:(C.newsletter||{});   // email sign-up and alerts are for the biotech list
+const NL=PAGE.alerts?{alerts:PAGE.alerts}:PAGE.startups?{}:(C.newsletter||{});   // email sign-up and alerts are for the biotech list
 function signupTarget(freq){
   if(NL.provider==='brevo'){const u=(NL.brevoForms||{})[freq];return u?{url:u,fields:{EMAIL:null,email_address_check:'',locale:'en'}}:null}
   if(NL.provider==='custom')return NL.action?{url:NL.action,fields:{[NL.emailField||'email']:null,[NL.frequencyField||'tag']:freq}}:null;

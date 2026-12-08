@@ -12,8 +12,10 @@
 const SITES = {
   BIO_ALERT: { freq: "BIO_ALERT_FREQ", list: 12, home: "https://myjobspotter.com/" },
   IL_ALERT: { freq: "IL_ALERT_FREQ", list: 13, home: "https://il.myjobspotter.com/" },
+  INTERN_ALERT: { freq: "INTERN_ALERT_FREQ", list: 16, home: "https://internships.myjobspotter.com/" },
 };
 const ORIGINS = ["https://myjobspotter.com", "https://www.myjobspotter.com", "https://il.myjobspotter.com",
+                 "https://internships.myjobspotter.com",
                  "https://jeffr100.github.io"];
 const FREQS = ["daily", "weekly", "monthly"];
 const KEEP_DAYS = 14;   // mail not yet summarised is kept at most this long
@@ -47,6 +49,7 @@ export default {
 
   async fetch(request, env) {
     const url = new URL(request.url);
+    if (url.hostname === "internships.myjobspotter.com") return internships(request, url);
     const origin = request.headers.get("Origin") || "";
     const cors = {
       "Access-Control-Allow-Origin": ORIGINS.includes(origin) ? origin : ORIGINS[0],
@@ -66,6 +69,23 @@ export default {
     return new Response("My Job Spotter mail helper", { status: 404 });
   },
 };
+
+// internships.myjobspotter.com is the /internships/ page of the main site (GitHub Pages), served under its
+// own name: "/" is that page; everything else (data files, settings, job pages) is the main site's file.
+async function internships(request, url) {
+  if (request.method !== "GET" && request.method !== "HEAD") return new Response("Not allowed", { status: 405 });
+  let path = url.pathname;
+  if (path === "/robots.txt") {
+    return new Response("User-agent: *\nAllow: /\nSitemap: https://internships.myjobspotter.com/sitemap.xml\n",
+                        { headers: { "Content-Type": "text/plain" } });
+  }
+  if (path === "/" || path === "/index.html") path = "/internships/";
+  else if (path === "/sitemap.xml") path = "/internships/sitemap.xml";
+  const res = await fetch("https://myjobspotter.com" + path + url.search, { cf: { cacheTtl: 300, cacheEverything: true } });
+  const out = new Response(res.body, res);
+  out.headers.delete("x-github-request-id");
+  return out;
+}
 
 async function alertSignup(request, env) {
   let f;

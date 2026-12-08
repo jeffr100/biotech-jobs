@@ -58,7 +58,11 @@ def make(folder, page, nav, title, description, h1, lede):
     pre = '<link rel="preload" href="data/site.json" as="fetch" crossorigin="anonymous" id="predata">\n'
     swap(pre, "" if page.get("sharded") else pre.replace('href="data/site.json"', f'href="{page["data"]}"'))
     swap('<a class="brand" href="./">', '<a class="brand" href="../">')
-    swap('<a class="nav" href="startups/" id="otherpage">Startup jobs</a><a class="nav" href="all/" id="allpage">All US jobs</a>', nav)
+    swap('<a class="nav" href="startups/" id="otherpage">Startup jobs</a><a class="nav" href="all/" id="allpage">All US jobs</a>'
+         '<a class="nav" href="https://internships.myjobspotter.com/" id="internpage">Internships</a>', nav)
+    if page.get("home"):   # served on its own address: say so to search engines, and send visitors there
+        swap("<title>", f'<link rel="canonical" href="{page["home"]}">\n<script>if(/(^|\\.)myjobspotter\\.com$/.test(location.hostname)'
+             f'&&location.origin+"/"!=={json.dumps(page["home"])})location.replace({json.dumps(page["home"])}+location.search+location.hash)</script>\n<title>')
     between("<title>", "</title>", f"<title>{title}</title>")
     between('<meta name="description"', ">", f'<meta name="description" content="{description}">')
     between('<h1 id="headline">', "</h1>", f'<h1 id="headline">{h1}</h1>')
@@ -69,7 +73,8 @@ def make(folder, page, nav, title, description, h1, lede):
 
 
 make("startups", {"startups": True, "data": "../data/site-startups.json", "fields": FIELDS},
-     '<a class="nav" href="../" id="otherpage">Biotech jobs</a><a class="nav" href="../all/" id="allpage">All US jobs</a>',
+     '<a class="nav" href="../" id="otherpage">Biotech jobs</a><a class="nav" href="../all/" id="allpage">All US jobs</a>'
+     '<a class="nav" href="https://internships.myjobspotter.com/" id="internpage">Internships</a>',
      "Startup jobs in the US: openings at startups and small companies",
      "Jobs at thousands of US startups and small companies, in every field, read straight from their own job boards and checked every day.",
      "Jobs at US startups and small companies",
@@ -77,10 +82,23 @@ make("startups", {"startups": True, "data": "../data/site-startups.json", "field
      "from their own job boards and checked every morning. Many never reach LinkedIn or Indeed.")
 make("all", {"startups": True, "sharded": True, "data": "../data/site.json", "index": "data/index.json.gz", "shards": "data/",
              "fields": ALL_FIELDS},
-     '<a class="nav" href="../" id="otherpage">Biotech jobs</a><a class="nav" href="../startups/" id="allpage">Startup jobs</a>',
+     '<a class="nav" href="../" id="otherpage">Biotech jobs</a><a class="nav" href="../startups/" id="allpage">Startup jobs</a>'
+     '<a class="nav" href="https://internships.myjobspotter.com/" id="internpage">Internships</a>',
      "All US jobs from the past month, straight from employers' own job boards",
      "US openings posted in the past month on tens of thousands of employers' own job boards, in every field, checked every day. Search by state, town or ZIP code.",
      "Every US job, straight from the employer",
      "Openings read directly from the job boards of tens of thousands of US employers, large and small, in every "
      "field, posted in the past month and checked every day, including many that never reach LinkedIn or Indeed. Pick a state, or type a "
      "town or ZIP code, to see the jobs there.")
+make("internships", {"startups": True, "data": "../data/site-internships.json", "fields": ALL_FIELDS,
+                     "home": "https://internships.myjobspotter.com/",
+                     "alerts": {"form": "https://mail.myjobspotter.com/alert", "filtersField": "INTERN_ALERT",
+                                "freqField": "INTERN_ALERT_FREQ"}},
+     '<a class="nav" href="https://myjobspotter.com/" id="otherpage">Biotech jobs</a>'
+     '<a class="nav" href="https://myjobspotter.com/startups/" id="allpage">Startup jobs</a>'
+     '<a class="nav" href="https://myjobspotter.com/all/" id="internpage">All US jobs</a>',
+     "Internships: summer internships, co-ops and student jobs in the US",
+     "Summer internships, co-ops, apprenticeships and student positions at thousands of US employers, read straight from their own job boards and checked every day.",
+     "Internships, straight from the employer",
+     "Summer internships, co-ops, apprenticeships and other student positions in every field, from thousands of companies, "
+     "labs and startups, read directly from their own job boards and checked every morning. Save a search to get new ones by email.")
