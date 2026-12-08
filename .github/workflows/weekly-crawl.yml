@@ -1,14 +1,10 @@
 name: Job crawl
 on:
   schedule:
-    # Every day at about 6:15 am New York time (both cron lines; the "when" job keeps the one at or
-    # after 6:00 local time). GitHub often starts scheduled runs late and occasionally skips one, so
-    # there are two backups; the check below crawls only once a day. Daily emails; weekly on Mondays,
-    # monthly on the 1st.
-    - cron: "17 10 * * *"     # 6:17 am EDT
-    - cron: "17 11 * * *"     # 6:17 am EST
-    - cron: "47 14 * * *"     # backup
-    - cron: "47 19 * * *"     # backup
+    # Tried every hour; the "when" job below lets the first one at or after 6:00 New York time crawl, and the
+    # rest of the day's tries stop after a few seconds. GitHub often starts scheduled runs hours late or
+    # drops some, and a failed crawl is simply tried again the next hour.
+    - cron: "23 * * * *"
   # Pushing a change to the page or its settings republishes the site straight away (no crawl).
   push:
     branches: [main]
@@ -23,7 +19,6 @@ permissions:
   contents: write
   pages: write
   id-token: write
-concurrency: { group: pages, cancel-in-progress: false }
 jobs:
   # Decides whether a scheduled run should crawl: only at or after 6:00 New York time, and only if
   # today's crawl hasn't happened yet. Runs started by hand always go ahead.
@@ -49,6 +44,7 @@ jobs:
   crawl:
     needs: when
     if: ${{ needs.when.outputs.go == 'true' }}
+    concurrency: { group: pages, cancel-in-progress: false }
     runs-on: ubuntu-latest
     timeout-minutes: 330
     # Each attempt uploads the site under its own name, so re-running a run never leaves
@@ -76,13 +72,13 @@ jobs:
       JOBSPY_MAX_COMPANIES: ${{ vars.JOBSPY_MAX_COMPANIES || secrets.JOBSPY_MAX_COMPANIES }}
       # Optional: newsletter / blog destinations
       BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
-      BREVO_SENDER_EMAIL: ${{ vars.BREVO_SENDER_EMAIL }}
-      BREVO_SENDER_NAME: ${{ vars.BREVO_SENDER_NAME }}
-      BREVO_LIST_DAILY: ${{ vars.BREVO_LIST_DAILY }}
-      BREVO_LIST_WEEKLY: ${{ vars.BREVO_LIST_WEEKLY }}
-      BREVO_LIST_MONTHLY: ${{ vars.BREVO_LIST_MONTHLY }}
-      BREVO_SEND: ${{ vars.BREVO_SEND }}
-      BREVO_ALERT_LIST: ${{ vars.BREVO_ALERT_LIST }}
+      BREVO_SENDER_EMAIL: ${{ vars.BREVO_SENDER_EMAIL || 'jobs@myjobspotter.com' }}
+      BREVO_SENDER_NAME: ${{ vars.BREVO_SENDER_NAME || 'My Job Spotter' }}
+      BREVO_LIST_DAILY: ${{ vars.BREVO_LIST_DAILY || '6' }}
+      BREVO_LIST_WEEKLY: ${{ vars.BREVO_LIST_WEEKLY || '7' }}
+      BREVO_LIST_MONTHLY: ${{ vars.BREVO_LIST_MONTHLY || '8' }}
+      BREVO_SEND: ${{ vars.BREVO_SEND || '1' }}
+      BREVO_ALERT_LIST: ${{ vars.BREVO_ALERT_LIST || '12' }}
       ALERT_ATTR: ${{ vars.ALERT_ATTR }}
       ALERT_MAX: ${{ vars.ALERT_MAX }}
       BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
@@ -94,6 +90,12 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with: { ref: "${{ github.event.repository.default_branch }}" }   # the latest data, not the commit the run started from
+      - name: Site address (the custom domain from Settings > Pages, if one is set)
+        if: ${{ !vars.SITE_URL }}
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          cname=$(gh api "repos/${{ github.repository }}/pages" --jq '.cname // empty' 2>/dev/null || true)
+          if [ -n "$cname" ]; then echo "SITE_URL=https://$cname/" >> "$GITHUB_ENV"; echo "site address: https://$cname/"; fi
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - name: Install JobSpy (only used when JOBSEARCH_PROVIDER is jobspy)
@@ -108,7 +110,14 @@ jobs:
           fi
       - name: Crawl job boards (US jobs only)
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
-        run: python3 crawler/crawl.py
+        run: |
+          set -o pipefail
+          if ! python3 crawler/crawl.py 2>&1 | tee crawl.log; then
+            # the last lines of the error, as a note on the run that can be read without signing in
+            msg=$(tail -n 25 crawl.log | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')
+            echo "::error title=Crawl failed::${msg}"
+            exit 1
+          fi
       # The startups crawl's state (every job with its first-seen date) is big and changes daily, so it
       # lives on the "startups-data" branch, replaced each run, not in the main branch's history.
       - name: Startup jobs from the startups-data branch

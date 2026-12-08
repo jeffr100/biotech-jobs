@@ -1055,11 +1055,24 @@ def main():
         out_companies[name] = entry
 
     import keywords
-    keywords.build(out_companies)   # search words and requirements from this run's job descriptions
-    slim_old(out_companies)
-    if a.list == "main":
-        # the descriptions themselves, for the job pages (kept on the desc-data branch, not in this history)
-        print(f"descriptions saved for {keywords.save_descriptions(os.path.join(DATA, 'desc.json.gz'), out_companies):,} jobs")
+    # The extras below never stop a crawl: if one fails, the jobs are still saved and published.
+    try:
+        keywords.build(out_companies)   # search words and requirements from this run's job descriptions
+    except Exception as e:
+        print(f"::warning::search words skipped: {type(e).__name__}: {e}")
+    for c in out_companies.values():    # descriptions are never saved in jobs.json
+        for j in c.get("jobs", []):
+            j.pop("_d", None)
+    try:
+        slim_old(out_companies)
+    except Exception as e:
+        print(f"::warning::old jobs not shortened: {type(e).__name__}: {e}")
+    try:
+        if a.list == "main":
+            # the descriptions themselves, for the job pages (kept on the desc-data branch, not in this history)
+            print(f"descriptions saved for {keywords.save_descriptions(os.path.join(DATA, 'desc.json.gz'), out_companies):,} jobs")
+    except Exception as e:
+        print(f"::warning::descriptions not saved: {type(e).__name__}: {e}")
     total = sum(len(v["jobs"]) for v in out_companies.values())
     json.dump(nan_safe({"generated": today, "total_jobs": total, "companies": out_companies}),
               open(jobs_path, "w"), indent=0, ensure_ascii=False)
