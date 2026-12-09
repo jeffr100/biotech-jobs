@@ -18,6 +18,9 @@ const ORIGINS = ["https://myjobspotter.com", "https://www.myjobspotter.com", "ht
                  "https://internships.myjobspotter.com",
                  "https://jeffr100.github.io"];
 const FREQS = ["daily", "weekly", "monthly"];
+// Newsletter lists anyone may join (Brevo list id -> the site that offers it)
+const DIGEST_LISTS = { 6: "https://myjobspotter.com/", 7: "https://myjobspotter.com/", 8: "https://myjobspotter.com/",
+                       9: "https://il.myjobspotter.com/", 10: "https://il.myjobspotter.com/", 11: "https://il.myjobspotter.com/" };
 const KEEP_DAYS = 14;   // mail not yet summarised is kept at most this long
 
 export default {
@@ -59,6 +62,10 @@ export default {
       "Vary": "Origin",
     };
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
+    if (url.pathname === "/subscribe" && request.method === "POST") {
+      const r = await digestSignup(request, env, url);
+      return new Response(JSON.stringify(r.body), { status: r.status, headers: { ...cors, "Content-Type": "application/json" } });
+    }
     if (url.pathname === "/alert" && request.method === "POST") {
       const r = await alertSignup(request, env);
       return new Response(JSON.stringify(r.body), { status: r.status, headers: { ...cors, "Content-Type": "application/json" } });
@@ -89,6 +96,27 @@ async function internships(request, url) {
   // browsers keep a copy for 5 minutes at most (Cloudflare would otherwise say 4 hours), so updates show quickly
   out.headers.set("Cache-Control", "public, max-age=300");
   return out;
+}
+
+// Daily/weekly/monthly digests: POST /subscribe?list=<id> with EMAIL. Brevo sends a confirm-your-email
+// message (template DIGEST_TEMPLATE); the address joins the list only after it is confirmed.
+async function digestSignup(request, env, url) {
+  const list = Number(url.searchParams.get("list"));
+  if (!DIGEST_LISTS[list]) return { status: 400, body: { ok: false, error: "list" } };
+  let f;
+  try { f = await request.formData(); } catch (e) { return { status: 400, body: { ok: false, error: "unreadable form" } }; }
+  if (String(f.get("email_address_check") || "")) return { status: 200, body: { ok: true } };
+  const email = String(f.get("EMAIL") || "").trim().toLowerCase();
+  if (!/^[^\s@]{1,64}@[^\s@]{1,190}\.[a-z]{2,}$/i.test(email)) return { status: 400, body: { ok: false, error: "email" } };
+  if (!env.BREVO_API_KEY) return { status: 503, body: { ok: false, error: "not set up yet" } };
+  const res = await fetch("https://api.brevo.com/v3/contacts/doubleOptinConfirmation", {
+    method: "POST", headers: { "api-key": env.BREVO_API_KEY, "Content-Type": "application/json", "Accept": "application/json" },
+    body: JSON.stringify({ email, includeListIds: [list], templateId: Number(env.DIGEST_TEMPLATE || env.DOI_TEMPLATE),
+                           redirectionUrl: DIGEST_LISTS[list] + "?subscribed=1" }),
+  });
+  if (res.ok) return { status: 200, body: { ok: true } };
+  console.log("brevo digest signup failed", res.status, (await res.text()).slice(0, 300));
+  return { status: 502, body: { ok: false, error: "brevo " + res.status } };
 }
 
 async function alertSignup(request, env) {
