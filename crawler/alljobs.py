@@ -79,13 +79,24 @@ def load_cos():
             if c["name"].lower() not in names:   # a company already listed keeps its board
                 names.add(c["name"].lower())
                 cos.append(c)
+    # employers read only for their internships (data/allcos-interns.json: boards from public lists of
+    # employer job boards); their other jobs are not kept and they are not listed on the All US jobs page
+    interns = os.path.join(DATA, "allcos-interns.json")
+    if os.path.exists(interns):
+        names = {c["name"].lower() for c in cos}
+        for c in read_json(interns) or []:
+            if c["name"].lower() not in names:
+                names.add(c["name"].lower())
+                cos.append(dict(c, intern_only=True))
     return cos
 
 
 def crawl_slice(shard, of, out, workers):
     crawl.SEARCH_ALLOWED = set()   # no LinkedIn/Indeed searches here
     cos = [c for c in load_cos() if slice_of(c["ats"], of) == shard]
-    print(f"slice {shard} of {of}: {len(cos)} employers")
+    only = {c["name"] for c in cos if c.get("intern_only")}
+    import make_internships
+    print(f"slice {shard} of {of}: {len(cos)} employers ({len(only)} read for internships only)")
     res, errors, failed = {}, 0, []
     with ThreadPoolExecutor(max_workers=workers) as ex:
         for i, (name, jobs, err) in enumerate(ex.map(crawl.crawl_company, cos), 1):
@@ -93,6 +104,8 @@ def crawl_slice(shard, of, out, workers):
                 errors += 1
                 failed.append(name)
             elif jobs:
+                if name in only:
+                    jobs = [j for j in jobs if make_internships.is_internship(j)]
                 for j in jobs:   # requirements (degree, years, visa, clearance) from the description, when read
                     if j.get("_d"):
                         j.update(keywords.requirements(j.pop("_d")))
@@ -160,7 +173,7 @@ def build(parts_dir, state_in, site_dir, state_out):
     for age in [MAX_AGE_DAYS] + [d for d in (21, 14, 7) if d < MAX_AGE_DAYS]:
         if age != MAX_AGE_DAYS:
             print(f"site files are {size:.0f} MB, over {MAX_SITE_MB:.0f} MB: keeping only jobs from the past {age} days")
-        kept = _newer_than(now, age)
+        kept = {n: v for n, v in _newer_than(now, age).items() if not by_name.get(n, {}).get("intern_only")}
         print(f"jobs from the past {age} days: {sum(map(len, kept.values())):,} of {sum(map(len, now.values())):,}")
         size = write_site_files(kept, by_name, allcos, first_run, changes, site_dir)
         if size <= MAX_SITE_MB:
