@@ -18,7 +18,7 @@ jobs:
       have: ${{ steps.c.outputs.have }}
     steps:
       - uses: actions/checkout@v5
-        with: { sparse-checkout: data/allcos.json, sparse-checkout-cone-mode: false }
+        with: { sparse-checkout: "data/allcos.json\ndata/allcos-extra.json", sparse-checkout-cone-mode: false }
       - id: c
         run: |
           if [ -s data/allcos.json ]; then echo "have=true" >> "$GITHUB_OUTPUT"

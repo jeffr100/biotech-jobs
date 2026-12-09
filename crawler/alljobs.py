@@ -68,9 +68,23 @@ def write_json(path, obj):
 
 # ---------- 1. crawl one slice ----------
 
+def load_cos():
+    """data/allcos.json (rebuilt monthly by startups.py) plus data/allcos-extra.json: employers found in the
+    public internship and new-grad lists, read from their own job boards like every other employer."""
+    cos = read_json(os.path.join(DATA, "allcos.json")) or []
+    extra = os.path.join(DATA, "allcos-extra.json")
+    if os.path.exists(extra):
+        names = {c["name"].lower() for c in cos}
+        for c in read_json(extra) or []:
+            if c["name"].lower() not in names:   # a company already listed keeps its board
+                names.add(c["name"].lower())
+                cos.append(c)
+    return cos
+
+
 def crawl_slice(shard, of, out, workers):
     crawl.SEARCH_ALLOWED = set()   # no LinkedIn/Indeed searches here
-    cos = [c for c in read_json(os.path.join(DATA, "allcos.json")) if slice_of(c["ats"], of) == shard]
+    cos = [c for c in load_cos() if slice_of(c["ats"], of) == shard]
     print(f"slice {shard} of {of}: {len(cos)} employers")
     res, errors, failed = {}, 0, []
     with ThreadPoolExecutor(max_workers=workers) as ex:
@@ -106,7 +120,7 @@ def regions(j, recs):
 
 
 def build(parts_dir, state_in, site_dir, state_out):
-    allcos = read_json(os.path.join(DATA, "allcos.json"))
+    allcos = load_cos()
     by_name = {c["name"]: c for c in allcos}
     parts = [read_json(p) for p in sorted(glob.glob(os.path.join(parts_dir, "**", "*.json.gz"), recursive=True))]
     of = parts[0]["of"] if parts else 12
