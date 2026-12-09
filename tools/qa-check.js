@@ -12,7 +12,7 @@ window.__qa = 'running';
   const cards = () => [...document.querySelectorAll('#rows article.job')];
   const setQ = async v => { const q = $('q'); q.value = v; q.dispatchEvent(new Event('input', { bubbles: true })); await sleep(900); return count(); };
   const click = async el => { el.click(); await sleep(700); };
-  const host = location.hostname, today = new Date().toISOString().slice(0, 10);
+  const H0 = location.hash, host = location.hostname, today = new Date().toISOString().slice(0, 10);
 
   // 1. page loads with jobs
   for (let i = 0; i < 30 && !cards().length; i++) await sleep(500);
@@ -68,7 +68,7 @@ window.__qa = 'running';
   await setQ(word); const h = location.hash, n1 = count(); await setQ('');
   location.hash = h; window.dispatchEvent(new HashChangeEvent('hashchange')); await sleep(1200);
   ok('16 shared link restores the search', count() === n1, `${count()} vs ${n1}`);
-  location.hash = ''; window.dispatchEvent(new HashChangeEvent('hashchange')); await sleep(1000);
+  location.hash = H0; window.dispatchEvent(new HashChangeEvent('hashchange')); await sleep(1500);
   // 17. job links
   const links = cards().slice(0, 25).map(c => c.querySelector('h4 a'));
   ok('17 job links open employer pages safely', links.length && links.every(a => /^https?:\/\//.test(a.href) && a.target === '_blank' && /noopener/.test(a.rel)), links[0]?.href);
