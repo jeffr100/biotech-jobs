@@ -128,7 +128,11 @@ def careers_url(ats):
             "workable": f"https://apply.workable.com/{s}/", "bamboohr": f"https://{s}.bamboohr.com/careers",
             "recruitee": f"https://{s}.recruitee.com/", "breezy": f"https://{s}.breezy.hr/",
             "rippling": f"https://ats.rippling.com/{s}/jobs", "gem": f"https://jobs.gem.com/{s}",
-            "workday": f"https://{ats.get('host')}/en-US/{ats.get('site')}"}[p]
+            "workday": f"https://{ats.get('host')}/en-US/{ats.get('site')}",
+            "icims": f"https://{s if '.' in s else s + '.icims.com'}/jobs/search",
+            "oracle": "https://{}/hcmUI/CandidateExperience/en/sites/{}/jobs".format(*(s.partition('/')[::2])),
+            "pinpoint": f"https://{s}.pinpointhq.com/", "personio": f"https://{s}.jobs.personio.com/",
+            "teamtailor": f"https://{s}.teamtailor.com/jobs", "comeet": ""}.get(p, "")   # unknown: no link
 
 
 # Links to readable job boards as they appear on companies' own careers pages.
