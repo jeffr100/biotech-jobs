@@ -44,7 +44,8 @@ export default {
   },
 
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(sendDigest(env));
+    if (event.cron === "17 12 * * *") ctx.waitUntil(sendDigest(env));
+    else ctx.waitUntil(startCrawls(env, event.cron));
   },
 
   async fetch(request, env) {
@@ -64,7 +65,7 @@ export default {
     }
     if (url.pathname === "/health") {
       const n = (await env.MAIL.list({ prefix: "m:" })).keys.length;
-      return new Response(JSON.stringify({ ok: true, waiting: n, key: !!env.BREVO_API_KEY }), { headers: { "Content-Type": "application/json" } });
+      return new Response(JSON.stringify({ ok: true, waiting: n, key: !!env.BREVO_API_KEY, crawlStarter: !!env.GH_DISPATCH_TOKEN }), { headers: { "Content-Type": "application/json" } });
     }
     return new Response("My Job Spotter mail helper", { status: 404 });
   },
@@ -133,6 +134,26 @@ async function alertSignup(request, env) {
   const t = await res.text();
   console.log("brevo alert signup failed", res.status, t.slice(0, 300));
   return { status: 502, body: { ok: false, error: "brevo " + res.status } };
+}
+
+// GitHub starts its own scheduled runs hours late or not at all, so this timer starts the crawls too.
+// Each hour: both daily crawls with "daily" on (the workflow crawls only if today's crawl hasn't
+// happened yet, at or after 6:00 local time). Once a day: the All US jobs crawl.
+async function startCrawls(env, cron) {
+  if (!env.GH_DISPATCH_TOKEN) { console.log("no GH_DISPATCH_TOKEN: crawls not started"); return; }
+  const runs = cron === "35 13 * * *"
+    ? [["jeffr100/biotech-jobs", "all-jobs.yml", {}]]
+    : [["jeffr100/biotech-jobs", "weekly-crawl.yml", { crawl: "true", daily: "true" }],
+       ["jeffr100/israel-tech-jobs", "weekly-crawl.yml", { crawl: "true", daily: "true" }]];
+  for (const [repo, wf, inputs] of runs) {
+    const res = await fetch(`https://api.github.com/repos/${repo}/actions/workflows/${wf}/dispatches`, {
+      method: "POST",
+      headers: { "Authorization": "Bearer " + env.GH_DISPATCH_TOKEN, "Accept": "application/vnd.github+json",
+                 "User-Agent": "myjobspotter-mail", "X-GitHub-Api-Version": "2022-11-28", "Content-Type": "application/json" },
+      body: JSON.stringify({ ref: "main", inputs }),
+    });
+    if (!res.ok) console.log("start failed", repo, wf, res.status, (await res.text()).slice(0, 200));
+  }
 }
 
 async function sendDigest(env) {
