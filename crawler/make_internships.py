@@ -38,11 +38,11 @@ SENIOR = re.compile(r"\b(senior|sr\.?|manager|director|principal|staff|lead|head
 
 
 def is_internship(j):
-    t = j.get("title") or ""
+    t = re.sub(r"\binternal( medicine)?\b|\binternational\b|\binternist\b", " ", j.get("title") or "", flags=re.I)
     if NOT_INTERN.search(t) or re.search(r"\bpost-?doc", t, re.I):
         return False
     if SENIOR.search(t) and re.search(r"\bprogram\b|recruit|university relations|early career", t, re.I) \
-            and not re.search(r"\b(summer|student|phd|mba|undergrad\w*|graduate) intern", t, re.I):
+            and not re.search(r"\b(intern|co-?op|apprentice)\b(?!\s*(program|recruit|coordinator|manager))|\(internship\)", t, re.I):
         return False   # staff who run an internship program
     if INTERN.search(t):
         return True

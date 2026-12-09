@@ -183,6 +183,9 @@ def write_site_files(now, by_name, allcos, first_run, changes, site_dir):
     """One compressed file per state, plus the index. Returns their total size in MB."""
     added = (changes[0]["added"] if changes and changes[0].get("date") == TODAY else 0)
     shards, bbox, counts = {}, {}, {}
+    import curation   # duplicate postings shown once with a count; spelling; one name per employer
+    cleaned, _ = curation.clean_companies({n: {"jobs": js} for n, js in now.items()}, "all")
+    now = {n: c["jobs"] for n, c in cleaned.items()}
     for name, jobs in now.items():
         geo.place_jobs(jobs)
         prefer = {}
