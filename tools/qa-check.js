@@ -24,6 +24,7 @@ window.__qa = 'running';
   ok('02 data fresh (≤2 days)', !isNaN(genD) && (Date.now() - genD) / 864e5 < 2.5, gen);
   // 3-7. search syntax
   const word = /israel/.test(host) ? 'engineer' : /intern/.test(host) ? 'software' : 'scientist';
+  await setQ(word); await sleep(3000);   // the first search also loads the description words
   const nW = await setQ(word), nPh = await setQ(`"${word}"`), nOr = await setQ(`${word} OR manager`), nEx = await setQ(`${word} -senior`);
   const nAb = await setQ(/israel/.test(host) ? 'qa' : 'ml'), nNone = await setQ('zzqqxxnotaword');
   ok('03 search word', nW > 0 && nW < total, `${word}: ${nW}`);

@@ -873,6 +873,10 @@ function readHash(){const p=new URLSearchParams(location.hash.slice(1));page=Mat
 
 /* ---------- events ---------- */
 const go=()=>{page=1;if(PAGE.sharded&&shardsChanged()){writeHash();loadShards();return}render()};
+// A link pasted into an open tab, or Back/Forward, changes only the part after "#": show that view.
+// (The page's own address updates use replaceState, which fires no hashchange.)
+addEventListener('hashchange',()=>{if(!ALL.length&&!PAGE.sharded)return;if(location.hash.slice(1)===hashStr())return;
+  readHash();if(S.q)ensureStems();if(PAGE.sharded&&shardsChanged()){loadShards();return}render()});
 
 /* ---------- All US jobs page: one file per state, loaded only for the places picked ---------- */
 let IDX=null,LOADED='',EMPTY_TEXT='';
