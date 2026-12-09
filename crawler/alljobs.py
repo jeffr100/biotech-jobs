@@ -160,9 +160,10 @@ def build(parts_dir, state_in, site_dir, state_out):
     added = removed = 0
     for name, jobs in now.items():
         old = {j.get("url") or j["title"]: j.get("first_seen") for j in prev_jobs.get(name, [])}
+        newboard = bool(prev_jobs) and name not in prev_jobs   # a board read for the first time: not news
         for j in jobs:
             fs = old.get(j.get("url") or j["title"])
-            j["first_seen"] = fs or TODAY
+            j["first_seen"] = fs or ((j.get("posted") or "")[:10] or first_run if newboard else TODAY)
             added += fs is None and bool(prev_jobs)
         removed += len(set(old) - {j.get("url") or j["title"] for j in jobs})
     changes = ([{"date": TODAY, "added": added, "removed": removed}] if prev_jobs else []) + \
