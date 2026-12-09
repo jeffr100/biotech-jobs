@@ -315,7 +315,7 @@ company isn't added. Results go to `data/discover-report.json`.
 
 ## Personal job alerts
 
-Visitors can set filters and click **Email me these jobs**. Their filters (the text after `#` in the
+Visitors can set filters and click **Set Up Email Alert**. Their filters (the text after `#` in the
 page address) are saved on their Brevo contact, and each crawl emails them only the new jobs that
 match, daily, weekly or monthly. Every alert email has a "Stop this alert" link.
 
