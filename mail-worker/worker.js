@@ -65,7 +65,8 @@ export default {
     }
     if (url.pathname === "/health") {
       const n = (await env.MAIL.list({ prefix: "m:" })).keys.length;
-      return new Response(JSON.stringify({ ok: true, waiting: n, key: !!env.BREVO_API_KEY, crawlStarter: !!env.GH_DISPATCH_TOKEN }), { headers: { "Content-Type": "application/json" } });
+      const last = JSON.parse((await env.MAIL.get("crawl:last")) || "null");
+      return new Response(JSON.stringify({ ok: true, waiting: n, key: !!env.BREVO_API_KEY, crawlStarter: !!env.GH_DISPATCH_TOKEN, lastCrawlStart: last }), { headers: { "Content-Type": "application/json" } });
     }
     return new Response("My Job Spotter mail helper", { status: 404 });
   },
@@ -140,7 +141,8 @@ async function alertSignup(request, env) {
 // Each hour: both daily crawls with "daily" on (the workflow crawls only if today's crawl hasn't
 // happened yet, at or after 6:00 local time). Once a day: the All US jobs crawl.
 async function startCrawls(env, cron) {
-  if (!env.GH_DISPATCH_TOKEN) { console.log("no GH_DISPATCH_TOKEN: crawls not started"); return; }
+  const log = { at: new Date().toISOString(), cron, results: [] };
+  if (!env.GH_DISPATCH_TOKEN) { log.results.push("no GH_DISPATCH_TOKEN"); await env.MAIL.put("crawl:last", JSON.stringify(log)); return; }
   const runs = cron === "35 13 * * *"
     ? [["jeffr100/biotech-jobs", "all-jobs.yml", {}]]
     : [["jeffr100/biotech-jobs", "weekly-crawl.yml", { crawl: "true", daily: "true" }],
@@ -152,8 +154,9 @@ async function startCrawls(env, cron) {
                  "User-Agent": "myjobspotter-mail", "X-GitHub-Api-Version": "2022-11-28", "Content-Type": "application/json" },
       body: JSON.stringify({ ref: "main", inputs }),
     });
-    if (!res.ok) console.log("start failed", repo, wf, res.status, (await res.text()).slice(0, 200));
+    log.results.push(`${repo.split("/")[1]} ${wf}: ${res.status}${res.ok ? "" : " " + (await res.text()).slice(0, 160)}`);
   }
+  await env.MAIL.put("crawl:last", JSON.stringify(log));   // shown on /health
 }
 
 async function sendDigest(env) {
