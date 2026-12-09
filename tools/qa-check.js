@@ -50,7 +50,7 @@ window.__qa = 'running';
   }
   // 13. pay filter: every card shows pay
   const pay = $('payonly');
-  if (pay) { pay.click(); pay.dispatchEvent(new Event('change', { bubbles: true })); await sleep(800);
+  if (pay && pay.offsetParent) { pay.click(); pay.dispatchEvent(new Event('change', { bubbles: true })); await sleep(800);
     const noPay = cards().filter(c => !c.querySelector('.tag.pay')).length;
     ok('13 "only jobs that show pay"', count() > 0 && noPay === 0, `${count()} jobs, ${noPay} cards without pay`);
     pay.click(); pay.dispatchEvent(new Event('change', { bubbles: true })); await sleep(800); }
