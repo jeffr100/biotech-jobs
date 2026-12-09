@@ -84,6 +84,8 @@ async function internships(request, url) {
   const res = await fetch("https://myjobspotter.com" + path + url.search, { cf: { cacheTtl: 300, cacheEverything: true } });
   const out = new Response(res.body, res);
   out.headers.delete("x-github-request-id");
+  // browsers keep a copy for 5 minutes at most (Cloudflare would otherwise say 4 hours), so updates show quickly
+  out.headers.set("Cache-Control", "public, max-age=300");
   return out;
 }
 
