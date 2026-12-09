@@ -81,7 +81,9 @@ make("startups", {"startups": True, "data": "../data/site-startups.json", "field
      "Jobs at thousands of US startups and small companies, in every field, read straight from their own job boards and checked every day.",
      "Jobs at US startups and small companies",
      "Openings from the past month at thousands of startups and small companies, in every field from engineering to sales, read straight "
-     "from their own job boards and checked every morning. Many never reach LinkedIn or Indeed.")
+     "from their own job boards and checked every morning. Many never reach LinkedIn or Indeed. "
+     "A company counts as a startup or small company here when it has at most 100 open jobs in all "
+     "(Y Combinator companies: at most 1,000 people); large employers are on the other lists.")
 make("all", {"startups": True, "sharded": True, "data": "../data/site.json", "index": "data/index.json.gz", "shards": "data/",
              "fields": ALL_FIELDS},
      '<a class="nav" href="../" id="otherpage">Biotech jobs</a><a class="nav" href="../startups/" id="allpage">Startup jobs</a>'
@@ -93,6 +95,8 @@ make("all", {"startups": True, "sharded": True, "data": "../data/site.json", "in
      "field, posted in the past month and checked every day, including many that never reach LinkedIn or Indeed. Pick a state, or type a "
      "town or ZIP code, to see the jobs there.")
 make("internships", {"startups": True, "data": "../data/site-internships.json", "fields": ALL_FIELDS,
+                     "ets": [["intern", "Internship"], ["coop", "Co-op"], ["apprentice", "Apprenticeship"],
+                             ["grad", "Graduate & PhD research"], ["part", "Part-time student job"]],
                      "home": "https://internships.myjobspotter.com/", "brand_name": "My Job Spotter Internships",
                      "alerts": {"form": "https://mail.myjobspotter.com/alert", "filtersField": "INTERN_ALERT",
                                 "freqField": "INTERN_ALERT_FREQ", "allowAll": True, "allName": "internship"}},

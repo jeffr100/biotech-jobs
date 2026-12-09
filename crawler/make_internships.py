@@ -34,9 +34,47 @@ NOT_INTERN = re.compile(r"\binternal\b|\binternational\b|\binternist\b|\binterna
                         r"\b(intern|co-?op|student|campus|university)(ship)? (program )?(manager|coordinator|recruiter|director|lead)\b", re.I | re.A)
 
 
+SENIOR = re.compile(r"\b(senior|sr\.?|manager|director|principal|staff|lead|head|vice president|vp)\b", re.I)
+
+
 def is_internship(j):
     t = j.get("title") or ""
-    return bool(INTERN.search(t)) and not NOT_INTERN.search(t) or j.get("et") == "intern"
+    if NOT_INTERN.search(t) or re.search(r"\bpost-?doc", t, re.I):
+        return False
+    if SENIOR.search(t) and re.search(r"\bprogram\b|recruit|university relations|early career", t, re.I) \
+            and not re.search(r"\b(summer|student|phd|mba|undergrad\w*|graduate) intern", t, re.I):
+        return False   # staff who run an internship program
+    if INTERN.search(t):
+        return True
+    # the board calls it an internship but the title reads like an ordinary job: leave it out
+    return j.get("et") == "intern" and not SENIOR.search(t)
+
+
+def kind(t):
+    """Internship, co-op, apprenticeship, graduate/PhD research or part-time student job (the page's "Job type")."""
+    t = t or ""
+    if re.search(r"\bapprentice", t, re.I):
+        return "apprentice"
+    if re.search(r"\bco-?ops?\b", t, re.I):
+        return "coop"
+    if re.search(r"\bph\.?d\b|doctoral|graduate (student|research|intern)|\b(ms|master'?s) (student|intern)|"
+                 r"\bgraduate\b.*\bresearch|research (assistant|fellow)ship|student researcher", t, re.I):
+        return "grad"
+    if re.search(r"work[- ]study|student (worker|assistant|employee)|part[- ]time", t, re.I) and not re.search(r"\bintern", t, re.I):
+        return "part"
+    return "intern"
+
+
+SEASON = re.compile(r"\b(summer|fall|autumn|spring|winter)\b[\s,-]*'?(20\d\d|\d\d)\b|\b(20\d\d)\s+(summer|fall|autumn|spring|winter)\b", re.I)
+
+
+def season(t):
+    m = SEASON.search(t or "")
+    if not m:
+        return ""
+    s, y = (m.group(1), m.group(2)) if m.group(1) else (m.group(4), m.group(3))
+    y = y if len(y) == 4 else "20" + y
+    return f"{s.title().replace('Autumn', 'Fall')} {y}"
 
 
 def _load(path, gz=False):
@@ -79,7 +117,9 @@ def gather():
                         k["first_seen"] = j["first_seen"]
                     continue
                 j = {k: v for k, v in j.items() if k not in ("_d", "r", "old")}
-                j.setdefault("et", "intern")
+                j["et"] = kind(j.get("title"))
+                if season(j.get("title")):
+                    j["season"] = season(j.get("title"))
                 seen[key] = j
                 out.setdefault(name, []).append(j)
         print(f"internships from {src}: {sum(map(len, out.values())) - n0:,}")
@@ -100,6 +140,9 @@ def build():
                 j["first_seen"] = min(old[j["url"]], j.get("first_seen") or old[j["url"]])
     json.dump({"generated": today, "first_run": first_run, "companies": cos},
               open(os.path.join(DATA, "internship-jobs.json"), "w"), separators=(",", ":"), ensure_ascii=False)
+    import curation   # duplicate postings shown once with a count; spelling; employers left out
+    cleaned, _ = curation.clean_companies({n: {"jobs": j} for n, j in cos.items()}, "internships")
+    cos = {n: c["jobs"] for n, c in cleaned.items()}
     import geo
     for jobs in cos.values():
         geo.place_jobs(jobs)

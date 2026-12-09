@@ -231,12 +231,15 @@ def landing_pages(a, site, base, lang, urls):
     fields = _fields_from(a.fields_from) if a.fields_from else []
     noun = a.noun or a.name.split(" Jobs")[0]
     groups = {}   # (field index or None, place code or None) -> [(company, job)]
+    support_n = {}
     for co, c in site.get("companies", {}).items():
         for x in c.get("jobs", []):
             if not x.get("title") or x.get("source") == "aggregator":
                 continue
             x = dict(x, url=(c.get("u") or "") + x.get("url", ""))
-            if fields:
+            if fields and site.get("pre"):
+                fl = list(x.get("f") or [])   # worked out by the crawler from title, department and description
+            elif fields:
                 fl = [i for i, (_, rx) in enumerate(fields) if rx.search(x["title"] + " " + (x.get("department") or ""))]
             else:
                 cat = x.get("category") or ""
@@ -246,8 +249,12 @@ def landing_pages(a, site, base, lang, urls):
                 groups.setdefault((f_, None), []).append((co, x))
                 for code, _ in pl:
                     groups.setdefault((f_, code), []).append((co, x))
+            support = bool(fl) and site.get("pre") and set(fl) <= {10, 11}   # only software/IT or business
             for code, _ in pl:
-                groups.setdefault((None, code), []).append((co, x))
+                if support:
+                    support_n[code] = support_n.get(code, 0) + 1   # listed on their own pages, not "Biotech jobs in…"
+                else:
+                    groups.setdefault((None, code), []).append((co, x))
     place_name = dict(US_NAMES) if a.country == "US" else {}
     os.makedirs(os.path.join(a.out, "find"), exist_ok=True)
     shutil.copy(os.path.join(a.out, "jobs", "job.css"), os.path.join(a.out, "find", "job.css"))
@@ -264,6 +271,19 @@ def landing_pages(a, site, base, lang, urls):
         where = place_name.get(pl, pl) if pl else ""
         title = (f"{fname(f_)} jobs" if f_ is not None else f"{noun} jobs") + (f" in {where}" if where else "")
         items.sort(key=lambda t: t[1].get("posted") or t[1].get("first_seen") or "", reverse=True)
+        # a place page counts jobs based there; remote jobs and postings for several places come after, labelled
+        def _kind(x):
+            loc = x.get("location") or ""
+            if pl and a.country == "US" and len(_places(x, a.country)) > 1:
+                return "several"
+            if re.search(r"\bremote\b|anywhere|work from home", loc, re.I):
+                return "remote"
+            return "several" if re.search(r";|\||multiple locations|\d+ locations", loc, re.I) else ""
+        if pl:
+            items.sort(key=lambda t: _kind(t[1]) != "")
+        local = sum(1 for _, x in items if not _kind(x)) if pl else len(items)
+        if pl and local < LAND_MIN:
+            continue
         cos = {}
         for co, _ in items:
             cos[co] = cos.get(co, 0) + 1
@@ -277,21 +297,33 @@ def landing_pages(a, site, base, lang, urls):
         if pl and a.country == "US":
             hashp.append(f"state={pl}")
         search = base + ("#" + "&".join(hashp) if hashp else "")
+        _lab = {"remote": " · remote", "several": " · one posting for several places"}
         rows = "".join(f'<li><a href="../jobs/{job_id(x["url"])}.html">{esc(x["title"])}</a> <small>{esc(co)}'
                        + (f" · {esc(x.get('location', ''))}" if x.get("location") else "")
+                       + (_lab.get(_kind(x), "") if pl else "")
+                       + (f" · {x['n']} openings" if (x.get("n") or 1) > 1 else "")
                        + (f" · {esc(x['pay'])}" if x.get("pay") else "") + "</small></li>" for co, x in items[:100])
         related = []
+        if f_ is None and pl and support_n.get(pl) and fields:
+            for k_ in (10, 11):
+                if len(groups.get((k_, pl), [])) >= LAND_MIN:
+                    related.append((page_slug(k_, pl), f"{fname(k_)} jobs in {where}"))
         if f_ is not None and pl:
             related.append((page_slug(f_, None), f"All {fname(f_)} jobs"))
             related.append((page_slug(None, pl), f"All {noun} jobs in {where}"))
         rel = "".join(f'<li><a href="{s_}.html">{esc(t_)}</a></li>' for s_, t_ in related)
         slug = page_slug(f_, pl)
-        intro = (f"{len(items):,} open {esc(title[0].lower() + title[1:] if not title[:2].isupper() else title)}, read from the employers' "
+        others = len(items) - local
+        sup = (f" Business, operations, software and IT jobs at these employers ({support_n[pl]:,}) are listed separately."
+               if f_ is None and pl and support_n.get(pl) and fields else "")
+        intro = (f"{local:,} open {esc(title[0].lower() + title[1:] if not title[:2].isupper() else title)}"
+                 + (f" (plus {others:,} remote or several-location postings that include {esc(where)})" if others else "")
+                 + ", read from the employers' "
                  f"own job boards and updated every day. Most jobs here are at "
-                 + ", ".join(f'<a href="../companies/{co_slug(n_)}.html">{esc(n_)}</a>' for n_, _ in top[:5]) + "." + pay_line)
+                 + ", ".join(f'<a href="../companies/{co_slug(n_)}.html">{esc(n_)}</a>' for n_, _ in top[:5]) + "." + pay_line + sup)
         page = (f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="google-adsense-account" content="ca-pub-8320655952951692"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8320655952951692" crossorigin="anonymous"></script>'
-                f'<meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} — {len(items):,} open | {esc(a.name)}</title>'
-                f'<meta name="description" content="{esc(f"{len(items):,} open {title.lower()}, straight from employers’ job boards and updated daily.")}">'
+                f'<meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(title)} — {local:,} open | {esc(a.name)}</title>'
+                f'<meta name="description" content="{esc(f"{local:,} open {title.lower()}, straight from employers’ job boards and updated daily.")}">'
                 f'<link rel="canonical" href="{esc(base)}find/{slug}.html"><link rel="stylesheet" href="job.css"></head><body><main>'
                 f'<a class="back" href="{esc(base)}">← All jobs on {esc(a.name)}</a><article class="card"><h1>{esc(title)}</h1>'
                 f'<p>{intro}</p><p><a class="apply" href="{esc(search)}">Search and filter these jobs</a></p>'
@@ -301,6 +333,12 @@ def landing_pages(a, site, base, lang, urls):
         with open(os.path.join(a.out, "find", f"{slug}.html"), "w", encoding="utf-8") as fh:
             fh.write(page)
         urls.append((f"{base}find/{slug}.html", site.get("generated", "")))
+        if fields and f_ == 0 and site.get("pre"):   # the field was called "Bioinformatics & data" until Dec 2026
+            old_slug = slug.replace("bioinformatics-computational-biology-jobs", "bioinformatics-data-jobs", 1)
+            with open(os.path.join(a.out, "find", old_slug + ".html"), "w", encoding="utf-8") as f_old:
+                f_old.write(f'<!doctype html><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{esc(base)}find/{slug}.html">'
+                            f'<meta http-equiv="refresh" content="0;url={slug}.html"><meta name="robots" content="noindex">'
+                            f'<p>This page moved to <a href="{slug}.html">{esc(title)}</a>.</p>')
         made.append((title, slug, len(items), f_ is None, pl is None))
     made.sort(key=lambda t: (not t[4], not t[3], t[0]))
     lis = "".join(f'<li><a href="{s_}.html">{esc(t_)}</a> <small>{k_:,}</small></li>' for t_, s_, k_, _, _ in made)

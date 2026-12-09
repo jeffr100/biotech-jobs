@@ -1041,7 +1041,8 @@ def main():
         else:
             for j in jobs:
                 o = old_by_url.get(j["url"])
-                j["first_seen"] = o["first_seen"] if o else today
+                # a board crawled for the first time: its jobs are not news (the posting date stands in)
+                j["first_seen"] = o["first_seen"] if o else today if old or not prev.get("companies") or not j.get("posted") else ""
                 if o and "coverage" in o:
                     j["coverage"] = o["coverage"]
                 if not o and old:
@@ -1163,7 +1164,7 @@ def write_site(companies=None, list_name="main"):
         companies, jobs = _with_small_biotech(companies, jobs)
     ch_path = os.path.join(DATA, F["changes"])
     changes = json.load(open(ch_path)) if os.path.exists(ch_path) else []
-    first = min((j["first_seen"] for c in jobs["companies"].values() for j in c["jobs"]), default=jobs["generated"])
+    first = min((j["first_seen"] for c in jobs["companies"].values() for j in c["jobs"] if j.get("first_seen")), default=jobs["generated"])
     meta = [{"name": c["name"], "size": c.get("size", "small"), "careers": c.get("careers", ""),
              "ats": (c.get("ats") or {}).get("platform", ""), **({"yc": c["yc"]} if c.get("yc") else {}),
              "partial_total": c.get("partial_total") if c.get("partial_total") and len(jobs["companies"].get(c["name"], {}).get("jobs", [])) < c.get("partial_total", 0) else None}
@@ -1176,19 +1177,31 @@ def write_site(companies=None, list_name="main"):
     if list_name == "main":
         geo.write_zip_files(os.path.join(DATA, "zips"))   # ZIP code search on the website
     recent = recent_only(jobs["companies"])
+    # audit clean-up: employer decisions and names, duplicate postings, spelling (see curation.py)
+    import curation
+    recent, review = curation.clean_companies(recent, list_name, {c["name"]: c.get("origin") for c in companies})
+    if list_name == "main":
+        curation.write_directory(companies, review)
+    if list_name == "startups":   # the page's stated rule: at most 100 open jobs (in all)
+        cap = int(os.environ.get("STARTUP_MAX_JOBS") or "100")
+        recent = {n: c for n, c in recent.items() if sum(j.get("n", 1) for j in c["jobs"]) <= cap}
+    meta = [dict(m, name=curation.display_name(m["name"])) for m in meta if curation.status(m["name"]) != "exclude"]
     import keywords
     slim = {n: compact_site_jobs(c["jobs"]) for n, c in recent.items()}
     extra = {}
     if list_name == "main" and page_fields.main_fields():
         # each job's level and fields worked out here, so visitors' browsers don't have to
-        for c in slim.values():
-            for j in c["jobs"]:
+        for name, c in slim.items():
+            kws = [x.get("kw") or "" for x in recent[name]["jobs"]]
+            for j, kw in zip(c["jobs"], kws):
+                j["kw"] = kw
                 lv = page_fields.level(j.get("title"))
                 if lv != "mid":
                     j["lv"] = lv
-                fl = page_fields.main_fields_of(j.get("title"), j.get("department"))
+                fl = curation.fields_of(j.get("title"), j.get("department"), j.get("kw") or "")
                 if fl:
                     j["f"] = fl
+                j.pop("kw", None)
         extra = {"pre": 1}
     if list_name == "startups":
         slim = {n: _compact(c["jobs"]) for n, c in recent.items()}
@@ -1258,7 +1271,7 @@ def _compact(jobs):
             k["department"] = j["department"][:40]
         if j.get("geo"):
             k["geo"] = [[round(a, 2), round(b, 2)] for a, b in j["geo"]]
-        for f in ("pay", "payn", "wp", "et", "deg", "vs", "clr"):
+        for f in ("pay", "payn", "wp", "et", "deg", "vs", "clr", "n", "season"):
             if j.get(f):
                 k[f] = j[f]
         if j.get("yx") is not None:
