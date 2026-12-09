@@ -25774,5 +25774,2171 @@
   },
   "origin": "board-list",
   "size": "small"
+ },
+ {
+  "name": "Seqera",
+  "careers": "https://jobs.lever.co/seqera",
+  "ats": {
+   "platform": "lever",
+   "slug": "seqera"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "seqera.io"
+ },
+ {
+  "name": "Proscia",
+  "careers": "https://proscia.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "proscia"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "proscia.com"
+ },
+ {
+  "name": "Ancestry",
+  "careers": "https://ancestry.wd501.myworkdayjobs.com/en-US/Careers",
+  "ats": {
+   "platform": "workday",
+   "host": "ancestry.wd501.myworkdayjobs.com",
+   "tenant": "ancestry",
+   "site": "Careers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "ancestry.com"
+ },
+ {
+  "name": "Viome",
+  "careers": "https://jobs.lever.co/viome",
+  "ats": {
+   "platform": "lever",
+   "slug": "viome"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "viome.com"
+ },
+ {
+  "name": "Visby Medical",
+  "careers": "https://job-boards.greenhouse.io/visbymedical",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "visbymedical"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "visbymedical.com"
+ },
+ {
+  "name": "Inflammatix",
+  "careers": "https://job-boards.greenhouse.io/inflammatix",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "inflammatix"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "inflammatix.com"
+ },
+ {
+  "name": "Cytovale",
+  "careers": "https://cytovale.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "cytovale"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "cytovale.com"
+ },
+ {
+  "name": "Prenosis",
+  "careers": "https://prenosis.recruitee.com/",
+  "ats": {
+   "platform": "recruitee",
+   "slug": "prenosis"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "prenosis.com"
+ },
+ {
+  "name": "LetsGetChecked",
+  "careers": "https://job-boards.greenhouse.io/letsgetchecked",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "letsgetchecked"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "letsgetchecked.com"
+ },
+ {
+  "name": "Superpower",
+  "careers": "https://jobs.ashbyhq.com/superpower",
+  "ats": {
+   "platform": "ashby",
+   "slug": "superpower"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "superpower.com"
+ },
+ {
+  "name": "Elegen",
+  "careers": "https://job-boards.greenhouse.io/elegen",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "elegen"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "elegenbio.com"
+ },
+ {
+  "name": "Eppendorf",
+  "careers": "https://eppendorf.wd3.myworkdayjobs.com/en-US/eppendorf",
+  "ats": {
+   "platform": "workday",
+   "host": "eppendorf.wd3.myworkdayjobs.com",
+   "tenant": "eppendorf",
+   "site": "eppendorf"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "eppendorf.com"
+ },
+ {
+  "name": "Lifebit",
+  "careers": "https://lifebit.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "lifebit"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "lifebit.ai"
+ },
+ {
+  "name": "Belay Diagnostics",
+  "careers": "https://belaydiagnostics.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "belaydiagnostics"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "belaydiagnostics.com"
+ },
+ {
+  "name": "Broad Institute",
+  "careers": "https://broadinstitute.wd1.myworkdayjobs.com/en-US/broad_institute",
+  "ats": {
+   "platform": "workday",
+   "host": "broadinstitute.wd1.myworkdayjobs.com",
+   "tenant": "broadinstitute",
+   "site": "broad_institute"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "broadinstitute.org"
+ },
+ {
+  "name": "MyHeritage",
+  "careers": "https://job-boards.greenhouse.io/myheritage",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "myheritage"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "myheritage.com"
+ },
+ {
+  "name": "MOBILion Systems",
+  "careers": "https://mobilion-systems-inc.breezy.hr/",
+  "ats": {
+   "platform": "breezy",
+   "slug": "mobilion-systems-inc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "mobilionsystems.com"
+ },
+ {
+  "name": "BenchSci",
+  "careers": "https://jobs.lever.co/benchsci",
+  "ats": {
+   "platform": "lever",
+   "slug": "benchsci"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "benchsci.com"
+ },
+ {
+  "name": "Evvy",
+  "careers": "https://jobs.ashbyhq.com/Evvy",
+  "ats": {
+   "platform": "ashby",
+   "slug": "Evvy"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "evvy.com"
+ },
+ {
+  "name": "Tiny Health",
+  "careers": "https://jobs.ashbyhq.com/tiny-health",
+  "ats": {
+   "platform": "ashby",
+   "slug": "tiny-health"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "tinyhealth.com"
+ },
+ {
+  "name": "Cerba Research",
+  "careers": "https://cerbaresearch.recruitee.com/",
+  "ats": {
+   "platform": "recruitee",
+   "slug": "cerbaresearch"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "cerbaresearch.com"
+ },
+ {
+  "name": "Science Exchange",
+  "careers": "https://jobs.lever.co/scienceexchange",
+  "ats": {
+   "platform": "lever",
+   "slug": "scienceexchange"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "scienceexchange.com"
+ },
+ {
+  "name": "Iridia",
+  "careers": "https://job-boards.greenhouse.io/iridiainc",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "iridiainc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "iridia.com"
+ },
+ {
+  "name": "Atlas Data Storage",
+  "careers": "https://ats.rippling.com/atlas-data-storage/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "atlas-data-storage"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "atlasdatastorage.com"
+ },
+ {
+  "name": "Nest Genomics",
+  "careers": "https://ats.rippling.com/nest/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "nest"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "nestgenomics.com"
+ },
+ {
+  "name": "Chan Zuckerberg Initiative",
+  "careers": "https://job-boards.greenhouse.io/chanzuckerberginitiative",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "chanzuckerberginitiative"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "chanzuckerberg.com"
+ },
+ {
+  "name": "Matterworks",
+  "careers": "https://jobs.ashbyhq.com/matterworks",
+  "ats": {
+   "platform": "ashby",
+   "slug": "matterworks"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "matterworks.ai"
+ },
+ {
+  "name": "Emerald Cloud Lab",
+  "careers": "https://emeraldcloudlab.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "emeraldcloudlab"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "emeraldcloudlab.com"
+ },
+ {
+  "name": "ANDE",
+  "careers": "https://jobs.ashbyhq.com/ande",
+  "ats": {
+   "platform": "ashby",
+   "slug": "ande"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "ande.com"
+ },
+ {
+  "name": "Halozyme",
+  "careers": "https://halozyme.wd1.myworkdayjobs.com/en-US/halozymecareers",
+  "ats": {
+   "platform": "workday",
+   "host": "halozyme.wd1.myworkdayjobs.com",
+   "tenant": "halozyme",
+   "site": "halozymecareers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "halozyme.com"
+ },
+ {
+  "name": "Sirnaomics",
+  "careers": "https://jobs.lever.co/sirnaomics",
+  "ats": {
+   "platform": "lever",
+   "slug": "sirnaomics"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "sirnaomics.com"
+ },
+ {
+  "name": "Metagenomi",
+  "careers": "https://job-boards.greenhouse.io/metagenomi",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "metagenomi"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "metagenomi.co"
+ },
+ {
+  "name": "Adicet Bio",
+  "careers": "https://job-boards.greenhouse.io/adicettherapeuticsinc",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "adicettherapeuticsinc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "adicetbio.com"
+ },
+ {
+  "name": "Dyno Therapeutics",
+  "careers": "https://job-boards.greenhouse.io/dynotherapeutics",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "dynotherapeutics"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "dynotx.com"
+ },
+ {
+  "name": "Vesalius Therapeutics",
+  "careers": "https://job-boards.greenhouse.io/vesalius",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "vesalius"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "vesaliustx.com"
+ },
+ {
+  "name": "SonoThera",
+  "careers": "https://job-boards.greenhouse.io/sonothera",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "sonothera"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "sonothera.com"
+ },
+ {
+  "name": "LFB USA",
+  "careers": "https://lfb.wd3.myworkdayjobs.com/en-US/lfb_external_careers",
+  "ats": {
+   "platform": "workday",
+   "host": "lfb.wd3.myworkdayjobs.com",
+   "tenant": "lfb",
+   "site": "lfb_external_careers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "lfb-usa.com"
+ },
+ {
+  "name": "Plexium",
+  "careers": "https://job-boards.greenhouse.io/plexium",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "plexium"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "plexium.com"
+ },
+ {
+  "name": "Collegium Pharmaceutical",
+  "careers": "https://job-boards.greenhouse.io/collegiumpharma",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "collegiumpharma"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "collegiumpharma.com"
+ },
+ {
+  "name": "Xilis",
+  "careers": "https://jobs.lever.co/xilis",
+  "ats": {
+   "platform": "lever",
+   "slug": "xilis"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "xilis.com"
+ },
+ {
+  "name": "Fibrogen",
+  "careers": "https://fibrogen.wd5.myworkdayjobs.com/en-US/fibrogen",
+  "ats": {
+   "platform": "workday",
+   "host": "fibrogen.wd5.myworkdayjobs.com",
+   "tenant": "fibrogen",
+   "site": "fibrogen"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "fibrogen.com"
+ },
+ {
+  "name": "Gameto",
+  "careers": "https://job-boards.greenhouse.io/gameto",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "gameto"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "gameto.com"
+ },
+ {
+  "name": "Atomwise",
+  "careers": "https://job-boards.greenhouse.io/atomwise",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "atomwise"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "atomwise.com"
+ },
+ {
+  "name": "Indivior",
+  "careers": "https://indivior.wd3.myworkdayjobs.com/en-US/indivior",
+  "ats": {
+   "platform": "workday",
+   "host": "indivior.wd3.myworkdayjobs.com",
+   "tenant": "indivior",
+   "site": "indivior"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "indivior.com"
+ },
+ {
+  "name": "Mallinckrodt",
+  "careers": "https://mallinckrodt.wd5.myworkdayjobs.com/en-US/mallinckrodtcareers",
+  "ats": {
+   "platform": "workday",
+   "host": "mallinckrodt.wd5.myworkdayjobs.com",
+   "tenant": "mallinckrodt",
+   "site": "mallinckrodtcareers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "mallinckrodt.com"
+ },
+ {
+  "name": "Sandoz",
+  "careers": "https://sandoz.wd103.myworkdayjobs.com/en-US/sandoz_careers",
+  "ats": {
+   "platform": "workday",
+   "host": "sandoz.wd103.myworkdayjobs.com",
+   "tenant": "sandoz",
+   "site": "sandoz_careers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "sandoz.com"
+ },
+ {
+  "name": "Arzeda",
+  "careers": "https://job-boards.greenhouse.io/arzeda",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "arzeda"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "arzeda.com"
+ },
+ {
+  "name": "Verge Genomics",
+  "careers": "https://jobs.ashbyhq.com/verge-labs",
+  "ats": {
+   "platform": "ashby",
+   "slug": "verge-labs"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "vergegenomics.com"
+ },
+ {
+  "name": "Inventprise",
+  "careers": "https://inventprise.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "inventprise"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "inventprise.com"
+ },
+ {
+  "name": "Aditum Bio",
+  "careers": "https://job-boards.greenhouse.io/aditumbio",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "aditumbio"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "aditumbio.com"
+ },
+ {
+  "name": "Montai Health",
+  "careers": "https://job-boards.greenhouse.io/montaihealth",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "montaihealth"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "montai.com"
+ },
+ {
+  "name": "DropGenie",
+  "careers": "https://drop-genie.breezy.hr/",
+  "ats": {
+   "platform": "breezy",
+   "slug": "drop-genie"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "dropgenie.com"
+ },
+ {
+  "name": "Podimetrics",
+  "careers": "https://podimetrics.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "podimetrics"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "podimetrics.com"
+ },
+ {
+  "name": "Aetion",
+  "careers": "https://job-boards.greenhouse.io/aetion",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "aetion"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "aetion.com"
+ },
+ {
+  "name": "Adams Clinical",
+  "careers": "https://job-boards.greenhouse.io/adamsclinical",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "adamsclinical"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "adamsclinical.com"
+ },
+ {
+  "name": "ArkeaBio",
+  "careers": "https://arkeabio.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "arkeabio"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "arkeabio.com"
+ },
+ {
+  "name": "Paraza Pharma",
+  "careers": "https://parazapharma.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "parazapharma"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "parazapharma.com"
+ },
+ {
+  "name": "Sygnature Discovery",
+  "careers": "https://jobs.lever.co/sygnaturediscovery",
+  "ats": {
+   "platform": "lever",
+   "slug": "sygnaturediscovery"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "sygnaturediscovery.com"
+ },
+ {
+  "name": "CRIO",
+  "careers": "https://ats.rippling.com/crio/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "crio"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "clinicalresearch.io"
+ },
+ {
+  "name": "CytoTronics",
+  "careers": "https://job-boards.greenhouse.io/cytotronics",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "cytotronics"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "cytotronics.com"
+ },
+ {
+  "name": "GIVAX",
+  "careers": "https://jobs.lever.co/givax",
+  "ats": {
+   "platform": "lever",
+   "slug": "givax"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "givax.bio"
+ },
+ {
+  "name": "Haemonetics",
+  "careers": "https://haemonetics.wd5.myworkdayjobs.com/en-US/hae",
+  "ats": {
+   "platform": "workday",
+   "host": "haemonetics.wd5.myworkdayjobs.com",
+   "tenant": "haemonetics",
+   "site": "hae"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "haemonetics.com"
+ },
+ {
+  "name": "PostEra",
+  "careers": "https://jobs.lever.co/postera",
+  "ats": {
+   "platform": "lever",
+   "slug": "postera"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "postera.ai"
+ },
+ {
+  "name": "Mariana Oncology",
+  "careers": "https://marianaoncology.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "marianaoncology"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "marianaoncology.com"
+ },
+ {
+  "name": "Sanguine Biosciences",
+  "careers": "https://ats.rippling.com/sanguine-biosciences-inc/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "sanguine-biosciences-inc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "sanguinebio.com"
+ },
+ {
+  "name": "DeepHealth",
+  "careers": "https://deephealth.recruitee.com/",
+  "ats": {
+   "platform": "recruitee",
+   "slug": "deephealth"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "deephealth.com"
+ },
+ {
+  "name": "Nucleus Biologics",
+  "careers": "https://ats.rippling.com/nucleus-biologics-careers/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "nucleus-biologics-careers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "nucleusbiologics.com"
+ },
+ {
+  "name": "BBOT",
+  "careers": "https://job-boards.greenhouse.io/bbot",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "bbot"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "bbotx.com"
+ },
+ {
+  "name": "Antheia",
+  "careers": "https://job-boards.greenhouse.io/antheia",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "antheia"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "antheia.bio"
+ },
+ {
+  "name": "Medable",
+  "careers": "https://medable.wd503.myworkdayjobs.com/en-US/explore-career-opportunities",
+  "ats": {
+   "platform": "workday",
+   "host": "medable.wd503.myworkdayjobs.com",
+   "tenant": "medable",
+   "site": "explore-career-opportunities"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "medable.com"
+ },
+ {
+  "name": "Secura Bio",
+  "careers": "https://ats.rippling.com/securabio/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "securabio"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "securabio.com"
+ },
+ {
+  "name": "Rho",
+  "careers": "https://jobs.ashbyhq.com/rho",
+  "ats": {
+   "platform": "ashby",
+   "slug": "rho"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "rhoworld.com"
+ },
+ {
+  "name": "LUMICKS",
+  "careers": "https://lumicks.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "lumicks"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "lumicks.com"
+ },
+ {
+  "name": "Veristat",
+  "careers": "https://veristat.wd1.myworkdayjobs.com/en-US/veristatcareers",
+  "ats": {
+   "platform": "workday",
+   "host": "veristat.wd1.myworkdayjobs.com",
+   "tenant": "veristat",
+   "site": "veristatcareers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "veristat.com"
+ },
+ {
+  "name": "Endpoint Clinical",
+  "careers": "https://jobs.lever.co/endpointclinical",
+  "ats": {
+   "platform": "lever",
+   "slug": "endpointclinical"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "endpointclinical.com"
+ },
+ {
+  "name": "ICON plc",
+  "careers": "https://jobs.ashbyhq.com/icon",
+  "ats": {
+   "platform": "ashby",
+   "slug": "icon"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "iconplc.com"
+ },
+ {
+  "name": "Clinical Ink",
+  "careers": "https://jobs.smartrecruiters.com/ClinicalInk",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "ClinicalInk"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "clinicalink.com"
+ },
+ {
+  "name": "Novel Microdevices",
+  "careers": "https://novelmicrodevices.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "novelmicrodevices"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "noveldx.com"
+ },
+ {
+  "name": "AltPep",
+  "careers": "https://job-boards.greenhouse.io/altpep",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "altpep"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "altpep.com"
+ },
+ {
+  "name": "Dendreon",
+  "careers": "https://job-boards.greenhouse.io/dendreon",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "dendreon"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "dendreon.com"
+ },
+ {
+  "name": "Capsigen",
+  "careers": "https://capsigen.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "capsigen"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "capsigen.com"
+ },
+ {
+  "name": "QPS",
+  "careers": "https://qps.recruitee.com/",
+  "ats": {
+   "platform": "recruitee",
+   "slug": "qps"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "qps.com"
+ },
+ {
+  "name": "EvolutionaryScale",
+  "careers": "https://job-boards.greenhouse.io/evolutionaryscale",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "evolutionaryscale"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "evolutionaryscale.ai"
+ },
+ {
+  "name": "Periodic Labs",
+  "careers": "https://jobs.ashbyhq.com/periodic-labs",
+  "ats": {
+   "platform": "ashby",
+   "slug": "periodic-labs"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "periodiclabs.ai"
+ },
+ {
+  "name": "Unlearn",
+  "careers": "https://jobs.ashbyhq.com/Unlearn",
+  "ats": {
+   "platform": "ashby",
+   "slug": "Unlearn"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "unlearn.ai"
+ },
+ {
+  "name": "Achira",
+  "careers": "https://jobs.ashbyhq.com/achira",
+  "ats": {
+   "platform": "ashby",
+   "slug": "achira"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "achira.ai"
+ },
+ {
+  "name": "Novotech",
+  "careers": "https://novotech.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "novotech"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "novotech-cro.com"
+ },
+ {
+  "name": "YPrime",
+  "careers": "https://job-boards.greenhouse.io/yprime",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "yprime"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "yprime.com"
+ },
+ {
+  "name": "Florence Healthcare",
+  "careers": "https://job-boards.greenhouse.io/florencehealthcare",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "florencehealthcare"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "florencehc.com"
+ },
+ {
+  "name": "Medrio",
+  "careers": "https://job-boards.greenhouse.io/medrio",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "medrio"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "medrio.com"
+ },
+ {
+  "name": "eClinical Solutions",
+  "careers": "https://job-boards.greenhouse.io/eclinicalsolutions",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "eclinicalsolutions"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "eclinicalsol.com"
+ },
+ {
+  "name": "QuantHealth",
+  "careers": "https://job-boards.greenhouse.io/quanthealth",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "quanthealth"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "quanthealth.ai"
+ },
+ {
+  "name": "H1",
+  "careers": "https://jobs.lever.co/h1",
+  "ats": {
+   "platform": "lever",
+   "slug": "h1"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "h1.co"
+ },
+ {
+  "name": "ObvioHealth",
+  "careers": "https://obviohealth.wd5.myworkdayjobs.com/en-US/obviohealthcareers",
+  "ats": {
+   "platform": "workday",
+   "host": "obviohealth.wd5.myworkdayjobs.com",
+   "tenant": "obviohealth",
+   "site": "obviohealthcareers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "obviohealth.com"
+ },
+ {
+  "name": "Slope",
+  "careers": "https://jobs.ashbyhq.com/slope",
+  "ats": {
+   "platform": "ashby",
+   "slug": "slope"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "slopeclinical.com"
+ },
+ {
+  "name": "Cencora",
+  "careers": "https://myhrabc.wd5.myworkdayjobs.com/en-US/Global",
+  "ats": {
+   "platform": "workday",
+   "host": "myhrabc.wd5.myworkdayjobs.com",
+   "tenant": "myhrabc",
+   "site": "Global"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "cencora.com"
+ },
+ {
+  "name": "Resilience",
+  "careers": "https://job-boards.greenhouse.io/resilience",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "resilience"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "resilience.com"
+ },
+ {
+  "name": "Cellares",
+  "careers": "https://jobs.lever.co/cellares",
+  "ats": {
+   "platform": "lever",
+   "slug": "cellares"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "cellares.com"
+ },
+ {
+  "name": "Sharp Services",
+  "careers": "https://sharpservices.wd3.myworkdayjobs.com/en-US/sharp_european",
+  "ats": {
+   "platform": "workday",
+   "host": "sharpservices.wd3.myworkdayjobs.com",
+   "tenant": "sharpservices",
+   "site": "sharp_european"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "sharpservices.com"
+ },
+ {
+  "name": "Datavant",
+  "careers": "https://job-boards.greenhouse.io/datavant2",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "datavant2"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "datavant.com"
+ },
+ {
+  "name": "Verana Health",
+  "careers": "https://job-boards.greenhouse.io/veranahealth",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "veranahealth"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "veranahealth.com"
+ },
+ {
+  "name": "HealthVerity",
+  "careers": "https://job-boards.greenhouse.io/healthverity",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "healthverity"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "healthverity.com"
+ },
+ {
+  "name": "Clarify Health",
+  "careers": "https://jobs.lever.co/clarifyhealth",
+  "ats": {
+   "platform": "lever",
+   "slug": "clarifyhealth"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "clarifyhealth.com"
+ },
+ {
+  "name": "OM1",
+  "careers": "https://job-boards.greenhouse.io/om1",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "om1"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "om1.com"
+ },
+ {
+  "name": "Picnic Health",
+  "careers": "https://job-boards.greenhouse.io/picnichealth",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "picnichealth"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "picnichealth.com"
+ },
+ {
+  "name": "Evidation",
+  "careers": "https://job-boards.greenhouse.io/evidation",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "evidation"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "evidation.com"
+ },
+ {
+  "name": "Carta Healthcare",
+  "careers": "https://job-boards.greenhouse.io/cartahealthcare",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "cartahealthcare"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "carta.healthcare"
+ },
+ {
+  "name": "Atropos Health",
+  "careers": "https://jobs.ashbyhq.com/atroposhealth",
+  "ats": {
+   "platform": "ashby",
+   "slug": "atroposhealth"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "atroposhealth.com"
+ },
+ {
+  "name": "Inovalon",
+  "careers": "https://job-boards.greenhouse.io/inovalon",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "inovalon"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "inovalon.com"
+ },
+ {
+  "name": "Veradigm",
+  "careers": "https://veradigm.wd12.myworkdayjobs.com/en-US/VR",
+  "ats": {
+   "platform": "workday",
+   "host": "veradigm.wd12.myworkdayjobs.com",
+   "tenant": "veradigm",
+   "site": "VR"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "veradigm.com"
+ },
+ {
+  "name": "Innovaccer",
+  "careers": "https://job-boards.greenhouse.io/innovaccer",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "innovaccer"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "innovaccer.com"
+ },
+ {
+  "name": "Automata",
+  "careers": "https://job-boards.greenhouse.io/automatainc",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "automatainc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "automata.tech"
+ },
+ {
+  "name": "Radical AI",
+  "careers": "https://job-boards.greenhouse.io/radicalai",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "radicalai"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "radical-ai.com"
+ },
+ {
+  "name": "Parallel Fluidics",
+  "careers": "https://jobs.ashbyhq.com/parallel-fluidics",
+  "ats": {
+   "platform": "ashby",
+   "slug": "parallel-fluidics"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "parallelfluidics.com"
+ },
+ {
+  "name": "PerkinElmer",
+  "careers": "https://newperkinelmer.wd1.myworkdayjobs.com/en-US/External",
+  "ats": {
+   "platform": "workday",
+   "host": "newperkinelmer.wd1.myworkdayjobs.com",
+   "tenant": "newperkinelmer",
+   "site": "External"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "perkinelmer.com"
+ },
+ {
+  "name": "Entegris",
+  "careers": "https://entegris.wd1.myworkdayjobs.com/en-US/entegriscareers",
+  "ats": {
+   "platform": "workday",
+   "host": "entegris.wd1.myworkdayjobs.com",
+   "tenant": "entegris",
+   "site": "entegriscareers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "entegris.com"
+ },
+ {
+  "name": "Indigo Ag",
+  "careers": "https://job-boards.greenhouse.io/indigo",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "indigo"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "indigoag.com"
+ },
+ {
+  "name": "Sound Agriculture",
+  "careers": "https://job-boards.greenhouse.io/soundagriculture",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "soundagriculture"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "sound.ag"
+ },
+ {
+  "name": "Solugen",
+  "careers": "https://solugen.breezy.hr/",
+  "ats": {
+   "platform": "breezy",
+   "slug": "solugen"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "solugen.com"
+ },
+ {
+  "name": "Bolt Threads",
+  "careers": "https://boltthreads.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "boltthreads"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "boltthreads.com"
+ },
+ {
+  "name": "Modern Meadow",
+  "careers": "https://job-boards.greenhouse.io/modernmeadow",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "modernmeadow"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "modernmeadow.com"
+ },
+ {
+  "name": "Perfect Day",
+  "careers": "https://job-boards.greenhouse.io/perfectday",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "perfectday"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "perfectday.com"
+ },
+ {
+  "name": "Impossible Foods",
+  "careers": "https://job-boards.greenhouse.io/impossiblefoods",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "impossiblefoods"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "impossiblefoods.com"
+ },
+ {
+  "name": "The EVERY Company",
+  "careers": "https://jobs.ashbyhq.com/every-io",
+  "ats": {
+   "platform": "ashby",
+   "slug": "every-io"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "theeverycompany.com"
+ },
+ {
+  "name": "Visolis",
+  "careers": "https://visolis.breezy.hr/",
+  "ats": {
+   "platform": "breezy",
+   "slug": "visolis"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "visolis.com"
+ },
+ {
+  "name": "Kiverdi",
+  "careers": "https://kiverdi.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "kiverdi"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "kiverdi.com"
+ },
+ {
+  "name": "Nature's Fynd",
+  "careers": "https://jobs.lever.co/naturesfynd",
+  "ats": {
+   "platform": "lever",
+   "slug": "naturesfynd"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "naturesfynd.com"
+ },
+ {
+  "name": "Ecovative",
+  "careers": "https://job-boards.greenhouse.io/ecovative",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "ecovative"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "ecovative.com"
+ },
+ {
+  "name": "Living Carbon",
+  "careers": "https://jobs.lever.co/livingcarbon",
+  "ats": {
+   "platform": "lever",
+   "slug": "livingcarbon"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "livingcarbon.com"
+ },
+ {
+  "name": "Elsevier",
+  "careers": "https://relx.wd3.myworkdayjobs.com/en-US/ElsevierJobs",
+  "ats": {
+   "platform": "workday",
+   "host": "relx.wd3.myworkdayjobs.com",
+   "tenant": "relx",
+   "site": "ElsevierJobs"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "elsevier.com"
+ },
+ {
+  "name": "CAS",
+  "careers": "https://jobs.ashbyhq.com/cas",
+  "ats": {
+   "platform": "ashby",
+   "slug": "cas"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "cas.org"
+ },
+ {
+  "name": "Clarivate",
+  "careers": "https://clarivate.wd3.myworkdayjobs.com/en-US/Clarivate_Careers",
+  "ats": {
+   "platform": "workday",
+   "host": "clarivate.wd3.myworkdayjobs.com",
+   "tenant": "clarivate",
+   "site": "Clarivate_Careers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "clarivate.com"
+ },
+ {
+  "name": "Merative",
+  "careers": "https://merative.wd12.myworkdayjobs.com/en-US/external_career_site",
+  "ats": {
+   "platform": "workday",
+   "host": "merative.wd12.myworkdayjobs.com",
+   "tenant": "merative",
+   "site": "external_career_site"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "merative.com"
+ },
+ {
+  "name": "Montrium",
+  "careers": "https://montrium.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "montrium"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "montrium.com"
+ },
+ {
+  "name": "Inato",
+  "careers": "https://jobs.ashbyhq.com/inato",
+  "ats": {
+   "platform": "ashby",
+   "slug": "inato"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "inato.com"
+ },
+ {
+  "name": "Mural Health",
+  "careers": "https://job-boards.greenhouse.io/muralhealth",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "muralhealth"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "muralhealth.com"
+ },
+ {
+  "name": "Huma",
+  "careers": "https://jobs.lever.co/huma",
+  "ats": {
+   "platform": "lever",
+   "slug": "huma"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "huma.com"
+ },
+ {
+  "name": "CMIC",
+  "careers": "https://apply.workable.com/cmic/",
+  "ats": {
+   "platform": "workable",
+   "slug": "cmic"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "cmicgroup.com"
+ },
+ {
+  "name": "Centricity Research",
+  "careers": "https://ats.rippling.com/centricity-research/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "centricity-research"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "centricityresearch.com"
+ },
+ {
+  "name": "Thyme Care",
+  "careers": "https://job-boards.greenhouse.io/thymecare",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "thymecare"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "thymecare.com"
+ },
+ {
+  "name": "Evolent",
+  "careers": "https://evolent.wd1.myworkdayjobs.com/en-US/External",
+  "ats": {
+   "platform": "workday",
+   "host": "evolent.wd1.myworkdayjobs.com",
+   "tenant": "evolent",
+   "site": "External"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "evolent.com"
+ },
+ {
+  "name": "Elekta",
+  "careers": "https://elekta.wd3.myworkdayjobs.com/en-US/Elekta_Careers",
+  "ats": {
+   "platform": "workday",
+   "host": "elekta.wd3.myworkdayjobs.com",
+   "tenant": "elekta",
+   "site": "Elekta_Careers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "elekta.com"
+ },
+ {
+  "name": "Varian",
+  "careers": "https://varian.wd5.myworkdayjobs.com/en-US/varianexternal",
+  "ats": {
+   "platform": "workday",
+   "host": "varian.wd5.myworkdayjobs.com",
+   "tenant": "varian",
+   "site": "varianexternal"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "varian.com"
+ },
+ {
+  "name": "Accuray",
+  "careers": "https://accuray.wd5.myworkdayjobs.com/en-US/external",
+  "ats": {
+   "platform": "workday",
+   "host": "accuray.wd5.myworkdayjobs.com",
+   "tenant": "accuray",
+   "site": "external"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "accuray.com"
+ },
+ {
+  "name": "RefleXion Medical",
+  "careers": "https://job-boards.greenhouse.io/reflexionmedical",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "reflexionmedical"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "reflexion.com"
+ },
+ {
+  "name": "Prenuvo",
+  "careers": "https://job-boards.greenhouse.io/prenuvo",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "prenuvo"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "prenuvo.com"
+ },
+ {
+  "name": "Quartzy",
+  "careers": "https://jobs.lever.co/quartzy",
+  "ats": {
+   "platform": "lever",
+   "slug": "quartzy"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "quartzy.com"
+ },
+ {
+  "name": "Uncountable",
+  "careers": "https://jobs.ashbyhq.com/uncountable",
+  "ats": {
+   "platform": "ashby",
+   "slug": "uncountable"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "uncountable.com"
+ },
+ {
+  "name": "Albert Invent",
+  "careers": "https://ats.rippling.com/albert-invent-corp/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "albert-invent-corp"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "albertinvent.com"
+ },
+ {
+  "name": "Citrine Informatics",
+  "careers": "https://ats.rippling.com/citrine-informatics/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "citrine-informatics"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "citrine.io"
+ },
+ {
+  "name": "Malvern Panalytical",
+  "careers": "https://spectris.wd3.myworkdayjobs.com/en-US/Malvern_Panalytical_Careers",
+  "ats": {
+   "platform": "workday",
+   "host": "spectris.wd3.myworkdayjobs.com",
+   "tenant": "spectris",
+   "site": "Malvern_Panalytical_Careers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "malvernpanalytical.com"
+ },
+ {
+  "name": "Polaris",
+  "careers": "https://polaris.wd5.myworkdayjobs.com/en-US/PolarisJobs",
+  "ats": {
+   "platform": "workday",
+   "host": "polaris.wd5.myworkdayjobs.com",
+   "tenant": "polaris",
+   "site": "PolarisJobs"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "polarishub.io"
+ },
+ {
+  "name": "Artos",
+  "careers": "https://jobs.ashbyhq.com/artosai",
+  "ats": {
+   "platform": "ashby",
+   "slug": "artosai"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "artosai.com"
+ },
+ {
+  "name": "Trinity Life Sciences",
+  "careers": "https://trinitylifesciences.wd108.myworkdayjobs.com/en-US/Trinity",
+  "ats": {
+   "platform": "workday",
+   "host": "trinitylifesciences.wd108.myworkdayjobs.com",
+   "tenant": "trinitylifesciences",
+   "site": "Trinity"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "trinitylifesciences.com"
+ },
+ {
+  "name": "IntegriChain",
+  "careers": "https://jobs.smartrecruiters.com/IntegriChain1",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "IntegriChain1"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "integrichain.com"
+ },
+ {
+  "name": "Quantiphi",
+  "careers": "https://quantiphi.wd1.myworkdayjobs.com/en-US/careers_at_quantiphi",
+  "ats": {
+   "platform": "workday",
+   "host": "quantiphi.wd1.myworkdayjobs.com",
+   "tenant": "quantiphi",
+   "site": "careers_at_quantiphi"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "quantiphi.com"
+ },
+ {
+  "name": "Synchron",
+  "careers": "https://job-boards.greenhouse.io/synchron",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "synchron"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "synchron.com"
+ },
+ {
+  "name": "Ceribell",
+  "careers": "https://job-boards.greenhouse.io/ceribell",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "ceribell"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "ceribell.com"
+ },
+ {
+  "name": "NeuroPace",
+  "careers": "https://job-boards.greenhouse.io/neuropace",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "neuropace"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "neuropace.com"
+ },
+ {
+  "name": "Noctrix Health",
+  "careers": "https://job-boards.greenhouse.io/noctrixhealth",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "noctrixhealth"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "noctrixhealth.com"
+ },
+ {
+  "name": "Plantible Foods",
+  "careers": "https://ats.rippling.com/plantiblefoods/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "plantiblefoods"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "plantible.com"
+ },
+ {
+  "name": "InspireMD",
+  "careers": "https://inspiremd.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "inspiremd"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "inspiremd.com"
+ },
+ {
+  "name": "Nusano",
+  "careers": "https://jobs.ashbyhq.com/nusano",
+  "ats": {
+   "platform": "ashby",
+   "slug": "nusano"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "nusano.com"
+ },
+ {
+  "name": "Teckro",
+  "careers": "https://teckro.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "teckro"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "teckro.com"
+ },
+ {
+  "name": "Bunkerhill Health",
+  "careers": "https://jobs.ashbyhq.com/bunkerhillhealth",
+  "ats": {
+   "platform": "ashby",
+   "slug": "bunkerhillhealth"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "bunkerhillhealth.com"
+ },
+ {
+  "name": "Athelas",
+  "careers": "https://jobs.ashbyhq.com/Commure",
+  "ats": {
+   "platform": "ashby",
+   "slug": "Commure"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "athelas.com"
+ },
+ {
+  "name": "Evonetix",
+  "careers": "https://evonetix.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "evonetix"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "evonetix.com"
+ },
+ {
+  "name": "Mindstate Design Labs",
+  "careers": "https://ats.rippling.com/mindstate-design-labs/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "mindstate-design-labs"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "mindstate.design"
+ },
+ {
+  "name": "Segmed",
+  "careers": "https://job-boards.greenhouse.io/segmed",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "segmed"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "segmed.ai"
+ },
+ {
+  "name": "Rev Genomics",
+  "careers": "https://jobs.ashbyhq.com/rev",
+  "ats": {
+   "platform": "ashby",
+   "slug": "rev"
+  },
+  "origin": "research-list",
+  "size": "small"
+ },
+ {
+  "name": "Synthio Labs",
+  "careers": "https://jobs.gem.com/synthio-labs",
+  "ats": {
+   "platform": "gem",
+   "slug": "synthio-labs"
+  },
+  "origin": "research-list",
+  "size": "small"
+ },
+ {
+  "name": "Cala Health",
+  "careers": "https://job-boards.greenhouse.io/calahealth",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "calahealth"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "calahealth.com"
+ },
+ {
+  "name": "Viz.ai",
+  "careers": "https://jobs.ashbyhq.com/viz.ai",
+  "ats": {
+   "platform": "ashby",
+   "slug": "viz.ai"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "viz.ai"
+ },
+ {
+  "name": "Osmo",
+  "careers": "https://jobs.ashbyhq.com/osmo",
+  "ats": {
+   "platform": "ashby",
+   "slug": "osmo"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "osmo.ai"
+ },
+ {
+  "name": "Science Corp",
+  "careers": "https://job-boards.greenhouse.io/science",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "science"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "science.xyz"
+ },
+ {
+  "name": "Shiru",
+  "careers": "https://jobs.lever.co/shiru",
+  "ats": {
+   "platform": "lever",
+   "slug": "shiru"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "shiru.com"
+ },
+ {
+  "name": "AgZen",
+  "careers": "https://jobs.ashbyhq.com/agzen",
+  "ats": {
+   "platform": "ashby",
+   "slug": "agzen"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "agzen.com"
+ },
+ {
+  "name": "Unlearn.AI",
+  "careers": "https://jobs.lever.co/unlearnai",
+  "ats": {
+   "platform": "lever",
+   "slug": "unlearnai"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "unlearn.ai"
+ },
+ {
+  "name": "Dualitas Therapeutics",
+  "careers": "https://jobs.lever.co/dualitas-therapeutics",
+  "ats": {
+   "platform": "lever",
+   "slug": "dualitas-therapeutics"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "dualitastx.com"
+ },
+ {
+  "name": "Relation Therapeutics",
+  "careers": "https://jobs.ashbyhq.com/relationrx",
+  "ats": {
+   "platform": "ashby",
+   "slug": "relationrx"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "relationrx.com"
+ },
+ {
+  "name": "Enlitic",
+  "careers": "https://jobs.lever.co/enlitic",
+  "ats": {
+   "platform": "lever",
+   "slug": "enlitic"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "enlitic.com"
+ },
+ {
+  "name": "Vicarious Surgical",
+  "careers": "https://job-boards.greenhouse.io/vicarioussurgical",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "vicarioussurgical"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "vicarioussurgical.com"
+ },
+ {
+  "name": "HeartFlow",
+  "careers": "https://job-boards.greenhouse.io/heartflowinc",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "heartflowinc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "heartflow.com"
+ },
+ {
+  "name": "Imagen Technologies",
+  "careers": "https://jobs.gem.com/imagen-technologies",
+  "ats": {
+   "platform": "gem",
+   "slug": "imagen-technologies"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "imagen.ai"
+ },
+ {
+  "name": "CathWorks",
+  "careers": "https://cathworks.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "cathworks"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "cathworks.com"
+ },
+ {
+  "name": "VantAI",
+  "careers": "https://job-boards.greenhouse.io/vantaiinc",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "vantaiinc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "vant.ai"
+ },
+ {
+  "name": "Braeburn",
+  "careers": "https://job-boards.greenhouse.io/braeburn",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "braeburn"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "braeburnrx.com"
+ },
+ {
+  "name": "Andromeda Surgical",
+  "careers": "https://jobs.ashbyhq.com/andromedasurgical",
+  "ats": {
+   "platform": "ashby",
+   "slug": "andromedasurgical"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "andromedasurgical.com"
+ },
+ {
+  "name": "iSono Health",
+  "careers": "https://ats.rippling.com/isonohealth/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "isonohealth"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "isonohealth.com"
+ },
+ {
+  "name": "Piramidal",
+  "careers": "https://job-boards.greenhouse.io/piramidalinc",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "piramidalinc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "piramidal.ai"
+ },
+ {
+  "name": "Preload",
+  "careers": "https://job-boards.greenhouse.io/preload",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "preload"
+  },
+  "origin": "research-list",
+  "size": "small"
+ },
+ {
+  "name": "Craniometrix",
+  "careers": "https://jobs.ashbyhq.com/craniometrix",
+  "ats": {
+   "platform": "ashby",
+   "slug": "craniometrix"
+  },
+  "origin": "research-list",
+  "size": "small"
  }
 ]

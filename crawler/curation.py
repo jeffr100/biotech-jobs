@@ -337,7 +337,7 @@ def life_science_job(j, kw=""):
 
 # employers added from broad lists (BIO members, HiringCafe, public job-board lists): kept on the biotech
 # list only when at least 30% of their open jobs are life-science jobs (titles below, as in discover.py)
-VERIFY_ORIGINS = {"bio-member", "hiringcafe", "board-list", "all-us-jobs"}
+VERIFY_ORIGINS = {"bio-member", "hiringcafe", "board-list", "all-us-jobs", "research-list"}
 LIFE_TITLE = re.compile(
     r"scientist|assay|bioinformat|computational biolog|genom|sequenc|biolog|biochem|chemist|molecular|"
     r"\bcell\b|cell therap|gene therap|crispr|protein|antibod|immun|oncolog|pharmac|biostat|toxicolog|"
