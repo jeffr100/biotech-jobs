@@ -335,6 +335,19 @@ def life_science_job(j, kw=""):
     return bool(_LIFE.search(" ".join([j.get("title") or "", j.get("department") or "", kw or ""])))
 
 
+# employers added from broad lists (BIO members, HiringCafe, public job-board lists): kept on the biotech
+# list only when at least 30% of their open jobs are life-science jobs (titles below, as in discover.py)
+VERIFY_ORIGINS = {"bio-member", "hiringcafe", "board-list", "all-us-jobs"}
+LIFE_TITLE = re.compile(
+    r"scientist|assay|bioinformat|computational biolog|genom|sequenc|biolog|biochem|chemist|molecular|"
+    r"\bcell\b|cell therap|gene therap|crispr|protein|antibod|immun|oncolog|pharmac|biostat|toxicolog|"
+    r"translational|clinical (research|operations|trial|scientist|development|affairs|lab)|medical (affairs|science)|"
+    r"\bmsl\b|regulatory affairs|laborator|patholog|microbiolog|virolog|in vivo|in vitro|vivarium|"
+    r"formulation|\bgmp\b|biologics|bioprocess|\bcmc\b|downstream|upstream|diagnostic|\bivd\b|\bclia\b|"
+    r"genetic counsel|histolog|cytometr|mass spec|proteomic|drug (discovery|development)|preclinical|"
+    r"medicinal chem|bioassay|qc analyst|quality control|validation (scientist|engineer)|research associate", re.I)
+
+
 # ---------------------------------------------------------------- fields
 # Indexes 0-7 keep their old meaning (saved links and email alerts store them); 8-11 are new.
 FIELDS = [
@@ -461,6 +474,11 @@ def clean_companies(recent, list_name="main", origins=None):
             continue
         if st == "review":
             review.append(name)
+        if list_name == "main" and (origins or {}).get(name) in VERIFY_ORIGINS and name not in employers():
+            js = [j for j in c.get("jobs", []) if j.get("title")]
+            bio = sum(1 for j in js if LIFE_TITLE.search(j["title"]))
+            if not js or bio < 1 or bio < 0.3 * len(js):
+                continue   # added from a broad list: shown only once its jobs look like life-science jobs
         jobs = []
         for j in c.get("jobs", []):
             if st == "life-science" and not life_science_job(j, j.get("kw") if isinstance(j.get("kw"), str) else ""):

@@ -1185,7 +1185,10 @@ def write_site(companies=None, list_name="main"):
     if list_name == "startups":   # the page's stated rule: at most 100 open jobs (in all)
         cap = int(os.environ.get("STARTUP_MAX_JOBS") or "100")
         recent = {n: c for n, c in recent.items() if sum(j.get("n", 1) for j in c["jobs"]) <= cap}
-    meta = [dict(m, name=curation.display_name(m["name"])) for m in meta if curation.status(m["name"]) != "exclude"]
+    _orig = {c["name"]: c.get("origin") for c in companies}
+    meta = [dict(m, name=curation.display_name(m["name"])) for m in meta if curation.status(m["name"]) != "exclude"
+            and (list_name != "main" or _orig.get(m["name"]) not in curation.VERIFY_ORIGINS
+                 or curation.display_name(m["name"]) in recent)]
     import keywords
     slim = {n: compact_site_jobs(c["jobs"]) for n, c in recent.items()}
     extra = {}
