@@ -95,7 +95,7 @@ make("all", {"startups": True, "sharded": True, "data": "../data/site.json", "in
 make("internships", {"startups": True, "data": "../data/site-internships.json", "fields": ALL_FIELDS,
                      "home": "https://internships.myjobspotter.com/", "brand_name": "My Job Spotter Internships",
                      "alerts": {"form": "https://mail.myjobspotter.com/alert", "filtersField": "INTERN_ALERT",
-                                "freqField": "INTERN_ALERT_FREQ"}},
+                                "freqField": "INTERN_ALERT_FREQ", "allowAll": True, "allName": "internship"}},
      '<a class="nav" href="https://myjobspotter.com/" id="otherpage">Biotech jobs</a>'
      '<a class="nav" href="https://myjobspotter.com/startups/" id="allpage">Startup jobs</a>'
      '<a class="nav" href="https://myjobspotter.com/all/" id="internpage">All US jobs</a>',
