@@ -28,6 +28,9 @@ CITY = {"boston": "MA", "cambridge": "MA", "waltham": "MA", "lexington": "MA", "
 import sys as _sys
 _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import curation  # noqa: E402
+import os as _os2, sys as _sys2
+_sys2.path.insert(0, _os2.path.dirname(_os2.path.abspath(__file__)))
+from curation import tidy as _tidy  # noqa: E402  (known misspellings fixed in emailed titles)
 FIELDS = [(n, re.compile(r, re.I | re.A)) for n, r in curation.FIELDS]
 LEVEL_NAMES = {"intern": "Intern / student", "postdoc": "Postdoc / fellow", "exec": "Director & up",
                "lead": "Principal / manager", "senior": "Senior", "entry": "Entry level", "mid": "Mid-level"}
