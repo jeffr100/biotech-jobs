@@ -1,11 +1,8 @@
 [
  {
   "name": "10x Genomics",
-  "careers": "https://job-boards.greenhouse.io/10xgenomics",
-  "ats": {
-   "platform": "greenhouse",
-   "slug": "10xgenomics"
-  },
+  "careers": "",
+  "ats": null,
   "origin": "seed",
   "size": "large",
   "website": "10xgenomics.com"
