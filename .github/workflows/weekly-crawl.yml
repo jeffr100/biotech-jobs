@@ -19,6 +19,8 @@ on:
         description: "Daily start (from the Cloudflare timer): crawl only if today's crawl hasn't happened yet"
         type: boolean
         default: false
+env:
+  PYTHONUNBUFFERED: "1"   # logs appear line by line (live log)
 permissions:
   contents: write
   pages: write
@@ -116,6 +118,8 @@ jobs:
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
         run: |
           set -o pipefail
+          bash tools/live-log.sh crawl.log crawl & LIVE=$!   # follow along: branch live-log-crawl
+          trap 'kill $LIVE 2>/dev/null; bash tools/live-log.sh --once crawl.log crawl' EXIT
           if ! python3 crawler/crawl.py 2>&1 | tee crawl.log; then
             # the last lines of the error, as a note on the run that can be read without signing in
             msg=$(tail -n 25 crawl.log | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')
@@ -137,7 +141,10 @@ jobs:
         timeout-minutes: 150
         run: |
           if [ ! -f data/startups.json ]; then echo "No startups list yet: run the 'Find startups' workflow."; exit 0; fi
-          python3 crawler/crawl.py --list startups --workers 48 | tail -n 5
+          bash tools/live-log.sh startups.log startups & LIVE=$!
+          trap 'kill $LIVE 2>/dev/null; bash tools/live-log.sh --once startups.log startups' EXIT
+          python3 crawler/crawl.py --list startups --workers 48 > startups.log 2>&1 || true
+          tail -n 5 startups.log
           rm -rf /tmp/sd && mkdir -p /tmp/sd
           gzip -c data/startup-jobs.json > /tmp/sd/startup-jobs.json.gz
           if [ -f data/startup-changes.json ]; then cp data/startup-changes.json /tmp/sd/; fi
@@ -158,10 +165,10 @@ jobs:
         env:
           BREVO_INTERN_ALERT_LIST: ${{ vars.BREVO_INTERN_ALERT_LIST || '16' }}
         run: |
-          python3 crawler/publish.py
+          python3 crawler/publish.py || echo "::warning::digest or alert emails failed (the site still updates)"
           # internships (internships.myjobspotter.com): today's list from all three crawls, then its alerts
           if git fetch -q --depth 1 origin all-data 2>/dev/null; then git show origin/all-data:state.json.gz > data/all-state.json.gz || true; fi
-          python3 crawler/make_internships.py && python3 crawler/make_internships.py --alerts
+          { python3 crawler/make_internships.py && python3 crawler/make_internships.py --alerts; } || echo "::warning::internship alerts failed"
           # tech alerts (it.myjobspotter.com): new tech jobs from all three crawls
           python3 crawler/tech.py --alerts || true
       - name: Commit updated data
@@ -202,10 +209,10 @@ jobs:
           fi
           python3 -c "import sys; sys.path.insert(0, 'crawler'); import crawl; crawl.write_site()"
           if [ -f data/startups.json ] && [ ! -f data/site-startups.json ]; then echo "::warning::The startups page has no data this time."; fi
-          python3 crawler/make_startups_page.py   # also writes all/index.html and internships/index.html
+          python3 crawler/make_startups_page.py || echo "::warning::startups/all/internships/tech pages not rebuilt (yesterday's stay)"   # also writes all/, internships/ and tech/ pages
           # the internships site: every internship from the biotech, startups and All US jobs crawls
           if [ ! -s data/all-state.json.gz ] && git fetch -q --depth 1 origin all-data 2>/dev/null; then git show origin/all-data:state.json.gz > data/all-state.json.gz || true; fi
-          python3 crawler/make_internships.py
+          python3 crawler/make_internships.py || echo "::warning::internships list not rebuilt"
           rm -rf _site && mkdir -p _site/data
           for f in index.html site.config.js ads.txt; do if [ -f "$f" ]; then cp "$f" _site/; fi; done
           cp data/site.json data/places.json data/feed.xml _site/data/

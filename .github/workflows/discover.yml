@@ -23,6 +23,8 @@ on:
         description: "Check at most this many listed companies (blank = all)"
         type: string
         default: ""
+env:
+  PYTHONUNBUFFERED: "1"   # logs appear line by line (live log)
 permissions:
   contents: write
 concurrency: { group: discover, cancel-in-progress: false }   # its own group, so it never cancels a waiting crawl
@@ -35,11 +37,11 @@ jobs:
       - uses: actions/setup-python@v6
         with: { python-version: "3.12" }
       - name: Look for companies' job boards
-        run: >
-          python3 crawler/discover.py
-          ${{ inputs.dry_run && '--dry-run' || '' }}
-          ${{ (github.event_name == 'schedule' || inputs.index) && '--index' || '' }}
-          ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }}
+        run: |
+          bash tools/live-log.sh finder.log finder & LIVE=$!   # follow along: branch live-log-finder
+          trap 'kill $LIVE 2>/dev/null; bash tools/live-log.sh --once finder.log finder' EXIT
+          set -o pipefail
+          python3 crawler/discover.py ${{ inputs.dry_run && '--dry-run' || '' }} ${{ (github.event_name == 'schedule' || inputs.index) && '--index' || '' }} ${{ inputs.limit && format('--limit {0}', inputs.limit) || '' }} 2>&1 | tee finder.log
       - name: Commit the updated company list
         run: |
           git config user.name "jobs-crawler"

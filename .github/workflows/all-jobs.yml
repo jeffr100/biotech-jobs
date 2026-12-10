@@ -7,6 +7,8 @@ on:
   schedule:
     - cron: "23 13 * * *"     # after the morning biotech crawl
   workflow_dispatch:
+env:
+  PYTHONUNBUFFERED: "1"   # logs appear line by line (live log)
 permissions:
   contents: write
   actions: write
@@ -38,7 +40,10 @@ jobs:
         with: { python-version: "3.12" }
       - name: Crawl slice ${{ matrix.shard }} of 12
         run: |
-          mkdir -p parts && python3 crawler/alljobs.py crawl --shard ${{ matrix.shard }} --of 12 --out parts/part-${{ matrix.shard }}.json.gz
+          bash tools/live-log.sh slice.log alljobs-${{ matrix.shard }} & LIVE=$!   # branch live-log-alljobs-N
+          trap 'kill $LIVE 2>/dev/null; bash tools/live-log.sh --once slice.log alljobs-${{ matrix.shard }}' EXIT
+          set -o pipefail
+          mkdir -p parts && python3 crawler/alljobs.py crawl --shard ${{ matrix.shard }} --of 12 --out parts/part-${{ matrix.shard }}.json.gz 2>&1 | tee slice.log
       - uses: actions/upload-artifact@v4
         with: { name: "part-${{ matrix.shard }}", path: parts/, retention-days: 2 }
   build:
