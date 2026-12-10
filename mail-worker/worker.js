@@ -280,27 +280,44 @@ function qpBytes(s) {
   return new Uint8Array(out);
 }
 function snippet(raw) {
-  // the first text/plain part (or the body of a simple message), decoded, as one line
-  let part = raw, headers = "";
-  const m = raw.match(/Content-Type:\s*text\/plain[\s\S]*?\r?\n\r?\n([\s\S]*?)(?:\r?\n--|$)/i);
-  if (m) {
-    const start = raw.lastIndexOf("Content-Type", raw.indexOf(m[0]) + 12);
-    headers = raw.slice(start, raw.indexOf(m[1], start));
-    part = m[1];
-  } else {
-    const i = raw.search(/\r?\n\r?\n/);
-    headers = raw.slice(0, i);
-    part = i >= 0 ? raw.slice(i) : "";
-    if (/Content-Type:\s*text\/html/i.test(headers)) part = htmlText(part);
-  }
-  let text = part;
-  try {
-    if (/Content-Transfer-Encoding:\s*base64/i.test(headers)) text = new TextDecoder().decode(Uint8Array.from(atob(part.replace(/\s+/g, "")), (c) => c.charCodeAt(0)));
-    else if (/Content-Transfer-Encoding:\s*quoted-printable/i.test(headers)) text = new TextDecoder().decode(qpBytes(part));
-  } catch (e) { /* keep as is */ }
-  if (/<(p|div|td|br|h\d|a)\b/i.test(text)) text = htmlText(text);   // an HTML-only message
+  // the first text/plain part (else the first text/html part), decoded, as one line.
+  // Transfer encoding and charset are undone BEFORE any HTML is turned into text: the paragraph
+  // marker (U+2029) used below would otherwise be cut to one byte, ")", by the quoted-printable decoder.
+  const all = mimeParts(raw);
+  const pick = all.find((p) => /^text\/plain\b/i.test(p.type)) || all.find((p) => /^text\/html\b/i.test(p.type));
+  if (!pick) return "";
+  let text = decodeBody(pick);
+  if (/^text\/html\b/i.test(pick.type) || /<(p|div|td|br|h\d|a)\b/i.test(text)) text = htmlText(text);
   // one line: paragraphs, headings and buttons separated by " · " instead of running together
   return entities(text).replace(/[ \t\r\n\f\v]+/g, " ").split(/\u2029/).map((x) => x.trim()).filter(Boolean).join(" · ");
+}
+function mimeParts(raw, depth = 0) {
+  // leaf parts of a MIME message: [{ type, headers, body }]
+  const i = raw.search(/\r?\n\r?\n/);
+  const headers = i >= 0 ? raw.slice(0, i) : raw;
+  const body = i >= 0 ? raw.slice(i).replace(/^\r?\n\r?\n/, "") : "";
+  const hv = (name) => {
+    const m = headers.match(new RegExp("^" + name + ":[ \\t]*([^\\r\\n]*(?:\\r?\\n[ \\t][^\\r\\n]*)*)", "im"));
+    return m ? m[1].replace(/\r?\n[ \t]+/g, " ").trim() : "";
+  };
+  const type = hv("Content-Type") || "text/plain";
+  const b = type.match(/boundary="?([^";]+)"?/i);
+  if (/^multipart\//i.test(type) && b && depth < 5) {
+    const sep = "--" + b[1];
+    return body.split(sep).slice(1).filter((s) => !s.startsWith("--"))
+      .flatMap((s) => mimeParts(s.replace(/^[ \t]*\r?\n/, ""), depth + 1));
+  }
+  return [{ type, headers, body, cte: hv("Content-Transfer-Encoding").toLowerCase(),
+            charset: ((type.match(/charset="?([^";\s]+)"?/i) || [])[1] || "utf-8").toLowerCase() }];
+}
+function decodeBody(p) {
+  let bytes;
+  try {
+    if (p.cte === "base64") bytes = Uint8Array.from(atob(p.body.replace(/[^A-Za-z0-9+/=]/g, "")), (c) => c.charCodeAt(0));
+    else if (p.cte === "quoted-printable") bytes = qpBytes(p.body);
+    else return p.body;
+  } catch (e) { return p.body; }
+  try { return new TextDecoder(p.charset).decode(bytes); } catch (e) { return new TextDecoder().decode(bytes); }
 }
 function htmlText(h) {
   return h.replace(/<(style|script|head)[\s\S]*?<\/\1>/gi, "")
