@@ -162,6 +162,8 @@ jobs:
           # internships (internships.myjobspotter.com): today's list from all three crawls, then its alerts
           if git fetch -q --depth 1 origin all-data 2>/dev/null; then git show origin/all-data:state.json.gz > data/all-state.json.gz || true; fi
           python3 crawler/make_internships.py && python3 crawler/make_internships.py --alerts
+          # tech alerts (it.myjobspotter.com): new tech jobs from all three crawls
+          python3 crawler/tech.py --alerts || true
       - name: Commit updated data
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
         run: |
@@ -215,9 +217,16 @@ jobs:
           mkdir -p _site/all/data && cp all/index.html _site/all/
           if git fetch -q --depth 1 origin all-data 2>/dev/null; then
             mkdir -p /tmp/alldata && git archive origin/all-data site | tar -x -C /tmp/alldata
+            git archive origin/all-data tech-site 2>/dev/null | tar -x -C /tmp/alldata || true
             cp /tmp/alldata/site/*.json.gz _site/all/data/   # kept compressed; the page unpacks them
             echo "All US jobs: $(ls _site/all/data | wc -l) files, $(du -sh _site/all/data | cut -f1)"
           fi
+          # the tech site (it.myjobspotter.com, served from /tech/): its per-state files are on all-data too
+          mkdir -p _site/tech/data && cp tech/index.html _site/tech/
+          if [ -d /tmp/alldata/tech-site ] || { git fetch -q --depth 1 origin all-data 2>/dev/null && mkdir -p /tmp/alldata && git archive origin/all-data tech-site 2>/dev/null | tar -x -C /tmp/alldata; }; then
+            cp /tmp/alldata/tech-site/*.json.gz _site/tech/data/ 2>/dev/null && echo "Tech jobs: $(ls _site/tech/data | wc -l) files, $(du -sh _site/tech/data | cut -f1)"
+          fi
+          printf '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>https://it.myjobspotter.com/</loc><lastmod>%s</lastmod><changefreq>daily</changefreq></url>\n</urlset>\n' "$(date +%F)" > _site/tech/sitemap.xml
           # GitHub Pages allows a site of up to 1 GB.
           mb=$(du -sm _site | cut -f1); echo "Whole site: ${mb} MB of GitHub Pages' 1,024 MB"
           if [ "$mb" -gt 900 ]; then echo "::warning::The site is ${mb} MB, close to GitHub Pages' 1 GB limit (see README: Staying under 1 GB)."; fi

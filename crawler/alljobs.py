@@ -96,6 +96,7 @@ def crawl_slice(shard, of, out, workers):
     cos = [c for c in load_cos() if slice_of(c["ats"], of) == shard]
     only = {c["name"] for c in cos if c.get("intern_only")}
     import make_internships
+    import tech
     print(f"slice {shard} of {of}: {len(cos)} employers ({len(only)} read for internships only)")
     res, errors, failed = {}, 0, []
     with ThreadPoolExecutor(max_workers=workers) as ex:
@@ -104,8 +105,8 @@ def crawl_slice(shard, of, out, workers):
                 errors += 1
                 failed.append(name)
             elif jobs:
-                if name in only:
-                    jobs = [j for j in jobs if make_internships.is_internship(j)]
+                if name in only:   # read for the internships and tech sites: keep those jobs only
+                    jobs = [j for j in jobs if make_internships.is_internship(j) or tech.is_tech(j)]
                 for j in jobs:   # requirements (degree, years, visa, clearance) from the description, when read
                     if j.get("_d"):
                         j.update(keywords.requirements(j.pop("_d")))
@@ -132,7 +133,7 @@ def regions(j, recs):
     return out or ["US"]
 
 
-def build(parts_dir, state_in, site_dir, state_out):
+def build(parts_dir, state_in, site_dir, state_out, tech_dir="", tech_extra=None):
     allcos = load_cos()
     by_name = {c["name"]: c for c in allcos}
     parts = [read_json(p) for p in sorted(glob.glob(os.path.join(parts_dir, "**", "*.json.gz"), recursive=True))]
@@ -180,6 +181,27 @@ def build(parts_dir, state_in, site_dir, state_out):
         if size <= MAX_SITE_MB:
             break
     print(f"site files: {size:.1f} MB compressed (limit {MAX_SITE_MB:.0f} MB)")
+    if tech_dir:   # it.myjobspotter.com: computer science, software, data, AI, security and IT jobs
+        import tech
+        both = dict(now)
+        for f in (tech_extra or []):   # the startups and biotech crawls' jobs too
+            try:
+                ex = read_json(f) or {}
+            except Exception as e:
+                print(f"tech site: {f} unreadable ({e})")
+                continue
+            for n, c in (ex.get("companies") or {}).items():
+                js = [j for j in (c.get("jobs") if isinstance(c, dict) else c) or [] if not j.get("old")]
+                if n not in both and js:
+                    both[n] = js
+        tk = {}
+        for n, jobs in _newer_than(both, MAX_AGE_DAYS).items():
+            t = [j for j in jobs if tech.is_tech(j)]
+            if t:
+                tk[n] = t
+        print("tech site:", end=" ")
+        mb = write_site_files(tk, by_name, allcos, first_run, [], tech_dir)
+        print(f"tech site files: {mb:.1f} MB compressed")
 
 
 def _newer_than(now, days):
@@ -256,11 +278,13 @@ def main():
     b.add_argument("--state", default="")
     b.add_argument("--site", required=True)
     b.add_argument("--state-out", required=True)
+    b.add_argument("--tech-site", default="")
+    b.add_argument("--tech-extra", nargs="*", default=[])
     a = ap.parse_args()
     if a.cmd == "crawl":
         crawl_slice(a.shard, a.of, a.out, a.workers)
     else:
-        build(a.parts, a.state, a.site, a.state_out)
+        build(a.parts, a.state, a.site, a.state_out, a.tech_site, a.tech_extra)
 
 
 if __name__ == "__main__":

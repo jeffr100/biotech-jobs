@@ -61,7 +61,9 @@ jobs:
         env: { ALLJOBS_MAX_MB: "${{ vars.ALLJOBS_MAX_MB }}" }
         run: |
           if ! ls parts/*.json.gz >/dev/null 2>&1; then echo "::error::No crawl slice finished; keeping yesterday's jobs."; exit 1; fi
-          python3 crawler/alljobs.py build --parts parts --state state.json.gz --site out/site --state-out out/state.json.gz
+          # the tech site (it.myjobspotter.com) also takes the startups and biotech crawls' tech jobs
+          if git fetch -q --depth 1 origin startups-data 2>/dev/null; then git show origin/startups-data:startup-jobs.json.gz | gunzip > startup-jobs.json || true; fi
+          python3 crawler/alljobs.py build --parts parts --state state.json.gz --site out/site --state-out out/state.json.gz --tech-site out/tech-site --tech-extra startup-jobs.json data/jobs.json
       - name: Replace the all-data branch
         run: |
           cd out

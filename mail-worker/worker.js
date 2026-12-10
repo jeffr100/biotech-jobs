@@ -9,13 +9,15 @@
 //
 // Settings: BREVO_API_KEY (secret), DIGEST_TO, FORWARD_TO, DOI_TEMPLATE, SENDER_EMAIL, SENDER_NAME, KV binding MAIL.
 
+// it.myjobspotter.com alerts: their Brevo list and contact attributes are made on first use (see ensureList)
 const SITES = {
   BIO_ALERT: { freq: "BIO_ALERT_FREQ", list: 12, home: "https://myjobspotter.com/" },
   IL_ALERT: { freq: "IL_ALERT_FREQ", list: 13, home: "https://il.myjobspotter.com/" },
   INTERN_ALERT: { freq: "INTERN_ALERT_FREQ", list: 16, home: "https://internships.myjobspotter.com/" },
+  IT_ALERT: { freq: "IT_ALERT_FREQ", list: 0, listName: "Tech job alerts", home: "https://it.myjobspotter.com/" },
 };
 const ORIGINS = ["https://myjobspotter.com", "https://www.myjobspotter.com", "https://il.myjobspotter.com",
-                 "https://internships.myjobspotter.com",
+                 "https://internships.myjobspotter.com", "https://it.myjobspotter.com",
                  "https://jeffr100.github.io"];
 const FREQS = ["daily", "weekly", "monthly"];
 // Newsletter lists anyone may join (Brevo list id -> the site that offers it)
@@ -53,7 +55,8 @@ export default {
 
   async fetch(request, env) {
     const url = new URL(request.url);
-    if (url.hostname === "internships.myjobspotter.com") return internships(request, url);
+    if (url.hostname === "internships.myjobspotter.com") return subsite(request, url, "internships", false);
+    if (url.hostname === "it.myjobspotter.com") return subsite(request, url, "tech", true);
     const origin = request.headers.get("Origin") || "";
     const cors = {
       "Access-Control-Allow-Origin": ORIGINS.includes(origin) ? origin : ORIGINS[0],
@@ -79,17 +82,19 @@ export default {
   },
 };
 
-// internships.myjobspotter.com is the /internships/ page of the main site (GitHub Pages), served under its
-// own name: "/" is that page; everything else (data files, settings, job pages) is the main site's file.
-async function internships(request, url) {
+// internships.myjobspotter.com and it.myjobspotter.com are the /internships/ and /tech/ pages of the main site
+// (GitHub Pages), each served under its own name: "/" is that page; everything else (data files, settings,
+// job pages) is the main site's file. The tech page's per-state files are its own (/tech/data/).
+async function subsite(request, url, folder, ownData) {
   if (request.method !== "GET" && request.method !== "HEAD") return new Response("Not allowed", { status: 405 });
   let path = url.pathname;
   if (path === "/robots.txt") {
-    return new Response("User-agent: *\nAllow: /\nSitemap: https://internships.myjobspotter.com/sitemap.xml\n",
+    return new Response(`User-agent: *\nAllow: /\nSitemap: https://${url.hostname}/sitemap.xml\n`,
                         { headers: { "Content-Type": "text/plain" } });
   }
-  if (path === "/" || path === "/index.html") path = "/internships/";
-  else if (path === "/sitemap.xml") path = "/internships/sitemap.xml";
+  if (path === "/" || path === "/index.html") path = `/${folder}/`;
+  else if (path === "/sitemap.xml") path = `/${folder}/sitemap.xml`;
+  else if (ownData && /^\/data\/[A-Za-z_-]+\.json\.gz$/.test(path)) path = `/${folder}${path}`;
   const res = await fetch("https://myjobspotter.com" + path + url.search, { cf: { cacheTtl: 300, cacheEverything: true } });
   const out = new Response(res.body, res);
   out.headers.delete("x-github-request-id");
@@ -137,6 +142,10 @@ async function alertSignup(request, env) {
   let freq = get(site.freq).toLowerCase();
   if (!env.BREVO_API_KEY) return { status: 503, body: { ok: false, error: "not set up yet" } };
   const H = { "api-key": env.BREVO_API_KEY, "Content-Type": "application/json", "Accept": "application/json" };
+  if (!site.list) {
+    try { site.list = await ensureList(env, H, site, attr); }
+    catch (e) { console.log("alert list setup failed", String(e)); return { status: 502, body: { ok: false, error: "list" } }; }
+  }
   if (filters === "stop" || freq === "off") {
     // "Stop my alert": clear the saved filters and leave the alert list (no confirmation needed)
     const res = await fetch("https://api.brevo.com/v3/contacts/" + encodeURIComponent(email), {
@@ -163,6 +172,28 @@ async function alertSignup(request, env) {
   const t = await res.text();
   console.log("brevo alert signup failed", res.status, t.slice(0, 300));
   return { status: 502, body: { ok: false, error: "brevo " + res.status } };
+}
+
+// A site's alert list (by name, in the folder of the other alert lists) and its two contact attributes:
+// found or made once, then remembered in KV.
+async function ensureList(env, H, site, attr) {
+  const key = "list:" + attr;
+  const known = env.MAIL ? await env.MAIL.get(key) : null;
+  if (known) return Number(known);
+  for (const a of [attr, site.freq]) {   // "already exists" answers are fine
+    await fetch(`https://api.brevo.com/v3/contacts/attributes/normal/${a}`, { method: "POST", headers: H, body: JSON.stringify({ type: "text" }) });
+  }
+  let id = 0;
+  const r = await fetch("https://api.brevo.com/v3/contacts/lists?limit=50&offset=0", { headers: H });
+  if (r.ok) id = ((await r.json()).lists || []).find((l) => l.name === site.listName)?.id || 0;
+  if (!id) {
+    const c = await fetch("https://api.brevo.com/v3/contacts/lists", { method: "POST", headers: H,
+      body: JSON.stringify({ name: site.listName, folderId: SITES.BIO_ALERT.folder || 1 }) });
+    if (!c.ok) throw new Error("brevo list " + c.status + " " + (await c.text()).slice(0, 200));
+    id = (await c.json()).id;
+  }
+  if (env.MAIL) await env.MAIL.put(key, String(id));
+  return id;
 }
 
 // GitHub starts its own scheduled runs hours late or not at all, so this timer starts the crawls too.
