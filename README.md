@@ -340,3 +340,11 @@ are still searched directly, which keeps the proxy traffic small.
    (and secret `JOBSEARCH_PROVIDER` = `jobspy` if it isn't set).
 
 Optional: `JOBSPY_PROXY_SITES` lists the sites sent through the proxy (default `linkedin`).
+
+## Data sources for employer job boards
+
+Besides the employers' own job boards, the lists of boards to read come partly from public lists:
+the StoreSignal ATS job boards directory (https://github.com/storesignalhq/ats-job-boards, CC BY 4.0),
+kalil0321/ats-scrapers, veresk06/open-ats-feed and Riley-Dorrington/job-board-aggregator (MIT),
+poteto/hiring-without-whiteboards (MIT), remoteintech/remote-jobs, the Y Combinator directory and
+public internship and new-grad lists on GitHub.
