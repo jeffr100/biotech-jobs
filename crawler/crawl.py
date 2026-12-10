@@ -68,8 +68,8 @@ _SEMS, _SEM_LOCK = {}, threading.Lock()
 
 # Workday limits requests per data centre (wd1, wd5, wd103...), not per company: every company on wd5
 # shares one budget. So Workday calls are grouped by data centre, a few at a time, with a short gap.
-WD_PER_CLUSTER = int(os.environ.get("WD_PER_CLUSTER") or "3")
-WD_GAP = float(os.environ.get("WD_GAP") or "0.35")   # seconds between requests to one data centre
+WD_PER_CLUSTER = int(os.environ.get("WD_PER_CLUSTER") or "2")
+WD_GAP = float(os.environ.get("WD_GAP") or "0.6")   # seconds between requests to one data centre
 
 
 class _Paced:
@@ -1066,6 +1066,25 @@ def main():
     today = dt.date.today().isoformat()
 
     todo = [c for c in companies if not a.only or a.only.lower() in c["name"].lower()]
+    if a.list == "main" and not a.only:
+        # employers added from broad lists (supermarkets, hospitals, banks...) whose jobs were not life-science
+        # jobs last time are read only every 14th day: they never show on the biotech site, and reading their
+        # big job boards daily used up Workday's request allowance that biotech employers need
+        import curation
+        day = int(dt.date.today().strftime("%j"))
+        def _rest(c):
+            if c.get("origin") not in curation.VERIFY_ORIGINS:
+                return False
+            js = [j for j in prev.get("companies", {}).get(c["name"], {}).get("jobs", []) if not j.get("old") and j.get("title")]
+            if len(js) < 5:
+                return False
+            bio = sum(1 for j in js if curation.LIFE_TITLE.search(j["title"]))
+            return bio < 0.15 * len(js) and (sum(map(ord, c["name"])) % 14) != day % 14
+        resting = [c for c in todo if _rest(c)]
+        if resting:
+            names = {c["name"] for c in resting}
+            todo = [c for c in todo if c["name"] not in names]
+            print(f"{len(resting)} employers without life-science jobs read every 14th day only (yesterday's jobs kept)", flush=True)
     global SEARCH_ALLOWED
     if a.list != "main":
         SEARCH_ALLOWED = set()   # the LinkedIn/Indeed search is only for the biotech list
@@ -1089,6 +1108,10 @@ def main():
     if again:
         print(f"retrying {len(again)} boards that were busy", flush=True)
         time.sleep(30)
+        # bounded: at most RETRY_MINUTES (default 30) more, and each board at most 5 minutes
+        global COMPANY_MAX_SECONDS
+        COMPANY_MAX_SECONDS = 300
+        _RUN_DEADLINE[0] = min(_RUN_DEADLINE[0] or 1e18, time.time() + float(os.environ.get("RETRY_MINUTES") or 30) * 60)
         with ThreadPoolExecutor(max_workers=4) as ex:
             for name, jobs, err in ex.map(crawl_company, again):
                 if jobs is not None:
