@@ -27940,5 +27940,838 @@
   },
   "origin": "research-list",
   "size": "small"
+ },
+ {
+  "name": "Penumbra",
+  "careers": "https://jobs.lever.co/penumbrainc",
+  "ats": {
+   "platform": "lever",
+   "slug": "penumbrainc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "penumbrainc.com"
+ },
+ {
+  "name": "Merit Medical Systems",
+  "careers": "https://merit.wd503.myworkdayjobs.com/en-US/Merit",
+  "ats": {
+   "platform": "workday",
+   "host": "merit.wd503.myworkdayjobs.com",
+   "tenant": "merit",
+   "site": "Merit"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "merit.com"
+ },
+ {
+  "name": "Sonova USA",
+  "careers": "https://sonova.pinpointhq.com/",
+  "ats": {
+   "platform": "pinpoint",
+   "slug": "sonova"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "sonova.com"
+ },
+ {
+  "name": "Distalmotion",
+  "careers": "https://apply.workable.com/distalmotion/",
+  "ats": {
+   "platform": "workable",
+   "slug": "distalmotion"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "distalmotion.com"
+ },
+ {
+  "name": "Bioventus",
+  "careers": "https://osv-bioventus.wd501.myworkdayjobs.com/en-US/External",
+  "ats": {
+   "platform": "workday",
+   "host": "osv-bioventus.wd501.myworkdayjobs.com",
+   "tenant": "osv-bioventus",
+   "site": "External"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "bioventus.com"
+ },
+ {
+  "name": "Xeltis",
+  "careers": "https://xeltis.teamtailor.com/jobs",
+  "ats": {
+   "platform": "teamtailor",
+   "slug": "xeltis"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "xeltis.com"
+ },
+ {
+  "name": "CorWave",
+  "careers": "https://apply.workable.com/corwave-1/",
+  "ats": {
+   "platform": "workable",
+   "slug": "corwave-1"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "corwave.com"
+ },
+ {
+  "name": "Fractyl Health",
+  "careers": "https://job-boards.greenhouse.io/fractylhealthinc",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "fractylhealthinc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "fractyl.com"
+ },
+ {
+  "name": "RxSight",
+  "careers": "https://jobs.smartrecruiters.com/RxSight",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "RxSight"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "rxsight.com"
+ },
+ {
+  "name": "Topcon Healthcare",
+  "careers": "https://topcon.wd1.myworkdayjobs.com/en-US/TopconHealthcareCareers",
+  "ats": {
+   "platform": "workday",
+   "host": "topcon.wd1.myworkdayjobs.com",
+   "tenant": "topcon",
+   "site": "TopconHealthcareCareers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "topconhealthcare.com"
+ },
+ {
+  "name": "Akumin",
+  "careers": "https://akumincorp.wd5.myworkdayjobs.com/en-US/akumincareers",
+  "ats": {
+   "platform": "workday",
+   "host": "akumincorp.wd5.myworkdayjobs.com",
+   "tenant": "akumincorp",
+   "site": "akumincareers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "akumin.com"
+ },
+ {
+  "name": "George Clinical",
+  "careers": "https://georgeclinical.pinpointhq.com/",
+  "ats": {
+   "platform": "pinpoint",
+   "slug": "georgeclinical"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "georgeclinical.com"
+ },
+ {
+  "name": "Linical Americas",
+  "careers": "https://linical.teamtailor.com/jobs",
+  "ats": {
+   "platform": "teamtailor",
+   "slug": "linical"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "linical.com"
+ },
+ {
+  "name": "Biorasi",
+  "careers": "https://job-boards.greenhouse.io/biorasillc",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "biorasillc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "biorasi.com"
+ },
+ {
+  "name": "Lindus Health",
+  "careers": "https://jobs.ashbyhq.com/lindus",
+  "ats": {
+   "platform": "ashby",
+   "slug": "lindus"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "lindushealth.com"
+ },
+ {
+  "name": "Sonic Healthcare USA",
+  "careers": "https://shusa.wd5.myworkdayjobs.com/en-US/External",
+  "ats": {
+   "platform": "workday",
+   "host": "shusa.wd5.myworkdayjobs.com",
+   "tenant": "shusa",
+   "site": "External"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "sonichealthcareusa.com"
+ },
+ {
+  "name": "Oak Ridge National Laboratory",
+  "careers": "https://jobs.smartrecruiters.com/OakRidgeNationalLaboratory",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "OakRidgeNationalLaboratory"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "ornl.gov"
+ },
+ {
+  "name": "Brookhaven National Laboratory",
+  "careers": "https://bnl.wd1.myworkdayjobs.com/en-US/Externa",
+  "ats": {
+   "platform": "workday",
+   "host": "bnl.wd1.myworkdayjobs.com",
+   "tenant": "bnl",
+   "site": "Externa"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "bnl.gov"
+ },
+ {
+  "name": "Henry Ford Health",
+  "careers": "https://jobs.smartrecruiters.com/HenryFordHealth1",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "HenryFordHealth1"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "henryford.com"
+ },
+ {
+  "name": "Intermountain Health",
+  "careers": "https://imh.wd108.myworkdayjobs.com/en-US/IntermountainCareers",
+  "ats": {
+   "platform": "workday",
+   "host": "imh.wd108.myworkdayjobs.com",
+   "tenant": "imh",
+   "site": "IntermountainCareers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "intermountainhealthcare.org"
+ },
+ {
+  "name": "Astera Institute",
+  "careers": "https://jobs.ashbyhq.com/astera",
+  "ats": {
+   "platform": "ashby",
+   "slug": "astera"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "astera.org"
+ },
+ {
+  "name": "SurModics",
+  "careers": "https://job-boards.greenhouse.io/surmodics",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "surmodics"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "surmodics.com"
+ },
+ {
+  "name": "Orchid Orthopedic Solutions",
+  "careers": "https://orchidortho.wd5.myworkdayjobs.com/en-US/Careers",
+  "ats": {
+   "platform": "workday",
+   "host": "orchidortho.wd5.myworkdayjobs.com",
+   "tenant": "orchidortho",
+   "site": "Careers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "orchid-ortho.com"
+ },
+ {
+  "name": "Vetoquinol USA",
+  "careers": "https://jobs.smartrecruiters.com/Vetoquinol",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "Vetoquinol"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "vetoquinolusa.com"
+ },
+ {
+  "name": "Nu Skin",
+  "careers": "https://nuskin.wd5.myworkdayjobs.com/en-US/nuskin",
+  "ats": {
+   "platform": "workday",
+   "host": "nuskin.wd5.myworkdayjobs.com",
+   "tenant": "nuskin",
+   "site": "nuskin"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "nuskin.com"
+ },
+ {
+  "name": "Ensodata",
+  "careers": "https://apply.workable.com/ensodata/",
+  "ats": {
+   "platform": "workable",
+   "slug": "ensodata"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "ensodata.com"
+ },
+ {
+  "name": "Rejuvenate Bio",
+  "careers": "https://jobs.smartrecruiters.com/RejuvenateBio",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "RejuvenateBio"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "rejuvenatebio.com"
+ },
+ {
+  "name": "Hendrix Genetics",
+  "careers": "https://jobs.smartrecruiters.com/HENDRIXGENETICS1",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "HENDRIXGENETICS1"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "hendrix-genetics.com"
+ },
+ {
+  "name": "Alltech",
+  "careers": "https://jobs.smartrecruiters.com/Alltech2",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "Alltech2"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "alltech.com"
+ },
+ {
+  "name": "UPL NA",
+  "careers": "https://jobs.smartrecruiters.com/UPLUnitedPhosphorusLimited",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "UPLUnitedPhosphorusLimited"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "upl-ltd.com"
+ },
+ {
+  "name": "Sakata Seed America",
+  "careers": "https://sakatavegetables.wd502.myworkdayjobs.com/en-US/Sakata_External_Career_Site",
+  "ats": {
+   "platform": "workday",
+   "host": "sakatavegetables.wd502.myworkdayjobs.com",
+   "tenant": "sakatavegetables",
+   "site": "Sakata_External_Career_Site"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "sakata.com"
+ },
+ {
+  "name": "Inari Ag",
+  "careers": "https://inari.wd108.myworkdayjobs.com/en-US/Inari_Careers",
+  "ats": {
+   "platform": "workday",
+   "host": "inari.wd108.myworkdayjobs.com",
+   "tenant": "inari",
+   "site": "Inari_Careers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "inari.com"
+ },
+ {
+  "name": "Santen Inc",
+  "careers": "https://jobs.smartrecruiters.com/Santen",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "Santen"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "santen.com"
+ },
+ {
+  "name": "Stallergenes Greer",
+  "careers": "https://stallergenesgreer.pinpointhq.com/",
+  "ats": {
+   "platform": "pinpoint",
+   "slug": "stallergenesgreer"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "stallergenesgreer.com"
+ },
+ {
+  "name": "Siegfried USA",
+  "careers": "https://siegfried.wd103.myworkdayjobs.com/en-US/external",
+  "ats": {
+   "platform": "workday",
+   "host": "siegfried.wd103.myworkdayjobs.com",
+   "tenant": "siegfried",
+   "site": "external"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "siegfried.ch"
+ },
+ {
+  "name": "Brainlab",
+  "careers": "https://jobs.smartrecruiters.com/Brainlab",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "Brainlab"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "brainlab.com"
+ },
+ {
+  "name": "Cleerly",
+  "careers": "https://job-boards.greenhouse.io/cleerlyhealth",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "cleerlyhealth"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "cleerlyhealth.com"
+ },
+ {
+  "name": "Planmeca USA",
+  "careers": "https://planmecaoy.teamtailor.com/jobs",
+  "ats": {
+   "platform": "teamtailor",
+   "slug": "planmecaoy"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "planmeca.com"
+ },
+ {
+  "name": "Septodont",
+  "careers": "https://septodont.wd103.myworkdayjobs.com/en-US/Septodont_Careers",
+  "ats": {
+   "platform": "workday",
+   "host": "septodont.wd103.myworkdayjobs.com",
+   "tenant": "septodont",
+   "site": "Septodont_Careers"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "septodontusa.com"
+ },
+ {
+  "name": "Withings",
+  "careers": "https://apply.workable.com/withings/",
+  "ats": {
+   "platform": "workable",
+   "slug": "withings"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "withings.com"
+ },
+ {
+  "name": "Addition Therapeutics",
+  "careers": "https://job-boards.greenhouse.io/additiontherapeutics",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "additiontherapeutics"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "additiontx.com"
+ },
+ {
+  "name": "American Society of Clinical Oncology",
+  "careers": "https://asco.wd5.myworkdayjobs.com/en-US/ASCO",
+  "ats": {
+   "platform": "workday",
+   "host": "asco.wd5.myworkdayjobs.com",
+   "tenant": "asco",
+   "site": "ASCO"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "asco.org"
+ },
+ {
+  "name": "Arsenal Biosciences",
+  "careers": "https://jobs.lever.co/arsenalbio",
+  "ats": {
+   "platform": "lever",
+   "slug": "arsenalbio"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "arsenalbio.com"
+ },
+ {
+  "name": "ARS Pharmaceuticals",
+  "careers": "https://job-boards.greenhouse.io/arspharmaceuticalsoperationsinc",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "arspharmaceuticalsoperationsinc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "ars-pharma.com"
+ },
+ {
+  "name": "The Biological Computing Co.",
+  "careers": "https://jobs.ashbyhq.com/tbc",
+  "ats": {
+   "platform": "ashby",
+   "slug": "tbc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "tbc.co"
+ },
+ {
+  "name": "BioQ Pharma",
+  "careers": "https://jobs.smartrecruiters.com/BioQPharma",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "BioQPharma"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "bioqpharma.com"
+ },
+ {
+  "name": "Bitterroot Bio",
+  "careers": "https://job-boards.greenhouse.io/bitterrootbio",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "bitterrootbio"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "bitterrootbio.com"
+ },
+ {
+  "name": "Centerline Biomedical",
+  "careers": "https://jobs.lever.co/centerlinebiomedical.com",
+  "ats": {
+   "platform": "lever",
+   "slug": "centerlinebiomedical.com"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "centerlinebiomedical.com"
+ },
+ {
+  "name": "Centrillion Biosciences",
+  "careers": "https://jobs.smartrecruiters.com/CentrillionBiosciencesInc",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "CentrillionBiosciencesInc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "centrillionbio.com"
+ },
+ {
+  "name": "Contineum Therapeutics",
+  "careers": "https://apply.workable.com/contineum-therapeutics/",
+  "ats": {
+   "platform": "workable",
+   "slug": "contineum-therapeutics"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "contineum-tx.com"
+ },
+ {
+  "name": "fme Life Sciences",
+  "careers": "https://apply.workable.com/fme-us-llc/",
+  "ats": {
+   "platform": "workable",
+   "slug": "fme-us-llc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "fmelifesciences.com"
+ },
+ {
+  "name": "Hyalex Orthopaedics",
+  "careers": "https://hyalex.breezy.hr/",
+  "ats": {
+   "platform": "breezy",
+   "slug": "hyalex"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "hyalex.com"
+ },
+ {
+  "name": "Immunic Therapeutics",
+  "careers": "https://jobs.ashbyhq.com/immunic-therapeutics",
+  "ats": {
+   "platform": "ashby",
+   "slug": "immunic-therapeutics"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "imux.com"
+ },
+ {
+  "name": "Irvine Clinical Research",
+  "careers": "https://jobs.lever.co/irvine-clinical",
+  "ats": {
+   "platform": "lever",
+   "slug": "irvine-clinical"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "irvineclinical.com"
+ },
+ {
+  "name": "Kenai Therapeutics",
+  "careers": "https://apply.workable.com/kenai-therapeutics/",
+  "ats": {
+   "platform": "workable",
+   "slug": "kenai-therapeutics"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "kenaitx.com"
+ },
+ {
+  "name": "Life Science Outsourcing",
+  "careers": "https://jobs.smartrecruiters.com/LifeScienceOutsourcingInc",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "LifeScienceOutsourcingInc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "lso-inc.com"
+ },
+ {
+  "name": "Metaphore Biotechnologies",
+  "careers": "https://job-boards.greenhouse.io/metaphore",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "metaphore"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "metaphore.bio"
+ },
+ {
+  "name": "PCI Pharma Services",
+  "careers": "https://pciservices.wd1.myworkdayjobs.com/en-US/External",
+  "ats": {
+   "platform": "workday",
+   "host": "pciservices.wd1.myworkdayjobs.com",
+   "tenant": "pciservices",
+   "site": "External"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "pci.com"
+ },
+ {
+  "name": "Progentec Diagnostics",
+  "careers": "https://jobs.smartrecruiters.com/ProgentecDiagnosticsInc",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "ProgentecDiagnosticsInc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "progentec.com"
+ },
+ {
+  "name": "Rapid Micro Biosystems",
+  "careers": "https://jobs.lever.co/rapidmicrobio",
+  "ats": {
+   "platform": "lever",
+   "slug": "rapidmicrobio"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "rapidmicrobio.com"
+ },
+ {
+  "name": "Rezo Therapeutics",
+  "careers": "https://jobs.lever.co/rezotx",
+  "ats": {
+   "platform": "lever",
+   "slug": "rezotx"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "rezotx.com"
+ },
+ {
+  "name": "Rigel Pharmaceuticals",
+  "careers": "https://rigel.pinpointhq.com/",
+  "ats": {
+   "platform": "pinpoint",
+   "slug": "rigel"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "rigel.com"
+ },
+ {
+  "name": "RLS Radiopharmacies",
+  "careers": "https://job-boards.greenhouse.io/rlsbio",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "rlsbio"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "rls.bio"
+ },
+ {
+  "name": "Sail Biomedicines",
+  "careers": "https://job-boards.greenhouse.io/sendabiosciences",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "sendabiosciences"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "sail.bio"
+ },
+ {
+  "name": "Seed Health",
+  "careers": "https://job-boards.greenhouse.io/seed",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "seed"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "seed.com"
+ },
+ {
+  "name": "SpringWorks Therapeutics",
+  "careers": "https://job-boards.greenhouse.io/springsworkstherapeutics",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "springsworkstherapeutics"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "springworkstx.com"
+ },
+ {
+  "name": "Surgical Data Science Collective",
+  "careers": "https://jobs.ashbyhq.com/sdsc",
+  "ats": {
+   "platform": "ashby",
+   "slug": "sdsc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "surgicalvideo.io"
+ },
+ {
+  "name": "Synolo Therapeutics",
+  "careers": "https://jobs.lever.co/synolotx",
+  "ats": {
+   "platform": "lever",
+   "slug": "synolotx"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "synolotx.com"
+ },
+ {
+  "name": "Tenpoint Therapeutics",
+  "careers": "https://ats.rippling.com/tenpointtx/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "tenpointtx"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "tenpointtx.com"
+ },
+ {
+  "name": "Terrestrial Biosciences",
+  "careers": "https://jobs.ashbyhq.com/terrestrialbio",
+  "ats": {
+   "platform": "ashby",
+   "slug": "terrestrialbio"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "terrestrialbio.com"
+ },
+ {
+  "name": "Vero Biotech",
+  "careers": "https://jobs.smartrecruiters.com/VeroBiotech",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "VeroBiotech"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "verobiotech.com"
+ },
+ {
+  "name": "Terremoto Biosciences",
+  "careers": "https://job-boards.greenhouse.io/terremotobiosciencesinc",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "terremotobiosciencesinc"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "terremotobio.com"
+ },
+ {
+  "name": "TriLink BioTechnologies",
+  "careers": "https://job-boards.greenhouse.io/trilinkbiotechnologies",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "trilinkbiotechnologies"
+  },
+  "origin": "research-list",
+  "size": "small",
+  "website": "trilinkbiotech.com"
  }
 ]
