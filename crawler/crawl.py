@@ -31,6 +31,7 @@ import datetime as dt
 import html
 import json
 import os
+import random
 import re
 import sys
 import threading
@@ -65,10 +66,40 @@ HOST_LIMITS = {"api.lever.co": 6, "apply.workable.com": 4, "api.ashbyhq.com": 12
 _SEMS, _SEM_LOCK = {}, threading.Lock()
 
 
+# Workday limits requests per data centre (wd1, wd5, wd103...), not per company: every company on wd5
+# shares one budget. So Workday calls are grouped by data centre, a few at a time, with a short gap.
+WD_PER_CLUSTER = int(os.environ.get("WD_PER_CLUSTER") or "3")
+WD_GAP = float(os.environ.get("WD_GAP") or "0.35")   # seconds between requests to one data centre
+
+
+class _Paced:
+    """A semaphore that also keeps a minimum gap between the requests it lets through."""
+    def __init__(self, n, gap):
+        self.sem, self.gap, self.lock, self.last = threading.BoundedSemaphore(n), gap, threading.Lock(), 0.0
+
+    def __enter__(self):
+        self.sem.acquire()
+        with self.lock:
+            wait = self.last + self.gap - time.time()
+            if wait > 0:
+                time.sleep(wait)
+            self.last = time.time()
+        return self
+
+    def __exit__(self, *exc):
+        self.sem.release()
+
+
 def _host_slot(url):
     host = urllib.parse.urlparse(url).netloc.lower()
     host = "bamboohr" if host.endswith(".bamboohr.com") else host
+    m = re.search(r"\.(wd\d+)\.myworkdayjobs\.com$", host)
     with _SEM_LOCK:
+        if m:
+            key = "workday-" + m.group(1)
+            if key not in _SEMS:
+                _SEMS[key] = _Paced(WD_PER_CLUSTER, WD_GAP)
+            return _SEMS[key]
         if host not in _SEMS:
             _SEMS[host] = threading.BoundedSemaphore(HOST_LIMITS.get(host, 16))
         return _SEMS[host]
@@ -98,7 +129,8 @@ def http_json(url, body=None, headers=None, tries=3):
                     wait = int(e.headers.get("Retry-After") or 0)
                 except ValueError:
                     wait = 0
-                time.sleep(min(60, max(wait, 5 * (attempt + 1))))
+                if attempt + 1 < tries:
+                    time.sleep(min(90, max(wait, 4 * 2 ** attempt + random.random() * 3)))
                 continue
         except Exception as e:  # network hiccup: back off and retry
             last = e
@@ -350,7 +382,7 @@ def workday_location(j):
 
 
 _WD_KNOWN = None   # job address -> full location list, remembered from the previous run
-WD_DETAILS_MAX = int(os.environ.get("WD_DETAILS_MAX") or "400")   # detail lookups per company per run
+WD_DETAILS_MAX = int(os.environ.get("WD_DETAILS_MAX") or "120")   # detail lookups per company per run
 
 
 def workday_details(base, ats, path):
@@ -382,13 +414,13 @@ def workday(ats):
     out, off, total, details = [], 0, None, 0
     facets = {"locationCountry": ["bc33aa3152ec42d4995f4791a106ed09"]} if US_ONLY else {}  # Workday's id for the United States
     try:
-        probe = http_json(api, body={"appliedFacets": facets, "limit": 1, "offset": 0, "searchText": ""})
+        probe = http_json(api, body={"appliedFacets": facets, "limit": 1, "offset": 0, "searchText": ""}, tries=5)
         if not probe.get("total"):
             facets = {}
     except Exception:
         facets = {}
     while True:
-        d = http_json(api, body={"appliedFacets": facets, "limit": 20, "offset": off, "searchText": ats.get("search", "")})
+        d = http_json(api, body={"appliedFacets": facets, "limit": 20, "offset": off, "searchText": ats.get("search", "")}, tries=5)
         if total is None:
             total = d.get("total", 0)
         posts = d.get("jobPostings", [])
@@ -1021,6 +1053,16 @@ def main():
             if err != "no supported job board":
                 status = f"{len(jobs)} jobs" if jobs is not None else err
                 print(f"{name:45s} {status}", flush=True)
+    # boards that said "too many requests" get a second, slower try once everything else is done
+    again = [c for c in todo if results[c["name"]][0] is None and re.search(r"\b(429|503)\b|timed out", str(results[c["name"]][1] or ""))]
+    if again:
+        print(f"retrying {len(again)} boards that were busy", flush=True)
+        time.sleep(30)
+        with ThreadPoolExecutor(max_workers=4) as ex:
+            for name, jobs, err in ex.map(crawl_company, again):
+                if jobs is not None:
+                    results[name] = (jobs, err)
+                print(f"{name:45s} retry: {f'{len(jobs)} jobs' if jobs is not None else err}", flush=True)
 
     out_companies = dict(prev.get("companies", {}))
     added, removed = [], []
