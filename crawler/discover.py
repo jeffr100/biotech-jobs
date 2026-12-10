@@ -410,6 +410,9 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--minutes", type=float, default=float(os.environ.get("FINDER_MINUTES") or 200),
                     help="stop starting new look-ups after this long")
+    ap.add_argument("--probe-minutes", type=float, default=6, help="give up on one company's look-up after this long")
+    ap.add_argument("--grace-minutes", type=float, default=10,
+                    help="after the time budget, wait at most this long for look-ups still going")
     a = ap.parse_args()
     path = os.path.join(DATA, "companies.json")
     companies = json.load(open(path))
@@ -438,30 +441,63 @@ def main():
     if a.limit:
         todo = todo[:a.limit]
     print(f"checking {len(todo)} of {len(missing)} tracked companies without a readable board and {len(new)} new names", flush=True)
-    import time as _t
-    from concurrent.futures import as_completed
-    stop_at = _t.time() + a.minutes * 60
+    # Each look-up runs in its own background thread. A look-up that takes longer than --probe-minutes
+    # is given up on (counted as tried, so it waits 30 days), and once the time budget is spent the run
+    # waits at most --grace-minutes for the ones still going. A stuck website or a slow board can no
+    # longer hold the whole run for hours: on Dec 10 a handful of slow look-ups kept it going 3.5 hours
+    # past its budget, finishing 74 look-ups in that time.
+    import queue
+    import threading
+    stop_at = time.time() + a.minutes * 60
+    probe_max = a.probe_minutes * 60
+    results = queue.Queue()
+    active = {}      # todo index -> start time
+    given_up = []
     done = []
-    with ThreadPoolExecutor(max_workers=a.workers) as ex:
-        futs, it = {}, iter(todo)
-        for c in it:   # keep the pool full, never more than 2 x workers waiting
-            futs[ex.submit(probe, c)] = c
-            if len(futs) >= 2 * a.workers:
-                break
-        while futs:
-            f = next(as_completed(futs))
-            c = futs.pop(f)
-            try:
-                done.append((c, f.result()))
-            except Exception:
-                done.append((c, (None, None)))
-            tried[norm(c["name"])] = today.isoformat()
+
+    def run(i):
+        try:
+            r = probe(todo[i])
+        except Exception:
+            r = (None, None)
+        results.put((i, r))
+
+    nxt = iter(range(len(todo)))
+
+    def fill():
+        # never let given-up threads pile up without limit: they still hold sockets
+        while time.time() < stop_at and len(active) < a.workers and len(given_up) < 4 * a.workers:
+            i = next(nxt, None)
+            if i is None:
+                return
+            active[i] = time.time()
+            threading.Thread(target=run, args=(i,), daemon=True).start()
+
+    fill()
+    while active:
+        try:
+            i, r = results.get(timeout=10)
+        except queue.Empty:
+            i = None
+        if i is not None and i in active:
+            del active[i]
+            done.append((todo[i], r))
+            tried[norm(todo[i]["name"])] = today.isoformat()
             if len(done) % 200 == 0:
                 print(f"  ... {len(done)} looked up", flush=True)
-            if _t.time() < stop_at:
-                nxt = next(it, None)
-                if nxt is not None:
-                    futs[ex.submit(probe, nxt)] = nxt
+        now = time.time()
+        for j, started in list(active.items()):
+            if now - started > probe_max:
+                del active[j]
+                given_up.append(todo[j]["name"])
+                done.append((todo[j], (None, None)))
+                tried[norm(todo[j]["name"])] = today.isoformat()
+                print(f"  gave up on {todo[j]['name'][:50]} after {a.probe_minutes:g} minutes", flush=True)
+            elif now > stop_at + a.grace_minutes * 60:
+                del active[j]   # cut off by the time budget: not marked tried, so it goes first next run
+        fill()
+    if given_up:
+        print(f"gave up on {len(given_up)} slow look-ups", flush=True)
     if len(done) < len(todo):
         print(f"time budget reached: {len(done)} of {len(todo)} looked up; the rest go first next run", flush=True)
     if not a.dry_run:
