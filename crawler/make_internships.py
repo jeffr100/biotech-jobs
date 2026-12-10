@@ -22,7 +22,7 @@ import crawl  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 SITE = "https://internships.myjobspotter.com/"
-KEEP_DAYS = 365   # every source lists only postings that are open today; internships stay open for months,
+KEEP_DAYS = int(os.environ.get("INTERN_KEEP_DAYS") or "120")   # every source lists only postings that are open today; internships stay open for months,
                   # so only year-old ones (usually "apply here" pages that never close) are left out
 
 INTERN = re.compile(
