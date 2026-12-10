@@ -44,6 +44,6 @@ jobs:
         run: |
           git config user.name "jobs-crawler"
           git config user.email "jobs-crawler@users.noreply.github.com"
-          git add data/companies.json data/discover-report.json
+          git add data/companies.json data/discover-report.json data/finder-tried.json
           git diff --cached --quiet || git commit -m "Add companies found by the company finder"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

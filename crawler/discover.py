@@ -18,6 +18,7 @@ Three passes (all write data/companies.json, plus a report in data/discover-repo
 Runs from GitHub Actions ("Find more companies" workflow), which can reach the job boards.
 """
 import argparse
+import datetime as dt
 import json
 import os
 import re
@@ -407,6 +408,8 @@ def main():
     ap.add_argument("--index-pages", type=int, default=40, help="most index pages per board system")
     ap.add_argument("--workers", type=int, default=32)
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--minutes", type=float, default=float(os.environ.get("FINDER_MINUTES") or 200),
+                    help="stop starting new look-ups after this long")
     a = ap.parse_args()
     path = os.path.join(DATA, "companies.json")
     companies = json.load(open(path))
@@ -422,14 +425,49 @@ def main():
         if not (c.get("careers") or c.get("website")) and sites.get(norm(c["name"])):
             c["website"] = sites[norm(c["name"])]
     new = [dict(c, origin="finder") for c in cands if norm(c["name"]) not in have_names]
-    todo = missing + new
+    # names looked up in the past 30 days are skipped, so each run works through the list instead of
+    # starting over; a run stops starting new look-ups after --minutes and saves what it found
+    tried_path = os.path.join(DATA, "finder-tried.json")
+    try:
+        tried = json.load(open(tried_path))
+    except (OSError, ValueError):
+        tried = {}
+    today = dt.date.today()
+    fresh = lambda c: (today - dt.date.fromisoformat(tried.get(norm(c["name"]), "2000-01-01"))).days > 30
+    todo = [c for c in missing + new if fresh(c)]
     if a.limit:
         todo = todo[:a.limit]
-    print(f"checking {len(missing)} tracked companies without a readable board and {len(new)} new names")
+    print(f"checking {len(todo)} of {len(missing)} tracked companies without a readable board and {len(new)} new names", flush=True)
+    import time as _t
+    from concurrent.futures import as_completed
+    stop_at = _t.time() + a.minutes * 60
+    done = []
     with ThreadPoolExecutor(max_workers=a.workers) as ex:
-        results = list(ex.map(probe, todo))
+        futs, it = {}, iter(todo)
+        for c in it:   # keep the pool full, never more than 2 x workers waiting
+            futs[ex.submit(probe, c)] = c
+            if len(futs) >= 2 * a.workers:
+                break
+        while futs:
+            f = next(as_completed(futs))
+            c = futs.pop(f)
+            try:
+                done.append((c, f.result()))
+            except Exception:
+                done.append((c, (None, None)))
+            tried[norm(c["name"])] = today.isoformat()
+            if len(done) % 200 == 0:
+                print(f"  ... {len(done)} looked up", flush=True)
+            if _t.time() < stop_at:
+                nxt = next(it, None)
+                if nxt is not None:
+                    futs[ex.submit(probe, nxt)] = nxt
+    if len(done) < len(todo):
+        print(f"time budget reached: {len(done)} of {len(todo)} looked up; the rest go first next run", flush=True)
+    if not a.dry_run:
+        json.dump(tried, open(tried_path, "w"), indent=0, sort_keys=True)
     added = []
-    for c, (best, seen) in zip(todo, results):
+    for c, (best, seen) in done:
         if not best:
             report["not_found"].append(c["name"])
             continue
