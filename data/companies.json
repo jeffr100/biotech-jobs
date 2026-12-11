@@ -1364,6 +1364,17 @@
   "size": "small"
  },
  {
+  "name": "AllRock Bio",
+  "careers": "https://job-boards.greenhouse.io/allrockbio",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "allrockbio"
+  },
+  "origin": "finder",
+  "website": "allrockbio.com",
+  "size": "small"
+ },
+ {
   "name": "Alltech",
   "careers": "https://jobs.smartrecruiters.com/Alltech2",
   "ats": {
@@ -1865,6 +1876,17 @@
   "size": "small"
  },
  {
+  "name": "Anika Therapeutics",
+  "careers": "",
+  "ats": {
+   "platform": "jsonld",
+   "slug": "https://anika.com"
+  },
+  "origin": "finder",
+  "website": "anika.com",
+  "size": "small"
+ },
+ {
   "name": "Ankyra Therapeutics",
   "careers": "",
   "ats": null,
@@ -2297,6 +2319,28 @@
   "origin": "hiringcafe",
   "size": "small",
   "website": "arcfield.com"
+ },
+ {
+  "name": "Arch Therapeutics",
+  "careers": "https://jobs.ashbyhq.com/arch",
+  "ats": {
+   "platform": "ashby",
+   "slug": "arch"
+  },
+  "origin": "finder",
+  "website": "archtherapeutics.com",
+  "size": "small"
+ },
+ {
+  "name": "Architect Therapeutics",
+  "careers": "https://jobs.ashbyhq.com/architect",
+  "ats": {
+   "platform": "ashby",
+   "slug": "architect"
+  },
+  "origin": "finder",
+  "website": "architecttherapeutics.com",
+  "size": "small"
  },
  {
   "name": "Arcturus Therapeutics",
@@ -2810,6 +2854,19 @@
   "size": "small"
  },
  {
+  "name": "Asklepios BioPharmaceutical",
+  "careers": "https://askbio.wd12.myworkdayjobs.com/en-US/AskBio",
+  "ats": {
+   "platform": "workday",
+   "host": "askbio.wd12.myworkdayjobs.com",
+   "tenant": "askbio",
+   "site": "AskBio"
+  },
+  "origin": "finder",
+  "website": "askbio.com",
+  "size": "small"
+ },
+ {
   "name": "Aspect Analytics",
   "careers": "",
   "ats": null,
@@ -2957,6 +3014,17 @@
   "ats": null,
   "origin": "seed",
   "website": "http://www.asuragen.com/",
+  "size": "small"
+ },
+ {
+  "name": "Asymchem",
+  "careers": "https://asymchem.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "asymchem"
+  },
+  "origin": "finder",
+  "website": "asymchem.com",
   "size": "small"
  },
  {
@@ -3158,6 +3226,17 @@
   "website": "atroposhealth.com"
  },
  {
+  "name": "Atsena Therapeutics",
+  "careers": "https://atsena.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "atsena"
+  },
+  "origin": "finder",
+  "website": "atsenatx.com",
+  "size": "small"
+ },
+ {
   "name": "Attovia Therapeutics",
   "careers": "https://jobs.lever.co/attovia-therapeutics",
   "ats": {
@@ -3190,6 +3269,17 @@
    "slug": "AugustBioservices"
   },
   "origin": "ats-directory",
+  "size": "small"
+ },
+ {
+  "name": "Aura Biosciences",
+  "careers": "https://aurabiosciences.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "aurabiosciences"
+  },
+  "origin": "finder",
+  "website": "aurabiosciences.com",
   "size": "small"
  },
  {
@@ -5602,6 +5692,17 @@
   "website": "calahealth.com"
  },
  {
+  "name": "Calder Biosciences",
+  "careers": "https://jobs.ashbyhq.com/calder",
+  "ats": {
+   "platform": "ashby",
+   "slug": "calder"
+  },
+  "origin": "finder",
+  "website": "calderbio.com",
+  "size": "small"
+ },
+ {
   "name": "Calico",
   "careers": "https://job-boards.greenhouse.io/calicolabs",
   "ats": {
@@ -7609,6 +7710,17 @@
   "size": "small"
  },
  {
+  "name": "Cour Pharmaceuticals",
+  "careers": "https://ats.rippling.com/cour/jobs",
+  "ats": {
+   "platform": "rippling",
+   "slug": "cour"
+  },
+  "origin": "finder",
+  "website": "courpharma.com",
+  "size": "small"
+ },
+ {
   "name": "Covaris",
   "careers": "",
   "ats": null,
@@ -7811,6 +7923,17 @@
   "careers": "",
   "ats": null,
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "Crystal Pharmatech",
+  "careers": "",
+  "ats": {
+   "platform": "jsonld",
+   "slug": "https://crystalpharmatech.com"
+  },
+  "origin": "finder",
+  "website": "crystalpharmatech.com",
   "size": "small"
  },
  {
@@ -8558,6 +8681,17 @@
   "careers": "",
   "ats": null,
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "Definitive Healthcare",
+  "careers": "https://job-boards.greenhouse.io/definitivehc",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "definitivehc"
+  },
+  "origin": "finder",
+  "website": "definitivehc.com",
   "size": "small"
  },
  {
@@ -9518,6 +9652,17 @@
   "website": "lilly.com"
  },
  {
+  "name": "Elicio Therapeutics",
+  "careers": "https://elicio.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "elicio"
+  },
+  "origin": "finder",
+  "website": "elicio.com",
+  "size": "small"
+ },
+ {
   "name": "ELITechGroup",
   "careers": "https://worldwidecareers-bruker.icims.com/jobs/search",
   "ats": {
@@ -9750,6 +9895,17 @@
   "careers": "",
   "ats": null,
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "enGene",
+  "careers": "https://jobs.lever.co/engene",
+  "ats": {
+   "platform": "lever",
+   "slug": "engene"
+  },
+  "origin": "finder",
+  "website": "engene.com",
   "size": "small"
  },
  {
@@ -10406,6 +10562,17 @@
   "origin": "hiringcafe",
   "size": "small",
   "website": "expeditionmedicines.com"
+ },
+ {
+  "name": "Extend Biosciences",
+  "careers": "https://job-boards.greenhouse.io/extend",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "extend"
+  },
+  "origin": "finder",
+  "website": "extendbio.com",
+  "size": "small"
  },
  {
   "name": "Exthymic",
@@ -11283,6 +11450,17 @@
   "careers": "",
   "ats": null,
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "Genalyte",
+  "careers": "https://jobs.lever.co/genalyte",
+  "ats": {
+   "platform": "lever",
+   "slug": "genalyte"
+  },
+  "origin": "finder",
+  "website": "genalyte.com",
   "size": "small"
  },
  {
@@ -12435,6 +12613,19 @@
   "website": "halozyme.com"
  },
  {
+  "name": "Halozyme Hypercon, Inc.",
+  "careers": "https://halozyme.wd115.myworkdayjobs.com/en-US/halozymecareers",
+  "ats": {
+   "platform": "workday",
+   "host": "halozyme.wd115.myworkdayjobs.com",
+   "tenant": "halozyme",
+   "site": "halozymecareers"
+  },
+  "origin": "finder",
+  "website": "halozyme.com",
+  "size": "small"
+ },
+ {
   "name": "Hamamatsu Photonics",
   "careers": "",
   "ats": null,
@@ -12515,6 +12706,17 @@
   "origin": "hiringcafe",
   "size": "small",
   "website": "harrow.com"
+ },
+ {
+  "name": "Hassman Research Institute",
+  "careers": "https://jobs.smartrecruiters.com/hassmanresearchinstitute",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "hassmanresearchinstitute"
+  },
+  "origin": "finder",
+  "website": "hri.us",
+  "size": "small"
  },
  {
   "name": "Hatfield Marine Science Center",
@@ -12823,6 +13025,17 @@
   "careers": "",
   "ats": null,
   "origin": "clinical-trial-sponsor",
+  "size": "small"
+ },
+ {
+  "name": "Holganix",
+  "careers": "",
+  "ats": {
+   "platform": "comeet",
+   "slug": "holganix/8A.00F"
+  },
+  "origin": "finder",
+  "website": "holganix.com",
   "size": "small"
  },
  {
@@ -13734,6 +13947,17 @@
   "size": "small"
  },
  {
+  "name": "Inscopix",
+  "careers": "https://uscareers-bruker.icims.com/jobs/search",
+  "ats": {
+   "platform": "icims",
+   "slug": "uscareers-bruker"
+  },
+  "origin": "finder",
+  "website": "inscopix.com",
+  "size": "small"
+ },
+ {
   "name": "Insight Molecular Diagnostics",
   "careers": "",
   "ats": null,
@@ -13841,6 +14065,17 @@
   "ats": null,
   "origin": "wikidata",
   "website": "http://www.intarcia.com/",
+  "size": "small"
+ },
+ {
+  "name": "Integra Biosciences",
+  "careers": "https://job-boards.greenhouse.io/integra",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "integra"
+  },
+  "origin": "finder",
+  "website": "integra-biosciences.com",
   "size": "small"
  },
  {
@@ -13967,6 +14202,28 @@
   "origin": "hiringcafe",
   "size": "small",
   "website": "iff.com"
+ },
+ {
+  "name": "Interpath Laboratory",
+  "careers": "https://job-boards.greenhouse.io/interpath",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "interpath"
+  },
+  "origin": "finder",
+  "website": "interpathlab.com",
+  "size": "small"
+ },
+ {
+  "name": "Intertek Pharmaceutical Services",
+  "careers": "https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs",
+  "ats": {
+   "platform": "oracle",
+   "slug": "hcog.fa.em2.oraclecloud.com/CX_2001"
+  },
+  "origin": "finder",
+  "website": "intertek.com",
+  "size": "small"
  },
  {
   "name": "Interwell Health",
@@ -14435,6 +14692,17 @@
   "size": "small"
  },
  {
+  "name": "Juno Diagnostics",
+  "careers": "https://job-boards.greenhouse.io/juno",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "juno"
+  },
+  "origin": "finder",
+  "website": "junodx.com",
+  "size": "small"
+ },
+ {
   "name": "Just Protein",
   "careers": "https://job-boards.greenhouse.io/justprotein",
   "ats": {
@@ -14577,6 +14845,17 @@
    "slug": "karunatherapeutics"
   },
   "origin": "board-list",
+  "size": "small"
+ },
+ {
+  "name": "Kashi Clinical Laboratories",
+  "careers": "https://kashilab.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "kashilab"
+  },
+  "origin": "finder",
+  "website": "kashilab.com",
   "size": "small"
  },
  {
@@ -15587,6 +15866,17 @@
   "website": "lifenethealth.org"
  },
  {
+  "name": "LifeScan",
+  "careers": "https://intl-eng-lifescan.icims.com/jobs/search",
+  "ats": {
+   "platform": "icims",
+   "slug": "intl-eng-lifescan"
+  },
+  "origin": "finder",
+  "website": "lifescan.com",
+  "size": "small"
+ },
+ {
   "name": "LigaChem Biosciences",
   "careers": "",
   "ats": null,
@@ -15858,6 +16148,17 @@
    "slug": "lumaai"
   },
   "origin": "all-us-jobs",
+  "size": "small"
+ },
+ {
+  "name": "Lumanity",
+  "careers": "https://uscareers-lumanity.icims.com/jobs/search",
+  "ats": {
+   "platform": "icims",
+   "slug": "uscareers-lumanity"
+  },
+  "origin": "finder",
+  "website": "lumanity.com",
   "size": "small"
  },
  {
@@ -17591,6 +17892,17 @@
   "size": "small"
  },
  {
+  "name": "NanoTemper Technologies",
+  "careers": "https://nanotemper.jobs.personio.com/",
+  "ats": {
+   "platform": "personio",
+   "slug": "nanotemper"
+  },
+  "origin": "finder",
+  "website": "nanotempertech.com",
+  "size": "small"
+ },
+ {
   "name": "Natera",
   "careers": "https://job-boards.greenhouse.io/natera",
   "ats": {
@@ -17716,6 +18028,19 @@
   "origin": "hiringcafe",
   "size": "small",
   "website": "neionbio.com"
+ },
+ {
+  "name": "Nelson Labs",
+  "careers": "https://soterahealth.wd501.myworkdayjobs.com/en-US/External",
+  "ats": {
+   "platform": "workday",
+   "host": "soterahealth.wd501.myworkdayjobs.com",
+   "tenant": "soterahealth",
+   "site": "External"
+  },
+  "origin": "finder",
+  "website": "nelsonlabs.com",
+  "size": "small"
  },
  {
   "name": "Nemours Children's Health",
@@ -18365,6 +18690,17 @@
   "careers": "",
   "ats": null,
   "origin": "clinical-trial-sponsor",
+  "size": "small"
+ },
+ {
+  "name": "Noven Pharmaceuticals",
+  "careers": "https://careers-noven.icims.com/jobs/search",
+  "ats": {
+   "platform": "icims",
+   "slug": "careers-noven"
+  },
+  "origin": "finder",
+  "website": "noven.com",
   "size": "small"
  },
  {
@@ -19616,6 +19952,17 @@
   "website": "paige.ai"
  },
  {
+  "name": "Palladio Biosciences",
+  "careers": "https://jobs.ashbyhq.com/palladio",
+  "ats": {
+   "platform": "ashby",
+   "slug": "palladio"
+  },
+  "origin": "finder",
+  "website": "palladiobio.com",
+  "size": "small"
+ },
+ {
   "name": "Palleon Pharmaceuticals",
   "careers": "",
   "ats": null,
@@ -19951,6 +20298,17 @@
   "size": "small"
  },
  {
+  "name": "Pelthos Therapeutics",
+  "careers": "https://pelthos.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "pelthos"
+  },
+  "origin": "finder",
+  "website": "pelthos.com",
+  "size": "small"
+ },
+ {
   "name": "Pembient",
   "careers": "http://pembient.com",
   "ats": null,
@@ -20165,6 +20523,17 @@
   "size": "small"
  },
  {
+  "name": "Pharmaceutics International",
+  "careers": "https://jobs.smartrecruiters.com/pharmaceuticsinternationalinc",
+  "ats": {
+   "platform": "smartrecruiters",
+   "slug": "pharmaceuticsinternationalinc"
+  },
+  "origin": "finder",
+  "website": "pharm-int.com",
+  "size": "small"
+ },
+ {
   "name": "Pharmacy1Sthealth",
   "careers": "https://jobs.ashbyhq.com/pharmacy1sthealth",
   "ats": {
@@ -20354,6 +20723,19 @@
   "size": "small"
  },
  {
+  "name": "Photometrics",
+  "careers": "https://flir.wd1.myworkdayjobs.com/en-US/flircareers",
+  "ats": {
+   "platform": "workday",
+   "host": "flir.wd1.myworkdayjobs.com",
+   "tenant": "flir",
+   "site": "flircareers"
+  },
+  "origin": "finder",
+  "website": "photometrics.com",
+  "size": "small"
+ },
+ {
   "name": "Phrontline Biopharma",
   "careers": "",
   "ats": null,
@@ -20521,6 +20903,17 @@
   "size": "small"
  },
  {
+  "name": "Pivotal Health",
+  "careers": "https://pivotal.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "pivotal"
+  },
+  "origin": "finder",
+  "website": "pivotalhealth.com",
+  "size": "small"
+ },
+ {
   "name": "Planmeca USA",
   "careers": "https://planmecaoy.teamtailor.com/jobs",
   "ats": {
@@ -20655,6 +21048,17 @@
    "slug": "polymerlabs"
   },
   "origin": "board-list",
+  "size": "small"
+ },
+ {
+  "name": "PolyPeptide Group",
+  "careers": "https://polypeptide.teamtailor.com/jobs",
+  "ats": {
+   "platform": "teamtailor",
+   "slug": "polypeptide"
+  },
+  "origin": "finder",
+  "website": "polypeptide.com",
   "size": "small"
  },
  {
@@ -21523,6 +21927,17 @@
   "website": "prf.org"
  },
  {
+  "name": "PureTech Health",
+  "careers": "https://job-boards.greenhouse.io/puretechhealth",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "puretechhealth"
+  },
+  "origin": "finder",
+  "website": "puretechhealth.com",
+  "size": "small"
+ },
+ {
   "name": "PYC Therapeutics",
   "careers": "",
   "ats": null,
@@ -21778,6 +22193,17 @@
   "size": "large"
  },
  {
+  "name": "Quince Therapeutics",
+  "careers": "https://job-boards.greenhouse.io/quince",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "quince"
+  },
+  "origin": "finder",
+  "website": "quincetx.com",
+  "size": "small"
+ },
+ {
   "name": "Quiverent",
   "careers": "",
   "ats": null,
@@ -21876,6 +22302,19 @@
   "size": "small"
  },
  {
+  "name": "Rady Children's Health",
+  "careers": "https://rch.wd108.myworkdayjobs.com/en-US/Careers",
+  "ats": {
+   "platform": "workday",
+   "host": "rch.wd108.myworkdayjobs.com",
+   "tenant": "rch",
+   "site": "Careers"
+  },
+  "origin": "finder",
+  "website": "radychildrens.org",
+  "size": "small"
+ },
+ {
   "name": "Rain Therapeutics",
   "careers": "https://jobs.ashbyhq.com/rain",
   "ats": {
@@ -21956,6 +22395,17 @@
   "careers": "",
   "ats": null,
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "Ratio Therapeutics",
+  "careers": "https://ratiotx.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "ratiotx"
+  },
+  "origin": "finder",
+  "website": "ratiotx.com",
   "size": "small"
  },
  {
@@ -22403,6 +22853,17 @@
   "careers": "",
   "ats": null,
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "Retension Pharmaceuticals",
+  "careers": "https://careers2-extensishr.icims.com/jobs/search",
+  "ats": {
+   "platform": "icims",
+   "slug": "careers2-extensishr"
+  },
+  "origin": "finder",
+  "website": "retensionpharma.com",
   "size": "small"
  },
  {
@@ -23179,6 +23640,17 @@
   "size": "small"
  },
  {
+  "name": "Sapho Bio",
+  "careers": "https://saphobio.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "saphobio"
+  },
+  "origin": "finder",
+  "website": "saphobio.com",
+  "size": "small"
+ },
+ {
   "name": "Sapience Therapeutics",
   "careers": "",
   "ats": null,
@@ -23709,6 +24181,17 @@
   "size": "small"
  },
  {
+  "name": "Sequencing.com",
+  "careers": "https://jobs.ashbyhq.com/sequencing",
+  "ats": {
+   "platform": "ashby",
+   "slug": "sequencing"
+  },
+  "origin": "finder",
+  "website": "sequencing.com",
+  "size": "small"
+ },
+ {
   "name": "Sequencio Therapeutics",
   "careers": "",
   "ats": null,
@@ -23874,6 +24357,17 @@
   "careers": "",
   "ats": null,
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "Shield Therapeutics",
+  "careers": "https://jobs.ashbyhq.com/shield",
+  "ats": {
+   "platform": "ashby",
+   "slug": "shield"
+  },
+  "origin": "finder",
+  "website": "shieldtherapeutics.com",
   "size": "small"
  },
  {
@@ -24164,6 +24658,17 @@
   "website": "sitero.com"
  },
  {
+  "name": "SiteRx",
+  "careers": "https://job-boards.greenhouse.io/siterx",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "siterx"
+  },
+  "origin": "finder",
+  "website": "siterx.com",
+  "size": "small"
+ },
+ {
   "name": "Six Fold Bioscience",
   "careers": "https://jobs.lever.co/sixfoldbioscience",
   "ats": {
@@ -24402,6 +24907,17 @@
   "origin": "research-list",
   "size": "small",
   "website": "solugen.com"
+ },
+ {
+  "name": "Solvias",
+  "careers": "https://iabxas.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+  "ats": {
+   "platform": "oracle",
+   "slug": "iabxas.fa.ocs.oraclecloud.com/CX_1"
+  },
+  "origin": "finder",
+  "website": "solvias.com",
+  "size": "small"
  },
  {
   "name": "SomaLogic",
@@ -24676,6 +25192,17 @@
   "website": "sptlabtech.com"
  },
  {
+  "name": "SpyGlass Pharma",
+  "careers": "https://spyglasspharma.bamboohr.com/careers",
+  "ats": {
+   "platform": "bamboohr",
+   "slug": "spyglasspharma"
+  },
+  "origin": "finder",
+  "website": "spyglasspharma.com",
+  "size": "small"
+ },
+ {
   "name": "Spyre Therapeutics",
   "careers": "https://job-boards.greenhouse.io/spyretherapeutics",
   "ats": {
@@ -24895,6 +25422,17 @@
   "careers": "",
   "ats": null,
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "Sterling Pharma Solutions",
+  "careers": "",
+  "ats": {
+   "platform": "jsonld",
+   "slug": "https://sterlingpharmasolutions.com"
+  },
+  "origin": "finder",
+  "website": "sterlingpharmasolutions.com",
   "size": "small"
  },
  {
@@ -25489,6 +26027,17 @@
   "careers": "",
   "ats": null,
   "origin": "seed",
+  "size": "small"
+ },
+ {
+  "name": "Tacit Therapeutics",
+  "careers": "https://jobs.ashbyhq.com/tacit",
+  "ats": {
+   "platform": "ashby",
+   "slug": "tacit"
+  },
+  "origin": "finder",
+  "website": "tacittx.com",
   "size": "small"
  },
  {
@@ -26591,6 +27140,17 @@
   "website": "transnetyx.com"
  },
  {
+  "name": "TransPerfect Life Sciences",
+  "careers": "https://transperfect.recruitee.com/",
+  "ats": {
+   "platform": "recruitee",
+   "slug": "transperfect"
+  },
+  "origin": "finder",
+  "website": "transperfect.com",
+  "size": "small"
+ },
+ {
   "name": "TransThera Sciences",
   "careers": "",
   "ats": null,
@@ -27498,6 +28058,17 @@
   "size": "small"
  },
  {
+  "name": "Velocity Clinical Research",
+  "careers": "https://intlcareers-velocityclinical.icims.com/jobs/search",
+  "ats": {
+   "platform": "icims",
+   "slug": "intlcareers-velocityclinical"
+  },
+  "origin": "finder",
+  "website": "velocityclinical.com",
+  "size": "small"
+ },
+ {
   "name": "Velsera",
   "careers": "https://apply.workable.com/velsera/",
   "ats": {
@@ -28119,6 +28690,17 @@
   "website": "waters.com"
  },
  {
+  "name": "Watershed Bio",
+  "careers": "https://job-boards.greenhouse.io/watershed",
+  "ats": {
+   "platform": "greenhouse",
+   "slug": "watershed"
+  },
+  "origin": "finder",
+  "website": "watershed.bio",
+  "size": "small"
+ },
+ {
   "name": "Wave Life Sciences USA, Inc.",
   "careers": "https://job-boards.greenhouse.io/wavelifesciencesusainc",
   "ats": {
@@ -28153,6 +28735,17 @@
   "origin": "hiringcafe",
   "size": "small",
   "website": "wayve.ai"
+ },
+ {
+  "name": "WCG Clinical",
+  "careers": "https://careers-wcgclinical.icims.com/jobs/search",
+  "ats": {
+   "platform": "icims",
+   "slug": "careers-wcgclinical"
+  },
+  "origin": "finder",
+  "website": "wcgclinical.com",
+  "size": "small"
  },
  {
   "name": "Weather Wax Bio",
@@ -28264,6 +28857,17 @@
   },
   "origin": "finder",
   "website": "wi.mit.edu",
+  "size": "small"
+ },
+ {
+  "name": "Whiterabbit.ai",
+  "careers": "https://jobs.lever.co/whiterabbit",
+  "ats": {
+   "platform": "lever",
+   "slug": "whiterabbit"
+  },
+  "origin": "finder",
+  "website": "whiterabbit.ai",
   "size": "small"
  },
  {
