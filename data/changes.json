@@ -1,6 +1,995 @@
 [
 {
 "date": "2026-12-11",
+"added": 90,
+"removed": 106,
+"added_jobs": [
+{
+"company": "AbbVie",
+"title": "Manager, Clinical Vendor Partnerships",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017390922"
+},
+{
+"company": "AbbVie",
+"title": "Head Global Neuroimmunology Pipeline, Medical Affairs (Senior Scientific Director / Executive Medical Director)",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017390206"
+},
+{
+"company": "Constructive Bio",
+"title": "Lead Scientist",
+"url": "https://constructivebio.bamboohr.com/careers/117"
+},
+{
+"company": "Dassault Systèmes",
+"title": "Director, Platform Quality & Validation Operation",
+"url": "https://www.3ds.com/careers/jobs/director-platform-quality-validation-operation-551107"
+},
+{
+"company": "Eli Lilly",
+"title": "Director – sgRNA, Synthetic Molecule Design and Development",
+"url": "https://careers.lilly.com/us/en/job/R-116782/Director-sgRNA-Synthetic-Molecule-Design-and-Development"
+},
+{
+"company": "Eli Lilly",
+"title": "Associate - Instrumentation Laboratory (Fixed Duration)",
+"url": "https://careers.lilly.com/us/en/job/R-115223/Associate-Instrumentation-Laboratory-Fixed-Duration"
+},
+{
+"company": "Eli Lilly",
+"title": "Associate Director - Operations Process Lead",
+"url": "https://careers.lilly.com/us/en/job/R-112333/Associate-Director-Operations-Process-Lead"
+},
+{
+"company": "Eli Lilly",
+"title": "Oligonucleotide Scientist (R2-R4)",
+"url": "https://careers.lilly.com/us/en/job/R-116900/Oligonucleotide-Scientist-R2-R4"
+},
+{
+"company": "Eli Lilly",
+"title": "Lead Auditor and External Partner Assessor – Health, Safety, and Environment",
+"url": "https://careers.lilly.com/us/en/job/R-116861/Lead-Auditor-and-External-Partner-Assessor-Health-Safety-and-Environment"
+},
+{
+"company": "Eli Lilly",
+"title": "Associate Director – LVA Immunology Market Access, Dermatology",
+"url": "https://careers.lilly.com/us/en/job/R-116624/Associate-Director-LVA-Immunology-Market-Access-Dermatology"
+},
+{
+"company": "Eli Lilly",
+"title": "Associate - QA Materials Management",
+"url": "https://careers.lilly.com/us/en/job/R-116322/Associate-QA-Materials-Management"
+},
+{
+"company": "Eli Lilly",
+"title": "Sr. Director, B2B2C Marketing",
+"url": "https://careers.lilly.com/us/en/job/R-116767/Sr-Director-B2B2C-Marketing"
+},
+{
+"company": "Eli Lilly",
+"title": "Research Scientist (R3-R4)",
+"url": "https://careers.lilly.com/us/en/job/R-116904/Research-Scientist-R3-R4"
+},
+{
+"company": "Eli Lilly",
+"title": "Principal/Sr. Principal Engineer, Automation Engineering, Controls System Hardware - Lilly Medicine Foundry",
+"url": "https://careers.lilly.com/us/en/job/R-117043/Principal-Sr-Principal-Engineer-Automation-Engineering-Controls-System-Hardware-Lilly-Medicine-Foundry"
+},
+{
+"company": "Eli Lilly",
+"title": "Data Engineer (P3)",
+"url": "https://careers.lilly.com/us/en/job/R-116907/Data-Engineer-P3"
+},
+{
+"company": "Eli Lilly",
+"title": "DevOps Cloud Identity Engineer (R4-R5)",
+"url": "https://careers.lilly.com/us/en/job/R-116895/DevOps-Cloud-Identity-Engineer-R4-R5"
+},
+{
+"company": "Eli Lilly",
+"title": "Principal Scientist, Translational Research Group (R3-R4)",
+"url": "https://careers.lilly.com/us/en/job/R-116922/Principal-Scientist-Translational-Research-Group-R3-R4"
+},
+{
+"company": "Eli Lilly",
+"title": "CQV Engineer (R3-R4)",
+"url": "https://careers.lilly.com/us/en/job/R-116899/CQV-Engineer-R3-R4"
+},
+{
+"company": "Eli Lilly",
+"title": "Analyst (P1-P3)",
+"url": "https://careers.lilly.com/us/en/job/R-116905/Analyst-P1-P3"
+},
+{
+"company": "Eli Lilly",
+"title": "Scientific Strategy Director (R7 - R9)",
+"url": "https://careers.lilly.com/us/en/job/R-116911/Scientific-Strategy-Director-R7-R9"
+},
+{
+"company": "Eli Lilly",
+"title": "Associate Director - IPM Procurement",
+"url": "https://careers.lilly.com/us/en/job/R-116595/Associate-Director-IPM-Procurement"
+},
+{
+"company": "Eli Lilly",
+"title": "Senior Director, Global Patient Safety Strategic Planning and Business Leader",
+"url": "https://careers.lilly.com/us/en/job/R-116605/Senior-Director-Global-Patient-Safety-Strategic-Planning-and-Business-Leader"
+},
+{
+"company": "Eli Lilly",
+"title": "Technician - SMDD - Operations - Drug Product",
+"url": "https://careers.lilly.com/us/en/job/R-116707/Technician-SMDD-Operations-Drug-Product"
+},
+{
+"company": "Eurofins BioPharma Product Testing",
+"title": "Account Executive",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000166647686"
+},
+{
+"company": "Eurofins Clinical Diagnostics",
+"title": "Account Executive",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000166647686"
+},
+{
+"company": "Eurofins Discovery",
+"title": "Account Executive",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000166647686"
+},
+{
+"company": "Eurofins Genomics",
+"title": "Account Executive",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000166647686"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Account Executive",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000166647686"
+},
+{
+"company": "Eurofins Viracor",
+"title": "Account Executive",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000166647686"
+},
+{
+"company": "Headlands Research",
+"title": "Sub Investigator, NP/PA - Clinical Research",
+"url": "https://job-boards.greenhouse.io/headlandsresearch/jobs/4538562009"
+},
+{
+"company": "ICF",
+"title": "Seasonal Associate, Sustainable Mobility (Kansas City, MO)",
+"url": "https://careers.icf.com/us/en/job/R2604077/Seasonal-Associate-Sustainable-Mobility-Kansas-City-MO"
+},
+{
+"company": "ICF",
+"title": "Senior DevSecOps Engineer (Copado) - Remote USA",
+"url": "https://careers.icf.com/us/en/job/R2604019/Senior-DevSecOps-Engineer-Copado-Remote-USA"
+},
+{
+"company": "ICF",
+"title": "Project Analyst, SETA 1 (Future Opportunity)",
+"url": "https://careers.icf.com/us/en/job/R2600587/Project-Analyst-SETA-1-Future-Opportunity"
+},
+{
+"company": "ICF",
+"title": "Senior UX Designer - Remote USA",
+"url": "https://careers.icf.com/us/en/job/R2604046/Senior-UX-Designer-Remote-USA"
+},
+{
+"company": "ICF",
+"title": "Senior Data Scientist",
+"url": "https://careers.icf.com/us/en/job/R2603862/Senior-Data-Scientist-Aquatic-Science-and-Fisheries"
+},
+{
+"company": "ICF",
+"title": "Facilities Operations Specialist",
+"url": "https://careers.icf.com/us/en/job/R2603834/Facilities-Operations-Specialist"
+},
+{
+"company": "ICF",
+"title": "Senior Environmental Planner/Project Manager – Mining Team",
+"url": "https://careers.icf.com/us/en/job/R2604042/Senior-Environmental-Planner-Project-Manager-Mining-Team"
+},
+{
+"company": "ICF",
+"title": "Senior Data Engineer (Clearance Required) - Remote US",
+"url": "https://careers.icf.com/us/en/job/R2603746/Senior-Data-Engineer-Clearance-Required-Remote-US"
+},
+{
+"company": "ICF",
+"title": "Salesforce Developer- Remote",
+"url": "https://careers.icf.com/us/en/job/R2603890/Salesforce-Developer-Remote"
+},
+{
+"company": "ICF",
+"title": "Associate Director, Energy Consulting",
+"url": "https://careers.icf.com/us/en/job/R2602391/Associate-Director-Energy-Consulting"
+},
+{
+"company": "ICF",
+"title": "Senior Data Scientist",
+"url": "https://careers.icf.com/us/en/job/R2603971/Senior-Data-Scientist"
+},
+{
+"company": "ICF",
+"title": "Junior Instructional Designer - Onsite Required",
+"url": "https://careers.icf.com/us/en/job/R2603833/Junior-Instructional-Designer-Onsite-Required"
+},
+{
+"company": "ICF",
+"title": "Disaster Response Operations - Reservist (On Call)",
+"url": "https://careers.icf.com/us/en/job/R2603870/Disaster-Response-Operations-Reservist-On-Call"
+},
+{
+"company": "ICF",
+"title": "Senior Data Scientist- Remote",
+"url": "https://careers.icf.com/us/en/job/R2603958/Senior-Data-Scientist-Remote"
+},
+{
+"company": "ICF",
+"title": "Senior Manager, Software Engineer",
+"url": "https://careers.icf.com/us/en/job/R2603741/Senior-Manager-Software-Engineer"
+},
+{
+"company": "IDEXX",
+"title": "Laboratory Specimen Processor – 1st Shift",
+"url": "https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Elmhurst-IL/Laboratory-Specimen-Processor---1st-Shift_J-055992"
+},
+{
+"company": "Insitro",
+"title": "Lead Automation Engineer",
+"url": "https://jobs.ashbyhq.com/insitro/b58226ad-28b3-431f-816b-e9e2ad955b11"
+},
+{
+"company": "Intertek Pharmaceutical Services",
+"title": "Chemical Technician",
+"url": "https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16493"
+},
+{
+"company": "Pace Analytical Services",
+"title": "Lab Technician 1",
+"url": "https://pacelabs.wd108.myworkdayjobs.com/en-US/careers/job/Madisonville-KY/Lab-Technician-1_JR263444"
+},
+{
+"company": "Pace Analytical Services",
+"title": "Courier",
+"url": "https://pacelabs.wd108.myworkdayjobs.com/en-US/careers/job/Altoona-PA/Courier_JR263419"
+},
+{
+"company": "Pace Analytical Services",
+"title": "Client Services Tech 1",
+"url": "https://pacelabs.wd108.myworkdayjobs.com/en-US/careers/job/Indiana-PA/Client-Services-Tech-1_JR263432"
+},
+{
+"company": "Pacelabs",
+"title": "Lab Technician 1",
+"url": "https://pacelabs.wd108.myworkdayjobs.com/en-US/Careers/job/Madisonville-KY/Lab-Technician-1_JR263444"
+},
+{
+"company": "Pacelabs",
+"title": "Courier",
+"url": "https://pacelabs.wd108.myworkdayjobs.com/en-US/Careers/job/Altoona-PA/Courier_JR263419"
+},
+{
+"company": "Pacelabs",
+"title": "Client Services Tech 1",
+"url": "https://pacelabs.wd108.myworkdayjobs.com/en-US/Careers/job/Indiana-PA/Client-Services-Tech-1_JR263432"
+},
+{
+"company": "ProKidney",
+"title": "Clinical Data Management Contractor",
+"url": "https://job-boards.greenhouse.io/prokidney/jobs/5323352007"
+},
+{
+"company": "Proxima",
+"title": "Proteomics Scientist",
+"url": "https://jobs.ashbyhq.com/proxima/74548a44-8501-406e-aa3d-eff96da69669"
+},
+{
+"company": "Quest Diagnostics",
+"title": "Prep Lab Assistant",
+"url": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76307"
+},
+{
+"company": "Quest Diagnostics",
+"title": "Forensic Toxicology Laboratory Scientist I",
+"url": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76325"
+},
+{
+"company": "Sight Sciences",
+"title": "Marketing Communications Associate (Contract)",
+"url": "https://recruiting2.ultipro.com/SIG1008SIGH/JobBoard/cf92642a-98a5-4c01-b0b8-f7305a74d51c/OpportunityDetail?opportunityId=0e2686d6-7809-4701-9a8d-f35c05f517b7&postingId=b7b0185e-4a0a-4999-ab9d-be6b80b61aa7"
+},
+{
+"company": "Simulations Plus",
+"title": "Associate Director, Quantitative Clinical Pharmacology",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91c16501-dc6f-4ed3-b6bb-7e61ea8a0ec3&ccId=19000101_000001&jobId=956642&source=IN&lang=en_US"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Quality Inspector",
+"url": "https://careers.sunpharma.com/job/Billerica-Quality-Inspector-MA/62240544/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "TEMP Process & Critical Infrastructure Maintenance Specialist II",
+"url": "https://careers.sunpharma.com/job/Billerica-TEMP-Process-&-Critical-Infrastructure-Maintenance-Specialist-II/62240144/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Senior Manager Production - API",
+"url": "https://careers.sunpharma.com/job/Toansa-Senior-Manager-Production-API/62220544/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Health Systems Associate Director - Southern CA",
+"url": "https://careers.sunpharma.com/job/Health-Systems-Associate-Director-Southern-CA/62200344/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Manager -2 / Sr. Executive - HR",
+"url": "https://careers.sunpharma.com/job/Baska-Manager-2-Sr_-Executive-HR/62194544/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Junior Technician - 2",
+"url": "https://careers.sunpharma.com/job/Ahilyanagar-Junior-Technician-2/62117344/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Territory Manager, Dermatology & Immunology - North Jersey, NJ",
+"url": "https://careers.sunpharma.com/job/Territory-Manager%2C-Dermatology-&-Immunology-North-Jersey%2C-NJ/62049544/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Account Manager - Cape Coral, FL - Ophthalmics",
+"url": "https://careers.sunpharma.com/job/Account-Manager-Cape-Coral%2C-FL-Ophthalmics/62049244/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Senior Officer",
+"url": "https://careers.sunpharma.com/job/Ahilyanagar-Senior-Officer/62028044/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Senior Director, Medical Affairs, Therapeutic Head & National Field Lead, Ophthalmics, Princeton, NJ",
+"url": "https://careers.sunpharma.com/job/Princeton-Senior-Director%2C-Medical-Affairs%2C-Therapeutic-Head-&-National-Field-Lead%2C-Ophthalmics%2C-Princeton%2C-NJ-NJ/57348944/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Manager, Global Quality Compliance",
+"url": "https://careers.sunpharma.com/job/Princeton-Manager%2C-Global-Quality-Compliance-NJ/53917144/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Senior Process Development Scientist III",
+"url": "https://careers.sunpharma.com/job/Billerica-Senior-Process-Development-Scientist-III-MA/53786144/"
+},
+{
+"company": "Supernus Pharmaceuticals",
+"title": "Manager, Quality Compliance",
+"url": "https://supernus.rec.pro.ukg.net/SUP1013SUPR/JobBoard/0ba1c63b-6f87-401f-a48b-9dc4fbd8561a/OpportunityDetail?opportunityId=108b98a8-a25b-4cf0-ba0f-8262482e2d81&postingId=171af187-9bad-4769-9b44-7f54bcc330ba"
+},
+{
+"company": "Supernus Pharmaceuticals",
+"title": "Associate Director, Access Reimbursement Management - Southwest Coast Region",
+"url": "https://supernus.rec.pro.ukg.net/SUP1013SUPR/JobBoard/0ba1c63b-6f87-401f-a48b-9dc4fbd8561a/OpportunityDetail?opportunityId=a61080c6-f491-49d9-8ea4-6832727218b9&postingId=f22f5e0e-13bc-47ab-87e1-bb226a6f7910"
+},
+{
+"company": "Supernus Pharmaceuticals",
+"title": "Senior Territory Sales Manager - Southern New England (Postpartum Depression)",
+"url": "https://supernus.rec.pro.ukg.net/SUP1013SUPR/JobBoard/0ba1c63b-6f87-401f-a48b-9dc4fbd8561a/OpportunityDetail?opportunityId=cfdb243d-5c7c-4f1f-b7e5-6f023c3e1952&postingId=811b7720-70b4-4501-99db-85b19cbf5650"
+},
+{
+"company": "Supernus Pharmaceuticals",
+"title": "Quality Assurance, Operations Associate I",
+"url": "https://supernus.rec.pro.ukg.net/SUP1013SUPR/JobBoard/0ba1c63b-6f87-401f-a48b-9dc4fbd8561a/OpportunityDetail?opportunityId=a9c3654a-4d13-4184-a5ed-34e2d986f174&postingId=8811a561-bce9-48f4-9355-b2bf43a41fba"
+},
+{
+"company": "Supernus Pharmaceuticals",
+"title": "Professional Sales Representative - New Brunswick, NJ (ADHD)",
+"url": "https://supernus.rec.pro.ukg.net/SUP1013SUPR/JobBoard/0ba1c63b-6f87-401f-a48b-9dc4fbd8561a/OpportunityDetail?opportunityId=ab5056e1-f3a7-47ae-b44c-39aaf4b0e692&postingId=8fe125b5-6eec-4e1c-a20c-a0f9ba3d73a9"
+},
+{
+"company": "Symbria",
+"title": "Long-Term Pharmacist - SRXS Great Lakes South - PRN",
+"url": "https://careers-symbria.icims.com/jobs/20990/long-term-pharmacist---srxs-great-lakes-south---prn/job"
+},
+{
+"company": "Syneos Health",
+"title": "Sr Project Manager - Full Service",
+"url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/syneos_health_external_site/job/USA-Remote/Sr-Project-Manager---Full-Service_25112916"
+},
+{
+"company": "SystImmune",
+"title": "Clinical Data Programmer",
+"url": "https://systimmune.applytojob.com/apply/nlvJwSVq5Q/Clinical-Data-Programmer"
+},
+{
+"company": "SystImmune",
+"title": "Clinical Research Associate II - Oncology Biotech",
+"url": "https://systimmune.applytojob.com/apply/iUf644VKEw/Clinical-Research-Associate-II-Oncology-Biotech"
+},
+{
+"company": "SystImmune",
+"title": "Manager/Associate Director, Clinical Data Management - Oncology Biotech",
+"url": "https://systimmune.applytojob.com/apply/FJVRm5IUG8/ManagerAssociate-Director-Clinical-Data-Management-Oncology-Biotech"
+},
+{
+"company": "SystImmune",
+"title": "CRA II - Oncology Biotech",
+"url": "https://systimmune.applytojob.com/apply/WPK5ZXqNc1/CRA-II-Oncology-Biotech"
+},
+{
+"company": "SystImmune",
+"title": "Director, Domain Engineering",
+"url": "https://systimmune.applytojob.com/apply/wYOZcWdX4k/Director-Domain-Engineering"
+},
+{
+"company": "SystImmune",
+"title": "Flow Cytometry Core Manager",
+"url": "https://systimmune.applytojob.com/apply/7tXdu3Jg8l/Flow-Cytometry-Core-Manager"
+},
+{
+"company": "SystImmune",
+"title": "Pharmacovigilance Systems Database Administrator",
+"url": "https://systimmune.applytojob.com/apply/6SJAlQJyTt/Pharmacovigilance-Systems-Database-Administrator"
+},
+{
+"company": "SystImmune",
+"title": "Associate Director/Director, CDx IHC Development",
+"url": "https://systimmune.applytojob.com/apply/vFZUNVWEm8/Associate-DirectorDirector-CDx-IHC-Development"
+},
+{
+"company": "Travere Therapeutics",
+"title": "Director, Metabolic Research",
+"url": "https://travere.wd1.myworkdayjobs.com/en-US/traverecareers/job/San-Diego/Director--Metabolic-Research_R-101025"
+},
+{
+"company": "Valeris",
+"title": "Director, FP&A Business Partner",
+"url": "https://valeris.wd108.myworkdayjobs.com/en-US/valeris/job/Morrisville-NC/Director--FP-A-Business-Partner_JR205-1"
+},
+{
+"company": "ZBiotics Company",
+"title": "Executive Assistant",
+"url": "https://job-boards.greenhouse.io/zbioticscompany/jobs/4450125009"
+}
+],
+"removed_jobs": [
+{
+"company": "AbbVie",
+"title": "",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016511076"
+},
+{
+"company": "AbbVie",
+"title": "",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016185214"
+},
+{
+"company": "AbbVie",
+"title": "",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016184687"
+},
+{
+"company": "AbbVie",
+"title": "",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016185226"
+},
+{
+"company": "AbbVie",
+"title": "",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016185186"
+},
+{
+"company": "Alira Health",
+"title": "Senior Clinical Research Associate",
+"url": "https://alirahealth.wd3.myworkdayjobs.com/en-US/alirahealth/job/Verona-Remote/Senior-Clinical-Research-Associate_JR000655"
+},
+{
+"company": "Alira Health",
+"title": "Senior Clinical Research Associate",
+"url": "https://alirahealth.wd3.myworkdayjobs.com/en-US/alirahealth/job/Senior-Clinical-Research-Associate_JR000648"
+},
+{
+"company": "Alira Health",
+"title": "Project Manager",
+"url": "https://alirahealth.wd3.myworkdayjobs.com/en-US/alirahealth/job/Verona/Project-Manager_JR000571"
+},
+{
+"company": "Alira Health",
+"title": "Principal Database Programmer",
+"url": "https://alirahealth.wd3.myworkdayjobs.com/en-US/alirahealth/job/Verona/Senior-Data-Manager_JR000250"
+},
+{
+"company": "American Society of Clinical Oncology",
+"title": "",
+"url": "https://asco.wd5.myworkdayjobs.com/en-US/ASCO/job/Alexandria-VA/State-Advocacy-Administrator_R1123-2"
+},
+{
+"company": "Dassault Systèmes",
+"title": "Instrument Consultant (Remote)",
+"url": "https://www.3ds.com/careers/jobs/instrument-consultant-remote-551277"
+},
+{
+"company": "Dassault Systèmes",
+"title": "SIMULIA  Industry Process Consulting - High Tech",
+"url": "https://www.3ds.com/careers/jobs/simulia-industry-process-consulting-high-tech-551305"
+},
+{
+"company": "Dassault Systèmes",
+"title": "INTERNSHIP: Structures Software Engineer",
+"url": "https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145"
+},
+{
+"company": "Dassault Systèmes",
+"title": "INTERNSHIP - BIOVIA Social",
+"url": "https://www.3ds.com/careers/jobs/internship-biovia-social-550124"
+},
+{
+"company": "Dassault Systèmes",
+"title": "Software Engineer - Robotics",
+"url": "https://www.3ds.com/careers/jobs/software-engineer-robotics-550184"
+},
+{
+"company": "Dassault Systèmes",
+"title": "Software Engineer",
+"url": "https://www.3ds.com/careers/jobs/software-engineer-550689"
+},
+{
+"company": "Dassault Systèmes",
+"title": "AI Scientific Software Engineer - Marie",
+"url": "https://www.3ds.com/careers/jobs/ai-scientific-software-engineer-marie-550021"
+},
+{
+"company": "Dassault Systèmes",
+"title": "CFD Turbulence Modeler",
+"url": "https://www.3ds.com/careers/jobs/cfd-turbulence-modeler-550663"
+},
+{
+"company": "Dassault Systèmes",
+"title": "INTERNSHIP - CFD QA Software Engineer",
+"url": "https://www.3ds.com/careers/jobs/internship-cfd-qa-software-engineer-550213"
+},
+{
+"company": "Dassault Systèmes",
+"title": "INTERNSHIP: SOLIDWORKS Tools And Automation",
+"url": "https://www.3ds.com/careers/jobs/internship-solidworks-tools-and-automation-550946"
+},
+{
+"company": "Dassault Systèmes",
+"title": "Sales Executive Associate – Enterprise Software",
+"url": "https://www.3ds.com/careers/jobs/sales-executive-associate-enterprise-software-549884"
+},
+{
+"company": "Dassault Systèmes",
+"title": "Project Manager (Remote)",
+"url": "https://www.3ds.com/careers/jobs/project-manager-remote-551111"
+},
+{
+"company": "Eurofins BioPharma Product Testing",
+"title": "Principal Scientist - Synthetic Organic Chemistry",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165841009"
+},
+{
+"company": "Eurofins BioPharma Product Testing",
+"title": "Principal Scientist – Radiochemistry",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165117090"
+},
+{
+"company": "Eurofins Clinical Diagnostics",
+"title": "Principal Scientist - Synthetic Organic Chemistry",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165841009"
+},
+{
+"company": "Eurofins Clinical Diagnostics",
+"title": "Principal Scientist – Radiochemistry",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165117090"
+},
+{
+"company": "Eurofins Discovery",
+"title": "Principal Scientist - Synthetic Organic Chemistry",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165841009"
+},
+{
+"company": "Eurofins Discovery",
+"title": "Principal Scientist – Radiochemistry",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165117090"
+},
+{
+"company": "Eurofins Genomics",
+"title": "Principal Scientist - Synthetic Organic Chemistry",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165841009"
+},
+{
+"company": "Eurofins Genomics",
+"title": "Principal Scientist – Radiochemistry",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165117090"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Principal Scientist - Synthetic Organic Chemistry",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165841009"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Principal Scientist – Radiochemistry",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165117090"
+},
+{
+"company": "Eurofins Viracor",
+"title": "Principal Scientist - Synthetic Organic Chemistry",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165841009"
+},
+{
+"company": "Eurofins Viracor",
+"title": "Principal Scientist – Radiochemistry",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165117090"
+},
+{
+"company": "ICF",
+"title": "Disaster Response Logistics - Reservist (On Call)",
+"url": "https://careers.icf.com/us/en/job/R2603871/Disaster-Response-Logistics-Reservist-On-Call"
+},
+{
+"company": "ICF",
+"title": "",
+"url": "https://careers.icf.com/us/en/job/R2603402/Data-Governance-Lead"
+},
+{
+"company": "ICF",
+"title": "",
+"url": "https://careers.icf.com/us/en/job/R2603661/Manager-Gas-Markets"
+},
+{
+"company": "ICF",
+"title": "Senior Integrated Producer",
+"url": "https://careers.icf.com/us/en/job/R2603774/Senior-Integrated-Producer"
+},
+{
+"company": "ICF",
+"title": "Test Engineer (Clearance Required) - Remote US",
+"url": "https://careers.icf.com/us/en/job/R2603745/Test-Engineer-Clearance-Required-Remote-US"
+},
+{
+"company": "ICF",
+"title": "",
+"url": "https://careers.icf.com/us/en/job/R2601058/Project-Manager-Clearance-Required"
+},
+{
+"company": "ICF",
+"title": "Energy and Technology Engineer",
+"url": "https://careers.icf.com/us/en/job/R2603672/Energy-and-Technology-Engineer"
+},
+{
+"company": "ICF",
+"title": "Grants Management Financial Specialist - AI/AN Victim Services Program (REMOTE ROLE)",
+"url": "https://careers.icf.com/us/en/job/R2603931/Grants-Management-Financial-Specialist-AI-AN-Victim-Services-Program-REMOTE-ROLE"
+},
+{
+"company": "ICF",
+"title": "ON-CALL Medical SME",
+"url": "https://careers.icf.com/us/en/job/R2603813/ON-CALL-Medical-SME"
+},
+{
+"company": "ICF",
+"title": "",
+"url": "https://careers.icf.com/us/en/job/R2601400/Marketing-Research-Manager-Top-Secret-cleared"
+},
+{
+"company": "ICF",
+"title": "",
+"url": "https://careers.icf.com/us/en/job/R2603379/Senior-Solicitation-Specialist"
+},
+{
+"company": "ICF",
+"title": "",
+"url": "https://careers.icf.com/us/en/job/R2603604/Senior-DevOps-Engineer-Remote"
+},
+{
+"company": "ICF",
+"title": "Manager, Energy Strategy & Programs",
+"url": "https://careers.icf.com/us/en/job/R2604051/Manager-Energy-Strategy-Programs"
+},
+{
+"company": "IDEXX",
+"title": "Tax Manager",
+"url": "https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Westbrook-ME/Tax-Manager_J-055656"
+},
+{
+"company": "Intertek Pharmaceutical Services",
+"title": "Construction Materials Testing Field Technician Level I",
+"url": "https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16008"
+},
+{
+"company": "Memorial Health",
+"title": "Assistant Account Manager - $85,000-88,000/yr",
+"url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/177111"
+},
+{
+"company": "Memorial Sloan Kettering",
+"title": "Respiratory Therapist I (NYC) - Nights",
+"url": "https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Respiratory-Therapist-I--NYC----Nights_102448"
+},
+{
+"company": "Natera",
+"title": "Lab Assistant I -Temp to Hire",
+"url": "https://job-boards.greenhouse.io/natera/jobs/6234876004"
+},
+{
+"company": "Natera",
+"title": "",
+"url": "https://job-boards.greenhouse.io/natera/jobs/6207449004"
+},
+{
+"company": "Natera",
+"title": "",
+"url": "https://job-boards.greenhouse.io/natera/jobs/6198753004"
+},
+{
+"company": "Natera",
+"title": "",
+"url": "https://job-boards.greenhouse.io/natera/jobs/6115704004"
+},
+{
+"company": "Nshsc",
+"title": "Speech-Language Pathologist - SLP2526",
+"url": "https://nshsc.bamboohr.com/careers/492"
+},
+{
+"company": "Nuvem",
+"title": "",
+"url": "https://job-boards.greenhouse.io/nuvem/jobs/4324543009"
+},
+{
+"company": "Nuvem",
+"title": "Principal Product Designer",
+"url": "https://job-boards.greenhouse.io/nuvem/jobs/4511351009"
+},
+{
+"company": "Ocular Therapeutix",
+"title": "",
+"url": "https://www.ocutx.com/careers/open-positions/5173823007?gh_jid=5173823007"
+},
+{
+"company": "Prologue Medicines",
+"title": "",
+"url": "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8861950002?gh_jid=8861950002"
+},
+{
+"company": "Quest Diagnostics",
+"title": "Phlebotomist II Representative - Hospital",
+"url": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75255"
+},
+{
+"company": "Red Nucleus",
+"title": "Senior Medical Editor - RID00196",
+"url": "https://rednucleus.bamboohr.com/careers/786"
+},
+{
+"company": "Red Nucleus",
+"title": "Director, Scientific Services (RID00206)",
+"url": "https://rednucleus.bamboohr.com/careers/815"
+},
+{
+"company": "Red Nucleus",
+"title": "Senior Analyst, Market Access and Pricing - RID00161",
+"url": "https://rednucleus.bamboohr.com/careers/835"
+},
+{
+"company": "Samsung Research America",
+"title": "",
+"url": "https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8861884002"
+},
+{
+"company": "Shattuck Labs",
+"title": "Medical Billing Clerk Data Entry - No Exp,",
+"url": "https://www.indeed.com/viewjob?jk=0e7f66334790fb96"
+},
+{
+"company": "Shields Health Solutions",
+"title": "Instructional Designer",
+"url": "https://job-boards.greenhouse.io/shieldshealthsolutions/jobs/8221272003"
+},
+{
+"company": "Sight Sciences",
+"title": "Field Reimbursement Manager",
+"url": "https://recruiting2.ultipro.com/SIG1008SIGH/JobBoard/cf92642a-98a5-4c01-b0b8-f7305a74d51c/OpportunityDetail?opportunityId=87b9ceb3-c7fc-413b-a0af-6efd313f5f54&postingId=aad7831f-064e-472b-8c5b-274e7f0622a6"
+},
+{
+"company": "Simulations Plus",
+"title": "Vice President, Clinical Pharmacology and Pharmacometric",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91c16501-dc6f-4ed3-b6bb-7e61ea8a0ec3&ccId=19000101_000001&jobId=954591&source=IN&lang=en_US"
+},
+{
+"company": "Solid Biosciences",
+"title": "Senior Director, Discovery & Translational Development",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=46ac699d-b4be-4d88-a422-5ecfe4f2eed5&ccId=19000101_000003&jobId=956294&jwId=SYS:JW:001&source=IN&lang=en_US"
+},
+{
+"company": "Springs Works Therapeutics",
+"title": "",
+"url": "https://springworkstx.com/careers/view-opportunities/?gh_jid=5841725004"
+},
+{
+"company": "SpringWorks Therapeutics",
+"title": "",
+"url": "https://springworkstx.com/careers/view-opportunities/?gh_jid=5841725004"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Senior Manager - Sterile Production",
+"url": "https://careers.sunpharma.com/job/Baska-Senior-Manager-Sterile-Production/61997344/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Manager II - L&OD (Technical Training)",
+"url": "https://careers.sunpharma.com/job/Baska-Manager-II-L&OD-%28Technical-Training%29/61570844/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Territory Manager, Dermatology & Immunology - Durham, NC",
+"url": "https://careers.sunpharma.com/job/Territory-Manager%2C-Dermatology-&-Immunology-Durham%2C-NC/61527444/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Territory Manager, Dermatology & Immunology - N. Sacramento, CA",
+"url": "https://careers.sunpharma.com/job/Territory-Manager%2C-Dermatology-&-Immunology-N_-Sacramento%2C-CA/61414244/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Account Manager - Cutaneous Oncology - Kansas City, MO",
+"url": "https://careers.sunpharma.com/job/Account-Manager-Cutaneous-Oncology-Kansas-City%2C-MO/61360544/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Manager, DTC",
+"url": "https://careers.sunpharma.com/job/Hawthorne-Manager%2C-DTC-IL/61142044/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Senior Executive - HR",
+"url": "https://careers.sunpharma.com/job/Baska-Senior-Executive-HR/61117644/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Sr. Executive- Mfg. Informatics",
+"url": "https://careers.sunpharma.com/job/Baska-Sr_-Executive-Mfg_-Informatics/61055244/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Sr Manager Quality Systems",
+"url": "https://careers.sunpharma.com/job/Billerica-Sr-Manager-Quality-Systems-MA/60903144/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Sr. Associate, GxP IT Applications Administrator",
+"url": "https://careers.sunpharma.com/job/Billerica-Sr_-Associate%2C-GxP-IT-Applications-Administrator-MA/59868144/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Senior Manager / Manager - Plant Finance",
+"url": "https://careers.sunpharma.com/job/Baska-Senior-Manager-Manager-Plant-Finance/57962744/"
+},
+{
+"company": "Sun Pharmaceutical Industries",
+"title": "Associate, Supply Chain",
+"url": "https://careers.sunpharma.com/job/Billerica-Associate%2C-Supply-Chain-MA/57488044/"
+},
+{
+"company": "Supernus Pharmaceuticals",
+"title": "Quality Assurance, Operations Associate II",
+"url": "https://supernus.rec.pro.ukg.net/SUP1013SUPR/JobBoard/0ba1c63b-6f87-401f-a48b-9dc4fbd8561a/OpportunityDetail?opportunityId=4d4ea7e4-0288-44a1-ae2f-0fd10082a10f&postingId=0e3d3e96-3e51-43f0-b631-30fc95693b5f"
+},
+{
+"company": "Supernus Pharmaceuticals",
+"title": "Professional Sales Representative - Provo, UT (ADHD)",
+"url": "https://supernus.rec.pro.ukg.net/SUP1013SUPR/JobBoard/0ba1c63b-6f87-401f-a48b-9dc4fbd8561a/OpportunityDetail?opportunityId=9b7fa41e-bbdc-43a6-b1ab-c4d5c345a2bd&postingId=7456e0de-b3c0-453b-91fc-baa88897a63c"
+},
+{
+"company": "Supernus Pharmaceuticals",
+"title": "Senior Territory Sales Manager - Chicago North, IL (Parkinson's)",
+"url": "https://supernus.rec.pro.ukg.net/SUP1013SUPR/JobBoard/0ba1c63b-6f87-401f-a48b-9dc4fbd8561a/OpportunityDetail?opportunityId=a46bcc6f-1e3b-489c-8a4c-2206874d6c2a&postingId=8322d05e-de0a-4a3f-9761-6009fe0c904e"
+},
+{
+"company": "Supernus Pharmaceuticals",
+"title": "Associate Director, Access Reimbursement Management - West Coast Region",
+"url": "https://supernus.rec.pro.ukg.net/SUP1013SUPR/JobBoard/0ba1c63b-6f87-401f-a48b-9dc4fbd8561a/OpportunityDetail?opportunityId=07257c1b-4bb2-4198-8dc7-8e9e391e5722&postingId=5d9c0eab-2642-4798-bb18-5793858be67d"
+},
+{
+"company": "Supernus Pharmaceuticals",
+"title": "Meeting Planner",
+"url": "https://supernus.rec.pro.ukg.net/SUP1013SUPR/JobBoard/0ba1c63b-6f87-401f-a48b-9dc4fbd8561a/OpportunityDetail?opportunityId=75829988-b2c6-4439-b23c-18c24cb35fb7&postingId=44c7c48f-7b19-44cc-b80e-4fd8a7974f94"
+},
+{
+"company": "Supernus Pharmaceuticals",
+"title": "Process & Technology Transfer Engineer I",
+"url": "https://supernus.rec.pro.ukg.net/SUP1013SUPR/JobBoard/0ba1c63b-6f87-401f-a48b-9dc4fbd8561a/OpportunityDetail?opportunityId=f69c389f-e3c1-4b53-9c21-3cad666a90b4&postingId=aaef3df0-b10a-43c5-89c9-d236b132cd45"
+},
+{
+"company": "Supernus Pharmaceuticals",
+"title": "Senior SharePoint & M365 Architect",
+"url": "https://supernus.rec.pro.ukg.net/SUP1013SUPR/JobBoard/0ba1c63b-6f87-401f-a48b-9dc4fbd8561a/OpportunityDetail?opportunityId=7480a564-efaf-46d4-b27c-180c1c2c8bca&postingId=f3b4ee7c-a515-465b-8160-e841c492654c"
+},
+{
+"company": "Sutro Biopharma",
+"title": "LOGISTICS MANAGER",
+"url": "https://app.jobvite.com/CompanyJobs/Job.aspx?j=oGbRAfw2&s=Indeed"
+},
+{
+"company": "Syneos Health",
+"title": "Principal Medical Writer - Publications",
+"url": "https://syneoshealth.wd12.myworkdayjobs.com/en-US/syneos_health_external_site/job/USA-Remote/Principal-Medical-Writer---Publications_25114851"
+},
+{
+"company": "SystImmune",
+"title": "Senior Research Associate, Analytical Development",
+"url": "https://systimmune.applytojob.com/apply/wAjW7ERSdc/Senior-Research-Associate-Analytical-Development"
+},
+{
+"company": "SystImmune",
+"title": "Clinical Trial Assistant - ImmunoOncology",
+"url": "https://systimmune.applytojob.com/apply/lJVuQlhS6V/Clinical-Trial-Assistant-ImmunoOncology"
+},
+{
+"company": "SystImmune",
+"title": "Manager, Pharmacy Services",
+"url": "https://systimmune.applytojob.com/apply/9KytdiPlR3/Manager-Pharmacy-Services"
+},
+{
+"company": "SystImmune",
+"title": "Clinical Data Manager",
+"url": "https://systimmune.applytojob.com/apply/1sB8feFvW7/Clinical-Data-Manager"
+},
+{
+"company": "SystImmune",
+"title": "Global Director, Clinical Project Management",
+"url": "https://systimmune.applytojob.com/apply/r2MRdH1NQJ/Global-Director-Clinical-Project-Management"
+},
+{
+"company": "SystImmune",
+"title": "Manager/Senior Manager, Clinical Finance Business Partner",
+"url": "https://systimmune.applytojob.com/apply/iETsNcG7VU/ManagerSenior-Manager-Clinical-Finance-Business-Partner"
+},
+{
+"company": "SystImmune",
+"title": "Clinical Data Analyst, Spotfire",
+"url": "https://systimmune.applytojob.com/apply/rxrrUDAtT2/Clinical-Data-Analyst-Spotfire"
+},
+{
+"company": "Valeris",
+"title": "Care Coordinator",
+"url": "https://valeris.wd108.myworkdayjobs.com/en-US/valeris/job/Remote-Indiana/Care-Coordinator_JR1133"
+},
+{
+"company": "Velocity Clinical Research",
+"title": "Specialist I, Regulatory",
+"url": "https://intlcareers-velocityclinical.icims.com/jobs/3848/specialist-i%2c-regulatory/job"
+},
+{
+"company": "Vertex Pharmaceuticals",
+"title": "Director - AI Transformation Portfolio Manager",
+"url": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Boston-MA/AI-Transformation-Portfolio-Manager-Director_REQ-30095"
+},
+{
+"company": "Werfen",
+"title": "Clinical Applications Consultant - Autoimmunity - New England Territory",
+"url": "https://careers-werfen.icims.com/jobs/11073/clinical-applications-consultant---autoimmunity----new-england-territory/job"
+},
+{
+"company": "Zifo",
+"title": "",
+"url": "https://apply.workable.com/j/A41DC8B54A"
+},
+{
+"company": "Zifo RnD Solutions",
+"title": "",
+"url": "https://apply.workable.com/j/A41DC8B54A"
+}
+]
+},
+{
+"date": "2026-12-11",
 "added": 1663,
 "removed": 839,
 "added_jobs": [
