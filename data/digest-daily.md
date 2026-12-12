@@ -1,111 +1,6 @@
-# 1132 new biotech & genomics jobs today
+# 1417 new biotech & genomics jobs today
 
-**615** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).
-
-## Waters Corporation
-- ★ [Accounting Intern](https://uscareers-waters.icims.com/jobs/27743/2026-27743/job) — 
-- ★ [Chemistry Account Manager II](https://uscareers-waters.icims.com/jobs/28494/2026-28494/job) — 
-- ★ [Chemistry Account Manager II](https://uscareers-waters.icims.com/jobs/29604/chemistry-account-manager-ii/job) — 
-- ★ [CNC Machinist B](https://uscareers-waters.icims.com/jobs/25846/2026-25846/job) — 
-- ★ [Corporate Finance, Systems Project Manager](https://uscareers-waters.icims.com/jobs/27641/2026-27641/job) — 
-- ★ [DIRECTOR Finance transformation](https://uscareers-waters.icims.com/jobs/27051/2026-27051/job) — 
-- ★ [Electrical Engineer II](https://uscareers-waters.icims.com/jobs/27200/electrical-engineer-ii/job) — 
-- ★ [Electrical Section Lead](https://uscareers-waters.icims.com/jobs/29701/electrical-section-lead/job) — 
-- ★ [Field Automation Sales Specialist](https://uscareers-waters.icims.com/jobs/25646/field-automation-sales-specialist/job) — 
-- ★ [Field Sales Account Manager](https://uscareers-waters.icims.com/jobs/29761/field-sales-account-manager/job) — 
-- ★ [Field Service Director](https://uscareers-waters.icims.com/jobs/30088/field-service-director/job) — 
-- ★ [Field Service Intern](https://uscareers-waters.icims.com/jobs/27556/2026-27556/job) — 
-- ★ [Field Service Specialist](https://uscareers-waters.icims.com/jobs/29654/2026-29654/job) — 
-- ★ [Field Service Specialist II](https://uscareers-waters.icims.com/jobs/30366/field-service-specialist-ii/job) — 
-- ★ [Finance Intern, Finance Transformation](https://uscareers-waters.icims.com/jobs/29010/finance-intern%2c-finance-transformation/job) — 
-- ★ [Financial Planning and Analysis Intern](https://uscareers-waters.icims.com/jobs/27741/2026-27741/job) — 
-- ★ [Global Pricing Director - Advanced Diagnostics - US MD preferred](https://uscareers-waters.icims.com/jobs/29605/global-pricing-director---advanced-diagnostics--us-md-preferred/job) — 
-- ★ [Hardware Engineering Manager](https://uscareers-waters.icims.com/jobs/29790/hardware-engineering-manager/job) — 
-- ★ [Import/Export Analyst](https://uscareers-waters.icims.com/jobs/29011/2026-29011/job) — 
-- ★ [Inside Service Sales Manager (Remote)](https://uscareers-waters.icims.com/jobs/31094/inside-service-sales-manager-%28remote%29/job) — 
-- ★ [Intern, IT Customer Platforms](https://uscareers-waters.icims.com/jobs/30368/intern%2c-it-customer-platforms/job) — 
-- ★ [Intern, IT Digital](https://uscareers-waters.icims.com/jobs/30387/intern%2c-it-digital/job) — 
-- ★ [Internship Field Service](https://uscareers-waters.icims.com/jobs/30209/internship-field-service/job) — 
-- ★ [Investor Relations &amp; Treasury Intern](https://uscareers-waters.icims.com/jobs/27742/2026-27742/job) — 
-- ★ [IT Infrastructure Integration Engineer](https://uscareers-waters.icims.com/jobs/27271/2026-27271/job) — 
-- ★ [IT Intern - Software Development Platform Engineer](https://uscareers-waters.icims.com/jobs/30388/it-intern---software-development-platform-engineer/job) — 
-- ★ [IT Project Manager, Security](https://uscareers-waters.icims.com/jobs/29362/2026-29362/job) — 
-- ★ [Lead Identity &amp; Application Security Engineer](https://uscareers-waters.icims.com/jobs/26242/2026-26242/job) — 
-- ★ [Materials Scientist - NPI](https://uscareers-waters.icims.com/jobs/27061/materials-scientist--npi/job) — 
-- ★ [Principal AI Solutions Engineer](https://uscareers-waters.icims.com/jobs/25817/2026-25817/job) — 
-- ★ [Principal Clinical &amp; Forensic Application Specialist](https://uscareers-waters.icims.com/jobs/26752/2026-26752/job) — 
-- ★ [Principal CPI integration Architect](https://uscareers-waters.icims.com/jobs/27703/2026-27703/job) — 
-- ★ [Principal Maintenance and Reliability Engineer](https://uscareers-waters.icims.com/jobs/24571/2025-24571/job) — 
-- ★ [Principal Product Marketing Manager](https://uscareers-waters.icims.com/jobs/28481/principal-product-marketing-manager/job) — 
-- ★ [Principal Program Manager Integration &amp; Separation Office](https://uscareers-waters.icims.com/jobs/27297/2026-27297/job) — 
-- ★ [Principal Scientist](https://uscareers-waters.icims.com/jobs/27547/2026-27547/job) — 
-- ★ [Principal, Strategy Excellence](https://uscareers-waters.icims.com/jobs/30978/principal%2c-strategy-excellence/job) — 
-- ★ [Program Manager, Instruments Manufacturing](https://uscareers-waters.icims.com/jobs/28642/2026-28642/job) — 
-- ★ [Research Principal Mechanical Engineer](https://uscareers-waters.icims.com/jobs/29602/research-principal-mechanical-engineer/job) — 
-- ★ [Research Principal Scientist](https://uscareers-waters.icims.com/jobs/27513/2026-27513/job) — 
-- ★ [Research Senior Principal Scientist, Chromatography](https://uscareers-waters.icims.com/jobs/28259/2026-28259/job) — 
-- ★ [Sales Account Manager - Automation](https://uscareers-waters.icims.com/jobs/29652/sales-account-manager---automation/job) — 
-- ★ [SAP Security Manager](https://uscareers-waters.icims.com/jobs/28923/sap-security-manager/job) — 
-- ★ [Senior Applications Scientist](https://uscareers-waters.icims.com/jobs/28920/senior-applications-scientist/job) — 
-- ★ [Senior Chromatography Data Processing Engineer](https://uscareers-waters.icims.com/jobs/27535/2026-27535/job) — 
-- ★ [Senior Electrical Engineer](https://uscareers-waters.icims.com/jobs/28337/senior-electrical-engineer/job) — 
-- ★ [Senior Field Service Specialist](https://uscareers-waters.icims.com/jobs/27690/2026-27690/job) — 
-- ★ [Senior Field Service Specialist](https://uscareers-waters.icims.com/jobs/31113/senior-field-service-specialist/job) — 
-- ★ [Senior Full Stack Software Developer](https://uscareers-waters.icims.com/jobs/27533/2026-27533/job) — 
-- ★ [Senior Mechanical Engineer](https://uscareers-waters.icims.com/jobs/28906/senior-mechanical-engineer/job) — 
-- ★ [Senior Network Architect](https://uscareers-waters.icims.com/jobs/28914/2026-28914/job) — 
-- ★ [Senior Principal Change Management, Enterprise Transformation](https://uscareers-waters.icims.com/jobs/28913/2026-28913/job) — 
-- ★ [Senior Principal Enterprise Data Architect, Process Mining &amp; Commercial Data](https://uscareers-waters.icims.com/jobs/28121/senior-principal-enterprise-data-architect%2c-process-mining-%26-commercial-data/job) — 
-- ★ [Senior Product Marketing Manager Newborn Screening](https://uscareers-waters.icims.com/jobs/29273/2026-29273/job) — 
-- ★ [Senior Production Planner](https://uscareers-waters.icims.com/jobs/29358/2026-29358/job) — 
-- ★ [Senior System Account Manager](https://uscareers-waters.icims.com/jobs/30372/senior-system-account-manager/job) — 
-- ★ [Senior Systems Engineer - Mechanical](https://uscareers-waters.icims.com/jobs/25011/senior-systems-engineer---mechanical/job) — 
-- ★ [Senior Technical Support Specialist](https://uscareers-waters.icims.com/jobs/29231/senior-technical-support-specialist/job) — 
-- ★ [Sr Chemical Engineer - New Product Introduction (NPI)](https://uscareers-waters.icims.com/jobs/27044/2026-27044/job) — 
-- ★ [Sr Director, Global Indirect Procurement](https://uscareers-waters.icims.com/jobs/29698/sr-director%2c-global-indirect-procurement/job) — 
-- ★ [Sr Principal, Business Process Analyst (Service Delivery Excellence)](https://uscareers-waters.icims.com/jobs/28625/2026-28625/job) — 
-- ★ [Sr Reliability Engineer](https://uscareers-waters.icims.com/jobs/28924/sr-reliability-engineer/job) — 
-- ★ [Sr Supplier Quality Engineer](https://uscareers-waters.icims.com/jobs/29237/sr-supplier-quality-engineer/job) — 
-- ★ [Sr Systems Sales Manager, Bio](https://uscareers-waters.icims.com/jobs/27234/2026-27234/job) — 
-- ★ [Sr. Principal, IT Quality and Compliance](https://uscareers-waters.icims.com/jobs/27447/2026-27447/job) — 
-- ★ [Sr. Quality Engineer](https://uscareers-waters.icims.com/jobs/27973/sr.-quality-engineer/job) — 
-- ★ [Strategy Manager](https://uscareers-waters.icims.com/jobs/28242/2026-28242/job) — 
-- ★ [Technical Sales Representative](https://uscareers-waters.icims.com/jobs/29651/technical-sales-representative/job) — 
-- ★ [Trade Compliance Program Manager](https://uscareers-waters.icims.com/jobs/26100/2026-26100/job) — 
-- ★ [Trade Compliance Specialist](https://uscareers-waters.icims.com/jobs/27473/2026-27473/job) — 
-- [AI Platform Principal Engineer](https://uscareers-waters.icims.com/jobs/27429/2026-27429/job) — 
-- [Business Development Lead - GLP-1](https://uscareers-waters.icims.com/jobs/27199/2026-27199/job) — 
-- [Concur System Admin Analyst III](https://uscareers-waters.icims.com/jobs/28908/concur-system-admin-analyst-iii/job) — 
-- [Contract Sr. Frontend Engineer](https://uscareers-waters.icims.com/jobs/26405/2026-26405/job) — 
-- [Digital Content &amp; SEO Specialist](https://uscareers-waters.icims.com/jobs/30170/digital-content-%26-seo-specialist/job) — 
-- [Director of Global Strategy](https://uscareers-waters.icims.com/jobs/24605/2025-24605/job) — 
-- [Director of M&amp;A, Integration &amp; Strategy Finance](https://uscareers-waters.icims.com/jobs/26526/2026-26526/job) — 
-- [Electromechanical Technician](https://uscareers-waters.icims.com/jobs/29658/electromechanical-technician/job) — 
-- [Financial Analyst, Finance Development Program](https://uscareers-waters.icims.com/jobs/27554/2026-27554/job) — 
-- [Financial Analyst, Finance Development Program](https://uscareers-waters.icims.com/jobs/27583/2026-27583/job) — 
-- [Global Category Manager](https://uscareers-waters.icims.com/jobs/28640/global-category-manager/job) — 
-- [HSE Manager](https://uscareers-waters.icims.com/jobs/28919/hse-manager/job) — 
-- [Material Handler II](https://uscareers-waters.icims.com/jobs/28634/2026-28634/job) — 
-- [Mechanical Manufacturing Engineer](https://uscareers-waters.icims.com/jobs/26834/2026-26834/job) — 
-- [Operations Manufacturing Technician Level II](https://uscareers-waters.icims.com/jobs/26754/2026-26754/job) — 
-- [Principal Product Development Scientist](https://uscareers-waters.icims.com/jobs/26949/2026-26949/job) — 
-- [Principal Program Manager](https://uscareers-waters.icims.com/jobs/27131/2026-27131/job) — 
-- [Production Manager](https://uscareers-waters.icims.com/jobs/28795/2026-28795/job) — 
-- [Program Manager - Instrument Replacement](https://uscareers-waters.icims.com/jobs/26223/2026-26223/job) — 
-- [Purchasing Manager](https://uscareers-waters.icims.com/jobs/26216/2026-26216/job) — 
-- [Quality Technician III](https://uscareers-waters.icims.com/jobs/30392/quality-technician-iii/job) — 
-- [Quality Technician III - Machining Operations](https://uscareers-waters.icims.com/jobs/30391/quality-technician-iii---machining-operations/job) — 
-- [Sales &amp; Use Tax Analyst II](https://uscareers-waters.icims.com/jobs/28040/sales-%26-use-tax-analyst-ii/job) — 
-- [SAP Ariba Source-to-Contract Specialist](https://uscareers-waters.icims.com/jobs/27616/2026-27616/job) — 
-- [Senior Data Scientist](https://uscareers-waters.icims.com/jobs/29957/senior-data-scientist/job) — 
-- [Senior Marketplace Manager](https://uscareers-waters.icims.com/jobs/26505/2026-26505/job) — 
-- [Senior Mechanical Engineer](https://uscareers-waters.icims.com/jobs/26890/2026-26890/job) — 
-- [Senior Production Engineer - CNC Programmer](https://uscareers-waters.icims.com/jobs/26206/2026-26206/job) — 
-- [Senior Telecom Engineer](https://uscareers-waters.icims.com/jobs/27161/2026-27161/job) — 
-- [Sr Director, Human Resources - Global Operations](https://uscareers-waters.icims.com/jobs/30173/sr-director%2c-human-resources---global-operations/job) — 
-- [Sr Market Application Specialist](https://uscareers-waters.icims.com/jobs/27126/2026-27126/job) — 
-- [Support Programmer](https://uscareers-waters.icims.com/jobs/28212/2026-28212/job) — 
-- [Traffic Coordinator](https://uscareers-waters.icims.com/jobs/28178/2026-28178/job) — 
+**755** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).
 
 ## AbbVie
 - ★ [Account Executive, Immunology - Columbus, OH](https://jobs.smartrecruiters.com/abbvie/3743990017407466) — Columbus, OH, US
@@ -486,6 +381,117 @@
 - [Biolife - Licensed Practical Nurse (LPN)](https://takeda.wd502.myworkdayjobs.com/en-US/external/job/USA---WI---Janesville/Biolife---Licensed-Practical-Nurse--LPN-_R0194934-1) — USA - WI - Janesville
 - [Entry-Level Phlebotomist](https://takeda.wd502.myworkdayjobs.com/en-US/external/job/USA---WI---Janesville/Entry-Level-Phlebotomist_R0195107-1) — USA - WI - Janesville
 
+## Avantor
+- ★ [2nd Shift Liquids Production Supervisor](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Paris-KY/XMLNAME-2nd-Shift-Wets-Production-Supervisor_R-174568) — Paris, KY
+- ★ [Biopharma Production Systems Specialist](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---New-Hampshire/Biopharma-Production-Systems-Specialist_R-175627) — Remote New Hampshire (7 Locations)
+- ★ [Business Development Director](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---Massachusetts/Business-Development-Director_R-176257) — Remote - Massachusetts; Remote - Pennsylvania
+- ★ [Business Development Director](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---Illinois/Business-Development-Director_R-176298) — Remote Illinois (6 Locations)
+- ★ [Business Development Director (Nationwide)](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---United-States/Business-Development-Director_R-176371-1) — Remote - United States
+- ★ [Controls Engineer](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Carpinteria-CA/Controls-Engineer_R-175453) — Carpinteria, CA
+- ★ [Executive Assistant](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Bridgewater-NJ/Executive-Assistant_R-174812) — Bridgewater, NJ
+- ★ [Inventory Control Sr. Associate](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Carpinteria-CA/Inventory-Control-Sr-Associate_R-175308) — Carpinteria, CA
+- ★ [Inventory Management Coordinator](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Lexington-MA/Inventory-Management-Coordinator_R-176824) — Lexington, MA
+- ★ [Major Account Manager](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---California/Major-Account-Manager_R-174823-1) — Remote - California
+- ★ [Major Account Manager (Maryland)](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---Maryland/Major-Account-Manager--Maryland-_R-175524) — Remote - Maryland
+- ★ [Major Account Manager – Education & Medical Research (North Carolina)](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---North-Carolina/Major-Account-Manager---Education---Medical-Research--North-Carolina-_R-175796) — Remote North Carolina (4 Locations)
+- ★ [Manager, Quality Assurance](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Phillipsburg-NJ/Manager--Quality-Assurance_R-172732) — Phillipsburg, NJ
+- ★ [Manufacturing Supervisor](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Bakersfield-CA/Manufacturing-Operations-Supervisor-I_R-174944-1) — Bakersfield, CA
+- ★ [Master Production Scheduler](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Phillipsburg-NJ/Master-Production-Scheduler_R-176488) — Phillipsburg, NJ
+- ★ [Mechanical Design Drafter](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Carpinteria-CA/Mechanical-Design-Drafter_R-176736) — Carpinteria, CA
+- ★ [Operator](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Paris-KY/Operator_R-174746) — Paris, KY
+- ★ [Process Engineer](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Bakersfield-CA/Process-Engineer-II_R-175457) — Bakersfield, CA
+- ★ [Production Operator](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Sparks-NV/Production-Operator_R-176014) — Sparks, NV
+- ★ [Quality Control Lead Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Carpinteria-CA/Quality-Control-Lead-Technician_R-177219) — Carpinteria, CA
+- ★ [Quality Control Supervisor - 2nd Shift](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Phillipsburg-NJ/Quality-Control-Supervisor---2nd-Shift_R-176398) — Phillipsburg, NJ
+- ★ [Sales Representative](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---Arkansas/Sales-Representative_R-176171) — Remote - Arkansas
+- ★ [Sales Representative (Fargo, ND)](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---North-Dakota/Sales-Representative--Fargo--ND-_R-175727) — Remote - North Dakota
+- ★ [Sales Representative - Healthcare](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---Michigan/Sales-Representative---Healthcare_R-175910) — Remote Michigan (2 Locations)
+- ★ [Sales Representative - San Francisco Bay Area](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---California/Sales-Representative---San-Francisco-Bay-Area_R-176348) — Remote - California
+- ★ [Senior Scheduler](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Carpinteria-CA/Sr-Scheduler_R-176584-1) — Carpinteria, CA
+- ★ [Senior Scheduler](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Bakersfield-CA/Sr-Scheduler_R-175336) — Bakersfield, CA
+- ★ [Senior Technical Architect (AEP, Adobe Experience Platform Lead)](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---United-States/Senior-Technical-Architect--AEP--Adobe-Experience-Platform-Lead-_R-176822) — Remote - United States
+- ★ [Site Technical Project Manager](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Devens-MA/Site-Technical-Project-Manager_R-174736) — Devens, MA
+- ★ [Sr. Quality Assurance Manager](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Solon-OH/Sr-Quality-Assurance-Manager_R-176325) — Solon, OH
+- ★ [Sr. Strategic Sourcing Manager - NA Chemicals](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Radnor-PA/Sr-Strategic-Sourcing-Manager---NA-Chemicals_R-176832) — Radnor PA (3 Locations)
+- ★ [Test Engineer](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Barrington-IL/Sr-Test-Engineer_R-173188) — Barrington, IL
+- ★ [Warehouse Material Handler](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Solon-OH/Warehouse-Material-Handler_R-175363) — Solon, OH
+- [Administrative Support Specialist](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Phillipsburg-NJ/Administrative-Support-Specialist_R-176299-1) — Phillipsburg, NJ
+- [Balance, Scales and Process Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Manati-PR/Balance--Scales-and-Process-Technician_R-177172) — Manati, PR
+- [Business Development Manager - Equipment & Instrumentation Services (NA)](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---Massachusetts/Business-Development-Manager---Equipment---Instrumentation-Services--NA-_R-175007) — Remote - Massachusetts; Remote - California; Remote - Pennsylvania; Remote - New Jersey
+- [CAR-T Inventory Coordinator](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Raritan-NJ/CAR-T-Inventory-Coordinator_R-177167) — Raritan, NJ
+- [CDP System Developer (Customer Data Platform)](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---United-States/CDP-System-Developer--Customer-Data-Platform-_R-173964) — Remote - United States
+- [Chemical Tracking Coordinator](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Malvern-PA/Chemical-Tracking-Coordinator_R-177093) — Malvern, PA
+- [Cleanroom Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Devens-MA/Cleanroom-Technician_R-176862) — Devens, MA
+- [Continuous Improvement Leader](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Phillipsburg-NJ/Continuous-Improvement-Leader_R-175952) — Phillipsburg, NJ
+- [Distribution Center Process Improvement Analyst](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Visalia-CA/Business-Process-Improvement-Analyst_R-174655) — Visalia, CA
+- [Distribution Clerk](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Bridgeport-NJ/Distribution-Clerk_R-175587) — Bridgeport, NJ
+- [Distribution Clerk](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/West-Henrietta-NY/Distribution-Clerk_R-175607) — West Henrietta, NY
+- [eCommerce B2B Customer Integrations Manager](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---Pennsylvania/eCommerce-B2B-Customer-Integrations-Manager_R-177056-1) — Remote Pennsylvania (19 Locations)
+- [Facilities & Utilities Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Manati-PR/Facilities---Utilities-Technician_R-175615) — Manati, PR
+- [Full Time Garment Technicians](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Chandler-AZ/Full-Time-Garment-Technicians_R-176473) — Chandler, AZ
+- [Garment Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Rio-Rancho-NM/Garment-Technician_R-176825) — Rio Rancho, NM
+- [Glasswash Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Wilsonville-OR/Glasswash-Technician_R-176207) — Wilsonville, OR
+- [Global Product Marketing Manager – Pumps & Tubing](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---Illinois/Global-Product-Marketing-Manager---Pumps---Tubing_R-176534) — Remote - Illinois
+- [GMP Coordinator](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/King-Of-Prussia-PA/GMP-Coordinator_R-176853) — King Of Prussia, PA
+- [Inventory Coordinator](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Rockville-MD/Inventory-Coordinator_R-177137) — Rockville, MD
+- [Inventory Management Coordinator](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Malvern-PA/Inventory-Management-Coordinator_R-175060) — Malvern, PA
+- [Inventory Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Rio-Rancho-NM/Inventory-Technician_R-177136) — Rio Rancho, NM
+- [Inventory Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Wilsonville-OR/Inventory-Technician_R-176760) — Wilsonville, OR
+- [Inventory Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Chandler-AZ/Inventory-Technician_R-176839) — Chandler, AZ
+- [Logistics Loading Dock Coordinator](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Lexington-MA/Loading-Dock-Coordinator_R-174668) — Lexington, MA
+- [Maintenance Supervisor](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Saint-Louis-MO/Maintenance-Supervisor_R-175370) — Saint Louis, MO
+- [Maintenance Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Paris-KY/Maintenance-Technician_R-175233) — Paris, KY
+- [Maintenance Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Paris-KY/Maintenance-Technician_R-176395) — Paris, KY
+- [Maintenance Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Chester-CT/Maintenance-Technician-II_R-175520) — Chester, CT
+- [Maintenance Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Suwanee-GA/Maintenance-Technician_R-173763) — Suwanee, GA
+- [Maintenance Technician (2nd Shift)](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Saint-Louis-MO/Maintenance-Technician--2nd-Shift-_R-176139-1) — Saint Louis, MO
+- [Maintenance Technician I](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Bakersfield-CA/Maintenance-Technician-I_R-176583) — Bakersfield, CA
+- [Manufacturing Packaging Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Phillipsburg-NJ/Manufacturing-Packaging-Technician_R-175798) — Phillipsburg, NJ
+- [Material Handler](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Carpinteria-CA/Material-Handler_R-176874) — Carpinteria, CA
+- [Material Handler](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Batavia-IL/Material-Handler_R-171438) — Batavia, IL
+- [Material Handler](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Devens-MA/Material-Handler_R-174517-1) — Devens, MA
+- [Material Handler](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Boston-MA/Material-Handler_R-176436) — Boston, MA
+- [Material Handler](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Visalia-CA/Material-Handler_R-174901) — Visalia, CA
+- [Material Handler](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Sparks-NV/Material-Handler_R-176799) — Sparks, NV
+- [Material Handler](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Devens-MA/Material-Handler_R-175097) — Devens, MA
+- [Material Handler](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Sparks-NV/Material-Handler_R-176196) — Sparks, NV
+- [Material Handler](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Suwanee-GA/Material-Handler_R-173549) — Suwanee, GA
+- [On-Site Supervisor - Services](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Rio-Rancho-NM/On-Site-Supervisor---Services_R-176376) — Rio Rancho, NM
+- [Onsite Coordinator - Site Services](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Hillsboro-OR/Onsite-Coordinator---Site-Services_R-176867) — Hillsboro, OR
+- [Onsite Coordinator I, Inventory & Material Mgmt](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Boston-MA/Onsite-Coordinator-I--Inventory---Material-Mgmt_R-177065) — Boston, MA
+- [Onsite Garment Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Aloha-OR/Onsite-Garment-Technician_R-176623) — Aloha, OR
+- [Onsite Garment Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Hillsboro-OR/Onsite-Associate-I--Inventory---Material-Mgmt_R-176419) — Hillsboro, OR
+- [Onsite Laboratory Specialist](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Malvern-PA/Onsite-Laboratory-Specialist_R-177183) — Malvern, PA
+- [Onsite VMI Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Waltham-MA/Onsite-VMI-Technician_R-177055) — Waltham, MA
+- [Process Engineer](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Phillipsburg-NJ/Process-Engineer_R-175144) — Phillipsburg, NJ
+- [Production Associate](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Bakersfield-CA/Production-Associate_R-176738) — Bakersfield, CA
+- [Project Engineer III](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Carpinteria-CA/Project-Engineer-III_R-176440) — Carpinteria, CA
+- [QC Lab Analyst](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Paris-KY/QC-Lab-Analyst_R-175699) — Paris, KY
+- [R&D Senior Scientist](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Bridgewater-NJ/R-D-Senior-Scientist_R-176400) — Bridgewater, NJ
+- [Sales Representative - Life Sciences (Houston)](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---Texas/Sales-Representative---Life-Sciences--Houston-_R-174952) — Remote - Texas
+- [Sales Representative - St. Louis, MO](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---Missouri/Sales-Representative---St-Louis--MO_R-175700) — Remote - Missouri
+- [Sales Specialist - Masterflex](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---Massachusetts/Sales-Specialist---Masterflex_R-175940) — Remote - Massachusetts; Remote - North Carolina; Remote - California; Remote - Illinois; Remote - Minnesota; Remote - Pennsylvania
+- [Sales Specialist, Life Science (New York City)](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Remote---New-York/Sales-Specialist--Life-Science--New-York-City-_R-176343) — Remote New York (2 Locations)
+- [Sample Management Coordinator](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Malvern-PA/Sample-Management-Coordinator_R-176266) — Malvern, PA
+- [Senior Manager, Maintenance & Reliability Engineering](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Phillipsburg-NJ/Senior-Manager--Maintenance---Reliability-Engineering_R-174187) — Phillipsburg, NJ
+- [Senior Materials Manager](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Paris-KY/Senior-Materials-Manager_R-176483-1) — Paris, KY
+- [Site Operational Excellence Leader](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Devens-MA/Site-Operational-Excellence-Leader_R-175585) — Devens, MA
+- [Site Services Supervisor](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Hillsboro-OR/Site-Services-Supervisor_R-176056) — Hillsboro, OR
+- [Site Supervisor](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Maple-Grove-MN/Site-Supervisor_R-177066) — Maple Grove, MN; Arden Hills, MN
+- [Sr. Earth Science Portfolio Analyst](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/West-Henrietta-NY/Sr-Earth-Science-Portfolio-Analyst_R-176401) — West Henrietta, NY
+- [Sr. EHS&S Analyst](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Carpinteria-CA/Sr-EHS-S-Analyst_R-176668) — Carpinteria, CA
+- [Sr. FX Treasury Analyst](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Radnor-PA/Sr-FX-Treasury-Analyst_R-174783) — Radnor, PA
+- [Sr. Inventory Coordinator](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Spring-House-PA/Sr-Inventory-Coordinator_R-176860-1) — Spring House, PA
+- [Sr. Lab Technician - Media/Buffer Prep](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Cambridge-MA/Sr-Lab-Technician---Media-Buffer-Prep_R-176998) — Cambridge, MA
+- [Sr. Lab Technician – Reagent Management](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Cambridge-MA/Sr-Lab-Technician---Reagent-Management_R-176999) — Cambridge, MA
+- [Sr. Maintenance Technician](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Aurora-OH/Sr-Maintenance-Technician_R-175973) — Aurora, OH
+- [Sr. Material Handler](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Carpinteria-CA/Sr-Material-Handler_R-176864) — Carpinteria, CA
+- [Sr. Systems Analyst, Enterprise Applications](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Carpinteria-CA/Sr-Systems-Analyst--Enterprise-Applications_R-175988-1) — Carpinteria, CA
+- [Team Lead](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Hillsboro-OR/Team-Lead_R-175762-1) — Hillsboro, OR
+- [Team Lead](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Hillsboro-OR/Team-Lead_R-175760) — Hillsboro, OR
+- [Team Lead, Inventory & Material Management](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Novato-CA/Team-Lead--Inventory---Material-Management_R-176931) — Novato, CA
+- [Technical Services Supervisor](https://vwr.wd1.myworkdayjobs.com/en-US/avantorjobs/job/Manati-PR/Technical-Services-Supervisor_R-172083) — Manati, PR
+
 ## Quest Diagnostics
 - ★ [Anatomic Path Resolution Representative](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76410) — Greensboro, NC, United States
 - ★ [Billing Representative II](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75458) — Wood Dale, IL, United States
@@ -630,6 +636,137 @@
 - ★ [Technologist, MRI Clinic](https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/125669) — Saint Paul, MN, United States
 - ★ [Technologist, MRI Clinic](https://fa-etnv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/125681) — Burnsville, MN, United States
 
+## Waters Corporation
+- ★ [CNC Machinist B](https://uscareers-waters.icims.com/jobs/25846/2026-25846/job) — 
+- ★ [DIRECTOR Finance transformation](https://uscareers-waters.icims.com/jobs/27051/2026-27051/job) — 
+- ★ [Director of M&amp;A, Integration &amp; Strategy Finance](https://uscareers-waters.icims.com/jobs/26526/2026-26526/job) — 
+- ★ [Field Sales Account Manager](https://uscareers-waters.icims.com/jobs/29761/field-sales-account-manager/job) — 
+- ★ [Field Service Director](https://uscareers-waters.icims.com/jobs/30088/field-service-director/job) — 
+- ★ [Field Service Intern](https://uscareers-waters.icims.com/jobs/27556/2026-27556/job) — 
+- ★ [Field Service Specialist II](https://uscareers-waters.icims.com/jobs/27457/field-service-specialist-ii/job) — 
+- ★ [Field Service Specialist II](https://uscareers-waters.icims.com/jobs/30366/2026-30366/job) — 
+- ★ [I&amp;C / Automation Engineer](https://uscareers-waters.icims.com/jobs/30697/2026-30697/job) — 
+- ★ [Import/Export Analyst](https://uscareers-waters.icims.com/jobs/29011/2026-29011/job) — 
+- ★ [Inside Service Sales Manager (Remote)](https://uscareers-waters.icims.com/jobs/31094/2026-31094/job) — 
+- ★ [Investor Relations &amp; Treasury Intern](https://uscareers-waters.icims.com/jobs/27742/2026-27742/job) — 
+- ★ [Lead Identity &amp; Application Security Engineer](https://uscareers-waters.icims.com/jobs/26242/2026-26242/job) — 
+- ★ [Principal Clinical &amp; Forensic Application Specialist](https://uscareers-waters.icims.com/jobs/26752/2026-26752/job) — 
+- ★ [Principal Maintenance and Reliability Engineer](https://uscareers-waters.icims.com/jobs/24571/2025-24571/job) — 
+- ★ [Principal Program Manager Integration &amp; Separation Office](https://uscareers-waters.icims.com/jobs/27297/2026-27297/job) — 
+- ★ [Sales &amp; Use Tax Analyst II](https://uscareers-waters.icims.com/jobs/28040/2026-28040/job) — 
+- ★ [Sales Account Manager - Automation](https://uscareers-waters.icims.com/jobs/29652/sales-account-manager---automation/job) — 
+- ★ [Senior Principal Enterprise Data Architect, Process Mining &amp; Commercial Data](https://uscareers-waters.icims.com/jobs/28121/senior-principal-enterprise-data-architect%2c-process-mining-%26-commercial-data/job) — 
+- ★ [Senior Scientist](https://uscareers-waters.icims.com/jobs/28837/senior-scientist/job) — 
+- ★ [Senior System Account Manager](https://uscareers-waters.icims.com/jobs/30372/2026-30372/job) — 
+- ★ [Sr Chemical Engineer - New Product Introduction (NPI)](https://uscareers-waters.icims.com/jobs/27044/2026-27044/job) — 
+- ★ [Sr Principal, Reporting &amp; Analytics](https://uscareers-waters.icims.com/jobs/30175/2026-30175/job) — 
+- ★ [Sr System Account Manager](https://uscareers-waters.icims.com/jobs/28179/sr-system-account-manager/job) — 
+- ★ [Sr Systems Sales Manager, Bio](https://uscareers-waters.icims.com/jobs/27234/2026-27234/job) — 
+- ★ [Technical Sales Representative](https://uscareers-waters.icims.com/jobs/29651/technical-sales-representative/job) — 
+- ★ [Trade Compliance Program Manager](https://uscareers-waters.icims.com/jobs/26100/2026-26100/job) — 
+- [Accounting Intern](https://uscareers-waters.icims.com/jobs/27743/2026-27743/job) — 
+- [AI Platform Principal Engineer](https://uscareers-waters.icims.com/jobs/27429/2026-27429/job) — 
+- [Business Development Lead - GLP-1](https://uscareers-waters.icims.com/jobs/27199/2026-27199/job) — 
+- [Business Development Manager - PFAS](https://uscareers-waters.icims.com/jobs/28044/business-development-manager---pfas/job) — 
+- [Buyer II](https://uscareers-waters.icims.com/jobs/29284/buyer-ii/job) — 
+- [Chemistry Account Manager II](https://uscareers-waters.icims.com/jobs/28494/chemistry-account-manager-ii/job) — 
+- [Chemistry Account Manager II](https://uscareers-waters.icims.com/jobs/29604/2026-29604/job) — 
+- [Concur System Admin Analyst III](https://uscareers-waters.icims.com/jobs/28908/concur-system-admin-analyst-iii/job) — 
+- [Contract Sr. Frontend Engineer](https://uscareers-waters.icims.com/jobs/26405/2026-26405/job) — 
+- [Corporate Finance, Systems Project Manager](https://uscareers-waters.icims.com/jobs/27641/2026-27641/job) — 
+- [Digital Content &amp; SEO Specialist](https://uscareers-waters.icims.com/jobs/30170/digital-content-%26-seo-specialist/job) — 
+- [Director of Global Strategy](https://uscareers-waters.icims.com/jobs/24605/2025-24605/job) — 
+- [Director, Global Applications](https://uscareers-waters.icims.com/jobs/29176/director%2c-global-applications/job) — 
+- [Electrical Engineer II](https://uscareers-waters.icims.com/jobs/27200/electrical-engineer-ii/job) — 
+- [Electrical Section Lead](https://uscareers-waters.icims.com/jobs/29701/2026-29701/job) — 
+- [Electromechanical Technician](https://uscareers-waters.icims.com/jobs/29658/electromechanical-technician/job) — 
+- [Field Automation Sales Specialist](https://uscareers-waters.icims.com/jobs/25646/field-automation-sales-specialist/job) — 
+- [Field Service Specialist](https://uscareers-waters.icims.com/jobs/29654/field-service-specialist/job) — 
+- [Finance Intern, Finance Transformation](https://uscareers-waters.icims.com/jobs/29010/finance-intern%2c-finance-transformation/job) — 
+- [Financial Analyst, Finance Development Program](https://uscareers-waters.icims.com/jobs/27554/2026-27554/job) — 
+- [Financial Analyst, Finance Development Program](https://uscareers-waters.icims.com/jobs/27583/2026-27583/job) — 
+- [Financial Planning and Analysis Intern](https://uscareers-waters.icims.com/jobs/27741/2026-27741/job) — 
+- [Global Category Manager](https://uscareers-waters.icims.com/jobs/28640/global-category-manager/job) — 
+- [Global Pricing Director - Advanced Diagnostics - US MD preferred](https://uscareers-waters.icims.com/jobs/29605/global-pricing-director---advanced-diagnostics--us-md-preferred/job) — 
+- [Global Pricing Director - Analytical Sciences - Hybrid onsite US](https://uscareers-waters.icims.com/jobs/29175/global-pricing-director---analytical-sciences----hybrid-onsite---us/job) — 
+- [Hardware Engineering Manager](https://uscareers-waters.icims.com/jobs/29790/hardware-engineering-manager/job) — 
+- [HSE Manager](https://uscareers-waters.icims.com/jobs/28919/hse-manager/job) — 
+- [Intern, IT Customer Platforms](https://uscareers-waters.icims.com/jobs/30368/2026-30368/job) — 
+- [Intern, IT Digital](https://uscareers-waters.icims.com/jobs/30387/2026-30387/job) — 
+- [Internship Field Service](https://uscareers-waters.icims.com/jobs/30209/internship-field-service/job) — 
+- [IT Infrastructure Integration Engineer](https://uscareers-waters.icims.com/jobs/27271/2026-27271/job) — 
+- [IT Intern - Project Analyst](https://uscareers-waters.icims.com/jobs/30396/2026-30396/job) — 
+- [IT Intern - Software Development Platform Engineer](https://uscareers-waters.icims.com/jobs/30388/2026-30388/job) — 
+- [IT Intern, AI Center of Excellence](https://uscareers-waters.icims.com/jobs/30398/2026-30398/job) — 
+- [IT Intern, Integration Center Of Excellence](https://uscareers-waters.icims.com/jobs/30397/2026-30397/job) — 
+- [IT Project Manager, Security](https://uscareers-waters.icims.com/jobs/29362/it-project-manager%2c-security/job) — 
+- [Lead Material Handler](https://uscareers-waters.icims.com/jobs/29700/2026-29700/job) — 
+- [Manufacturing Technician II](https://uscareers-waters.icims.com/jobs/28788/manufacturing-technician-ii/job) — 
+- [Material Handler II](https://uscareers-waters.icims.com/jobs/28634/material-handler-ii/job) — 
+- [Materials Scientist - NPI](https://uscareers-waters.icims.com/jobs/27061/materials-scientist--npi/job) — 
+- [Mechanical Manufacturing Engineer](https://uscareers-waters.icims.com/jobs/26834/2026-26834/job) — 
+- [Operations Manufacturing Technician Level II](https://uscareers-waters.icims.com/jobs/26754/2026-26754/job) — 
+- [PM Specialist](https://uscareers-waters.icims.com/jobs/30244/2026-30244/job) — 
+- [Principal AI Solutions Engineer](https://uscareers-waters.icims.com/jobs/25817/2026-25817/job) — 
+- [Principal CPI integration Architect](https://uscareers-waters.icims.com/jobs/27703/2026-27703/job) — 
+- [Principal Product Development Scientist](https://uscareers-waters.icims.com/jobs/26949/2026-26949/job) — 
+- [Principal Product Marketing Manager](https://uscareers-waters.icims.com/jobs/28481/2026-28481/job) — 
+- [Principal Product Owner](https://uscareers-waters.icims.com/jobs/29009/principal-product-owner/job) — 
+- [Principal Program Manager](https://uscareers-waters.icims.com/jobs/27131/2026-27131/job) — 
+- [Principal Scientist](https://uscareers-waters.icims.com/jobs/27547/2026-27547/job) — 
+- [Principal Software Development Engineer](https://uscareers-waters.icims.com/jobs/28504/principal-software-development-engineer/job) — 
+- [Principal, Strategy Excellence](https://uscareers-waters.icims.com/jobs/30978/2026-30978/job) — 
+- [Production Manager](https://uscareers-waters.icims.com/jobs/28795/production-manager/job) — 
+- [Production Technician II](https://uscareers-waters.icims.com/jobs/28590/production-technician-ii/job) — 
+- [Program Manager - Instrument Replacement](https://uscareers-waters.icims.com/jobs/26223/2026-26223/job) — 
+- [Program Manager - Registration Branding](https://uscareers-waters.icims.com/jobs/30780/2026-30780/job) — 
+- [Program Manager - Registration Branding](https://uscareers-waters.icims.com/jobs/30749/2026-30749/job) — 
+- [Program Manager, Instruments Manufacturing](https://uscareers-waters.icims.com/jobs/28642/2026-28642/job) — 
+- [Purchasing Manager](https://uscareers-waters.icims.com/jobs/26216/2026-26216/job) — 
+- [Quality Control Lab Technician I](https://uscareers-waters.icims.com/jobs/31049/2026-31049/job) — 
+- [Quality Technician III](https://uscareers-waters.icims.com/jobs/30392/2026-30392/job) — 
+- [Quality Technician III - Machining Operations](https://uscareers-waters.icims.com/jobs/30391/2026-30391/job) — 
+- [Research Principal Mechanical Engineer](https://uscareers-waters.icims.com/jobs/29602/research-principal-mechanical-engineer/job) — 
+- [Research Principal Scientist](https://uscareers-waters.icims.com/jobs/27513/2026-27513/job) — 
+- [Research Senior Principal Scientist, Chromatography](https://uscareers-waters.icims.com/jobs/28259/2026-28259/job) — 
+- [SAP Ariba Source-to-Contract Specialist](https://uscareers-waters.icims.com/jobs/27616/2026-27616/job) — 
+- [SAP Security Manager](https://uscareers-waters.icims.com/jobs/28923/sap-security-manager/job) — 
+- [Senior Applications Scientist](https://uscareers-waters.icims.com/jobs/28920/2026-28920/job) — 
+- [Senior Chromatography Data Processing Engineer](https://uscareers-waters.icims.com/jobs/27535/2026-27535/job) — 
+- [Senior Data Architect](https://uscareers-waters.icims.com/jobs/30054/2026-30054/job) — 
+- [Senior Data Scientist](https://uscareers-waters.icims.com/jobs/29957/senior-data-scientist/job) — 
+- [Senior Electrical Engineer](https://uscareers-waters.icims.com/jobs/28337/senior-electrical-engineer/job) — 
+- [Senior Field Service Specialist](https://uscareers-waters.icims.com/jobs/27690/2026-27690/job) — 
+- [Senior Field Service Specialist](https://uscareers-waters.icims.com/jobs/31113/2026-31113/job) — 
+- [Senior Full Stack Software Developer](https://uscareers-waters.icims.com/jobs/27533/2026-27533/job) — 
+- [Senior Marketplace Manager](https://uscareers-waters.icims.com/jobs/26505/2026-26505/job) — 
+- [Senior Mechanical Engineer](https://uscareers-waters.icims.com/jobs/26890/2026-26890/job) — 
+- [Senior Mechanical Engineer](https://uscareers-waters.icims.com/jobs/28906/senior-mechanical-engineer/job) — 
+- [Senior Network Architect](https://uscareers-waters.icims.com/jobs/28914/senior-network-architect/job) — 
+- [Senior Principal Change Management, Enterprise Transformation](https://uscareers-waters.icims.com/jobs/28913/2026-28913/job) — 
+- [Senior Product Marketing Manager Newborn Screening](https://uscareers-waters.icims.com/jobs/29273/2026-29273/job) — 
+- [Senior Production Engineer - CNC Programmer](https://uscareers-waters.icims.com/jobs/26206/2026-26206/job) — 
+- [Senior Production Planner](https://uscareers-waters.icims.com/jobs/29358/senior-production-planner/job) — 
+- [Senior Systems Engineer - Mechanical](https://uscareers-waters.icims.com/jobs/25011/senior-systems-engineer---mechanical/job) — 
+- [Senior Technical Support Specialist](https://uscareers-waters.icims.com/jobs/29231/senior-technical-support-specialist/job) — 
+- [Senior Telecom Engineer](https://uscareers-waters.icims.com/jobs/27161/2026-27161/job) — 
+- [Sr Director, Digital Enablement](https://uscareers-waters.icims.com/jobs/30373/2026-30373/job) — 
+- [Sr Director, Global Indirect Procurement](https://uscareers-waters.icims.com/jobs/29698/sr-director%2c-global-indirect-procurement/job) — 
+- [Sr Director, Human Resources - Global Operations](https://uscareers-waters.icims.com/jobs/30173/2026-30173/job) — 
+- [Sr Lab Analytics Sales Development Specialist](https://uscareers-waters.icims.com/jobs/28643/sr-lab-analytics-sales-development-specialist/job) — 
+- [Sr Market Application Specialist](https://uscareers-waters.icims.com/jobs/27126/2026-27126/job) — 
+- [Sr Principal, Business Process Analyst (Service Delivery Excellence)](https://uscareers-waters.icims.com/jobs/28625/2026-28625/job) — 
+- [Sr Reliability Engineer](https://uscareers-waters.icims.com/jobs/28924/sr-reliability-engineer/job) — 
+- [Sr Supplier Quality Engineer](https://uscareers-waters.icims.com/jobs/29237/sr-supplier-quality-engineer/job) — 
+- [Sr. Principal, IT Quality and Compliance](https://uscareers-waters.icims.com/jobs/27447/2026-27447/job) — 
+- [Sr. Quality Engineer](https://uscareers-waters.icims.com/jobs/27973/sr.-quality-engineer/job) — 
+- [Sr. SAP Basis Administrator](https://uscareers-waters.icims.com/jobs/29601/sr.-sap-basis-administrator/job) — 
+- [Strategy Manager](https://uscareers-waters.icims.com/jobs/28242/2026-28242/job) — 
+- [Support Programmer](https://uscareers-waters.icims.com/jobs/28212/2026-28212/job) — 
+- [Trade Compliance Specialist](https://uscareers-waters.icims.com/jobs/27473/2026-27473/job) — 
+- [Traffic Coordinator](https://uscareers-waters.icims.com/jobs/28178/2026-28178/job) — 
+- [Transportation Program Manager](https://uscareers-waters.icims.com/jobs/31089/2026-31089/job) — 
+
 ## Cedars-Sinai
 - ★ [Academic Genitourinary and Gynecologic Pathologist – Translational Research - Full-Time - Beverly Pathology](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22829) — Beverly Hills, CA, United States
 - ★ [Anesthesia Technician – OR - Per Diem (8-hour variable shifts) – Marina Hospital](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19961) — Marina Del Rey, CA, United States
@@ -657,6 +794,47 @@
 - ★ [Senior Medical Assistant - Float Pool](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20471) — Los Angeles, CA, United States; Beverly Hills, CA, United States; Pasadena, CA, United States; North Hollywood, CA, United States
 - ★ [Surgical Technologist I - Operating Room - Days](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22849) — Los Angeles, CA, United States
 - ★ [Surgical Technologist II/III - Full time - Variable Day Shifts - Marina Hospital ($2,500 Sign on Bonus)](https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22724) — Marina Del Rey, CA, United States
+
+## HonorHealth
+- ★ [Analyst II - Financial (ICP)](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Innovation-Care-Partners---8901-E-Mountain-View-Rd-Scottsdale-AZ-85258/Analyst-II---Financial--ICP-_JR14342-1) — Innovation Care Partners 8901 E Mountain View Rd Scottsdale AZ 85258
+- ★ [Echocardiogram Educator](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Shea-Medical-Center---9003-E-Shea-Blvd-Scottsdale-AZ-85260/Echocardiogram-Educator_JR13242-1) — Shea Medical Center 9003 E Shea Blvd Scottsdale AZ 85260
+- ★ [Lead Medical Assistant ENT Clinic](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Medical-Office-Building---14040-North-Northsight-Boulevard-Scottsdale-AZ-85260/Lead-Medical-Assistant-ENT-Clinic_JR14349) — Medical Office Building 14040 North Northsight Boulevard Scottsdale AZ 85260
+- ★ [Medical Assistant Dynamite Primary Care Clinic](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Medical-Office-Building---4712-E-Dynamite-Blvd-Cave-Creek-AZ-85331/Medical-Assistant-Dynamite-Primary-Care-Clinic_JR12634-1) — Medical Office Building 4712 E Dynamite Blvd Cave Creek AZ 85331
+- ★ [Medical Assistant Gastro Prescott Valley](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Medical-Office-Building---3198-N-Windsong-Dr-Prescott-Valley-AZ-86314/Medical-Assistant-Gastro-Prescott-Valley_JR13976) — Medical Office Building 3198 N Windsong Dr Prescott Valley AZ 86314
+- ★ [Medical Assistant Urgent Care Baseline Clinic](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Medical-Office-Building---2720-W-Baseline-Rd-Tempe-AZ-85283/Medical-Assistant-Urgent-Care-Baseline-Clinic_JR14302-1) — Medical Office Building 2720 W Baseline Rd Tempe AZ 85283
+- ★ [Medical Assistant Urgent Care Surprise](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Medical-Office-Building---12775-W-Bell-Rd-Surprise-AZ-85378/Medical-Assistant-Urgent-Care-Surprise_JR14378) — Medical Office Building 12775 W Bell Rd Surprise AZ 85378
+- ★ [Outpatient Pelvic Floor Therapist - Deer Valley](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley-Medical-Office-Building---19646-N-27th-Ave-Phoenix-AZ-85027/Outpatient-Pelvic-Floor-Therapist---Deer-Valley_JR14195) — Deer Valley Medical Office Building 19646 N 27th Ave Phoenix AZ 85027
+- ★ [Paramedic Emergency Department Mids](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Thompson-Peak-Medical-Center---7400-E-Thompson-Peak-Pkwy-Scottsdale-AZ-85255/Paramedic-Emergency-Department-Mids_JR14153-1) — Thompson Peak Medical Center 7400 E Thompson Peak Pkwy Scottsdale AZ 85255
+- ★ [Registration & Scheduler PRN](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Shea-Medical-Office-Building---9201-E-Mountain-View-Rd-Scottsdale-AZ-85258/Registration---Scheduler_JR12154) — Shea Medical Office Building 9201 E Mountain View Rd Scottsdale AZ 85258
+- ★ [Registration & Scheduler - Gastro Shea](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Shea-Medical-Office-Building---9201-E-Mountain-View-Rd-Scottsdale-AZ-85258/Registration---Scheduler_JR13867) — Shea Medical Office Building 9201 E Mountain View Rd Scottsdale AZ 85258
+- ★ [Registration Scheduler Heart Care Vascular Call Center](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Osborn-Medical-Office-Building---7351-E-Osborn-Rd-Scottsdale-AZ-85251/Registration-Scheduler-Heart-Care-Vascular-Call-Center_JR13252) — Osborn Medical Office Building 7351 E Osborn Rd Scottsdale AZ 85251
+- ★ [RN CVOR, PRN - Network Float Pool](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Various-Locations--Phoenix-AZ/RN-CVOR--PRN--Network-Float-Pool_JR14198) — Various Locations Phoenix AZ
+- ★ [RN Dialysis IP](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---19829-N-27th-Ave-Phoenix-AZ-85027/RN-Dialysis-IP_JR13402-1) — Deer Valley 19829 N 27th Ave Phoenix AZ 85027
+- ★ [RN Endoscopy Part Time](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Four-Peaks-Medical-Center---1301-S-Crismon-Rd-Mesa-AZ-85209/RN-Endoscopy-Part-Time_JR12901-1) — Four Peaks Medical Center 1301 S Crismon Rd Mesa AZ 85209
+- ★ [RN ICU, FT Days - Network Float Pool](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Various-Locations--Phoenix-AZ/RN-ICU--FT-Days--Network-Float-Pool_JR14291) — Various Locations Phoenix AZ
+- ★ [RN Med/Surg 1OBS/2W - New Grads May Apply](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Osborn-Medical-Center---7400-E-Osborn-Rd-Scottsdale-AZ-85251/RN-Med-Surg-1OBS-2W--New-Grads-May-Apply_JR14035) — Osborn Medical Center 7400 E Osborn Rd Scottsdale AZ 85251
+- ★ [RN Supervisor Free Standing ER Prasada Nights](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Complete-Care---16575-W-Waddell-Rd-Surprise-AZ-85388/RN-Supervisor-Free-Standing-ER-Prasada-Nights_JR14355) — Complete Care 16575 W Waddell Rd Surprise AZ 85388
+- ★ [RN Telemetry Days](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Four-Peaks-Medical-Center---1301-S-Crismon-Rd-Mesa-AZ-85209/RN-Telemetry-Days_JR14431-1) — Four Peaks Medical Center 1301 S Crismon Rd Mesa AZ 85209
+- ★ [RN Telemetry Nights](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Four-Peaks-Medical-Center---1301-S-Crismon-Rd-Mesa-AZ-85209/RN-Telemetry-Nights_JR14438) — Four Peaks Medical Center 1301 S Crismon Rd Mesa AZ 85209
+- ★ [RN Trauma Care Nights](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---19829-N-27th-Ave-Phoenix-AZ-85027/RN-Trauma-Care-Nights_JR14361-1) — Deer Valley 19829 N 27th Ave Phoenix AZ 85027
+- ★ [Specialist - Medicaid & Financial Assistance](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---2500-W-Utopia-Rd-Phoenix-AZ-85027/Specialist---Medicaid---Financial-Assistance_JR13386-1) — Deer Valley 2500 W Utopia Rd Phoenix AZ 85027
+- ★ [Specialist - Medicaid & Financial Assistance](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---2500-W-Utopia-Rd-Phoenix-AZ-85027/Specialist---Medicaid---Financial-Assistance_JR13380) — Deer Valley 2500 W Utopia Rd Phoenix AZ 85027
+- ★ [Technician I - Central Sterile Processing Distribution Procedures](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Osborn-Medical-Center---7400-E-Osborn-Rd-Scottsdale-AZ-85251/Technician-I---Central-Sterile-Processing-Distribution-Procedures_JR13821) — Osborn Medical Center 7400 E Osborn Rd Scottsdale AZ 85251
+- ★ [Ultrasound Tech](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Osborn-Medical-Center---7400-E-Osborn-Rd-Scottsdale-AZ-85251/Ultrasound-Tech_JR14321) — Osborn Medical Center 7400 E Osborn Rd Scottsdale AZ 85251
+- [Housekeeping Associate - Day Shift - Sonoran Crossing](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Sonoran-Crossing-Medical-Center---33400-N-32nd-Ave-Phoenix-AZ-85085/Housekeeping-Associate---Day-Shift---Sonoran-Crossing_JR14364) — Sonoran Crossing Medical Center 33400 N 32nd Ave Phoenix AZ 85085
+- [Patient Care Technician Emergency Department ED](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Shea-Medical-Center---9003-E-Shea-Blvd-Scottsdale-AZ-85260/Patient-Care-Technician-Emergency-Department-ED_JR14343) — Shea Medical Center 9003 E Shea Blvd Scottsdale AZ 85260
+- [Patient Care Technician Float Pool PRN](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Various-Locations--Phoenix-AZ/Patient-Care-Technician-Float-Pool-PRN_JR13909) — Various Locations Phoenix AZ
+- [Patient Care Technician Float Pool PRN](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Various-Locations--Phoenix-AZ/Patient-Care-Technician-Float-Pool-PRN_JR13908) — Various Locations Phoenix AZ
+- [Patient Care Technician Float Pool PRN](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Various-Locations--Phoenix-AZ/Patient-Care-Technician-Float-Pool-PRN_JR13911) — Various Locations Phoenix AZ
+- [Patient Care Technician Intermediate Care IMCU](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---19829-N-27th-Ave-Phoenix-AZ-85027/Patient-Care-Technician-Intermediate-Care-IMCU_JR14362) — Deer Valley 19829 N 27th Ave Phoenix AZ 85027
+- [Patient Care Technician PreOp PACU](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/John-C-Lincoln---250-E-Dunlap-Ave-Phoenix-AZ-85020/Patient-Care-Technician-PreOp-PACU_JR12198) — John C Lincoln 250 E Dunlap Ave Phoenix AZ 85020
+- [Patient Care Technician Telemetry](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---19829-N-27th-Ave-Phoenix-AZ-85027/Patient-Care-Technician-Telemetry_JR12094) — Deer Valley 19829 N 27th Ave Phoenix AZ 85027
+- [Patient Care Technician Telemetry](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Four-Peaks-Medical-Center---1301-S-Crismon-Rd-Mesa-AZ-85209/Patient-Care-Technician-Telemetry_JR11845) — Four Peaks Medical Center 1301 S Crismon Rd Mesa AZ 85209
+- [Registration & Scheduler](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Medical-Office-Building---10419-E-McDowell-Mountain-Ranch-Rd-Scottsdale-AZ-85255/Registration---Scheduler_JR14331) — Medical Office Building 10419 E McDowell Mountain Ranch Rd Scottsdale AZ 85255
+- [Registration & Scheduler](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Medical-Office-Building---1840-South-Stapley-Drive-Mesa-AZ-85204/Registration---Scheduler_JR14359) — Medical Office Building 1840 South Stapley Drive Mesa AZ 85204
+- [Representative - Admissions Services](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---19829-N-27th-Ave-Phoenix-AZ-85027/Representative---Admissions-Services_JR8960) — Deer Valley 19829 N 27th Ave Phoenix AZ 85027
+- [Representative - Admissions Services](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---19829-N-27th-Ave-Phoenix-AZ-85027/Representative---Admissions-Services_JR8957) — Deer Valley 19829 N 27th Ave Phoenix AZ 85027
+- [Transporter](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Various-Locations--Phoenix-AZ/Transporter_JR14487) — Various Locations Phoenix AZ
 
 ## Lakeshore Biotech
 - ★ [INTERNAL APPLICANTS ONLY – Part-Time Retail Sales Lead](https://jobs.smartrecruiters.com/lakeshore/744000166752369) — Carson, CA, US
@@ -705,6 +883,92 @@
 - ★ [Senior Nanofabrication Equipment Engineer](https://fa-exuf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/202072) — Stanford, CA, United States
 - ★ [Staff Scientist, X-ray Scattering](https://fa-exuf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/202076) — Stanford, CA, United States
 
+## UT Health San Antonio
+- ★ [Accounting Clerk-Intermediate (UT Police Dept.)](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8704) — San Antonio, TX, United States
+- ★ [Administrative Asst-Senior](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8694) — San Antonio, TX, United States
+- ★ [Benefits Coordinator-Intermediate (Ortho)](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8688) — San Antonio, TX, United States
+- ★ [Benefits Coordinator-Intermediate (Ortho)](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8687) — San Antonio, TX, United States
+- ★ [Community Health Worker (San Antonio Heart and Mind Study (SAHMS)](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8388) — San Antonio, TX, United States
+- ★ [Custodian](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8178) — San Antonio, TX, United States
+- ★ [Hospital - Utilization Review Care Coordinator (RN)](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7601) — San Antonio, TX, United States
+- ★ [Medical Assistant-Intermediate](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8708) — San Antonio, TX, United States
+- ★ [Medical Assistant-Intermediate (PCC Medical Drive)](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8700) — San Antonio, TX, United States
+- ★ [Orthopedic Technician (ortho)](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8690) — San Antonio, TX, United States
+- ★ [Referral Coordinator - Senior](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8697) — San Antonio, TX, United States
+- ★ [Scheduler-Intermediate (CBH Biggs Alzheimer’s)](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8689) — San Antonio, TX, United States
+- ★ [Technical Supervisor, Laboratory Validations & Verifications](https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8670) — San Antonio, TX, United States
+
+## Memorial Sloan Kettering
+- ★ [Advanced Software Developer, CRIT](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1) — New York, NY
+- ★ [Cook - NYC Sites (Flexible)](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Cook---NYC-Sites--Flexible-_102492) — New York, NY
+- ★ [Medical Lab Assistant - MHRRL (Night)](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Medical-Lab-Assistant---MHRRL--Night-_104855) — New York, NY
+- ★ [Medical Lab Assistant II](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Medical-Lab-Assistant-II_104634) — New York, NY
+- ★ [Medical Lab Assistant – MHRRL](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Medical-Lab-Assistant---MHRRL_104826) — New York, NY
+- ★ [Medical Laboratory Assistant III (MLA III)](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Medical-Laboratory-Assistant-III--MLA-III-_104178-1) — New York, NY
+- ★ [Pathologist Assistant (2nd shift - $5,000 sign on bonus!)](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Pathologist-Assistant--2nd-shift----5-000-sign-on-bonus--_102458) — New York, NY
+- ★ [Research Technician, Mouse Genetics Core](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Mouse-Genetics-Core_103637) — New York, NY
+- ★ [Respiratory Therapist - Nights](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Respiratory-Therapist---Nights_103753) — New York, NY
+- ★ [Room Service - NYC Site (Flexible)](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Room-Service---NYC-Site--Flexible-_102490) — New York, NY
+- ★ [Simulation Technician](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Simulation-Technician_102077) — New York, NY
+- ★ [Technologist II - MHRRL (Night)](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Technologist-II---MHRRL--Night-_104824) — New York, NY
+
+## FUJIFILM Cellular Dynamics
+- ★ [CDL Driver / Shipping &amp; Receiving Representative](https://uscareers-fujifilm.icims.com/jobs/41520/cdl-driver---shipping-%26-receiving-representative/job) — 
+- ★ [Logistics Coordinator](https://uscareers-fujifilm.icims.com/jobs/38793/logistics-coordinator/job) — 
+- ★ [Maintenance Technician](https://uscareers-fujifilm.icims.com/jobs/41521/maintenance-technician/job) — 
+- ★ [Manager, Cost Accounting](https://uscareers-fujifilm.icims.com/jobs/41519/manager%2c-cost-accounting/job) — 
+- ★ [Manufacturing Associate 3, Drug Product](https://uscareers-fujifilm.icims.com/jobs/41552/manufacturing-associate-3%2c-drug-product/job) — 
+- ★ [Manufacturing Associate 5, Drug Product](https://uscareers-fujifilm.icims.com/jobs/41553/manufacturing-associate-5%2c-drug-product/job) — 
+- ★ [Manufacturing Technician](https://uscareers-fujifilm.icims.com/jobs/40991/manufacturing-technician/job) — 
+- ★ [Material Control Coordinator 3](https://uscareers-fujifilm.icims.com/jobs/41651/material-control-coordinator-3/job) — 
+- ★ [Senior Analyst 1, QC Chemistry](https://uscareers-fujifilm.icims.com/jobs/38857/senior-analyst-1%2c-qc-chemistry/job) — 
+- ★ [Technical Solutions Specialist - Toner Software](https://uscareers-fujifilm.icims.com/jobs/41387/technical-solutions-specialist--toner-software/job) — 
+- ★ [Warehouse Specialist (Bothell)](https://uscareers-fujifilm.icims.com/jobs/41453/warehouse-specialist-%28bothell%29/job) — 
+
+## Alexion Pharmaceuticals
+- ★ [Associate Director, Safety Scientist](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Associate-Director--Safety-Scientist_R-266432) — US - Boston - MA
+- ★ [Director, Safety Scientist](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Director--Safety-Scientist_R-258189) — US - Boston - MA
+- ★ [Patient Education Manager, Rare Hematology and Nephrology, Northwest (WA, OR, ID, MT, WY, CO)](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US/Patient-Education-Manager--Rare-Hematology-and-Nephrology--Northwest--WA--OR--ID--MT--WY--CO-_R-266440) — US (7 Locations)
+- ★ [Regional Account Manager, Rare Neurology, Columbus East](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Columbus---OH/Regional-Account-Manager--Rare-Neurology--Columbus-East-role_R-262508) — US - Columbus - OH
+- ★ [Senior Clinical Research Associate](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US/Senior-Clinical-Research-Associate_R-266314) — US (6 Locations)
+- ★ [Senior Manager, HPP US Patient Marketing](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Senior-Manager--HPP-US-Patient-Marketing_R-265123) — US - Boston - MA
+- ★ [Senior Manager, Rare Endo & Rare Tumors Marketing Operations Lead](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Senior-Manager--Rare-Endo---Rare-Tumors-Marketing-Operations-Lead_R-265124) — US - Boston - MA
+- ★ [Summer 2027 US HCP Marketing Intern, NF1 PN](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Summer-2027-US-HCP-Marketing-Intern--NF1-PN_R-266079) — US - Boston - MA
+- [Associate Director, Market Access Contract Analytics](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Associate-Director--Market-Access-Contract-Analytics_R-262493) — US - Boston - MA
+- [Associate Director, US Sales Operations & Business Insights](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Associate-Director--US-Sales-Operations---Business-Insights_R-265978) — US - Boston - MA
+- [Associate Medical Director, US Rare Neurology](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Associate-Medical-Director--US-Rare-Neurology_R-264517) — US - Boston - MA
+- [Director, AI Diagnostics](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Cambridge-Kendall-SQ---MA/Director--AI-Diagnostics_R-266027) — US - Cambridge Kendall SQ - MA
+- [Director, Biostatistics](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Director--Biostatistics_R-265336) — US - Boston - MA
+- [Director, Diagnostics](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Cambridge-Kendall-SQ---MA/Director--Diagnostics_R-258445-2) — US - Cambridge Kendall SQ - MA
+- [Director, Formulation and Process Development](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---New-Haven---CT/Director--Formulation-and-Process-Development_R-265483) — US - New Haven - CT
+- [Director, Regulatory Affairs US Lead](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Director--Regulatory-Affairs-US-Lead_R-260698-2) — US Boston MA (2 Locations)
+- [Disease Area Lead, HCP Engagement Operations](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Disease-Area-Lead--HCP-Engagement-Operations_R-266107) — US - Boston - MA
+- [Executive Director, AI, Innovation and Adaptation](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Executive-Director--AI--Innovation-and-Adaptation_R-265729) — US - Boston - MA
+- [Executive Director, Biostatistics](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Executive-Director--Biostatistics_R-265662) — US - Boston - MA
+- [Global Safety Program Lead/Sr Medical Director](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Global-Safety-Project-Lead-Sr-Medical-Director_R-240225) — US - Boston - MA
+- [Head, AI Drug Discovery & Design](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/XMLNAME--Sr-Dir--Head--AI-Drug-Discovery---Design_R-264912) — US - Boston - MA
+- [Lead, AI Molecular Design](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Lead--AI-Molecular-Design_R-265628) — US - Boston - MA
+- [Lead, AI Target Discovery](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Lead--AI-Target-Discovery_R-265627) — US - Boston - MA
+- [Market Access - Contract Operations Specialist](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Market-Access---Contract-Operations-Specialist_R-260506) — US - Boston - MA
+- [Medical Director, Global Patient Safety](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Medical-Director--Global-Patient-Safety_R-260001) — US - Boston - MA
+- [Patient Education Manager, NF1, Southeast (Florida, Georgia, Alabama)](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Tampa---FL/Patient-Education-Manager--RERT-NF1-PN-HPP--Southeast--Florida--Georgia--Alabama-_R-264770) — US - Tampa - FL; US - Atlanta - GA; US - Birmingham - AL; US - Orlando - FL
+- [Patient Education Manager, RERT NF1 PN/HPP, North Central (IL, IN. MN, WI, IA)](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Chicago---IL/Patient-Education-Manager--RERT-NF1-PN-HPP--North-Central--IL--IN-MN--WI--IA-_R-262039) — US Chicago IL (5 Locations)
+- [Patient Education Manager, RERT NF1 PN/HPP, Rocky Mountain (AZ, UT, OR, WA, ID, WY, MT, ND, SD)](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Phoenix---AZ/Patient-Education-Manager--RERT-NF1-PN-HPP--Rocky-Mountain--AZ--UT--OR--WA--ID--WY--MT--ND--SD-_R-262041) — US Phoenix AZ (4 Locations)
+- [Patient Safety Lead](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/Costa-Rica---San-Jose/Patient-Safety-Lead_R-161508-2) — Costa Rica - San Jose
+- [Quality Control Senior Specialist](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Bogart---GA/Quality-Control-Senior-Specialist_R-265005-1) — US - Bogart - GA
+- [Regional Account Manager, Rare Neurology, Brooklyn/Queens NY](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Brooklyn---NY/Regional-Account-Manager--Rare-Neurology--Brooklyn-Queens-NY_R-263963) — US - Brooklyn - NY; US - Queens - NY; US - Flushing - NY; US - New York City - NY; US - Manhattan - NY
+- [Regional Account Manager, Rare Neurology, Macon, GA](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Macon---GA/Regional-Account-Manager--Rare-Neurology--Macon--GA_R-264987-1) — US - Macon - GA
+- [Regional Account Manager, Rare Neurology, Milwaukee South](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Milwaukee---WI/Regional-Account-Manager--Rare-Neurology--Milwaukee-South_R-265467) — US - Milwaukee - WI
+- [Regional Account Manager, US HPP, Detroit MI](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Detroit---MI/Regional-Account-Manager--US-HPP--Detroit-MI_R-265465) — US - Detroit - MI
+- [Senior Director, National Commercial Operations, Rare Endocrinology & Rare Tumor (RERT)](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Senior-Director--National-Commercial-Operations--Rare-Endocrinology---Rare-Tumor--RERT-_R-265494) — US - Boston - MA
+- [Senior Patent Attorney - Pharmaceuticals, Small Molecule](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Senior-Patent-Attorney---Pharmaceuticals--Small-Molecule_R-264555) — US - Boston - MA
+- [Senior Specialist, Clinical QC Compliance, Analytical Development and QC](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---New-Haven---CT/Senior-Specialist--Clinical-QC-Compliance--Analytical-Development-and-QC_R-266310) — US - New Haven - CT
+- [Submissions Coordinator, Advertising & Promotional Compliance](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Submissions-Coordinator--Advertising---Promotional-Compliance_R-265934) — US - Boston - MA
+- [Summer 2027 Strategic Business Planning & Execution Intern](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Summer-2027-Strategic-Business-Planning---Execution-Intern_R-265865) — US - Boston - MA
+- [Summer 2027 Upstream Intern, Viral Vector Product Development](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/Cambridge-MA--100-Binney-Street/Summer-2027-Upstream-Intern--Viral-Vector-Product-Development_R-265459) — Cambridge MA – 100 Binney Street
+- [Thought Leader Liaison, US NF1 PN, Southeast](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Atlanta---GA/Thought-Leader-Liaison--US-NF1-PN--Southeast_R-262402) — US Atlanta GA (4 Locations)
+- [Vice President, Head of Translational Science and Medicine](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Vice-President--Head-of-Translational-Science-and-Medicine_R-264026) — US - Boston - MA
+
 ## Verastem Oncology
 - ★ [Manager, Medical Affairs Operations](https://verastem.bamboohr.com/careers/332) — 
 - ★ [Senior Director, Health Economics & Outcomes Research (HEOR)](https://verastem.bamboohr.com/careers/331) — 
@@ -714,12 +978,112 @@
 - ★ [SR Manager/Associate Director, Medical Writer](https://verastem.bamboohr.com/careers/335) — 
 - ★ [Vice President of Finance](https://verastem.bamboohr.com/careers/333) — 
 
+## Argonne National Laboratory
+- ★ [Experimental Electronics Engineer – ATLAS](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Experimental-Electronics-Engineer---ATLAS_423779) — Lemont IL USA (2 Locations)
+- ★ [Guest Faculty Research Participant](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Guest-Faculty-Research-Participant_423829) — Lemont, IL USA
+- ★ [Postdoctoral Appointee - Multi Agent AI and Emergent Collective Intelligence](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Multi-Agent-AI-and-Emergent-Collective-Intelligence_423825) — Lemont, IL USA
+- ★ [Postdoctoral Appointee - Scalable Agentic AI and High-Performance Computing](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Scalable-Agentic-AI-and-High-Performance-Computing_423827) — Lemont, IL USA
+- ★ [Postdoctoral Appointee – Advanced Cathode Materials for Energy Storage](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Advanced-Cathode-Materials-for-Energy-Storage_423812) — Lemont, IL USA; On-site
+- ★ [Predoctoral Appointee - Microelectronics](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Predoctoral-Appointee---Microelectronics_423810) — Lemont, IL USA
+- [Accelerator Development Engineer](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Accelerator-Development-Engineer_423630-1) — Lemont IL USA (2 Locations)
+- [AI Systems Administration Specialist](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/AI-Systems-Administration-Specialist_421840-1) — Lemont, IL USA
+- [Assistant Beamline Scientist - CNM-APS Hard X-Ray Nanoprobe](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Assistant-Beamline-Scientist---CNM-APS-Hard-X-Ray-Nanoprobe_423005) — Lemont, IL USA
+- [Assistant Beamline Scientist - Hard X-ray Nanoprobe](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Assistant-Beamline-Scientist---Hard-X-ray-Nanoprobe_423417) — Lemont, IL USA
+- [Assistant Beamline Scientist - In Situ Nanoprobe](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Assistant-Beamline-Scientist---In-Situ-Nanoprobe_423206) — Lemont, IL USA
+- [Assistant Physicist - Coherent X-ray Scattering](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Assistant-Physicist---Coherent-X-ray-Scattering_423331) — Lemont, IL USA
+- [Assistant Physicist – Laue Microdiffraction](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Assistant-Physicist---Laue-Microdiffraction_423541) — Lemont, IL USA
+- [Assistant Scientist – AI for Autonomous Synthesis and Multimodal Characterization](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Assistant-Scientist---AI-for-Autonomous-Synthesis-and-Multimodal-Characterization_423003-1) — Lemont, IL USA
+- [Assistant Scientist – Time-Resolved Photoemission Electron Microscopy (TR-PEEM) – (NST)](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Assistant-Scientist---Time-Resolved-Photoemission-Electron-Microscopy--TR-PEEM-----NST-_423040) — Lemont IL USA (2 Locations)
+- [Assistant Scientist – UHV Scanning Probe Microscopy and Surface Science (NST)](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Assistant-Scientist---UHV-Scanning-Probe-Microscopy-and-Surface-Science--NST-_423090) — Lemont, IL USA
+- [Auxiliary Equipment Operator](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Auxiliary-Equipment-Operator_423577) — Lemont, IL USA
+- [Department Director, Electric Power Systems](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Department-Director--Electric-Power-Systems_423588-1) — Lemont, IL USA
+- [DevOps Engineer](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/DevOps-Engineer_423153) — Lemont, IL USA
+- [Director of the Energy Storage Research Alliance (ESRA)](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Director-of-the-Energy-Storage-Research-Alliance--ESRA-_423387) — Lemont, IL USA
+- [Directorate Safety Manager](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Directorate-Safety-Manager_423668) — Lemont, IL USA
+- [Division Finance Manager](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Division-Finance-Manager_423652) — Lemont, IL USA
+- [Electrical Safety Specialist](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Electrical-Safety-Specialist_423457) — Lemont, IL USA
+- [Electronic Engineer / PCB Layout Engineer](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Electronic-Engineer---PCB-Layout-Engineer_423742-1) — Lemont, IL USA
+- [Energy Storage Program Lead: AI and Data Centers](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Energy-Storage-Program-Lead--AI-and-Data-Centers_422869) — Lemont, IL USA
+- [Firefighter/Paramedic](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Firefighter-Paramedic_423781) — Lemont, IL USA
+- [Group Leader - Low Energy Nuclear Physics](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Group-Leader---Low-Energy-Nuclear-Physics_421449) — Lemont IL USA (2 Locations)
+- [Group Leader - Separation Sciences](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Group-Leader---Separation-Sciences_423654-1) — Lemont IL USA (2 Locations)
+- [Group Leader: Catalysis](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Group-Leader--Catalysis_423405) — Lemont, IL USA
+- [Group Leader: Materials and Device Evaluation](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Group-Leader--Materials-and-Device-Evaluation_423638) — Lemont IL USA (2 Locations)
+- [High Energy Physics Division Director](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/High-Energy-Physics-Division-Director_422916) — Lemont, IL USA
+- [HPC Systems Administration Specialist](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/HPC-Systems-Administration-Specialist_423354) — Lemont, IL USA
+- [HPC Systems Administration Specialist](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/HPC-Systems-Administration-Specialist_423329) — Lemont, IL USA
+- [Independent Assessor](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Independent-Assessor_423837) — Lemont, IL USA
+- [Industrial Electrician: Research Facilities & Systems](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Industrial-Electrician--Research-Facilities---Systems_423422) — Lemont, IL USA
+- [Information Technology Group Leader](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Information-Technology-Group-Leader_423675) — Lemont, IL USA
+- [Janitor (TERM)](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Janitor--TERM-_422765) — Lemont, IL USA
+- [Linux/HPC System Administrator](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Linux-HPC-System-Administrator_423455) — Lemont, IL USA
+- [Maintenance Mechanic](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Maintenance-Mechanic_423574) — Lemont, IL USA
+- [Maintenance Mechanic](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Maintenance-Mechanic_423529) — Lemont, IL USA
+- [Maintenance Mechanic](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Maintenance-Mechanic_423021) — Lemont, IL USA
+- [Margaret Butler Fellowship – Computational Science](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Margaret-Butler-Fellowship---Argonne-Scholar_423595) — Lemont, IL USA
+- [Materials Science Division Director](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Materials-Science-Division-Director_423509) — Lemont, IL USA
+- [Mechanical Engineer](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Mechanical-Engineer_423821) — Lemont, IL USA
+- [Physical Data Scientist – Statistical Analysis of Experimental Data](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Data-Scientist_423270) — Lemont, IL USA
+- [Postbaccalaureate Appointee - Robotics Software Developer, Rapid Prototyping Laboratory](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postbaccalaureate-Appointee---Robotics-Software-Developer--Rapid-Prototyping-Laboratory_423629-1) — Lemont, IL USA
+- [Postdoctoral Appointee](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee_423736) — Lemont, IL USA
+- [Postdoctoral Appointee - Free-Electron Lasers driven by Laser-Plasma Accelerators](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee----Free-Electron-Lasers-driven-by-Laser-Plasma-Accelerators_423610) — Lemont, IL USA
+- [Postdoctoral Appointee - X-ray Absorption Spectroscopy of Soils](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee----X-ray-absorption-spectroscopy-of-soils_423558) — Lemont, IL USA
+- [Postdoctoral Appointee - Accelerator Physics and Free-Electron Laser Science](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Accelerator-Physics-and-Free-Electron-Laser-Science_423573) — Lemont, IL USA
+- [Postdoctoral Appointee - AI and Computational Biology for Low-Dose Radiation Research](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---AI-and-Computational-Biology-for-Low-Dose-Radiation-Research_423561) — Lemont, IL USA
+- [Postdoctoral Appointee - AI for Biomedical Discovery](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---AI-for-Biomedical-Discovery_422855) — Lemont, IL USA
+- [Postdoctoral Appointee - AI/ML for Particle Accelerators](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---AI-ML-for-Particle-Accelerators_423072) — Lemont, IL USA
+- [Postdoctoral Appointee - Atomic Layer Deposition for X-ray Optics Fabrication](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Atomic-Layer-Deposition-for-X-ray-Optics-Fabrication_423556) — Lemont, IL USA
+- [Postdoctoral Appointee - Autonomous Discovery Boron Doped Diamond](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Autonomous-Discovery-Boron-Doped-Diamond_423704) — Lemont IL USA (2 Locations)
+- [Postdoctoral Appointee - Characterizing high pressure melts using coherence and nano-beams at HPCAT](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Characterizing-high-pressure-melts-using-coherence-and-nano-beams-at-HPCAT_422749) — Lemont, IL USA
+- [Postdoctoral Appointee - Computational Science](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Computational-Science_423762) — Lemont, IL USA
+- [Postdoctoral Appointee - Federated Learning and Foundation Model](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Federated-Learning-and-Foundation-Model_423620) — Lemont, IL USA
+- [Postdoctoral Appointee - Heavy-Duty Internal Combustion Engine Modeling](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Heavy-Duty-Internal-Combustion-Engine-Modeling_423607) — Lemont, IL USA
+- [Postdoctoral Appointee - Mammalian Cell Biology and Genome Engineering](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Mammalian-Cell-Biology-and-Genome-Engineering_423784) — Lemont, IL USA
+- [Postdoctoral Appointee - Nuclear Theory](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Nuclear-Theory_423584) — Lemont, IL USA; On-site
+- [Postdoctoral Appointee - Power Markets and Modeling](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Power-Markets-and-Modeling_423600-1) — Lemont, IL USA
+- [Postdoctoral Appointee - Research at extremes of pressure, temperature and strain at HPCAT](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Research-at-extremes-of-pressure--temperature-and-strain-at-HPCAT_422744) — Lemont, IL USA
+- [Postdoctoral Appointee - Superconducting Qubits](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Superconducting-Qubits_423568) — Lemont, IL USA
+- [Postdoctoral Appointee - Ultrafast Microscale Photonics for X-ray Optics](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Ultrafast-Microscale-Photonics-for-X-ray-Optics_422989) — Lemont, IL USA
+- [Postdoctoral Appointee - Ultrafast X-ray Scattering/Spectroscopy from Complex Materials](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Ultrafast-X-ray-Scattering-Spectroscopy-from-Complex-Materials_423761) — Lemont, IL USA
+- [Postdoctoral Appointee – Advanced Nanocomposite Materials for Energy Applications](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Advanced-Nanocomposite-Materials-for-Energy-Applications_423770) — Lemont, IL USA
+- [Postdoctoral Appointee – Mechanical Engineering](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Mechanical-Engineering_423637-1) — Lemont, IL USA
+- [Postdoctoral Appointee – NST Superconducting Qubits for Quantum Sensing](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---NST-Superconducting-Qubits-for-Quantum-Sensing_423526) — Lemont, IL USA
+- [Postdoctoral Appointee – Quantum Magnetometry for High-Energy Physics](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Quantum-Magnetometry-for-High-Energy-Physics_423275) — Lemont, IL USA; On-site
+- [Postdoctoral Appointee – Radiochemical Separations and Chemical Process Engineering](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Radiochemical-Separations-and-Chemical-Process-Engineering_423346) — Lemont, IL USA
+- [Postdoctoral Appointee – Storage-Ring-Based X-Ray Free-Electron Laser Oscillator](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Storage-Ring-Based-X-Ray-Free-Electron-Laser-Oscillator_423616) — Lemont, IL USA
+- [Postdoctoral Appointee – Time-Resolved Spectroscopy Instrumentation](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Time-Resolved-Spectroscopy-Instrumentation_423564) — Lemont, IL USA; On-site
+- [Postdoctoral Appointee – Ultrafast Dynamics of MXene Materials (NST)](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Ultrafast-Dynamics-of-MXene-Materials--NST-_423619) — Lemont, IL USA
+- [Postdoctoral Appointee-Terahertz Cavity Antiferromagnonics](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee-Terahertz-Cavity-Antiferromagnonics_423459) — Lemont IL USA (2 Locations)
+- [Postdoctoral Appointee: Organic Electrochemist](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Appointee---Organic-Electrochemist_423244) — Lemont, IL USA
+- [Postdoctoral Researcher – Advanced Material and Membrane Development for Water and Critical Mineral Recovery Applications](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Researcher---Advanced-Material-and-Membrane-Development-for-Water-and-Critical-Mineral-Recovery-Applications_423665-1) — Lemont, IL USA
+- [Postdoctoral Researcher – Superconducting Detector Development and CMB Instrumentation](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Postdoctoral-Researcher---Superconducting-Detector-Development-and-CMB-Instrumentation_422591) — Lemont IL USA (2 Locations)
+- [Predoctoral Appointee – SI Analytics Services](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Predoctoral-Appointee---SI-Analytics-Services_423826) — Lemont, IL USA
+- [Principal Nuclear Engineer](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Principal-Nuclear-Engineer_423393) — Lemont, IL USA
+- [Procurement Operations and Policy Manager](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Procurement-Operations-and-Policy-Manager_423537) — Lemont, IL USA
+- [Radiofrequency Engineer](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Radiofrequency-Engineer_422709) — Lemont, IL USA
+- [Research Scientist – Neutron and X-ray Scattering](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Research-Scientist---Neutron-and-X-ray-Scattering_423643) — Lemont IL USA (2 Locations)
+- [Scientific Data Services Engineer – AI & HPC](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Scientific-Data-Services-Engineer---AI---HPC_422640) — Lemont, IL USA
+- [Security Performance Assurance Lead](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Security-Performance-Assurance-Lead_423791) — Lemont, IL USA
+- [Site Access Representative](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Site-Access-Representative_423778) — Lemont, IL USA
+- [Software Engineer - AI Inference for Science](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Software-Engineer---AI-Inference-for-Science_423427) — Lemont, IL USA
+- [Staff Scientist – Agents for Science](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Staff-Scientist---Agents-for-Science_422673) — Lemont, IL USA
+- [Staff Scientist – Post-Training and Reinforcement Learning for AI for Science](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Staff-Scientist---Post-Training-and-Reinforcement-Learning-for-AI-for-Science_422696) — Lemont, IL USA
+- [Stationary Engineer](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Stationary-Engineer_423576) — Lemont, IL USA
+- [User Program Office Administrator](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/User-Program-Office-Administrator_423617) — Lemont, IL USA
+- [Waste/Water Treatment Operator](https://argonne.wd1.myworkdayjobs.com/en-US/argonne_careers/job/Lemont-IL-USA/Waste-Water-Treatment-Operator_423696) — Lemont, IL USA
+
 ## Intertek Pharmaceutical Services
 - ★ [Admin - Houston](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16478) — Houston, TX, United States
 - ★ [Digital Lead - Web & Growth](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16275) — United States
 - ★ [Digital Web Developer](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16274) — United States
 - ★ [Inspector I, Petroleum](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16471) — Essington, PA, United States
 - ★ [Technician Lab, Petroleum](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16492) — Carteret, NJ, United States
+
+## Axle
+- ★ [Corporate Development Senior Analyst](https://job-boards.greenhouse.io/axle/jobs/5324621007) — Tysons, VA
+- ★ [Scientific Operations Manager](https://job-boards.greenhouse.io/axle/jobs/5324988007) — Bethesda, MD
+- ★ [Scientist](https://job-boards.greenhouse.io/axle/jobs/5323400007) — Bethesda, MD
+- ★ [Staff Scientist](https://job-boards.greenhouse.io/axle/jobs/5324990007) — Bethesda, MD
 
 ## Eli Lilly
 - ★ [Associate Director - Supply Chain](https://careers.lilly.com/us/en/job/R-116805/Associate-Director-Supply-Chain) — Concord, North Carolina, United States of America
@@ -728,9 +1092,57 @@
 - ★ [Sr Principal - Global Quality Systems Lead](https://careers.lilly.com/us/en/job/R-110732/Sr-Principal-Global-Quality-Systems-Lead) — Indianapolis, Indiana, United States of America; KINSALE, Cork, Ireland; Illkirch Cedex, Bas-Rhin, France; Concord, North Carolina, United States of America; Alcobendas, Madrid, Spain
 - [Advisor - TS/MS - Oligonucleotides Technical Steward](https://careers.lilly.com/us/en/job/R-113198/Advisor-TS-MS-Oligonucleotides-Technical-Steward) — Houston, Texas, United States of America
 - [AI Scientist](https://careers.lilly.com/us/en/job/R-112865/AI-Scientist) — Indianapolis, Indiana, United States of America
+- [Associate Director - Technical Product Integrator](https://careers.lilly.com/us/en/job/R-117069/Associate-Director-Technical-Product-Integrator) — Indianapolis, Indiana, United States of America
 - [Pharmaceutical Sales - Associate Territory Manager - Cardiometabolic Health](https://careers.lilly.com/us/en/job/R-117079/Pharmaceutical-Sales-Associate-Territory-Manager-Cardiometabolic-Health) — San Diego, California, United States of America; El Centro, California, United States of America
 - [Principal/Senior Principal Automation Engineer -- Analytical Systems Support](https://careers.lilly.com/us/en/job/R-114622/Principal-Senior-Principal-Automation-Engineer-Analytical-Systems-Support) — Lebanon, Indiana, United States of America; Indianapolis, Indiana, United States of America
 - [Principal/Senior Principal Automation Engineer – PLC & SCADA Systems Support Lilly Medicine Foundry](https://careers.lilly.com/us/en/job/R-114625/Principal-Senior-Principal-Automation-Engineer-PLC-SCADA-Systems-Support-Lilly-Medicine-Foundry) — Lebanon, Indiana, United States of America; Indianapolis, Indiana, United States of America
+
+## Fujifilm
+- ★ [CDL Driver / Shipping &amp; Receiving Representative](https://uscareers-fujifilm.icims.com/jobs/41520/cdl-driver---shipping-%26-receiving-representative/job) — 
+- ★ [Manager, Cost Accounting](https://uscareers-fujifilm.icims.com/jobs/41519/manager%2c-cost-accounting/job) — 
+- ★ [Senior Analyst 1, QC Chemistry](https://uscareers-fujifilm.icims.com/jobs/38857/senior-analyst-1%2c-qc-chemistry/job) — 
+- ★ [Technical Solutions Specialist - Toner Software](https://uscareers-fujifilm.icims.com/jobs/41387/technical-solutions-specialist--toner-software/job) — 
+- [Logistics Coordinator](https://uscareers-fujifilm.icims.com/jobs/38793/logistics-coordinator/job) — 
+- [Maintenance Technician](https://uscareers-fujifilm.icims.com/jobs/41521/maintenance-technician/job) — 
+- [Manufacturing Associate 3, Drug Product](https://uscareers-fujifilm.icims.com/jobs/41552/manufacturing-associate-3%2c-drug-product/job) — 
+- [Manufacturing Associate 5, Drug Product](https://uscareers-fujifilm.icims.com/jobs/41553/manufacturing-associate-5%2c-drug-product/job) — 
+- [Manufacturing Technician](https://uscareers-fujifilm.icims.com/jobs/40991/manufacturing-technician/job) — 
+- [Material Control Coordinator 3](https://uscareers-fujifilm.icims.com/jobs/41651/material-control-coordinator-3/job) — 
+- [Warehouse Specialist (Bothell)](https://uscareers-fujifilm.icims.com/jobs/41453/warehouse-specialist-%28bothell%29/job) — 
+
+## Hologic
+- ★ [Electrical Engineering Co-op](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12917) — Marlborough, MA, United States
+- ★ [IT Project Communications & AI Video Intern](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12860) — United States
+- ★ [Manager, Sales Enablement](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12861) — Louisville, CO, United States; United States
+- ★ [Release Manager – Oracle EBS, Salesforce & MuleSoft](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12950) — San Diego, CA, United States
+
+## OHSU Knight Cancer Institute
+- ★ [Barista](https://phlcareers-ohsu.icims.com/jobs/45417/barista/job) — Portland, OR
+- ★ [Barista - Relief](https://phlcareers-ohsu.icims.com/jobs/45419/barista---relief/job) — Portland, OR
+- ★ [Fellowship Program Coordinator (Program Technician 1)](https://phlcareers-ohsu.icims.com/jobs/45317/fellowship-program-coordinator-%28program-technician-1%29/job) — Portland, OR
+- ★ [QGenda Program Technician](https://phlcareers-ohsu.icims.com/jobs/45284/qgenda-program-technician/job) — US-Remote
+
+## SGS
+- ★ [Business Development Manager - Cosmetics and Hygiene](https://jobs.smartrecruiters.com/SGS/744000166704904) — Remote, REMOTE, US
+- ★ [Radiation Safety Officer / Laboratory Director](https://jobs.smartrecruiters.com/SGS/744000166715239) — Southwest USA, Southwestern USA, US
+- ★ [Senior Sales Executive](https://jobs.smartrecruiters.com/SGS/744000166669259) — Fairfield, NJ, US
+- ★ [Team Lead, Field](https://jobs.smartrecruiters.com/SGS/744000166693729) — Texas City, TX, US
+
+## Sumitomo Pharma America
+- ★ [Medical Director, Clinical Research](https://sumitomopharma.wd5.myworkdayjobs.com/en-US/smpa/job/US-Remote/Medical-Director--Clinical-Research_R01661) — US-Remote
+- ★ [Senior Manager, Data Engineer](https://sumitomopharma.wd5.myworkdayjobs.com/en-US/smpa/job/US-Remote/Senior-Manager--Data-Engineer_R01629) — US-Remote
+- ★ [Territory Sales Manager - Specialty (Alexandria, VA)](https://sumitomopharma.wd5.myworkdayjobs.com/en-US/smpa/job/US-Remote/Territory-Sales-Manager---Specialty--Alexandria--VA-_R01657) — US-Remote
+- ★ [Territory Sales Manager - Specialty (Philadelphia East, PA)](https://sumitomopharma.wd5.myworkdayjobs.com/en-US/smpa/job/US-Remote/Territory-Sales-Manager---Specialty--Philadelphia-East--PA-_R01658) — US-Remote
+
+## UL Solutions
+- ★ [Environmental Test Technician](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11733) — Santa Clara, CA, United States
+- ★ [Laboratory Technician Apprentice - Process Automation](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11075) — Northbrook, IL, United States
+- ★ [Regulatory Specialist](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11724) — Pittsburgh, PA, United States
+- ★ [Senior Web Content Design & Publishing Specialist](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11667) — Brea, CA, United States
+- [Laboratory Assistant](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11095) — Lowell, AR, United States
+- [Laboratory Assistant](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11711) — Lowell, AR, United States
+- [Laboratory Assistant](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11713) — Lowell, AR, United States
+- [Program Service Coordinator](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11747) — Lowell, AR, United States
 
 ## Bio-Rad Laboratories
 - ★ [Director, IT - CRM &amp; Marketing Technology](https://careers-biorad.icims.com/jobs/43463/director%2c-it---crm-%26-marketing-technology/job) — 
@@ -741,26 +1153,63 @@
 - ★ [Senior Director of Research, Molecular Biology (Early Cancer Detection)](https://job-boards.greenhouse.io/natera/jobs/6290613004) — San Carlos, CA
 - ★ [Senior Field Translational Scientist, Oncology](https://job-boards.greenhouse.io/natera/jobs/6289705004) — US Remote
 - ★ [Senior Scientist IVD Product Development](https://job-boards.greenhouse.io/natera/jobs/6286020004) — San Carlos, CA
-- [Biostatistician](https://job-boards.greenhouse.io/natera/jobs/6279520004) — US Remote
 - [Biostatistician](https://job-boards.greenhouse.io/natera/jobs/6285078004) — San Carlos, CA
+- [Biostatistician](https://job-boards.greenhouse.io/natera/jobs/6279520004) — US Remote
 - [Clinical Field Specialist](https://job-boards.greenhouse.io/natera/jobs/6285589004) — Tyler, TX
 - [IOP/PSC Team Lead - North Texas](https://job-boards.greenhouse.io/natera/jobs/6288604004) — US Remote
 - [Lab Assistant I](https://job-boards.greenhouse.io/natera/jobs/6255364004) — San Carlos, CA
 - [Manager Quality Assurance and Regulatory Affairs](https://job-boards.greenhouse.io/natera/jobs/6251372004) — US Remote
+
+## Syneos Health
+- ★ [Clinical Research Associate - Sponsor Dedicated - West Coast.](https://syneoshealth.wd12.myworkdayjobs.com/en-US/syneos_health_external_site/job/USA-OR-Remote/CRA-II---Sponsor-Dedicated---West-Coast_25111754) — USA-OR-Remote; USA-CO-Remote
+- ★ [Country Regulatory Specialist (NAMER Submission Expertise) - Hybrid](https://syneoshealth.wd12.myworkdayjobs.com/en-US/syneos_health_external_site/job/USA-NC-Morrisville-Hybrid/Country-Regulatory-Specialist--NAMER-Submission-Expertise----Hybrid_25114966) — USA-NC-Morrisville-Hybrid
+- ★ [Medical Strategist - Immunology](https://syneoshealth.wd12.myworkdayjobs.com/en-US/syneos_health_external_site/job/USA-NC-Remote/Medical-Strategist---Immunology_25111837) — USA-NC-Remote
+- [Project Manager II](https://syneoshealth.wd12.myworkdayjobs.com/en-US/syneos_health_external_site/job/USA-IL-Remote/Project-Manager-II_25115316) — USA-IL-Remote
+- [Senior Site Contracts Specialist (Sponsor Dedicated /Remote – US Based)](https://syneoshealth.wd12.myworkdayjobs.com/en-US/syneos_health_external_site/job/USA-NC-Remote/Senior-Site-Contracts-Specialist--Sponsor-Dedicated--Remote---US-Based-_25115242) — USA-NC-Remote; USA-RI-Remote; USA-ME-Remote; USA-OH-Remote; USA-AZ-Remote; USA-DE-Remote; USA-TN-Remote; USA-LA-Remote; USA-MD-Remote; USA-MI-Remote; USA-CO-Remote; USA-CT-Remote; USA-DC-Remote; USA-HI-Remote; USA-ND-Remote; USA-NY-Remote; USA-VA-Remote; USA-GA-Remote; USA-WI-Remote; USA-NH-Remote; USA-AR-Remote; USA-VT-Remote; USA-MS-Remote; USA-AK-Remote; USA-WA-Remote; USA-MT-Remote; USA-MO-Remote; USA-TX-Remote; USA-KS-Remote; USA-IL-Remote; USA-OK-Remote; USA-CA-Remote; USA-NV-Remote; USA-FL-Remote; USA-WV-Remote; USA-ID-Remote; USA-PA-Remote; USA-IN-Remote; USA-NE-Remote; USA-UT-Remote; USA-NM-Remote; USA-NJ-Remote; USA-SD-Remote; USA-KY-Remote; USA-SC-Remote; USA-AL-Remote; USA-WY-Remote; USA-MA-Remote; USA-MN-Remote; USA-PR-Remote; USA-IA-Remote; USA-OR-Remote
+- [Senior Site Contracts Specialist (Sponsor Dedicated /Remote – US Based)](https://syneoshealth.wd12.myworkdayjobs.com/en-US/syneos_health_external_site/job/USA-NC-Remote/Senior-Site-Contracts-Specialist--Sponsor-Dedicated--Remote---US-Based-_25115244) — USA-NC-Remote; USA-RI-Remote; USA-ME-Remote; USA-OH-Remote; USA-AZ-Remote; USA-DE-Remote; USA-TN-Remote; USA-LA-Remote; USA-MD-Remote; USA-MI-Remote; USA-CO-Remote; USA-CT-Remote; USA-DC-Remote; USA-HI-Remote; USA-ND-Remote; USA-NY-Remote; USA-VA-Remote; USA-GA-Remote; USA-WI-Remote; USA-NH-Remote; USA-AR-Remote; USA-VT-Remote; USA-MS-Remote; USA-AK-Remote; USA-WA-Remote; USA-MT-Remote; USA-MO-Remote; USA-TX-Remote; USA-KS-Remote; USA-IL-Remote; USA-OK-Remote; USA-CA-Remote; USA-NV-Remote; USA-FL-Remote; USA-WV-Remote; USA-ID-Remote; USA-PA-Remote; USA-IN-Remote; USA-NE-Remote; USA-UT-Remote; USA-NM-Remote; USA-NJ-Remote; USA-SD-Remote; USA-KY-Remote; USA-SC-Remote; USA-AL-Remote; USA-WY-Remote; USA-MA-Remote; USA-MN-Remote; USA-PR-Remote; USA-IA-Remote; USA-OR-Remote
 
 ## Therapycare
 - ★ [Speech-Language Pathologist - Early Intervention](https://therapycare.bamboohr.com/careers/897) — 
 - ★ [Speech-Language Pathologist - Early Intervention](https://therapycare.bamboohr.com/careers/898) — 
 - ★ [Speech-Language Pathologist - Early Intervention](https://therapycare.bamboohr.com/careers/899) — 
 
+## Veeva Systems
+- ★ [Associate Consultant - Agentic CRM Implementation (Entry-Level)](https://jobs.lever.co/veeva/58d761c5-a879-41b9-bb80-b499fcdee304) — New York - New York City
+- ★ [Associate Consultant - Agentic CRM Implementation (Entry-Level)](https://jobs.lever.co/veeva/788f61b8-a35c-4673-8bcd-cb6eb5f1e8ec) — Massachusetts - Boston
+- ★ [Associate Consultant - Agentic CRM Implementation (Entry-Level)](https://jobs.lever.co/veeva/cba5ee70-2c9c-47d3-9604-0fefe7d557b1) — Wisconsin - Madison
+
+## Asahi Kasei Bioprocess America
+- ★ [Associate Scientist II - Temp & Full Time](https://akamerica.wd501.myworkdayjobs.com/en-US/aka/job/Fremont-CA/Associate-Scientist-II---Temp---Full-Time_R6050-1) — Fremont, CA
+- ★ [Sr. Manager, Medical Affairs Capabilities & Operations](https://akamerica.wd501.myworkdayjobs.com/en-US/aka/job/Cary-NC/Sr-Manager--Medical-Affairs-Capabilities---Operations_R6059-1) — Cary, NC
+
+## Asahi Kasei Therapeutics
+- ★ [Associate Scientist II - Temp & Full Time](https://akamerica.wd501.myworkdayjobs.com/en-US/aka/job/Fremont-CA/Associate-Scientist-II---Temp---Full-Time_R6050-1) — Fremont, CA
+- ★ [Sr. Manager, Medical Affairs Capabilities & Operations](https://akamerica.wd501.myworkdayjobs.com/en-US/aka/job/Cary-NC/Sr-Manager--Medical-Affairs-Capabilities---Operations_R6059-1) — Cary, NC
+
+## Bionova Scientific
+- ★ [Associate Scientist II - Temp & Full Time](https://akamerica.wd501.myworkdayjobs.com/en-US/aka/job/Fremont-CA/Associate-Scientist-II---Temp---Full-Time_R6050-1) — Fremont, CA
+- ★ [Sr. Manager, Medical Affairs Capabilities & Operations](https://akamerica.wd501.myworkdayjobs.com/en-US/aka/job/Cary-NC/Sr-Manager--Medical-Affairs-Capabilities---Operations_R6059-1) — Cary, NC
+
+## Bios Life
+- ★ [Manager, Market Access & RCM](https://job-boards.greenhouse.io/bioslife/jobs/4549002009) — United States
+- ★ [Practice Manager](https://job-boards.greenhouse.io/bioslife/jobs/4462306009) — Missouri
+
 ## Caris Life Sciences
 - ★ [Manager, Precision Oncology Programs (Hybrid)](https://carislifesciences.wd12.myworkdayjobs.com/en-US/cls/job/Irving-TX---75039/Manager--Precision-Oncology-Programs--Hybrid-_JR105854) — Irving, TX - 75039; Phoenix, AZ - 85040
 - ★ [Oncology Account Executive - Baton Rouge](https://carislifesciences.wd12.myworkdayjobs.com/en-US/cls/job/Remote---Louisiana/Oncology-Account-Executive---Baton-Rouge_JR105884) — Remote - Louisiana
 - [Supervisor - Billing Operations](https://carislifesciences.wd12.myworkdayjobs.com/en-US/cls/job/Irving-TX--75063/Supervisor---Billing-Operations_JR105897) — Irving, TX -75063
 
+## Certified Group
+- ★ [Chemistry Lab Tech](https://job-boards.greenhouse.io/certifiedgroup/jobs/4548982009) — San Antonio, TX
+- ★ [Lab Director](https://job-boards.greenhouse.io/certifiedgroup/jobs/4548466009) — Burbank, CA
+
 ## Children's Mercy Research Institute
 - ★ [Part Time Staff Nurse - GI Clinic](https://jobs-childrensmercykc.icims.com/jobs/41052/staff-nurse/job) — 
 - ★ [Research Scientist PhD](https://jobs-childrensmercykc.icims.com/jobs/40636/research-scientist-phd/job) — 
+
+## Cytokinetics
+- ★ [Contract - HR Operations Analyst](https://cytokinetics.wd1.myworkdayjobs.com/en-US/Cytokinetics/job/South-San-Francisco-California/Contract---HR-Operations-Analyst_R756) — South San Francisco, California
+- ★ [Director, Corporate Finance & FP&A](https://cytokinetics.wd1.myworkdayjobs.com/en-US/Cytokinetics/job/South-San-Francisco-California/Director--Corporate-Finance---FP-A_R758-1) — South San Francisco, California
 
 ## Foundation Medicine
 - ★ [Project Manager](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104116) — Boston, MA, United States
@@ -778,19 +1227,48 @@
 - ★ [Scientific Director, Medical Communications](https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6281782004) — Remote, United States
 - ★ [Senior Vice President, Director of Client Services - Market Access Marketing](https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6288589004) — Remote, United States
 
+## Premier Research
+- ★ [Associate Director, Global Clinical Quality BU Lead](https://premierresearch.wd12.myworkdayjobs.com/en-US/PremierResearch/job/United-States-of-America/Associate-Director--Global-Clinical-Quality-BU-Lead_R7336) — United States of America; Regional_SC
+- ★ [Manager, Clinical Operations, Site Activation](https://premierresearch.wd12.myworkdayjobs.com/en-US/PremierResearch/job/United-States-of-America/Manager--Clinical-Operations--Site-Activation_R7332-1) — United States of America
+
 ## Revolution Medicines
 - ★ [Associate Director, Clinical Supply Chain Collaborations](https://www.revmed.com/careers-list/?gh_jid=8198179003) — Redwood City, California, United States
 - ★ [Vice President, Lifecycle Leader, Early Clinical Development](https://www.revmed.com/careers-list/?gh_jid=8231347003) — Redwood City, California, United States
+
+## Sysmex
+- ★ [Associate I, Distribution - TEMP](https://careers-sysmex.icims.com/jobs/5205/associate-i%2c-distribution---temp/job) — Buffalo Grove, IL
+- ★ [Sr. Director, Tax, Accounting&amp;Shared Serv](https://careers-sysmex.icims.com/jobs/5273/sr.-director%2c-tax%2c-accounting%26shared-serv/job) — Lincolnshire, IL
 
 ## Valkai
 - ★ [General Manager, Medical Devices](https://jobs.ashbyhq.com/valkai/7f7063bd-102c-4fd5-b9d0-2fb7f0fc2390) — New York City
 - ★ [General Manager, Medical Devices](https://jobs.ashbyhq.com/valkai/6db7fdd6-64b1-4bc5-9f75-4ac20a2ad874) — New York City
 
+## Wave Life Sciences USA, Inc.
+- ★ [Senior Director, Clinical Supply](https://wavelifesciences.com/jobs?gh_jid=4526059009) — Lexington, MA
+- ★ [Senior Manager, Oligonucleotide Synthesis & Chemistry](https://wavelifesciences.com/jobs?gh_jid=4525939009) — Lexington, MA
+
+## AcelaBio
+- ★ [Sr. Director, Data Sciences](https://jobs.lever.co/alimentiv-2/362ee407-aef4-4841-8e44-1b5b5aba7975) — Raleigh-Durham, North Carolina
+
 ## Alcami Corporation
 - ★ [Scientist I - Chemistry - 2nd Shift](https://careers-alcami.icims.com/jobs/2533/scientist-i---chemistry---2nd-shift/job) — 
 
+## Alira Health
+- ★ [Medical Monitor](https://alirahealth.wd3.myworkdayjobs.com/en-US/alirahealth/job/Boston-Remote/Medical-Monitor_JR000650) — Boston Remote (3 Locations)
+
+## American Oncology Network
+- ★ [Oncology Infusion RN (Float)](https://aoncology.wd12.myworkdayjobs.com/en-US/aoncology_careers/job/US-TX-Houston/Oncology-Infusion-RN--Float-_JR7839) — US-TX-Houston
+- [New Patient Coordinator](https://aoncology.wd12.myworkdayjobs.com/en-US/aoncology_careers/job/US-IN-Indianapolis/New-Patient-Coordinator_JR7881) — US-IN-Indianapolis
+- [Pharmacy Adherence Technician](https://aoncology.wd12.myworkdayjobs.com/en-US/aoncology_careers/job/United-States/Pharmacy-Adherence-Technician_JR7332) — United States
+
 ## Antares Therapeutics
 - ★ [Directed Energy Intern - Summer 2027](https://jobs.ashbyhq.com/Antares/47ed8dfd-130d-4b5c-9e08-52b0152022c1) — Los Angeles
+
+## AnthroMed Education (School Services)
+- ★ [Occupational Therapist (Elementary and Middle School)](https://job-boards.greenhouse.io/anthromededucation/jobs/4549278009) — Redford, MI
+
+## Arc Institute
+- ★ [Research Associate II, Hsu Lab](https://job-boards.greenhouse.io/arcinstitute/jobs/6290535004) — Palo Alto, CA
 
 ## AxoGen
 - ★ [Area Sales Manager - Breast Specialty - SE Florida](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8950476002) — Miami, Florida, United States
@@ -809,11 +1287,29 @@
 ## Calico
 - ★ [Clinical Trial Manager / Senior Clinical Trial Manager](https://www.calicolabs.com/careers/?gh_jid=8983994002) — South San Francisco, CA
 
+## Cancer & Hematology Centers of West Michigan (CHCWM)
+- ★ [Regulatory Supervisor](https://oneoncology.wd1.myworkdayjobs.com/en-US/chc/job/Grand-Rapids-MI/Regulatory-Supervisor_R-0000027787) — Grand Rapids, MI
+
 ## Cerus
 - ★ [Senior IT QA Engineer, Enterprise Applications](https://www.cerus.com/careers/job-board?gh_jid=5316647007) — Concord, California
 
+## Corteva
+- ★ [Territory Manager - Crop Protection](https://corteva.wd5.myworkdayjobs.com/en-US/ctp/job/Indiana-United-States/Territory-Manager---Crop-Protection_248547W-1) — Indiana, United States
+
 ## Dianthus Therapeutics
 - ★ [Associate Director, Clinical Supply Chain](https://job-boards.greenhouse.io/dianthustherapeutics/jobs/4763117005) — Remote
+
+## Function Health
+- ★ [Director, Revenue Accounting](https://jobs.gem.com/function-health/am9icG9zdDpPBGGFw2p826g-oJTMW92-) — United States - Remote
+
+## Gerresheimer
+- ★ [Business Analyst Intern - Digital Transformation and AI](https://jobs.smartrecruiters.com/gerresheimer/744000166691199) — Peachtree City, Georgia, US
+
+## Hatfield Marine Science Center
+- ★ [Faculty Research Assistant (Short-Term): Product Development](https://oregonstate.wd501.myworkdayjobs.com/en-US/osu_careers_site/job/Portland-Campus/Faculty-Research-Assistant--Short-Term---Product-Development_JR0001979) — Portland Campus
+
+## Hims And Hers
+- ★ [R&D Senior Formulation Developer](https://jobs.ashbyhq.com/hims-and-hers/c2b7c189-e5eb-468e-9d8d-064b95e3c382) — New Albany, Ohio
 
 ## Iambic Therapeutics
 - ★ [Associate Director, Procurement](https://jobs.ashbyhq.com/iambic-therapeutics/fa8d8422-5e0b-4f37-8900-4f385912c315) — San Diego HQ
@@ -827,8 +1323,25 @@
 - [Senior Integrated Producer](https://careers.icf.com/us/en/job/R2603774/Senior-Integrated-Producer) — Seattle, Washington, United States of America; Portland, Oregon, United States of America; Sacramento, California, United States of America
 - [Software Engineer (Java, SQL Server) - (Remote US)](https://careers.icf.com/us/en/job/R2603904/Software-Engineer-Java-SQL-Server-Remote-US) — Reston, Virginia, United States of America
 
+## IDEXX
+- ★ [Supply Chain Associate - Warehouse, 2nd Shift](https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Westbrook-ME/Supply-Chain-Associate---Warehouse--2nd-Shift_J-055961-1) — Westbrook, ME
+- [Laboratory Technician](https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Akron-OH/Laboratory-Technician_J-055890) — Akron, OH
+- [Microbiology Laboratory Assistant – 1st Shift](https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Elmhurst-IL/Microbiology-Laboratory-Assistant---1st-Shift_J-056250-1) — Elmhurst, IL
+
 ## Immunome
 - ★ [Associate Director, IT Service Management](https://job-boards.greenhouse.io/immunomeinc/jobs/5508504008) — Bothell, Washington, United States
+
+## IMO Health
+- ★ [Business Development Director - Healthcare Technology/AI Market](https://jobs.lever.co/imo-online/de27f398-ceca-439f-8946-7de3ffec75ed) — United States
+
+## Insmed
+- ★ [Global Commercial Lead, ALS & Rett](https://insmed.wd504.myworkdayjobs.com/en-US/EXTERNAL/job/NJ-Corporate-Headquarters/Global-Commercial-Lead--ALS---Rett_R3460) — NJ Corporate Headquarters
+
+## ITF Therapeutics
+- ★ [Associate Director, Patient Advocacy & Engagement, Neuromuscular Disorders (NMD)](https://job-boards.greenhouse.io/itftherapeutics/jobs/4540548009) — United States (East)
+
+## Kincell Bio
+- ★ [Analyst III, Quality Control](https://job-boards.greenhouse.io/kincellbio/jobs/5303671007) — Durham, NC
 
 ## Nshsc
 - ★ [Speech-Language Pathologist - SLP2526](https://nshsc.bamboohr.com/careers/492) — 
@@ -839,6 +1352,12 @@
 ## Profluent
 - ★ [Sr. Scientist, Screening](https://job-boards.greenhouse.io/profluent/jobs/5508942008) — Emeryville, California, United States; On-site
 
+## QIAGEN
+- ★ [Account Manager, Immune Response, Hospital Sales (New York City)](https://qiagen.wd502.myworkdayjobs.com/en-US/QIAGEN/job/Remote-United-States-of-America/Account-Manager--Immune-Response--Hospital-Sales--New-York-City-_JR00001507-1) — Remote United States of America
+
+## QIAGEN Digital Insights
+- ★ [Account Manager, Immune Response, Hospital Sales (New York City)](https://qiagen.wd502.myworkdayjobs.com/en-US/qiagen/job/Remote-United-States-of-America/Account-Manager--Immune-Response--Hospital-Sales--New-York-City-_JR00001507-1) — Remote United States of America
+
 ## Recursion
 - ★ [Vice President, Translational Medicine](https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8477823) — New York, New York; Salt Lake City, Utah
 
@@ -848,17 +1367,31 @@
 ## Septerna
 - ★ [Director, Clinical Operations](https://job-boards.greenhouse.io/septerna/jobs/5509113008) — South San Francisco, California, United States
 
+## Shields Health Solutions
+- ★ [Clinical Pharmacist - Delaware License Required](https://job-boards.greenhouse.io/shieldshealthsolutions/jobs/8232910003) — Remote
+- [Pharmacy Liaison](https://job-boards.greenhouse.io/shieldshealthsolutions/jobs/8203647003) — Brookline, MA
+- [Pharmacy Liaison](https://job-boards.greenhouse.io/shieldshealthsolutions/jobs/8233113003) — Remote
+
+## Strive Pharmacy
+- ★ [HR Generalist](https://job-boards.greenhouse.io/strivepharmacy/jobs/5324947007) — Mesa, AZ
+
+## Tidelands Health
+- ★ [Rad Tech II-1](https://tidelandshealth.wd12.myworkdayjobs.com/en-US/tidelands/job/Murrells-Inlet-SC/Rad-Tech-II-1_JR105258) — Murrells Inlet, SC
+
 ## WCG Clinical
 - ★ [Accounts Receivable Specialist II](https://careers-wcgclinical.icims.com/jobs/2967/accounts-receivable-specialist-ii/job) — 
 
 ## Werfen
 - ★ [Senior Test Automation Engineer](https://careers-werfen.icims.com/jobs/12061/senior-test-automation-engineer/job) — Bedford, MA
 
+## Xaira Therapeutics
+- ★ [Talent Architecture Discovery Partner Lead (Contract)](https://job-boards.greenhouse.io/xairatherapeutics/jobs/5313744007) — South San Francisco, California, United States
+
+## Xeris Pharmaceuticals, Inc.
+- ★ [Senior Data & AI Operations Engineer](https://xerispharma.wd503.myworkdayjobs.com/en-US/xerispharmaceuticalscareers/job/Chicago-IL/Senior-Data---AI-Operations-Engineer_JR1213) — Chicago, IL
+
 ## Acadia Pharmaceuticals
 - [Executive Long-Term Care Sales Specialist - Chicago, IL](https://acadia.com/en-us/careers/job-board/8975309002?gh_jid=8975309002) — Illinois - Remote
-
-## AcelaBio
-- [Sr. Director, Data Sciences](https://jobs.lever.co/alimentiv-2/362ee407-aef4-4841-8e44-1b5b5aba7975) — Raleigh-Durham, North Carolina
 
 ## Adams Clinical
 - [Clinical Research Coordinator](https://job-boards.greenhouse.io/adamsclinical/jobs/4547260009) — Dallas, TX
@@ -866,60 +1399,11 @@
 ## Adaptive Biotechnologies
 - [Accessioning Specialist II](https://www.adaptivebiotech.com/career-listings/listing?gh_jid=8977336002) — Seattle, 1165 Eastlake
 
-## Alexion Pharmaceuticals
-- [Associate Director, Market Access Contract Analytics](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Associate-Director--Market-Access-Contract-Analytics_R-262493) — US - Boston - MA
-- [Associate Director, Safety Scientist](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Associate-Director--Safety-Scientist_R-266432) — US - Boston - MA
-- [Associate Director, US Sales Operations & Business Insights](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Associate-Director--US-Sales-Operations---Business-Insights_R-265978) — US - Boston - MA
-- [Associate Medical Director, US Rare Neurology](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Associate-Medical-Director--US-Rare-Neurology_R-264517) — US - Boston - MA
-- [Director, AI Diagnostics](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Cambridge-Kendall-SQ---MA/Director--AI-Diagnostics_R-266027) — US - Cambridge Kendall SQ - MA
-- [Director, Biostatistics](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Director--Biostatistics_R-265336) — US - Boston - MA
-- [Director, Diagnostics](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Cambridge-Kendall-SQ---MA/Director--Diagnostics_R-258445-2) — US - Cambridge Kendall SQ - MA
-- [Director, Formulation and Process Development](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---New-Haven---CT/Director--Formulation-and-Process-Development_R-265483) — US - New Haven - CT
-- [Director, Regulatory Affairs US Lead](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Director--Regulatory-Affairs-US-Lead_R-260698-2) — US Boston MA (2 Locations)
-- [Director, Safety Scientist](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Director--Safety-Scientist_R-258189) — US - Boston - MA
-- [Disease Area Lead, HCP Engagement Operations](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Disease-Area-Lead--HCP-Engagement-Operations_R-266107) — US - Boston - MA
-- [Executive Director, AI, Innovation and Adaptation](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Executive-Director--AI--Innovation-and-Adaptation_R-265729) — US - Boston - MA
-- [Executive Director, Biostatistics](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Executive-Director--Biostatistics_R-265662) — US - Boston - MA
-- [Global Safety Program Lead/Sr Medical Director](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Global-Safety-Project-Lead-Sr-Medical-Director_R-240225) — US - Boston - MA
-- [Head, AI Drug Discovery & Design](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/XMLNAME--Sr-Dir--Head--AI-Drug-Discovery---Design_R-264912) — US - Boston - MA
-- [Lead, AI Molecular Design](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Lead--AI-Molecular-Design_R-265628) — US - Boston - MA
-- [Lead, AI Target Discovery](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Lead--AI-Target-Discovery_R-265627) — US - Boston - MA
-- [Market Access - Contract Operations Specialist](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Market-Access---Contract-Operations-Specialist_R-260506) — US - Boston - MA
-- [Medical Director, Global Patient Safety](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Medical-Director--Global-Patient-Safety_R-260001) — US - Boston - MA
-- [Patient Education Manager, NF1, Southeast (Florida, Georgia, Alabama)](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Tampa---FL/Patient-Education-Manager--RERT-NF1-PN-HPP--Southeast--Florida--Georgia--Alabama-_R-264770) — US - Tampa - FL; US - Atlanta - GA; US - Birmingham - AL; US - Orlando - FL
-- [Patient Education Manager, Rare Hematology and Nephrology, Northwest (WA, OR, ID, MT, WY, CO)](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US/Patient-Education-Manager--Rare-Hematology-and-Nephrology--Northwest--WA--OR--ID--MT--WY--CO-_R-266440) — US (7 Locations)
-- [Patient Education Manager, RERT NF1 PN/HPP, North Central (IL, IN. MN, WI, IA)](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Chicago---IL/Patient-Education-Manager--RERT-NF1-PN-HPP--North-Central--IL--IN-MN--WI--IA-_R-262039) — US Chicago IL (5 Locations)
-- [Patient Education Manager, RERT NF1 PN/HPP, Rocky Mountain (AZ, UT, OR, WA, ID, WY, MT, ND, SD)](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Phoenix---AZ/Patient-Education-Manager--RERT-NF1-PN-HPP--Rocky-Mountain--AZ--UT--OR--WA--ID--WY--MT--ND--SD-_R-262041) — US Phoenix AZ (4 Locations)
-- [Patient Safety Lead](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/Costa-Rica---San-Jose/Patient-Safety-Lead_R-161508-2) — Costa Rica - San Jose
-- [Quality Control Senior Specialist](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Bogart---GA/Quality-Control-Senior-Specialist_R-265005-1) — US - Bogart - GA
-- [Regional Account Manager, Rare Neurology, Brooklyn/Queens NY](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Brooklyn---NY/Regional-Account-Manager--Rare-Neurology--Brooklyn-Queens-NY_R-263963) — US - Brooklyn - NY; US - Queens - NY; US - Flushing - NY; US - New York City - NY; US - Manhattan - NY
-- [Regional Account Manager, Rare Neurology, Columbus East](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Columbus---OH/Regional-Account-Manager--Rare-Neurology--Columbus-East-role_R-262508) — US - Columbus - OH
-- [Regional Account Manager, Rare Neurology, Macon, GA](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Macon---GA/Regional-Account-Manager--Rare-Neurology--Macon--GA_R-264987-1) — US - Macon - GA
-- [Regional Account Manager, Rare Neurology, Milwaukee South](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Milwaukee---WI/Regional-Account-Manager--Rare-Neurology--Milwaukee-South_R-265467) — US - Milwaukee - WI
-- [Regional Account Manager, US HPP, Detroit MI](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Detroit---MI/Regional-Account-Manager--US-HPP--Detroit-MI_R-265465) — US - Detroit - MI
-- [Senior Clinical Research Associate](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US/Senior-Clinical-Research-Associate_R-266314) — US (6 Locations)
-- [Senior Director, National Commercial Operations, Rare Endocrinology & Rare Tumor (RERT)](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Senior-Director--National-Commercial-Operations--Rare-Endocrinology---Rare-Tumor--RERT-_R-265494) — US - Boston - MA
-- [Senior Manager, HPP US Patient Marketing](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Senior-Manager--HPP-US-Patient-Marketing_R-265123) — US - Boston - MA
-- [Senior Manager, Rare Endo & Rare Tumors Marketing Operations Lead](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Senior-Manager--Rare-Endo---Rare-Tumors-Marketing-Operations-Lead_R-265124) — US - Boston - MA
-- [Senior Patent Attorney - Pharmaceuticals, Small Molecule](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Senior-Patent-Attorney---Pharmaceuticals--Small-Molecule_R-264555) — US - Boston - MA
-- [Senior Specialist, Clinical QC Compliance, Analytical Development and QC](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---New-Haven---CT/Senior-Specialist--Clinical-QC-Compliance--Analytical-Development-and-QC_R-266310) — US - New Haven - CT
-- [Submissions Coordinator, Advertising & Promotional Compliance](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Submissions-Coordinator--Advertising---Promotional-Compliance_R-265934) — US - Boston - MA
-- [Summer 2027 Strategic Business Planning & Execution Intern](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Summer-2027-Strategic-Business-Planning---Execution-Intern_R-265865) — US - Boston - MA
-- [Summer 2027 Upstream Intern, Viral Vector Product Development](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/Cambridge-MA--100-Binney-Street/Summer-2027-Upstream-Intern--Viral-Vector-Product-Development_R-265459) — Cambridge MA – 100 Binney Street
-- [Summer 2027 US HCP Marketing Intern, NF1 PN](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Summer-2027-US-HCP-Marketing-Intern--NF1-PN_R-266079) — US - Boston - MA
-- [Thought Leader Liaison, US NF1 PN, Southeast](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Atlanta---GA/Thought-Leader-Liaison--US-NF1-PN--Southeast_R-262402) — US Atlanta GA (4 Locations)
-- [Vice President, Head of Translational Science and Medicine](https://astrazeneca.wd3.myworkdayjobs.com/en-US/alexion/job/US---Boston---MA/Vice-President--Head-of-Translational-Science-and-Medicine_R-264026) — US - Boston - MA
-
 ## Alimentiv
 - [Sr. Director, Data Sciences](https://jobs.lever.co/alimentiv-2/362ee407-aef4-4841-8e44-1b5b5aba7975) — Raleigh-Durham, North Carolina
 
 ## American Association for Cancer Research
 - [Senior Data Platform Engineer, AACR Project GENIE (Remote Status)](https://careers-aacr.icims.com/jobs/1876/senior-data-platform-engineer%2c-aacr-project-genie-%28remote-status%29/job) — Philadelphia, PA
-
-## American Oncology Network
-- [New Patient Coordinator](https://aoncology.wd12.myworkdayjobs.com/en-US/aoncology_careers/job/US-IN-Indianapolis/New-Patient-Coordinator_JR7881) — US-IN-Indianapolis
-- [Oncology Infusion RN (Float)](https://aoncology.wd12.myworkdayjobs.com/en-US/aoncology_careers/job/US-TX-Houston/Oncology-Infusion-RN--Float-_JR7839) — US-TX-Houston
-- [Pharmacy Adherence Technician](https://aoncology.wd12.myworkdayjobs.com/en-US/aoncology_careers/job/United-States/Pharmacy-Adherence-Technician_JR7332) — United States
 
 ## Amylyx Pharmaceuticals
 - [Director, HCP Marketing - Avexitide](https://job-boards.greenhouse.io/amylyx/jobs/6273603004) — Cambridge, MA
@@ -932,16 +1416,13 @@
 - [Serology Technician II (Overnight Shift)](https://mvh.wd115.myworkdayjobs.com/en-US/antechcareers/job/Fountain-Valley-CA/Serology-Technician-II--Overnight-Shift-_R-264179) — Fountain Valley, CA
 - [Specimen Processor (Overnight Shift)](https://mvh.wd115.myworkdayjobs.com/en-US/antechcareers/job/Fountain-Valley-CA/Specimen-Processor--Overnight-Shift-_R-264134-1) — Fountain Valley, CA
 
-## AnthroMed Education (School Services)
-- [Occupational Therapist (Elementary and Middle School)](https://job-boards.greenhouse.io/anthromededucation/jobs/4549278009) — Redford, MI
-
 ## Aoncology
 - [New Patient Coordinator](https://aoncology.wd12.myworkdayjobs.com/en-US/aoncology_careers/job/US-IN-Indianapolis/New-Patient-Coordinator_JR7881) — US-IN-Indianapolis
 - [Oncology Infusion RN (Float)](https://aoncology.wd12.myworkdayjobs.com/en-US/aoncology_careers/job/US-TX-Houston/Oncology-Infusion-RN--Float-_JR7839) — US-TX-Houston
 - [Pharmacy Adherence Technician](https://aoncology.wd12.myworkdayjobs.com/en-US/aoncology_careers/job/United-States/Pharmacy-Adherence-Technician_JR7332) — United States
 
-## Arc Institute
-- [Research Associate II, Hsu Lab](https://job-boards.greenhouse.io/arcinstitute/jobs/6290535004) — Palo Alto, CA
+## Arcus Biosciences
+- [Research Associate – Lead Discovery and Optimization](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oTpcBfwP&s=Indeed) — Hayward, CA, USA
 
 ## Arizona Liver Health
 - [Research Advanced Practice Provider (APP) Peoria](https://azliver.com/careers-all-open-positions/?gh_jid=5508709008) — Peoria, AZ
@@ -974,13 +1455,26 @@
 - [Area Sales Manager, Texas - Gulf](https://job-boards.greenhouse.io/arspharmaceuticalsoperationsinc/jobs/5508495008) — US - Remote
 - [Executive Director, Commercial Enablement](https://job-boards.greenhouse.io/arspharmaceuticalsoperationsinc/jobs/5508484008) — US - Remote
 
-## Asahi Kasei Bioprocess America
-- [Associate Scientist II - Temp & Full Time](https://akamerica.wd501.myworkdayjobs.com/en-US/aka/job/Fremont-CA/Associate-Scientist-II---Temp---Full-Time_R6050-1) — Fremont, CA
-- [Sr. Manager, Medical Affairs Capabilities & Operations](https://akamerica.wd501.myworkdayjobs.com/en-US/aka/job/Cary-NC/Sr-Manager--Medical-Affairs-Capabilities---Operations_R6059-1) — Cary, NC
-
-## Asahi Kasei Therapeutics
-- [Associate Scientist II - Temp & Full Time](https://akamerica.wd501.myworkdayjobs.com/en-US/aka/job/Fremont-CA/Associate-Scientist-II---Temp---Full-Time_R6050-1) — Fremont, CA
-- [Sr. Manager, Medical Affairs Capabilities & Operations](https://akamerica.wd501.myworkdayjobs.com/en-US/aka/job/Cary-NC/Sr-Manager--Medical-Affairs-Capabilities---Operations_R6059-1) — Cary, NC
+## ARUP Laboratories
+- [ASM Technician I](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=c135b661-3895-4d42-8767-e922024e7ed7&postingId=96baf0d0-8901-4555-b825-f2fd8aa06726) — Salt Lake City, UT, USA
+- [Client Site Liaison II (Laboratory Send Outs Technician)](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=4603850c-5dbd-44f0-beb3-35d63d08b09e&postingId=1c3ca1a6-f5d1-44db-a663-ffe96373f25c) — Owensboro, KY, USA
+- [Donor Collection Specialist, Trainee](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=1962ed98-89d1-4ccc-9b59-a0ff2bf485fd&postingId=d7dd497a-b4a9-43e2-b2d3-478b00e91246) — Sandy, UT, USA
+- [IT Business Systems Analyst II or III](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=f6af0fa5-6d23-46fb-861a-e3043ea84f59&postingId=7fcf671a-52fe-4d32-be95-1f150124a24c) — Salt Lake City, UT, USA
+- [Laboratory Client Support Specialist](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=b777dac0-0d24-410f-86a6-f83e22646ca3&postingId=67d04997-aad7-4853-bb33-c32d508ec0b1) — Salt Lake City, UT, USA
+- [Laboratory Client Support Tech Workflow Coordinator](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=9c6c3f6f-53c3-498a-8650-1cec41d5fb36&postingId=2f49da52-b35f-4b0e-8b91-9ceef5be9f9d) — Salt Lake City, UT, USA
+- [Laboratory Supervisor (NYQ)](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/2e12051e-8e4d-45d4-852e-13d289e0be32/OpportunityDetail?opportunityId=9f0c744e-55b6-4952-bf89-c6d6cf692e2d&postingId=0f3f7b93-d6e4-4162-977d-fb576d77ed09) — South Jordan, UT, USA
+- [Medical Laboratory Scientist, Specialist I NYQ/ Technologist Specialist I, Certified NYQ](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=977927cf-2862-47ad-8ae4-7d08d4abf7e4&postingId=998bd1b9-f763-4f85-bb08-ee40eeac48fe) — Salt Lake City, UT, USA
+- [Medical Laboratory Technician I](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=1aa56c5b-fc1d-41cd-9a67-085af389f2f3&postingId=5fad75be-e9ea-48ba-a29a-3ae616ce22df) — Salt Lake City, UT, USA
+- [Processing Delivery Technician I](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=118dafa1-56c2-460b-ad05-1ad3b11e273e&postingId=ac6cdd29-0b7e-4b67-ad9c-ce3ae261a4f7) — Salt Lake City, UT, USA
+- [Processing Manifestor I](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=2d1c7a68-aa74-4bf5-bc30-d0b84915efa2&postingId=ca34a473-1a34-4818-a5ed-c4b0365e60e7) — Salt Lake City, UT, USA
+- [Processing Tech I](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=98ebd2f6-be8d-4823-b5eb-ef135738b7d4&postingId=7ff7cabb-8075-4b7e-90aa-3237adfc5ee4) — Salt Lake City, UT, USA
+- [Processing Technician I](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=c7df27f8-f25b-446f-92fe-37ff6ad0a734&postingId=9b65c678-6b44-43cd-a00d-f5bb345f7b03) — South Jordan, UT, USA
+- [Product Manager - Analytics, Senior](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=59de52fe-e465-409f-a9f0-5be5d935ce4c&postingId=39fabb11-c7cf-47d6-ac80-b814fd6be6e5) — Salt Lake City, UT, USA
+- [Quality Specialist I, Testing Support - Chemistry Division](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=3e8a51b7-4bbb-4f35-8c23-7c33e6bb1fa0&postingId=7e84f661-6ebe-4e64-97bc-9588a69d9500) — Salt Lake City, UT, USA
+- [R&D Scientific Manager](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=fa59e79f-57fb-44fd-96dd-59972f25f92c&postingId=d62dd99c-daef-4dbf-9086-c1894e2d279a) — Salt Lake City, UT, USA
+- [Sr Clinical Product Mgr](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=be8bfeb6-40da-4c25-b017-465c4d2cff25&postingId=5cf507e3-3199-420a-b06d-b7ac7de1714d) — Salt Lake City, UT, USA
+- [Technician I](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=08873d26-b7dc-4083-a9d1-9bbfc3e6a540&postingId=33bffc96-61d1-489f-ae22-8c302aa9379b) — Salt Lake City, UT, USA
+- [Third Party Billing Lead](https://recruiting2.ultipro.com/ARU1000ARUP/JobBoard/62cc791d-612e-42e6-909f-0de27efe2038/OpportunityDetail?opportunityId=e980de50-5182-4469-af38-d32a7492cd0c&postingId=211782f9-7380-4540-a0b4-93a9f5bcb52c) — Salt Lake City, UT, USA
 
 ## Astera
 - [Operations Purchasing Specialist](https://jobs.ashbyhq.com/astera/98f94182-e1c2-4fd8-9a3a-aa8a54a4e2ae) — Alameda
@@ -993,12 +1487,6 @@
 ## ATCC
 - [Channel Manager](https://careers-atcc.icims.com/jobs/4550/channel-manager/job) — 
 - [Senior Manager, Contracts](https://careers-atcc.icims.com/jobs/4515/senior-manager%2c-contracts/job) — 
-
-## Axle
-- [Corporate Development Senior Analyst](https://job-boards.greenhouse.io/axle/jobs/5324621007) — Tysons, VA
-- [Scientific Operations Manager](https://job-boards.greenhouse.io/axle/jobs/5324988007) — Bethesda, MD
-- [Scientist](https://job-boards.greenhouse.io/axle/jobs/5323400007) — Bethesda, MD
-- [Staff Scientist](https://job-boards.greenhouse.io/axle/jobs/5324990007) — Bethesda, MD
 
 ## BillionToOne
 - [Medical Director, Oncology](https://job-boards.greenhouse.io/billiontoone/jobs/4761825005) — Menlo Park, CA
@@ -1015,14 +1503,6 @@
 ## Biograph
 - [Marketing Manager](https://jobs.ashbyhq.com/biograph/deb27904-b198-4c14-a448-322f04e9f3d0) — New York, NY
 
-## Bionova Scientific
-- [Associate Scientist II - Temp & Full Time](https://akamerica.wd501.myworkdayjobs.com/en-US/aka/job/Fremont-CA/Associate-Scientist-II---Temp---Full-Time_R6050-1) — Fremont, CA
-- [Sr. Manager, Medical Affairs Capabilities & Operations](https://akamerica.wd501.myworkdayjobs.com/en-US/aka/job/Cary-NC/Sr-Manager--Medical-Affairs-Capabilities---Operations_R6059-1) — Cary, NC
-
-## Bios Life
-- [Manager, Market Access & RCM](https://job-boards.greenhouse.io/bioslife/jobs/4549002009) — United States
-- [Practice Manager](https://job-boards.greenhouse.io/bioslife/jobs/4462306009) — Missouri
-
 ## Blink Health
 - [Call Center Trainer | Onsite - Pittsburgh, PA](https://job-boards.greenhouse.io/blinkhealth/jobs/8982685002) — Pittsburgh, PA
 - [Senior Software Engineer](https://job-boards.greenhouse.io/blinkhealth/jobs/8984039002) — Pittsburgh, PA
@@ -1032,19 +1512,14 @@
 - [Clinical Liaison - Colorado/Utah/New Mexico](https://job-boards.greenhouse.io/caredxinc/jobs/4517126009) — United States
 - [Clinical Liaison - San Antonio/Austin Texas](https://job-boards.greenhouse.io/caredxinc/jobs/4533335009) — United States
 
-## Certified Group
-- [Chemistry Lab Tech](https://job-boards.greenhouse.io/certifiedgroup/jobs/4548982009) — San Antonio, TX
-- [Lab Director](https://job-boards.greenhouse.io/certifiedgroup/jobs/4548466009) — Burbank, CA
-
 ## Chesapeake Urology
 - [Point of Contact](https://oneoncology.wd1.myworkdayjobs.com/en-US/cua/job/Columbia-MD/Point-of-Contact_R-0000027595) — Columbia, MD
 
 ## Clarify Health
 - [Director, People Operations](https://jobs.lever.co/clarifyhealth/9f767568-0147-4d66-8ad5-3d2bedfe8ffd) — Remote - US
 
-## Cytokinetics
-- [Contract - HR Operations Analyst](https://cytokinetics.wd1.myworkdayjobs.com/en-US/Cytokinetics/job/South-San-Francisco-California/Contract---HR-Operations-Analyst_R756) — South San Francisco, California
-- [Director, Corporate Finance & FP&A](https://cytokinetics.wd1.myworkdayjobs.com/en-US/Cytokinetics/job/South-San-Francisco-California/Director--Corporate-Finance---FP-A_R758-1) — South San Francisco, California
+## Creative Testing Solutions
+- [Clinical Lab Specialist II](https://mycts.wd1.myworkdayjobs.com/en-US/cts/job/Phoenix-Tempe/Clinical-Lab-Specialist-II_JR102415) — Phoenix-Tempe
 
 ## Dassault Systèmes
 - [AI Scientific Software Engineer - Marie](https://www.3ds.com/careers/jobs/ai-scientific-software-engineer-marie-550021) — San Diego, CA, United States
@@ -1078,43 +1553,11 @@
 - [Workday Finance ERP Transformation Manager](https://careers-fhcrc.icims.com/jobs/33586/workday-finance-erp-transformation-manager/job) — 
 - [Workday Supply Chain ERP Transformation Manager](https://careers-fhcrc.icims.com/jobs/33587/workday-supply-chain-erp-transformation-manager/job) — 
 
-## Fujifilm
-- [CDL Driver / Shipping &amp; Receiving Representative](https://uscareers-fujifilm.icims.com/jobs/41520/cdl-driver---shipping-%26-receiving-representative/job) — 
-- [Logistics Coordinator](https://uscareers-fujifilm.icims.com/jobs/38793/logistics-coordinator/job) — 
-- [Maintenance Technician](https://uscareers-fujifilm.icims.com/jobs/41521/maintenance-technician/job) — 
-- [Manager, Cost Accounting](https://uscareers-fujifilm.icims.com/jobs/41519/manager%2c-cost-accounting/job) — 
-- [Manufacturing Associate 3, Drug Product](https://uscareers-fujifilm.icims.com/jobs/41552/manufacturing-associate-3%2c-drug-product/job) — 
-- [Manufacturing Associate 5, Drug Product](https://uscareers-fujifilm.icims.com/jobs/41553/manufacturing-associate-5%2c-drug-product/job) — 
-- [Manufacturing Technician](https://uscareers-fujifilm.icims.com/jobs/40991/manufacturing-technician/job) — 
-- [Material Control Coordinator 3](https://uscareers-fujifilm.icims.com/jobs/41651/material-control-coordinator-3/job) — 
-- [Senior Analyst 1, QC Chemistry](https://uscareers-fujifilm.icims.com/jobs/38857/senior-analyst-1%2c-qc-chemistry/job) — 
-- [Technical Solutions Specialist - Toner Software](https://uscareers-fujifilm.icims.com/jobs/41387/technical-solutions-specialist--toner-software/job) — 
-- [Warehouse Specialist (Bothell)](https://uscareers-fujifilm.icims.com/jobs/41453/warehouse-specialist-%28bothell%29/job) — 
-
-## FUJIFILM Cellular Dynamics
-- [CDL Driver / Shipping &amp; Receiving Representative](https://uscareers-fujifilm.icims.com/jobs/41520/cdl-driver---shipping-%26-receiving-representative/job) — 
-- [Logistics Coordinator](https://uscareers-fujifilm.icims.com/jobs/38793/logistics-coordinator/job) — 
-- [Maintenance Technician](https://uscareers-fujifilm.icims.com/jobs/41521/maintenance-technician/job) — 
-- [Manager, Cost Accounting](https://uscareers-fujifilm.icims.com/jobs/41519/manager%2c-cost-accounting/job) — 
-- [Manufacturing Associate 3, Drug Product](https://uscareers-fujifilm.icims.com/jobs/41552/manufacturing-associate-3%2c-drug-product/job) — 
-- [Manufacturing Associate 5, Drug Product](https://uscareers-fujifilm.icims.com/jobs/41553/manufacturing-associate-5%2c-drug-product/job) — 
-- [Manufacturing Technician](https://uscareers-fujifilm.icims.com/jobs/40991/manufacturing-technician/job) — 
-- [Material Control Coordinator 3](https://uscareers-fujifilm.icims.com/jobs/41651/material-control-coordinator-3/job) — 
-- [Senior Analyst 1, QC Chemistry](https://uscareers-fujifilm.icims.com/jobs/38857/senior-analyst-1%2c-qc-chemistry/job) — 
-- [Technical Solutions Specialist - Toner Software](https://uscareers-fujifilm.icims.com/jobs/41387/technical-solutions-specialist--toner-software/job) — 
-- [Warehouse Specialist (Bothell)](https://uscareers-fujifilm.icims.com/jobs/41453/warehouse-specialist-%28bothell%29/job) — 
-
-## Function Health
-- [Director, Revenue Accounting](https://jobs.gem.com/function-health/am9icG9zdDpPBGGFw2p826g-oJTMW92-) — United States - Remote
-
 ## Genalyte
 - [Manufacturing Technician I - Temp](https://jobs.lever.co/genalyte/6f9d354a-f86e-4709-bf88-550103a43253) — San Diego, California
 
 ## General Proximity
 - [Research Associate Intern, Assay Development & Cell Biology](https://job-boards.greenhouse.io/generalproximity/jobs/6290542004) — San Francisco, CA
-
-## Gerresheimer
-- [Business Analyst Intern - Digital Transformation and AI](https://jobs.smartrecruiters.com/gerresheimer/744000166691199) — Peachtree City, Georgia, US
 
 ## Getlabs
 - [Mobile Phlebotomist - PRN](https://jobs.lever.co/getlabs/e978cd38-452e-43e3-934c-e1ac9e1cc6e0) — Malibu, CA
@@ -1129,70 +1572,6 @@
 ## Halozyme Hypercon, Inc.
 - [Accountant 2, Accounts Payable & T&E](https://halozyme.wd115.myworkdayjobs.com/en-US/halozymecareers/job/San-Diego/Accountant-2--Accounts-Payable---T-E_R0001295) — San Diego
 
-## Hatfield Marine Science Center
-- [Faculty Research Assistant (Short-Term): Product Development](https://oregonstate.wd501.myworkdayjobs.com/en-US/osu_careers_site/job/Portland-Campus/Faculty-Research-Assistant--Short-Term---Product-Development_JR0001979) — Portland Campus
-
-## Hims And Hers
-- [R&D Senior Formulation Developer](https://jobs.ashbyhq.com/hims-and-hers/c2b7c189-e5eb-468e-9d8d-064b95e3c382) — New Albany, Ohio
-
-## Hologic
-- [Electrical Engineering Co-op](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12917) — Marlborough, MA, United States
-- [IT Project Communications & AI Video Intern](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12860) — United States
-- [Manager, Sales Enablement](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12861) — Louisville, CO, United States; United States
-- [Release Manager – Oracle EBS, Salesforce & MuleSoft](https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12950) — San Diego, CA, United States
-
-## HonorHealth
-- [Analyst II - Financial (ICP)](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Innovation-Care-Partners---8901-E-Mountain-View-Rd-Scottsdale-AZ-85258/Analyst-II---Financial--ICP-_JR14342-1) — Innovation Care Partners 8901 E Mountain View Rd Scottsdale AZ 85258
-- [Echocardiogram Educator](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Shea-Medical-Center---9003-E-Shea-Blvd-Scottsdale-AZ-85260/Echocardiogram-Educator_JR13242-1) — Shea Medical Center 9003 E Shea Blvd Scottsdale AZ 85260
-- [Housekeeping Associate - Day Shift - Sonoran Crossing](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Sonoran-Crossing-Medical-Center---33400-N-32nd-Ave-Phoenix-AZ-85085/Housekeeping-Associate---Day-Shift---Sonoran-Crossing_JR14364) — Sonoran Crossing Medical Center 33400 N 32nd Ave Phoenix AZ 85085
-- [Lead Medical Assistant ENT Clinic](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Medical-Office-Building---14040-North-Northsight-Boulevard-Scottsdale-AZ-85260/Lead-Medical-Assistant-ENT-Clinic_JR14349) — Medical Office Building 14040 North Northsight Boulevard Scottsdale AZ 85260
-- [Medical Assistant Dynamite Primary Care Clinic](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Medical-Office-Building---4712-E-Dynamite-Blvd-Cave-Creek-AZ-85331/Medical-Assistant-Dynamite-Primary-Care-Clinic_JR12634-1) — Medical Office Building 4712 E Dynamite Blvd Cave Creek AZ 85331
-- [Medical Assistant Gastro Prescott Valley](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Medical-Office-Building---3198-N-Windsong-Dr-Prescott-Valley-AZ-86314/Medical-Assistant-Gastro-Prescott-Valley_JR13976) — Medical Office Building 3198 N Windsong Dr Prescott Valley AZ 86314
-- [Medical Assistant Urgent Care Baseline Clinic](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Medical-Office-Building---2720-W-Baseline-Rd-Tempe-AZ-85283/Medical-Assistant-Urgent-Care-Baseline-Clinic_JR14302-1) — Medical Office Building 2720 W Baseline Rd Tempe AZ 85283
-- [Medical Assistant Urgent Care Surprise](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Medical-Office-Building---12775-W-Bell-Rd-Surprise-AZ-85378/Medical-Assistant-Urgent-Care-Surprise_JR14378) — Medical Office Building 12775 W Bell Rd Surprise AZ 85378
-- [Outpatient Pelvic Floor Therapist - Deer Valley](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley-Medical-Office-Building---19646-N-27th-Ave-Phoenix-AZ-85027/Outpatient-Pelvic-Floor-Therapist---Deer-Valley_JR14195) — Deer Valley Medical Office Building 19646 N 27th Ave Phoenix AZ 85027
-- [Paramedic Emergency Department Mids](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Thompson-Peak-Medical-Center---7400-E-Thompson-Peak-Pkwy-Scottsdale-AZ-85255/Paramedic-Emergency-Department-Mids_JR14153-1) — Thompson Peak Medical Center 7400 E Thompson Peak Pkwy Scottsdale AZ 85255
-- [Patient Care Technician Emergency Department ED](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Shea-Medical-Center---9003-E-Shea-Blvd-Scottsdale-AZ-85260/Patient-Care-Technician-Emergency-Department-ED_JR14343) — Shea Medical Center 9003 E Shea Blvd Scottsdale AZ 85260
-- [Patient Care Technician Float Pool PRN](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Various-Locations--Phoenix-AZ/Patient-Care-Technician-Float-Pool-PRN_JR13909) — Various Locations Phoenix AZ
-- [Patient Care Technician Float Pool PRN](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Various-Locations--Phoenix-AZ/Patient-Care-Technician-Float-Pool-PRN_JR13908) — Various Locations Phoenix AZ
-- [Patient Care Technician Float Pool PRN](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Various-Locations--Phoenix-AZ/Patient-Care-Technician-Float-Pool-PRN_JR13911) — Various Locations Phoenix AZ
-- [Patient Care Technician Intermediate Care IMCU](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---19829-N-27th-Ave-Phoenix-AZ-85027/Patient-Care-Technician-Intermediate-Care-IMCU_JR14362) — Deer Valley 19829 N 27th Ave Phoenix AZ 85027
-- [Patient Care Technician PreOp PACU](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/John-C-Lincoln---250-E-Dunlap-Ave-Phoenix-AZ-85020/Patient-Care-Technician-PreOp-PACU_JR12198) — John C Lincoln 250 E Dunlap Ave Phoenix AZ 85020
-- [Patient Care Technician Telemetry](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---19829-N-27th-Ave-Phoenix-AZ-85027/Patient-Care-Technician-Telemetry_JR12094) — Deer Valley 19829 N 27th Ave Phoenix AZ 85027
-- [Patient Care Technician Telemetry](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Four-Peaks-Medical-Center---1301-S-Crismon-Rd-Mesa-AZ-85209/Patient-Care-Technician-Telemetry_JR11845) — Four Peaks Medical Center 1301 S Crismon Rd Mesa AZ 85209
-- [Registration & Scheduler](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Medical-Office-Building---10419-E-McDowell-Mountain-Ranch-Rd-Scottsdale-AZ-85255/Registration---Scheduler_JR14331) — Medical Office Building 10419 E McDowell Mountain Ranch Rd Scottsdale AZ 85255
-- [Registration & Scheduler](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Medical-Office-Building---1840-South-Stapley-Drive-Mesa-AZ-85204/Registration---Scheduler_JR14359) — Medical Office Building 1840 South Stapley Drive Mesa AZ 85204
-- [Registration & Scheduler PRN](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Shea-Medical-Office-Building---9201-E-Mountain-View-Rd-Scottsdale-AZ-85258/Registration---Scheduler_JR12154) — Shea Medical Office Building 9201 E Mountain View Rd Scottsdale AZ 85258
-- [Registration & Scheduler - Gastro Shea](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Shea-Medical-Office-Building---9201-E-Mountain-View-Rd-Scottsdale-AZ-85258/Registration---Scheduler_JR13867) — Shea Medical Office Building 9201 E Mountain View Rd Scottsdale AZ 85258
-- [Registration Scheduler Heart Care Vascular Call Center](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Osborn-Medical-Office-Building---7351-E-Osborn-Rd-Scottsdale-AZ-85251/Registration-Scheduler-Heart-Care-Vascular-Call-Center_JR13252) — Osborn Medical Office Building 7351 E Osborn Rd Scottsdale AZ 85251
-- [Representative - Admissions Services](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---19829-N-27th-Ave-Phoenix-AZ-85027/Representative---Admissions-Services_JR8960) — Deer Valley 19829 N 27th Ave Phoenix AZ 85027
-- [Representative - Admissions Services](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---19829-N-27th-Ave-Phoenix-AZ-85027/Representative---Admissions-Services_JR8957) — Deer Valley 19829 N 27th Ave Phoenix AZ 85027
-- [RN CVOR, PRN - Network Float Pool](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Various-Locations--Phoenix-AZ/RN-CVOR--PRN--Network-Float-Pool_JR14198) — Various Locations Phoenix AZ
-- [RN Dialysis IP](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---19829-N-27th-Ave-Phoenix-AZ-85027/RN-Dialysis-IP_JR13402-1) — Deer Valley 19829 N 27th Ave Phoenix AZ 85027
-- [RN Endoscopy Part Time](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Four-Peaks-Medical-Center---1301-S-Crismon-Rd-Mesa-AZ-85209/RN-Endoscopy-Part-Time_JR12901-1) — Four Peaks Medical Center 1301 S Crismon Rd Mesa AZ 85209
-- [RN ICU, FT Days - Network Float Pool](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Various-Locations--Phoenix-AZ/RN-ICU--FT-Days--Network-Float-Pool_JR14291) — Various Locations Phoenix AZ
-- [RN Med/Surg 1OBS/2W - New Grads May Apply](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Osborn-Medical-Center---7400-E-Osborn-Rd-Scottsdale-AZ-85251/RN-Med-Surg-1OBS-2W--New-Grads-May-Apply_JR14035) — Osborn Medical Center 7400 E Osborn Rd Scottsdale AZ 85251
-- [RN Supervisor Free Standing ER Prasada Nights](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Complete-Care---16575-W-Waddell-Rd-Surprise-AZ-85388/RN-Supervisor-Free-Standing-ER-Prasada-Nights_JR14355) — Complete Care 16575 W Waddell Rd Surprise AZ 85388
-- [RN Telemetry Days](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Four-Peaks-Medical-Center---1301-S-Crismon-Rd-Mesa-AZ-85209/RN-Telemetry-Days_JR14431-1) — Four Peaks Medical Center 1301 S Crismon Rd Mesa AZ 85209
-- [RN Telemetry Nights](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Four-Peaks-Medical-Center---1301-S-Crismon-Rd-Mesa-AZ-85209/RN-Telemetry-Nights_JR14438) — Four Peaks Medical Center 1301 S Crismon Rd Mesa AZ 85209
-- [RN Trauma Care Nights](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---19829-N-27th-Ave-Phoenix-AZ-85027/RN-Trauma-Care-Nights_JR14361-1) — Deer Valley 19829 N 27th Ave Phoenix AZ 85027
-- [Specialist - Medicaid & Financial Assistance](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---2500-W-Utopia-Rd-Phoenix-AZ-85027/Specialist---Medicaid---Financial-Assistance_JR13386-1) — Deer Valley 2500 W Utopia Rd Phoenix AZ 85027
-- [Specialist - Medicaid & Financial Assistance](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Deer-Valley---2500-W-Utopia-Rd-Phoenix-AZ-85027/Specialist---Medicaid---Financial-Assistance_JR13380) — Deer Valley 2500 W Utopia Rd Phoenix AZ 85027
-- [Technician I - Central Sterile Processing Distribution Procedures](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Osborn-Medical-Center---7400-E-Osborn-Rd-Scottsdale-AZ-85251/Technician-I---Central-Sterile-Processing-Distribution-Procedures_JR13821) — Osborn Medical Center 7400 E Osborn Rd Scottsdale AZ 85251
-- [Transporter](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Various-Locations--Phoenix-AZ/Transporter_JR14487) — Various Locations Phoenix AZ
-- [Ultrasound Tech](https://honorhealth.wd12.myworkdayjobs.com/en-US/honorhealth_careers/job/Osborn-Medical-Center---7400-E-Osborn-Rd-Scottsdale-AZ-85251/Ultrasound-Tech_JR14321) — Osborn Medical Center 7400 E Osborn Rd Scottsdale AZ 85251
-
-## IDEXX
-- [Laboratory Technician](https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Akron-OH/Laboratory-Technician_J-055890) — Akron, OH
-- [Microbiology Laboratory Assistant – 1st Shift](https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Elmhurst-IL/Microbiology-Laboratory-Assistant---1st-Shift_J-056250-1) — Elmhurst, IL
-- [Supply Chain Associate - Warehouse, 2nd Shift](https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Westbrook-ME/Supply-Chain-Associate---Warehouse--2nd-Shift_J-055961-1) — Westbrook, ME
-
-## IMO Health
-- [Business Development Director - Healthcare Technology/AI Market](https://jobs.lever.co/imo-online/de27f398-ceca-439f-8946-7de3ffec75ed) — United States
-
-## Insmed
-- [Global Commercial Lead, ALS & Rett](https://insmed.wd504.myworkdayjobs.com/en-US/EXTERNAL/job/NJ-Corporate-Headquarters/Global-Commercial-Lead--ALS---Rett_R3460) — NJ Corporate Headquarters
-
 ## Interpath Laboratory
 - [Phlebotomist/Processor](https://job-boards.greenhouse.io/interpath/jobs/4548464009) — Salem, Oregon
 
@@ -1206,9 +1585,6 @@
 - [Marketing Manager, Provider Community Marketing](https://job-boards.greenhouse.io/iterativehealth/jobs/4735089006) — New York City, NY or Cambridge, MA
 - [Staff Accountant](https://job-boards.greenhouse.io/iterativehealth/jobs/4735813006) — Cambridge, Massachusetts or New York, NY
 
-## ITF Therapeutics
-- [Associate Director, Patient Advocacy & Engagement, Neuromuscular Disorders (NMD)](https://job-boards.greenhouse.io/itftherapeutics/jobs/4540548009) — United States (East)
-
 ## Jackson Laboratory
 - [Environmental Services Technician I - Bar Harbor](https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Bar-Harbor-Maine/Environmental-Services-Technician-I---Bar-Harbor_JR006460) — Bar Harbor, Maine
 - [Maintenance Mechanic II - Bar Harbor](https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/External_JAX/job/Bar-Harbor-Maine/Maintenance-Mechanic-II---Bar-Harbor_JR006464-1) — Bar Harbor, Maine
@@ -1219,11 +1595,11 @@
 ## Keros Therapeutics
 - [Scientist, Protein Science](https://kerostx.com/current-opportunities?gh_jid=4763033005) — Lexington, Massachusetts, United States
 
-## Kincell Bio
-- [Analyst III, Quality Control](https://job-boards.greenhouse.io/kincellbio/jobs/5303671007) — Durham, NC
-
 ## Kymera Therapeutics
 - [Executive Director, Global HEOR & Medical Value](https://www.kymeratx.com/careers-culture/working-at-kymera/?gh_jid=8232584003#open-positions) — Watertown, MA
+
+## LFB USA
+- [Medical Staff Associate, LPN and RN](https://lfb.wd3.myworkdayjobs.com/en-US/lfb_external_careers/job/Anniston-AL/Medical-Staff-Associate--LPN-and-RN_R10418) — Anniston, AL
 
 ## Lightship
 - [Project Manager, Patient Engagement](https://ats.rippling.com/lightship/jobs/e6b5079c-3759-440b-a4d0-deaf23035f4e) — Durham, NC
@@ -1244,20 +1620,6 @@
 - [Foundry Operations](https://jobs.ashbyhq.com/medraai/fd3030e2-5cc4-4b11-931c-133311e3c2a4) — San Francisco
 - [Robotics Manufacturing Technician](https://jobs.ashbyhq.com/medraai/b82e3301-0bd8-4208-9498-fdc542d9e0b9) — San Francisco
 
-## Memorial Sloan Kettering
-- [Advanced Software Developer, CRIT](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1) — New York, NY
-- [Cook - NYC Sites (Flexible)](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Cook---NYC-Sites--Flexible-_102492) — New York, NY
-- [Medical Lab Assistant - MHRRL (Night)](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Medical-Lab-Assistant---MHRRL--Night-_104855) — New York, NY
-- [Medical Lab Assistant II](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Medical-Lab-Assistant-II_104634) — New York, NY
-- [Medical Lab Assistant – MHRRL](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Medical-Lab-Assistant---MHRRL_104826) — New York, NY
-- [Medical Laboratory Assistant III (MLA III)](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Medical-Laboratory-Assistant-III--MLA-III-_104178-1) — New York, NY
-- [Pathologist Assistant (2nd shift - $5,000 sign on bonus!)](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Pathologist-Assistant--2nd-shift----5-000-sign-on-bonus--_102458) — New York, NY
-- [Research Technician, Mouse Genetics Core](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Research-Technician--Mouse-Genetics-Core_103637) — New York, NY
-- [Respiratory Therapist - Nights](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Respiratory-Therapist---Nights_103753) — New York, NY
-- [Room Service - NYC Site (Flexible)](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Room-Service---NYC-Site--Flexible-_102490) — New York, NY
-- [Simulation Technician](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Simulation-Technician_102077) — New York, NY
-- [Technologist II - MHRRL (Night)](https://msk.wd108.myworkdayjobs.com/en-US/MSKCC_Careers_Primary/job/New-York-NY/Technologist-II---MHRRL--Night-_104824) — New York, NY
-
 ## MIND 24-7
 - [Behavioral Health Technician - BHT](https://job-boards.greenhouse.io/mind247/jobs/4735016006) — Higley - Mesa, AZ
 - [Crisis Case Manager - Behavioral Health](https://job-boards.greenhouse.io/mind247/jobs/4727761006) — Metro - Phoenix, AZ
@@ -1268,14 +1630,11 @@
 ## Myriad Genetics
 - [Research Associate III](https://ekgn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/6467) — South San Francisco, CA, United States
 
+## New England Biolabs
+- [Segment Marketing Manager, BioPharma](https://neb.wd5.myworkdayjobs.com/en-US/neb_careers/job/Ipswich-MA-United-States/Segment-Marketing-Manager--BioPharma_1990-1) — Ipswich, MA United States | Full time
+
 ## Noetik
 - [Sr. Computational Scientist](https://job-boards.greenhouse.io/noetik/jobs/4512849009) — San Francisco, CA
-
-## OHSU Knight Cancer Institute
-- [Barista](https://phlcareers-ohsu.icims.com/jobs/45417/barista/job) — Portland, OR
-- [Barista - Relief](https://phlcareers-ohsu.icims.com/jobs/45419/barista---relief/job) — Portland, OR
-- [Fellowship Program Coordinator (Program Technician 1)](https://phlcareers-ohsu.icims.com/jobs/45317/fellowship-program-coordinator-%28program-technician-1%29/job) — Portland, OR
-- [QGenda Program Technician](https://phlcareers-ohsu.icims.com/jobs/45284/qgenda-program-technician/job) — US-Remote
 
 ## Pace Analytical Services
 - [Client Project Manager 1](https://pacelabs.wd108.myworkdayjobs.com/en-US/careers/job/Indiana-PA/Client-Project-Manager-1_JR263383) — Indiana, PA
@@ -1301,18 +1660,8 @@
 ## Pillar Biosciences
 - [Quality Assurance Specialist](https://jobs.lever.co/pillarbiosciences/5388329c-cd1d-405d-b088-f874a352e7d4) — Natick, MA
 
-## Premier Research
-- [Associate Director, Global Clinical Quality BU Lead](https://premierresearch.wd12.myworkdayjobs.com/en-US/PremierResearch/job/United-States-of-America/Associate-Director--Global-Clinical-Quality-BU-Lead_R7336) — United States of America; Regional_SC
-- [Manager, Clinical Operations, Site Activation](https://premierresearch.wd12.myworkdayjobs.com/en-US/PremierResearch/job/United-States-of-America/Manager--Clinical-Operations--Site-Activation_R7332-1) — United States of America
-
 ## PSI CRO
 - [Clinical Research Associate II](https://jobs.smartrecruiters.com/psicro/744000166705119) — Remote, REMOTE, US
-
-## QIAGEN
-- [Account Manager, Immune Response, Hospital Sales (New York City)](https://qiagen.wd502.myworkdayjobs.com/en-US/QIAGEN/job/Remote-United-States-of-America/Account-Manager--Immune-Response--Hospital-Sales--New-York-City-_JR00001507-1) — Remote United States of America
-
-## QIAGEN Digital Insights
-- [Account Manager, Immune Response, Hospital Sales (New York City)](https://qiagen.wd502.myworkdayjobs.com/en-US/qiagen/job/Remote-United-States-of-America/Account-Manager--Immune-Response--Hospital-Sales--New-York-City-_JR00001507-1) — Remote United States of America
 
 ## Quince Therapeutics
 - [HR Systems Administrator, Hourly & Warehouse Operations](https://job-boards.greenhouse.io/quince/jobs/5507303008) — United States
@@ -1333,12 +1682,6 @@
 ## San Diego Stealth Startup
 - [Scientist I / II, Surface Chemistry](https://job-boards.greenhouse.io/sdstealthco/jobs/4535647009) — San Diego, California
 
-## SGS
-- [Business Development Manager - Cosmetics and Hygiene](https://jobs.smartrecruiters.com/SGS/744000166704904) — Remote, REMOTE, US
-- [Radiation Safety Officer / Laboratory Director](https://jobs.smartrecruiters.com/SGS/744000166715239) — Southwest USA, Southwestern USA, US
-- [Senior Sales Executive](https://jobs.smartrecruiters.com/SGS/744000166669259) — Fairfield, NJ, US
-- [Team Lead, Field](https://jobs.smartrecruiters.com/SGS/744000166693729) — Texas City, TX, US
-
 ## Shield Therapeutics
 - [Flight Sciences Engineer II, Aero-Performance (252)](https://jobs.ashbyhq.com/shield/f2d97d32-890b-4bb5-9cbc-831fafaae633) — Seattle, WA, US
 - [Flight Sciences Engineering Manager, Aero-Performance (254)](https://jobs.ashbyhq.com/shield/d1eb6423-e896-492a-9c7d-6d50e391d744) — Seattle, WA, US
@@ -1349,11 +1692,6 @@
 - [Staff Facility Security Officer](https://jobs.ashbyhq.com/shield/83c0b49b-38e2-4510-a8ed-2e532b643ee2) — San Mateo, CA, US
 - [Staff Integration Engineer](https://jobs.ashbyhq.com/shield/1047dc6e-72a7-4164-9bfe-864d63f5bcc3) — San Diego, CA, US
 - [Staff Integration Engineer](https://jobs.ashbyhq.com/shield/c4c762e0-72ec-442d-8afd-f373bb73cebe) — Arlington, VA, US
-
-## Shields Health Solutions
-- [Clinical Pharmacist - Delaware License Required](https://job-boards.greenhouse.io/shieldshealthsolutions/jobs/8232910003) — Remote
-- [Pharmacy Liaison](https://job-boards.greenhouse.io/shieldshealthsolutions/jobs/8203647003) — Brookline, MA
-- [Pharmacy Liaison](https://job-boards.greenhouse.io/shieldshealthsolutions/jobs/8233113003) — Remote
 
 ## SpyGlass Pharma
 - [Senior Manufacturing Process Engineer](https://spyglasspharma.bamboohr.com/careers/116) — 
@@ -1367,9 +1705,6 @@
 
 ## Streck
 - [Part-Time Custodian (5:00pm-9:00pm) M-F](https://jobs.lever.co/streck/eb18effe-b4f1-4908-aa20-677de5c1fe30) — La Vista, Nebraska
-
-## Strive Pharmacy
-- [HR Generalist](https://job-boards.greenhouse.io/strivepharmacy/jobs/5324947007) — Mesa, AZ
 
 ## Summit Therapeutics
 - [Director, R&D Finance](https://job-boards.greenhouse.io/summittherapeutics/jobs/4548532009) — Palo Alto, CA (US)
@@ -1389,18 +1724,6 @@
 - [Physical Therapy Assistant - PTA - Full - Time](https://careers-symbria.icims.com/jobs/21054/physical-therapy-assistant---pta---full--time/job) — 
 - [⭐️Physical Therapist - PRN⭐️](https://careers-symbria.icims.com/jobs/21055/%e2%ad%90%ef%b8%8fphysical-therapist---prn%e2%ad%90%ef%b8%8f/job) — 
 
-## Syneos Health
-- [Clinical Research Associate - Sponsor Dedicated - West Coast.](https://syneoshealth.wd12.myworkdayjobs.com/en-US/syneos_health_external_site/job/USA-OR-Remote/CRA-II---Sponsor-Dedicated---West-Coast_25111754) — USA-OR-Remote; USA-CO-Remote
-- [Country Regulatory Specialist (NAMER Submission Expertise) - Hybrid](https://syneoshealth.wd12.myworkdayjobs.com/en-US/syneos_health_external_site/job/USA-NC-Morrisville-Hybrid/Country-Regulatory-Specialist--NAMER-Submission-Expertise----Hybrid_25114966) — USA-NC-Morrisville-Hybrid
-- [Medical Strategist - Immunology](https://syneoshealth.wd12.myworkdayjobs.com/en-US/syneos_health_external_site/job/USA-NC-Remote/Medical-Strategist---Immunology_25111837) — USA-NC-Remote
-- [Project Manager II](https://syneoshealth.wd12.myworkdayjobs.com/en-US/syneos_health_external_site/job/USA-IL-Remote/Project-Manager-II_25115316) — USA-IL-Remote
-- [Senior Site Contracts Specialist (Sponsor Dedicated /Remote – US Based)](https://syneoshealth.wd12.myworkdayjobs.com/en-US/syneos_health_external_site/job/USA-NC-Remote/Senior-Site-Contracts-Specialist--Sponsor-Dedicated--Remote---US-Based-_25115242) — USA-NC-Remote; USA-RI-Remote; USA-ME-Remote; USA-OH-Remote; USA-AZ-Remote; USA-DE-Remote; USA-TN-Remote; USA-LA-Remote; USA-MD-Remote; USA-MI-Remote; USA-CO-Remote; USA-CT-Remote; USA-DC-Remote; USA-HI-Remote; USA-ND-Remote; USA-NY-Remote; USA-VA-Remote; USA-GA-Remote; USA-WI-Remote; USA-NH-Remote; USA-AR-Remote; USA-VT-Remote; USA-MS-Remote; USA-AK-Remote; USA-WA-Remote; USA-MT-Remote; USA-MO-Remote; USA-TX-Remote; USA-KS-Remote; USA-IL-Remote; USA-OK-Remote; USA-CA-Remote; USA-NV-Remote; USA-FL-Remote; USA-WV-Remote; USA-ID-Remote; USA-PA-Remote; USA-IN-Remote; USA-NE-Remote; USA-UT-Remote; USA-NM-Remote; USA-NJ-Remote; USA-SD-Remote; USA-KY-Remote; USA-SC-Remote; USA-AL-Remote; USA-WY-Remote; USA-MA-Remote; USA-MN-Remote; USA-PR-Remote; USA-IA-Remote; USA-OR-Remote
-- [Senior Site Contracts Specialist (Sponsor Dedicated /Remote – US Based)](https://syneoshealth.wd12.myworkdayjobs.com/en-US/syneos_health_external_site/job/USA-NC-Remote/Senior-Site-Contracts-Specialist--Sponsor-Dedicated--Remote---US-Based-_25115244) — USA-NC-Remote; USA-RI-Remote; USA-ME-Remote; USA-OH-Remote; USA-AZ-Remote; USA-DE-Remote; USA-TN-Remote; USA-LA-Remote; USA-MD-Remote; USA-MI-Remote; USA-CO-Remote; USA-CT-Remote; USA-DC-Remote; USA-HI-Remote; USA-ND-Remote; USA-NY-Remote; USA-VA-Remote; USA-GA-Remote; USA-WI-Remote; USA-NH-Remote; USA-AR-Remote; USA-VT-Remote; USA-MS-Remote; USA-AK-Remote; USA-WA-Remote; USA-MT-Remote; USA-MO-Remote; USA-TX-Remote; USA-KS-Remote; USA-IL-Remote; USA-OK-Remote; USA-CA-Remote; USA-NV-Remote; USA-FL-Remote; USA-WV-Remote; USA-ID-Remote; USA-PA-Remote; USA-IN-Remote; USA-NE-Remote; USA-UT-Remote; USA-NM-Remote; USA-NJ-Remote; USA-SD-Remote; USA-KY-Remote; USA-SC-Remote; USA-AL-Remote; USA-WY-Remote; USA-MA-Remote; USA-MN-Remote; USA-PR-Remote; USA-IA-Remote; USA-OR-Remote
-
-## Sysmex
-- [Associate I, Distribution - TEMP](https://careers-sysmex.icims.com/jobs/5205/associate-i%2c-distribution---temp/job) — Buffalo Grove, IL
-- [Sr. Director, Tax, Accounting&amp;Shared Serv](https://careers-sysmex.icims.com/jobs/5273/sr.-director%2c-tax%2c-accounting%26shared-serv/job) — Lincolnshire, IL
-
 ## Taconic Biosciences
 - [Animal Care Technician 1](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=842ef768-5509-4732-9f2c-322a608a0b87&ccId=19000101_000001&jobId=598034&source=IN&lang=en_US) — Cambridge City, IN, USA
 - [Facilities Maintenance Technician II](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=842ef768-5509-4732-9f2c-322a608a0b87&ccId=19000101_000001&jobId=601649&source=IN&lang=en_US) — Germantown, NY, USA
@@ -1418,24 +1741,18 @@
 ## TG Therapeutics
 - [Assoc. Director, Key Accounts](https://www.tgtherapeutics.com/about-us/join-us/careers-189-key-accounts/) — AL, USA
 
-## Tidelands Health
-- [Rad Tech II-1](https://tidelandshealth.wd12.myworkdayjobs.com/en-US/tidelands/job/Murrells-Inlet-SC/Rad-Tech-II-1_JR105258) — Murrells Inlet, SC
+## Travere Therapeutics
+- [Associate Director, Strategic Procurement](https://travere.wd1.myworkdayjobs.com/en-US/traverecareers/job/San-Diego/Associate-Director--Strategic-Procurement_R-101027) — San Diego; USA - Remote
+- [Clinical Research Associate](https://travere.wd1.myworkdayjobs.com/en-US/traverecareers/job/San-Diego/Clinical-Research-Associate_R-101026) — San Diego
 
 ## Triana Biomedicines
 - [Project Team Leader (Executive Director)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710608/TRIANA-Biomedicines/Project-Team-Leader-Executive-Director?source=Indeed_Feed) — Lexington, MA, USA
 
-## UL Solutions
-- [Environmental Test Technician](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11733) — Santa Clara, CA, United States
-- [Laboratory Assistant](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11095) — Lowell, AR, United States
-- [Laboratory Assistant](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11711) — Lowell, AR, United States
-- [Laboratory Assistant](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11713) — Lowell, AR, United States
-- [Laboratory Technician Apprentice - Process Automation](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11075) — Northbrook, IL, United States
-- [Program Service Coordinator](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11747) — Lowell, AR, United States
-- [Regulatory Specialist](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11724) — Pittsburgh, PA, United States
-- [Senior Web Content Design & Publishing Specialist](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11667) — Brea, CA, United States
-
 ## Unlearn
 - [Senior ML Platform Engineer (Databricks)](https://jobs.ashbyhq.com/Unlearn/01a2aba2-1d90-4b49-9681-b36eee69762b) — Remote
+
+## Valeris
+- [Data and Reporting Analyst](https://valeris.wd108.myworkdayjobs.com/en-US/valeris/job/Morrisville-NC/Data-and-Reporting-Analyst_JR1246) — Morrisville, NC
 
 ## Vanda Pharmaceuticals
 - [Neurology Account Manager - Philadelphia, PA](https://recruiting.ultipro.com/VAN1011VANP/JobBoard/71a647a6-b80b-48a6-b60f-7159443cfd30/OpportunityDetail?opportunityId=23d9b0f6-ab74-4bf3-8b3b-0fb535aad8bf&postingId=b1aacd01-a3bb-4661-9bac-c6ed87e8c551) — Philadelphia, PA, USA
@@ -1444,11 +1761,6 @@
 
 ## Vector Laboratories
 - [Manufacturing Associate II](https://www.indeed.com/viewjob?jk=366739dcae71d8de) — Scottsdale, AZ, USA
-
-## Veeva Systems
-- [Associate Consultant - Agentic CRM Implementation (Entry-Level)](https://jobs.lever.co/veeva/58d761c5-a879-41b9-bb80-b499fcdee304) — New York - New York City
-- [Associate Consultant - Agentic CRM Implementation (Entry-Level)](https://jobs.lever.co/veeva/788f61b8-a35c-4673-8bcd-cb6eb5f1e8ec) — Massachusetts - Boston
-- [Associate Consultant - Agentic CRM Implementation (Entry-Level)](https://jobs.lever.co/veeva/cba5ee70-2c9c-47d3-9604-0fefe7d557b1) — Wisconsin - Madison
 
 ## Vericel
 - [Field Reimbursement Manager](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=821ec106-629b-47a4-bcee-61477346c051&ccId=19000101_000001&jobId=957908&source=IN&lang=en_US) — Minneapolis, MN, USA
@@ -1470,20 +1782,27 @@
 - [Senior Biostatistician](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4710285/VIKING-THERAPEUTICS-INC/Senior-Biostatistician?source=Indeed_Feed) — San Diego, CA, USA
 - [Senior Manager, Clinical Supply Chain](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4730300/VIKING-THERAPEUTICS-INC/Senior-Manager-Clinical-Supply-Chain?source=Indeed_Feed) — San Diego, CA, USA
 
+## Vividion Therapeutics
+- [Scientist I/II, Toxicology](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709021/Vividion-Therapeutics-Inc/Scientist-III-Toxicology?source=Indeed_Feed) — San Diego, CA, USA
+
 ## VytlOne
 - [Pharmacy Technician - Full Time](https://careers-vytlone.icims.com/jobs/4504/pharmacy-technician---full-time/job) — Phoenix, AZ
 
 ## Watchmaker Genomics
 - [Vice President, Custom Genomic Solutions (CGS) Sales](https://www.watchmakergenomics.com/company/careers/?gh_jid=5507377008) — Remote
 
-## Wave Life Sciences USA, Inc.
-- [Senior Director, Clinical Supply](https://wavelifesciences.com/jobs?gh_jid=4526059009) — Lexington, MA
-- [Senior Manager, Oligonucleotide Synthesis & Chemistry](https://wavelifesciences.com/jobs?gh_jid=4525939009) — Lexington, MA
+## Xseer Pharmaceuticals
+- [Clinical Sales Representative – Sterile Injectables](https://www.indeed.com/viewjob?jk=aeabac0452364f94) — Los Angeles, CA, USA
 
-## Xaira Therapeutics
-- [Talent Architecture Discovery Partner Lead (Contract)](https://job-boards.greenhouse.io/xairatherapeutics/jobs/5313744007) — South San Francisco, California, United States
-
-## Xeris Pharmaceuticals, Inc.
-- [Senior Data & AI Operations Engineer](https://xerispharma.wd503.myworkdayjobs.com/en-US/xerispharmaceuticalscareers/job/Chicago-IL/Senior-Data---AI-Operations-Engineer_JR1213) — Chicago, IL
+## Zymo Research
+- [Account Manager – Life Sciences PA, NJ, MD & DC](https://www.zymoresearch.com/pages/career-socal-territory-sales-representative) — Remote, USA
+- [Associate Commercialization Manager](https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/117113-associate-commercialization-manager?source=indeed) — Tustin, CA, USA
+- [Chemical Engineer, Fermentation and Protein Manufacturing (Contract)](https://www.zymoresearch.com/pages/career-chemical-engineer-fermentation-and-protein-manufacturing-contract) — Irvine, CA, USA
+- [Director, Product Commercialization](https://www.zymoresearch.com/pages/career-director-product-commercialization) — Tustin, CA, USA
+- [Graphic Designer (Contract)](https://www.zymoresearch.com/pages/career-graphic-designer-contract-2) — Tustin, CA, USA
+- [Post-Doctoral Research Scientist – Molecular Assay Development and Epigenetics](https://www.zymoresearch.com/pages/career-post-doctoral-research-scientist-molecular-assay-development-and-epigenetics) — Irvine, CA, USA
+- [Research Technician - Epigenetics / NGS](https://app.trinethire.com/companies/22866-zymo-research-corporation/jobs/127335-research-technician-epigenetics-ngs?source=indeed) — Tustin, CA, USA
+- [Research Technician – Environmental Microbiomics](https://www.zymoresearch.com/pages/career-research-technician-environmental-microbiomics) — Irvine, CA, USA
+- [Scientific Collaboration Manager (Business Development)](https://www.zymoresearch.com/pages/careers-scientific-collaboration-manager) — CA, USA
 
 Search every open job: https://myjobspotter.com/
