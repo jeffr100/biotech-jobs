@@ -1,6 +1,560 @@
 [
 {
 "date": "2026-12-13",
+"added": 80,
+"removed": 29,
+"added_jobs": [
+{
+"company": "ALS",
+"title": "Business Development Manager",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Cincinnati-Ohio-United-States-of-America/Business-Development-Manager_R11483"
+},
+{
+"company": "ALS",
+"title": "Analyst 1 - Laboratory analyst",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Aurora-Nebraska-United-States-of-America/Analyst-1---Laboratory-analyst_R7122-1"
+},
+{
+"company": "ALS",
+"title": "Courier",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Kelso-Washington-United-States-of-America/Courier_R11384"
+},
+{
+"company": "ALS",
+"title": "Core Services Technician",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Reno-Nevada-United-States-of-America/Core-Services-Technician_R11394"
+},
+{
+"company": "ALS",
+"title": "Shipping and Receiving",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Twin-Falls-Idaho-United-States-of-America/Shipping-and-Receiving_R11415-2"
+},
+{
+"company": "ALS",
+"title": "Field Services Technician",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Middletown-Pennsylvania-United-States-of-America/Field-Services-Technician_R10083-1"
+},
+{
+"company": "ALS",
+"title": "Clinical Research Recruiter",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Phoenix-Arizona-United-States-of-America/Clinical-Research-Recruiter_R11264-2"
+},
+{
+"company": "ALS",
+"title": "Laboratory Branch Manager",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/North-Las-Vegas-Nevada-United-States-of-America/Branch-Manager_R7655-1"
+},
+{
+"company": "ALS",
+"title": "General Labourer - Sample Preparation Technician",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Reno-Nevada-United-States-of-America/General-Labourer---Sample-Preparation-Technician_R11387"
+},
+{
+"company": "ALS",
+"title": "General Labourer -Fire Assay technician",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Reno-Nevada-United-States-of-America/General-Labourer--Fire-Assay-technician_R11388"
+},
+{
+"company": "ALS",
+"title": "Analytical- Laboratory Assistant",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Reno-Nevada-United-States-of-America/Analytical--Laboratory-Assistant_R11392"
+},
+{
+"company": "ALS",
+"title": "General Labourer - Warehouse",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Reno-Nevada-United-States-of-America/General-Labourer---Warehouse_R11385-1"
+},
+{
+"company": "ALS",
+"title": "Courier",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Stratford-Connecticut-United-States-of-America/Courier_R11336-2"
+},
+{
+"company": "ALS",
+"title": "Laboratory Technician 1",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Middletown-Pennsylvania-United-States-of-America/Laboratory-Technician-1_R11335-2"
+},
+{
+"company": "ALS",
+"title": "Laboratory Assistant - Seasonal",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Kelso-Washington-United-States-of-America/Laboratory-Assistant---Seasonal_R10296-1"
+},
+{
+"company": "ALS",
+"title": "Laboratory Technician 1",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Salt-Lake-City-Utah-United-States-of-America/Laboratory-Technician-1_R11331"
+},
+{
+"company": "ALS",
+"title": "Technical Project Manager",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Middletown-Pennsylvania-United-States-of-America/Technical-Project-Manager_R11266"
+},
+{
+"company": "ALS",
+"title": "Project Manager 3",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Salt-Lake-City-Utah-United-States-of-America/Project-Manager-3_R11265"
+},
+{
+"company": "ALS",
+"title": "Shipping and Receiving",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Tucson-Arizona-United-States-of-America/Shipping-and-Receiving_R11201-1"
+},
+{
+"company": "ALS",
+"title": "Project Manager 2",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Salt-Lake-City-Utah-United-States-of-America/Project-Manager-2_R11053"
+},
+{
+"company": "ALS",
+"title": "Laboratory Technician 1",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Stratford-Connecticut-United-States-of-America/Laboratory-Technician-1_R10985"
+},
+{
+"company": "ALS",
+"title": "Clinical Research Coordinator",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Phoenix-Arizona-United-States-of-America/Clinical-Research-Coordinator_R9435"
+},
+{
+"company": "ALS",
+"title": "GC‑MS_MS/GC-MS Analyst",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Kelso-Washington-United-States-of-America/GC-MS-MS-GC-MS-Analyst_R11054"
+},
+{
+"company": "ALS",
+"title": "Class B Driver/Warehouse Technician",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Reno-Nevada-United-States-of-America/Class-B-Driver-Warehouse-Technition_R11025"
+},
+{
+"company": "ALS",
+"title": "Oracle Fusion Cloud Developer",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/North-Vancouver-British-Columbia-Canada/Oracle-Fusion-Cloud-Developer_R9637-1"
+},
+{
+"company": "ALS",
+"title": "Laboratory Technician 1",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Marshfield-Wisconsin-United-States-of-America/Laboratory-Technician-1_R10726-1"
+},
+{
+"company": "ALS",
+"title": "Laboratory Technician",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Valparaiso-Indiana-United-States-of-America/Laboratory-Technician_R10842"
+},
+{
+"company": "ALS",
+"title": "Field Tech/Courier",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Valparaiso-Indiana-United-States-of-America/Field-Tech-Courier_R10844"
+},
+{
+"company": "ALS",
+"title": "Sample Preparation Technician",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Twin-Falls-Idaho-United-States-of-America/Sample-Preparation-Technician_R10794"
+},
+{
+"company": "ALS",
+"title": "Work Order Entry",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Reno-Nevada-United-States-of-America/Work-Order-Entry_R10563"
+},
+{
+"company": "ALS",
+"title": "Professional Scientist",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Salt-Lake-City-Utah-United-States-of-America/Professional-Scientist_R10463"
+},
+{
+"company": "ALS",
+"title": "Operations Manager",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Middletown-Pennsylvania-United-States-of-America/Operations-Manager_R10413"
+},
+{
+"company": "ALS",
+"title": "Marketing Coordinator – Beauty & Personal Care, North America",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Irving-Texas-United-States-of-America/Marketing-Coordinator---Beauty---Personal-Care--North-America_R10210"
+},
+{
+"company": "ALS",
+"title": "Data Entry Clerk 2",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Kansas-City-Kansas-United-States-of-America/Data-Entry-Clerk-2_R9282"
+},
+{
+"company": "ALS",
+"title": "Wet Chemistry Technician",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Middletown-Pennsylvania-United-States-of-America/Wet-Chemistry-Technician_R9984"
+},
+{
+"company": "ALS",
+"title": "Sample Preparation Technician",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Tucson-Arizona-United-States-of-America/Sample-Preparation-Technician_R10153-2"
+},
+{
+"company": "ALS",
+"title": "Login Technician",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Toms-River-New-Jersey-United-States-of-America/Login-Technician_R10122-2"
+},
+{
+"company": "ALS",
+"title": "Analyst 1",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Leipsic-Ohio-United-States-of-America/Analyst-1_R9862"
+},
+{
+"company": "ALS",
+"title": "Laboratory Technician 1",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Kansas-City-Kansas-United-States-of-America/Laboratory-Technician-1_R9854"
+},
+{
+"company": "ALS",
+"title": "HSE Manager",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Reno-Nevada-United-States-of-America/HSE-Manager_R9398"
+},
+{
+"company": "ALS",
+"title": "QA Manager",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Houston-Texas-United-States-of-America/QA-Manager_R9246"
+},
+{
+"company": "ALS",
+"title": "Organics Analyst",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Middletown-Pennsylvania-United-States-of-America/Organics-Analyst_R4247"
+},
+{
+"company": "ALS",
+"title": "Metals Analyst",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Middletown-Pennsylvania-United-States-of-America/Metals-Analyst_R4236"
+},
+{
+"company": "ALS",
+"title": "Wet Chemistry Analyst",
+"url": "https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Middletown-Pennsylvania-United-States-of-America/Wet-Chemistry-Analyst_R4250"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Technician, Laboratory Operations",
+"url": "https://directsource.magnitglobal.com/us/boehringer-ingelheim/jobs/125988-technician-laboratory-operations-athens-georgia?utm_source=Indeed&utm_medium=XML_Feed&"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Project Manager III",
+"url": "https://directsource.magnitglobal.com/us/boehringer-ingelheim/jobs/125477-project-manager-iii-fremont-california?utm_source=Indeed&utm_medium=XML_Feed&"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Principal Specialist, Mfg & Packaging",
+"url": "https://jobs.boehringer-ingelheim.com/job-invite/40395/?locale=en_US"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "CMO Quality Manager",
+"url": "https://jobs.boehringer-ingelheim.com/job-invite/36729/?locale=en_US"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Scientist II Bioanalysis",
+"url": "https://directsource.magnitglobal.com/us/boehringer-ingelheim/jobs/126275-scientist-ii-bioanalysis-fulton-missouri?utm_source=Indeed&utm_medium=XML_Feed&"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Administrative Assistant",
+"url": "https://jobs.boehringer-ingelheim.com/job-invite/39863/?locale=en_US"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Director, Direct Sourcing",
+"url": "https://jobs.boehringer-ingelheim.com/job-invite/40296/?locale=en_US"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Manufacturing Associate, Downstream, Day Shift, Fremont CA",
+"url": "https://jobs.boehringer-ingelheim.com/job-invite/40399/?locale=en_US"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Team Leader, Cells and Media 8am-5pm",
+"url": "https://jobs.boehringer-ingelheim.com/job-invite/38228/?locale=en_US"
+},
+{
+"company": "Candel Therapeutics",
+"title": "Lead Clinical Research Associate",
+"url": "https://candeltherapeutics.applytojob.com/apply/rlUvygV8Zk/Lead-Clinical-Research-Associate?source=INDE&~"
+},
+{
+"company": "Cardurion Pharmaceuticals",
+"title": "Executive Assistant",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4720298/Cardurion-Pharmaceuticals-Inc/Executive-Assistant?source=Indeed_Feed"
+},
+{
+"company": "Catalyst Pharmaceuticals",
+"title": "Promotional Review Operations Coordinator",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4720853/Catalyst-Pharmaceuticals-Inc/Promotional-Review-Operations-Coordinator?source=Indeed_Feed"
+},
+{
+"company": "Domestic And General",
+"title": "Analytics Manager - Strategic Analytics",
+"url": "https://domesticandgeneral.wd3.myworkdayjobs.com/en-US/degcareers/job/Norwalk-US/Analytics-Manager---Strategic-Analytics_JR102059"
+},
+{
+"company": "Eli Lilly",
+"title": "DevOps Cloud Identity Engineer (R4-R5)",
+"url": "https://careers.lilly.com/us/en/job/R-116895/DevOps-Cloud-Identity-Engineer-R4-R5"
+},
+{
+"company": "Eli Lilly",
+"title": "Data Engineer (R2–R4)",
+"url": "https://careers.lilly.com/us/en/job/R-116896/Data-Engineer-R2-R4"
+},
+{
+"company": "ICF",
+"title": "Senior Data Scientist",
+"url": "https://careers.icf.com/us/en/job/R2603862/Senior-Data-Scientist-Aquatic-Science-and-Fisheries"
+},
+{
+"company": "ICF",
+"title": "Facilities Operations Specialist",
+"url": "https://careers.icf.com/us/en/job/R2603834/Facilities-Operations-Specialist"
+},
+{
+"company": "ICF",
+"title": "Senior Data Engineer (Clearance Required) - Remote US",
+"url": "https://careers.icf.com/us/en/job/R2603746/Senior-Data-Engineer-Clearance-Required-Remote-US"
+},
+{
+"company": "ICF",
+"title": "Salesforce Developer- Remote",
+"url": "https://careers.icf.com/us/en/job/R2603890/Salesforce-Developer-Remote"
+},
+{
+"company": "ICF",
+"title": "Associate Director, Energy Consulting",
+"url": "https://careers.icf.com/us/en/job/R2602391/Associate-Director-Energy-Consulting"
+},
+{
+"company": "ICF",
+"title": "Senior Data Scientist",
+"url": "https://careers.icf.com/us/en/job/R2603971/Senior-Data-Scientist"
+},
+{
+"company": "ICF",
+"title": "Senior Biologist - Regulatory Permitting",
+"url": "https://careers.icf.com/us/en/job/R2603482/Senior-Biologist-Regulatory-Permitting"
+},
+{
+"company": "ICF",
+"title": "Junior Instructional Designer - Onsite Required",
+"url": "https://careers.icf.com/us/en/job/R2603833/Junior-Instructional-Designer-Onsite-Required"
+},
+{
+"company": "Pierre Fabre",
+"title": "Supply Chain Analyst - Pierre Fabre Pharmaceuticals",
+"url": "https://pierrefabre.wd3.myworkdayjobs.com/en-US/external_career_site/job/USA---Remote-100/Supply-Chain-Analyst---Pierre-Fabre-Pharmaceuticals_JR115094"
+},
+{
+"company": "Pierre Fabre",
+"title": "Director of Marketing - Pierre Fabre Pharmaceuticals USA",
+"url": "https://pierrefabre.wd3.myworkdayjobs.com/en-US/external_career_site/job/USA---Secaucus/Marketing-Director_JR114874"
+},
+{
+"company": "Pierre Fabre",
+"title": "Head of Commercial Excellence",
+"url": "https://pierrefabre.wd3.myworkdayjobs.com/en-US/external_career_site/job/USA---Secaucus/Head-of-Commercial-Excellence_JR115020"
+},
+{
+"company": "Pierre Fabre",
+"title": "Insights Manager / Senior Manager",
+"url": "https://pierrefabre.wd3.myworkdayjobs.com/en-US/external_career_site/job/USA---Secaucus/Insights-Manager---Senior-Manager_JR115022"
+},
+{
+"company": "Pierre Fabre",
+"title": "National Accounts Manager – Target & Specialty Beauty Accounts",
+"url": "https://pierrefabre.wd3.myworkdayjobs.com/en-US/external_career_site/job/USA---Networks/National-Accounts-Manager---Target---Specialty-Beauty-Accounts_JR115019"
+},
+{
+"company": "Pierre Fabre",
+"title": "Quality Associate - (Temporary)",
+"url": "https://pierrefabre.wd3.myworkdayjobs.com/en-US/external_career_site/job/USA---Secaucus/Quality-Associate----Temporary-_JR114769-1"
+},
+{
+"company": "Pierre Fabre",
+"title": "National Access Director - East",
+"url": "https://pierrefabre.wd3.myworkdayjobs.com/en-US/external_career_site/job/USA---Remote-100/National-Access-Director---East_JR114550"
+},
+{
+"company": "Pierre Fabre",
+"title": "National Access Director - West",
+"url": "https://pierrefabre.wd3.myworkdayjobs.com/en-US/external_career_site/job/USA---Remote-100/National-Access-Director---West_JR114549"
+},
+{
+"company": "Pierre Fabre",
+"title": "Dermatology Sales Representative - Los Angeles",
+"url": "https://pierrefabre.wd3.myworkdayjobs.com/en-US/external_career_site/job/USA---Networks/Dermatology-Sales-Representative---Los-Angeles_JR114048"
+},
+{
+"company": "Pierre Fabre",
+"title": "Cellular Therapy Account Director (CTAD) - Northeast (NY, MA, CT, NH, ME, RI, VT)",
+"url": "https://pierrefabre.wd3.myworkdayjobs.com/en-US/external_career_site/job/USA---Remote-100/Cellular-Therapy-Account-Director--CTAD----Northeast--NY--MA--CT--NH--ME--RI--VT-_JR113851"
+},
+{
+"company": "Pierre Fabre",
+"title": "Director/Sr. Director Business Intelligence and Analytics",
+"url": "https://pierrefabre.wd3.myworkdayjobs.com/en-US/external_career_site/job/USA---Secaucus/Director-Sr-Director-Business-Intelligence-and-Analytics_JR113792"
+},
+{
+"company": "Pierre Fabre",
+"title": "Dermatology Sales Representative - New York City South (Lower Manhattan)",
+"url": "https://pierrefabre.wd3.myworkdayjobs.com/en-US/external_career_site/job/USA---Networks/Dermatology-Sales-Representative---New-York-City-South--Lower-Manhattan-_JR112796"
+},
+{
+"company": "Rentschler Biopharma",
+"title": "Scientist, Upstream Process Development",
+"url": "https://rentschler.wd3.myworkdayjobs.com/en-US/rentschler_career/job/Milford-MA-United-States/Scientist--Upstream-Process-Development_JR2959-1"
+}
+],
+"removed_jobs": [
+{
+"company": "Boehringer Ingelheim",
+"title": "Senior/Master QC Associate, QC Lab General, Fremont CA",
+"url": "https://jobs.boehringer-ingelheim.com/job-invite/40233/?locale=en_US"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Union Central Services Non EU Operator LG3 Mon-Fri 2:30pm-11:00pm 2nd shift",
+"url": "https://jobs.boehringer-ingelheim.com/job-invite/39957/?locale=en_US"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Scientist I, Drug Metabolism and Pharmacokinetics",
+"url": "https://jobs.boehringer-ingelheim.com/job-invite/39136/?locale=en_US"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Technician II, Filling Athens 2-2-3 shift structure. 545p to 615a.",
+"url": "https://jobs.boehringer-ingelheim.com/job-invite/38933/?locale=en_US"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Clinical Trial Budget Manager",
+"url": "https://directsource.magnitglobal.com/us/boehringer-ingelheim/jobs/123520-clinical-trial-budget-manager-connecticut?utm_source=Indeed&utm_medium=XML_Feed&"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Histotechnician",
+"url": "https://directsource.magnitglobal.com/us/boehringer-ingelheim/jobs/123587-histotechnician-ridgefield-connecticut?utm_source=Indeed&utm_medium=XML_Feed&"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Admin Assistant",
+"url": "https://directsource.magnitglobal.com/us/boehringer-ingelheim/jobs/121706-admin-assistant-ridgefield-connecticut?utm_source=Indeed&utm_medium=XML_Feed&"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Associate Technician, Biological Production",
+"url": "https://jobs.boehringer-ingelheim.com/job-invite/38510/?locale=en_US"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Associate Technician, Maintenance 3rd shift M-F 12:00am-8:30am",
+"url": "https://jobs.boehringer-ingelheim.com/job-invite/37852/?locale=en_US"
+},
+{
+"company": "Boehringer Ingelheim",
+"title": "Drug Metabolism and Pharmacokinetics - Co-op",
+"url": "https://jobs.boehringer-ingelheim.com/job-invite/37557/?locale=en_US"
+},
+{
+"company": "Candel Therapeutics",
+"title": "Clinical Scientist, Associate Director",
+"url": "https://candeltherapeutics.applytojob.com/apply/VKtvcjNCzJ/Clinical-Scientist-Associate-Director?source=INDE&~"
+},
+{
+"company": "Catalyst Pharmaceuticals",
+"title": "Associate Director, Medical Affairs Strategic Operations",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709949/Catalyst-Pharmaceuticals-Inc/Associate-Director-Medical-Affairs-Strategic-Operations?source=Indeed_Feed"
+},
+{
+"company": "Catalyst Pharmaceuticals",
+"title": "Director, Brand Analytics - Agamree",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713168/Catalyst-Pharmaceuticals-Inc/Director-Brand-Analytics-Agamree?source=Indeed_Feed"
+},
+{
+"company": "Catalyst Pharmaceuticals",
+"title": "Director, Market Research & Competitive Intelligence",
+"url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4713126/Catalyst-Pharmaceuticals-Inc/Director-Market-Research-Competitive-Intelligence?source=Indeed_Feed"
+},
+{
+"company": "Eli Lilly",
+"title": "Senior Director, Regulatory CMC (remote)",
+"url": "https://careers.lilly.com/us/en/job/R-112252/Senior-Director-Regulatory-CMC-Early-Development-remote"
+},
+{
+"company": "Eli Lilly",
+"title": "Principal Associate - HSE",
+"url": "https://careers.lilly.com/us/en/job/R-109815/Principal-Associate-HSE"
+},
+{
+"company": "Eli Lilly",
+"title": "Principal/Sr. Principal Engineer, Automation Engineering, Controls System Hardware - Lilly Medicine Foundry",
+"url": "https://careers.lilly.com/us/en/job/R-117043/Principal-Sr-Principal-Engineer-Automation-Engineering-Controls-System-Hardware-Lilly-Medicine-Foundry"
+},
+{
+"company": "Eli Lilly",
+"title": "Data Engineer (P3)",
+"url": "https://careers.lilly.com/us/en/job/R-116907/Data-Engineer-P3"
+},
+{
+"company": "ICF",
+"title": "",
+"url": "https://careers.icf.com/us/en/job/R2603402/Data-Governance-Lead"
+},
+{
+"company": "ICF",
+"title": "",
+"url": "https://careers.icf.com/us/en/job/R2603661/Manager-Gas-Markets"
+},
+{
+"company": "ICF",
+"title": "",
+"url": "https://careers.icf.com/us/en/job/R2603774/Senior-Integrated-Producer"
+},
+{
+"company": "ICF",
+"title": "",
+"url": "https://careers.icf.com/us/en/job/R2603745/Test-Engineer-Clearance-Required-Remote-US"
+},
+{
+"company": "ICF",
+"title": "",
+"url": "https://careers.icf.com/us/en/job/R2601058/Project-Manager-Clearance-Required"
+},
+{
+"company": "ICF",
+"title": "Energy and Technology Engineer",
+"url": "https://careers.icf.com/us/en/job/R2603672/Energy-and-Technology-Engineer"
+},
+{
+"company": "ICF",
+"title": "Grants Management Financial Specialist - AI/AN Victim Services Program (REMOTE ROLE)",
+"url": "https://careers.icf.com/us/en/job/R2603931/Grants-Management-Financial-Specialist-AI-AN-Victim-Services-Program-REMOTE-ROLE"
+},
+{
+"company": "ICF",
+"title": "ON-CALL Medical SME",
+"url": "https://careers.icf.com/us/en/job/R2603813/ON-CALL-Medical-SME"
+},
+{
+"company": "ICF",
+"title": "",
+"url": "https://careers.icf.com/us/en/job/R2601400/Marketing-Research-Manager-Top-Secret-cleared"
+},
+{
+"company": "ICF",
+"title": "",
+"url": "https://careers.icf.com/us/en/job/R2603379/Senior-Solicitation-Specialist"
+},
+{
+"company": "ICF",
+"title": "Manager, Energy Strategy & Programs",
+"url": "https://careers.icf.com/us/en/job/R2604051/Manager-Energy-Strategy-Programs"
+}
+]
+},
+{
+"date": "2026-12-13",
 "added": 1235,
 "removed": 660,
 "added_jobs": [
