@@ -36,7 +36,7 @@ jobs:
       - uses: actions/checkout@v5
         with: { sparse-checkout: data/jobs.json, sparse-checkout-cone-mode: false }
       - id: check
-        env: { TZ: America/New_York }
+        env: { TZ: America/New_York, GH_TOKEN: "${{ github.token }}" }
         run: |
           today=$(date +%Y-%m-%d); hour=$(date +%-H)
           last=$(python3 -c "import json;print(json.load(open('data/jobs.json')).get('generated',''))" 2>/dev/null || true)
@@ -44,6 +44,14 @@ jobs:
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.daily }}" = "true" ]; then
             if [ "$hour" -lt 6 ]; then go=false; echo "It's $(date +%H:%M) in New York: waiting for the 6:00 run."; fi
             if [ "$last" = "$today" ]; then go=false; echo "Already crawled today ($today)."; fi
+            # a crawl started earlier today may still be running (it saves only at its end): the crawl job
+            # marks branch crawl-started with the date when it begins, so a second one isn't queued behind it
+            if [ "$go" = true ]; then
+              when=$(gh api "repos/${{ github.repository }}/branches/crawl-started" --jq .commit.commit.committer.date 2>/dev/null || true)
+              if [ -n "$when" ] && [ "$(date -d "$when" +%Y-%m-%d)" = "$today" ] && [ $(( $(date +%s) - $(date -d "$when" +%s) )) -lt 18000 ]; then
+                go=false; echo "Today's crawl started at $(date -d "$when" +%H:%M) and is still within its 5 hours."
+              fi
+            fi
           fi
           echo "go=$go" >> "$GITHUB_OUTPUT"
 
@@ -114,6 +122,12 @@ jobs:
           if git fetch -q --depth 1 origin desc-data 2>/dev/null; then
             git show origin/desc-data:desc.json.gz > data/desc.json.gz && echo "descriptions: $(du -h data/desc.json.gz | cut -f1)"
           fi
+      - name: Mark today's crawl as started
+        if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
+        env: { TZ: America/New_York }
+        run: |
+          c=$(git -c user.name=jobs-crawler -c user.email=jobs-crawler@users.noreply.github.com commit-tree "$(git rev-parse HEAD^{tree})" -m "$(date +%Y-%m-%d)")
+          git push -q -f origin "$c:refs/heads/crawl-started" || true
       - name: Crawl job boards (US jobs only)
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
         run: |
