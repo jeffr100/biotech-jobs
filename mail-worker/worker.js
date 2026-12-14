@@ -92,6 +92,9 @@ async function subsite(request, url, folder, ownData) {
     return new Response(`User-agent: *\nAllow: /\nSitemap: https://${url.hostname}/sitemap.xml\n`,
                         { headers: { "Content-Type": "text/plain" } });
   }
+  // job, company and "find" pages live on the main site: send search engines and visitors there, so
+  // Google sees one address per page instead of a copy on each subdomain
+  if (/^\/(jobs|companies|find)\//.test(path)) return Response.redirect("https://myjobspotter.com" + path + url.search, 301);
   if (path === "/" || path === "/index.html") path = `/${folder}/`;
   else if (path === "/sitemap.xml") path = `/${folder}/sitemap.xml`;
   else if (ownData && /^\/data\/[A-Za-z_-]+\.json\.gz$/.test(path)) path = `/${folder}${path}`;
