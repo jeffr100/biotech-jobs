@@ -1,6 +1,525 @@
 [
 {
 "date": "2026-12-14",
+"added": 37,
+"removed": 65,
+"added_jobs": [
+{
+"company": "Alcami Corporation",
+"title": "Sr. Scientist II - Analytical Testing",
+"url": "https://careers-alcami.icims.com/jobs/2698/sr.-scientist-ii---analytical-testing/job"
+},
+{
+"company": "American Society of Clinical Oncology",
+"title": "Director, Social Media Strategy",
+"url": "https://asco.wd5.myworkdayjobs.com/en-US/ASCO/job/Alexandria-VA/Director--Social-Media-Strategy_R1130-2"
+},
+{
+"company": "American Society of Clinical Oncology",
+"title": "Education Programs Coordinator",
+"url": "https://asco.wd5.myworkdayjobs.com/en-US/ASCO/job/Alexandria-VA/Education-Programs-Coordinator_R1129-1"
+},
+{
+"company": "Cancer & Hematology Centers of West Michigan (CHCWM)",
+"title": "Medical Office Assistant",
+"url": "https://oneoncology.wd1.myworkdayjobs.com/en-US/chc/job/Holland-MI/Scheduling-Coordinator_R-0000023463"
+},
+{
+"company": "Celldex Therapeutics",
+"title": "Senior Data Scientist, Commercial - Hampton, NJ",
+"url": "https://careers-celldex.icims.com/jobs/2085/senior-data-scientist%2c-commercial---hampton%2c-njk/job"
+},
+{
+"company": "Domestic And General",
+"title": "Customer service agent (m/w/d)",
+"url": "https://domesticandgeneral.wd3.myworkdayjobs.com/en-US/degcareers/job/Wiesbaden-DE/Customer-service-agent_JR102379"
+},
+{
+"company": "EnquBio",
+"title": "Scientist I/II, Discovery Biology",
+"url": "https://www.indeed.com/viewjob?jk=131dc9ace3aa06d2"
+},
+{
+"company": "Ergomed",
+"title": "Senior Clinical Research Associate (Pediatrics experience required)",
+"url": "https://jobs.smartrecruiters.com/Ergomed/744000166934813"
+},
+{
+"company": "Ergomed",
+"title": "Senior Clinical Research Associate (Pediatrics experience required)",
+"url": "https://jobs.smartrecruiters.com/Ergomed/744000166934525"
+},
+{
+"company": "Ergomed",
+"title": "Senior Clinical Research Associate (Pediatrics experience required)",
+"url": "https://jobs.smartrecruiters.com/Ergomed/744000166934949"
+},
+{
+"company": "Ergomed",
+"title": "Senior Clinical Research Associate (Pediatrics experience required)",
+"url": "https://jobs.smartrecruiters.com/Ergomed/744000166934829"
+},
+{
+"company": "Ergomed",
+"title": "Senior Clinical Research Associate (Pediatrics experience required)",
+"url": "https://jobs.smartrecruiters.com/Ergomed/744000166934623"
+},
+{
+"company": "Esperion Therapeutics",
+"title": "Territory Manager, Sales",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8d0943e5-972d-4b22-826e-1c2985a87c02&ccId=19000101_000001&jobId=568677&source=IN&lang=en_US"
+},
+{
+"company": "Ferring Pharmaceuticals",
+"title": "Field Reimbursement Manager, Uro-Oncology - Mid Atlantic",
+"url": "https://ferring.wd3.myworkdayjobs.com/en-US/Ferring/job/Parsippany-New-Jersey-United-States/Field-Reimbursement-Manager--Uro-Oncology---Mid-Atlantic_R0038955"
+},
+{
+"company": "Ferring Pharmaceuticals",
+"title": "Sales Representative, Orthopaedics - Peoria, IL",
+"url": "https://ferring.wd3.myworkdayjobs.com/en-US/Ferring/job/Peoria-Illinois-United-States/Sales-Representative--Orthopaedics---Peoria--IL_R0038631"
+},
+{
+"company": "Ferring Pharmaceuticals",
+"title": "Director, Marketing - EUFLEXXA",
+"url": "https://ferring.wd3.myworkdayjobs.com/en-US/Ferring/job/Parsippany-New-Jersey-United-States/Director--Marketing---EUFLEXXA_R0038602"
+},
+{
+"company": "Ferring Pharmaceuticals",
+"title": "Sales Representative, Orthopedics - Manhattan, NY",
+"url": "https://ferring.wd3.myworkdayjobs.com/en-US/Ferring/job/New-York-New-York-United-States/Sales-Representative--Orthopedics---Manhattan--NY_R0038658-1"
+},
+{
+"company": "Ferring Pharmaceuticals",
+"title": "Senior Environmental, Health and Safety Site Lead",
+"url": "https://ferring.wd3.myworkdayjobs.com/en-US/Ferring/job/Minneapolis-Minnesota-United-States/Senior-Environmental--Health-and-Safety-Site-Lead_R0038597"
+},
+{
+"company": "General Medicine",
+"title": "Software Engineer, Infrastructure (Boston)",
+"url": "https://jobs.ashbyhq.com/general-medicine/c40a13f5-1585-41f0-a7d4-957d7c3ceab2"
+},
+{
+"company": "General Medicine",
+"title": "Security Engineer (SF)",
+"url": "https://jobs.ashbyhq.com/general-medicine/a860a66f-54f8-451e-97c2-3c3643e4f8fa"
+},
+{
+"company": "General Medicine",
+"title": "Software Engineer, Infrastructure (SF)",
+"url": "https://jobs.ashbyhq.com/general-medicine/fd910db8-211a-4a6e-8d32-075b2298538a"
+},
+{
+"company": "General Medicine",
+"title": "Security Engineer (Boston)",
+"url": "https://jobs.ashbyhq.com/general-medicine/95ce1d2f-d318-46fd-96df-31511c59ba9a"
+},
+{
+"company": "IDEXX",
+"title": "Veterinary Laboratory Technician",
+"url": "https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Sandston-VA/Veterinary-Laboratory-Technician_J-055898"
+},
+{
+"company": "IDEXX",
+"title": "Laboratory Technician",
+"url": "https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Glen-Burnie-MD/Laboratory-Specimen-Processor_J-055001"
+},
+{
+"company": "IDEXX",
+"title": "Laboratory Technician, 3rd shift",
+"url": "https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Portland-OR/Laboratory-Technician--3rd-shift_J-055504"
+},
+{
+"company": "IDEXX",
+"title": "Laboratory Lead",
+"url": "https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Altamonte-Springs-FL/Laboratory-Lead_J-056122"
+},
+{
+"company": "Intertek Pharmaceutical Services",
+"title": "Department Manager - Construction Materials Testing",
+"url": "https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16494"
+},
+{
+"company": "Intertek Pharmaceutical Services",
+"title": "Construction Materials Testing Field Technician - I",
+"url": "https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16495"
+},
+{
+"company": "Intertek Pharmaceutical Services",
+"title": "Laboratory Manager- Construction Material Testing",
+"url": "https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16499"
+},
+{
+"company": "Memorial Health",
+"title": "PT Security Officers - WEEKENDS/VARIOUS SHIFTS AND LOCATIONS - $16.53 - $18.00/hr.",
+"url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/177990"
+},
+{
+"company": "Memorial Health",
+"title": "FT Security Officer - LOCKPORT, NY - 4:00 P.M. TO MIDNIGHT - $17.75/HR.",
+"url": "https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178237"
+},
+{
+"company": "Quest Diagnostics",
+"title": "Medical Laboratory Scientist II  Generalist",
+"url": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76329"
+},
+{
+"company": "Sobi",
+"title": "Associate Director, HCP Marketing",
+"url": "https://jobs.smartrecruiters.com/Sobi/744000166945179"
+},
+{
+"company": "Sysmex",
+"title": "Specialist I, Interface Support",
+"url": "https://careers-sysmex.icims.com/jobs/5241/specialist-i%2c-interface-support/job"
+},
+{
+"company": "Valeris",
+"title": "Care Coordinator- Bilingual desired",
+"url": "https://valeris.wd108.myworkdayjobs.com/en-US/valeris/job/Remote-North-Carolina/Care-Coordinator--Bilingual-desired_JR1242"
+},
+{
+"company": "Werfen",
+"title": "Change Systems Analyst/Supervisor",
+"url": "https://careers-werfen.icims.com/jobs/11002/change-systems-analyst-supervisor/job"
+},
+{
+"company": "Zealand Pharma",
+"title": "Launch Excellence Director",
+"url": "https://zealandpharma.wd3.myworkdayjobs.com/en-US/externalcareer/job/Remote-US/Launch-Excellence-Director_JR472"
+}
+],
+"removed_jobs": [
+{
+"company": "AbbVie",
+"title": "",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016829186"
+},
+{
+"company": "Alcami Corporation",
+"title": "Process Engineer - Packaging",
+"url": "https://careers-alcami.icims.com/jobs/2354/process-engineer---packaging/job"
+},
+{
+"company": "Antech Diagnostics",
+"title": "",
+"url": "https://mvh.wd115.myworkdayjobs.com/en-US/antechcareers/job/Remote---WA/Equipment-Account-Manager--Pacific-Northwest-_R-256945"
+},
+{
+"company": "Antech Diagnostics",
+"title": "",
+"url": "https://mvh.wd115.myworkdayjobs.com/en-US/antechcareers/job/Remote---CA/Clinical-Pathologist--North-America-Remote-_R-247645"
+},
+{
+"company": "Biognosys",
+"title": "Zollbeauftragte/r (m/f/d)",
+"url": "https://germancareers-bruker.icims.com/jobs/20162/zollbeauftragte-r-%28m-f-d%29/job"
+},
+{
+"company": "Bruker",
+"title": "Zollbeauftragte/r (m/f/d)",
+"url": "https://germancareers-bruker.icims.com/jobs/20162/zollbeauftragte-r-%28m-f-d%29/job"
+},
+{
+"company": "Compass Pathways",
+"title": "",
+"url": "https://job-boards.eu.greenhouse.io/compasspathways/jobs/4948918101"
+},
+{
+"company": "Definium Therapeutics US",
+"title": "",
+"url": "https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6251391004"
+},
+{
+"company": "Eli Lilly",
+"title": "Senior Director, Regulatory CMC (remote)",
+"url": "https://careers.lilly.com/us/en/job/R-112252/Senior-Director-Regulatory-CMC-Early-Development-remote"
+},
+{
+"company": "Eli Lilly",
+"title": "Principal Associate - HSE",
+"url": "https://careers.lilly.com/us/en/job/R-109815/Principal-Associate-HSE"
+},
+{
+"company": "Eli Lilly",
+"title": "CSV Lead",
+"url": "https://careers.lilly.com/us/en/job/R-116883/CSV-Lead"
+},
+{
+"company": "Emergent BioSolutions",
+"title": "Head of IT Infrastructure & Operations, Sr. Director (remote)",
+"url": "https://careers.emergentbiosolutions.com/job/Gaithersburg-Head-of-IT-Infrastructure-&-Operations%2C-Sr_-Director-%28remote%29-MD-20879/1449579200/"
+},
+{
+"company": "Emergent BioSolutions",
+"title": "Sr BioProcess Associate",
+"url": "https://careers.emergentbiosolutions.com/job/Canton-Sr-BioProcess-Associate-MA-02021/1439780300/"
+},
+{
+"company": "EnquBio",
+"title": "Associate Director, Operations",
+"url": "https://www.indeed.com/viewjob?jk=e54f1add0a120b99"
+},
+{
+"company": "Ergomed",
+"title": "Senior Clinical Research Associate (Pediatrics experience required)",
+"url": "https://jobs.smartrecruiters.com/Ergomed/744000165091279"
+},
+{
+"company": "Ergomed",
+"title": "Senior Clinical Research Associate (Pediatrics experience required)",
+"url": "https://jobs.smartrecruiters.com/Ergomed/744000165091119"
+},
+{
+"company": "Ergomed",
+"title": "Senior Clinical Research Associate (Pediatrics experience required)",
+"url": "https://jobs.smartrecruiters.com/Ergomed/744000165090908"
+},
+{
+"company": "Ergomed",
+"title": "Senior Clinical Research Associate (Pediatrics experience required)",
+"url": "https://jobs.smartrecruiters.com/Ergomed/744000165090491"
+},
+{
+"company": "Esperion Therapeutics",
+"title": "IT Help Desk Analyst",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8d0943e5-972d-4b22-826e-1c2985a87c02&ccId=19000101_000001&jobId=579259&source=IN&lang=en_US"
+},
+{
+"company": "Esperion Therapeutics",
+"title": "Senior IT Help Desk Analyst",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8d0943e5-972d-4b22-826e-1c2985a87c02&ccId=19000101_000001&jobId=579258&source=IN&lang=en_US"
+},
+{
+"company": "Esperion Therapeutics",
+"title": "Territory Manager, Sales",
+"url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8d0943e5-972d-4b22-826e-1c2985a87c02&ccId=19000101_000001&jobId=578772&source=IN&lang=en_US"
+},
+{
+"company": "Eurofins BioPharma Product Testing",
+"title": "Upstream Process Development Engineer (Entry Level)",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000166001759"
+},
+{
+"company": "Eurofins BioPharma Product Testing",
+"title": "Bioanalytical Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165786189"
+},
+{
+"company": "Eurofins BioPharma Product Testing",
+"title": "Analytical Separations Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164322280"
+},
+{
+"company": "Eurofins BioPharma Product Testing",
+"title": "ELISA Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000161915339"
+},
+{
+"company": "Eurofins Clinical Diagnostics",
+"title": "Upstream Process Development Engineer (Entry Level)",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000166001759"
+},
+{
+"company": "Eurofins Clinical Diagnostics",
+"title": "Bioanalytical Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165786189"
+},
+{
+"company": "Eurofins Clinical Diagnostics",
+"title": "Analytical Separations Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164322280"
+},
+{
+"company": "Eurofins Clinical Diagnostics",
+"title": "ELISA Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000161915339"
+},
+{
+"company": "Eurofins Discovery",
+"title": "Upstream Process Development Engineer (Entry Level)",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000166001759"
+},
+{
+"company": "Eurofins Discovery",
+"title": "Bioanalytical Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165786189"
+},
+{
+"company": "Eurofins Discovery",
+"title": "Analytical Separations Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164322280"
+},
+{
+"company": "Eurofins Discovery",
+"title": "ELISA Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000161915339"
+},
+{
+"company": "Eurofins Genomics",
+"title": "Upstream Process Development Engineer (Entry Level)",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000166001759"
+},
+{
+"company": "Eurofins Genomics",
+"title": "Bioanalytical Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165786189"
+},
+{
+"company": "Eurofins Genomics",
+"title": "Analytical Separations Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164322280"
+},
+{
+"company": "Eurofins Genomics",
+"title": "ELISA Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000161915339"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Upstream Process Development Engineer (Entry Level)",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000166001759"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Bioanalytical Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165786189"
+},
+{
+"company": "Eurofins Scientific",
+"title": "Analytical Separations Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164322280"
+},
+{
+"company": "Eurofins Scientific",
+"title": "ELISA Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000161915339"
+},
+{
+"company": "Eurofins Viracor",
+"title": "Upstream Process Development Engineer (Entry Level)",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000166001759"
+},
+{
+"company": "Eurofins Viracor",
+"title": "Bioanalytical Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000165786189"
+},
+{
+"company": "Eurofins Viracor",
+"title": "Analytical Separations Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000164322280"
+},
+{
+"company": "Eurofins Viracor",
+"title": "ELISA Scientist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000161915339"
+},
+{
+"company": "Ferring Pharmaceuticals",
+"title": "Senior Mechanic, Production",
+"url": "https://ferring.wd3.myworkdayjobs.com/en-US/Ferring/job/Parsippany-New-Jersey-United-States/Senior-Mechanic--Production_R0038778"
+},
+{
+"company": "Ferring Pharmaceuticals",
+"title": "Sales Representative, Reproductive Medicine - Gulf Coast",
+"url": "https://ferring.wd3.myworkdayjobs.com/en-US/Ferring/job/New-Orleans-Louisiana-United-States/Sales-Representative--Reproductive-Medicine---Gulf-Coast_R0038536"
+},
+{
+"company": "Ferring Pharmaceuticals",
+"title": "Process Equipment Technician - 2nd Shift",
+"url": "https://ferring.wd3.myworkdayjobs.com/en-US/Ferring/job/Parsippany-New-Jersey-United-States/Process-Equipment-Technician---2nd-Shift_R0038253"
+},
+{
+"company": "IDEXX",
+"title": "Laboratory Specimen Processor – 1st Shift",
+"url": "https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Elmhurst-IL/Laboratory-Specimen-Processor---1st-Shift_J-055992"
+},
+{
+"company": "Kyowa Kirin",
+"title": "Oncology Account Manager – Houston TX",
+"url": "https://job-boards.greenhouse.io/kyowakirinusa90/jobs/8221685003"
+},
+{
+"company": "Kyowa Kirin North America",
+"title": "Oncology Account Manager – Houston TX",
+"url": "https://job-boards.greenhouse.io/kyowakirinusa90/jobs/8221685003"
+},
+{
+"company": "Noven Pharmaceuticals",
+"title": "QA Inspector - TEMP",
+"url": "https://careers-noven.icims.com/jobs/2742/qa-inspector---temp/job"
+},
+{
+"company": "OHSU Knight Cancer Institute",
+"title": "Surgical Technologist, Adult Operating Room",
+"url": "https://phlcareers-ohsu.icims.com/jobs/44650/surgical-technologist%2c-adult-operating-room/job"
+},
+{
+"company": "Pace Analytical Services",
+"title": "Manager - Customer Experience",
+"url": "https://pacelabs.wd108.myworkdayjobs.com/en-US/careers/job/Ormond-Beach-FL/Manager---Customer-Experience_JR263209"
+},
+{
+"company": "Pace Analytical Services",
+"title": "Courier",
+"url": "https://pacelabs.wd108.myworkdayjobs.com/en-US/careers/job/Beaver-WV/Courier_JR260695"
+},
+{
+"company": "Pacelabs",
+"title": "Manager - Customer Experience",
+"url": "https://pacelabs.wd108.myworkdayjobs.com/en-US/Careers/job/Ormond-Beach-FL/Manager---Customer-Experience_JR263209"
+},
+{
+"company": "Precision for Medicine",
+"title": "",
+"url": "https://job-boards.greenhouse.io/pfm/jobs/6236389004"
+},
+{
+"company": "Precision Medicine Group",
+"title": "",
+"url": "https://job-boards.greenhouse.io/precisionmedicinegroup/jobs/6236387004"
+},
+{
+"company": "Quest Diagnostics",
+"title": "Phlebotomist III Territory",
+"url": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74977"
+},
+{
+"company": "Quest Diagnostics",
+"title": "",
+"url": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/73032"
+},
+{
+"company": "Summit Therapeutics",
+"title": "",
+"url": "https://job-boards.greenhouse.io/summittherapeutics/jobs/4363784009"
+},
+{
+"company": "Summit Therapeutics",
+"title": "",
+"url": "https://job-boards.greenhouse.io/summittherapeutics/jobs/4401397009"
+},
+{
+"company": "Summit Therapeutics",
+"title": "",
+"url": "https://job-boards.greenhouse.io/summittherapeutics/jobs/4409827009"
+},
+{
+"company": "Teckro",
+"title": "DevOps Engineer",
+"url": "https://teckro.bamboohr.com/careers/218"
+},
+{
+"company": "TransPerfect Life Sciences",
+"title": "",
+"url": "https://transperfect.com/o/account-manager-fresh-graduates-are-welcome"
+}
+]
+},
+{
+"date": "2026-12-14",
 "added": 142,
 "removed": 212,
 "added_jobs": [

@@ -1,6 +1,6 @@
-# 131 new biotech & genomics jobs today
+# 166 new biotech & genomics jobs today
 
-**86** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).
+**102** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).
 
 ## Banner Alzheimer's Institute
 - ★ [Acute Patient Access Services Representative](https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/Wyoming-Medical-Center-Central-1233-E-Second-St/Acute-PAS-Representative_R4462602-1) — Wyoming Medical Center Central (1233 E Second St)
@@ -76,6 +76,18 @@
 - ★ [Partner Program Manager](https://www.3ds.com/careers/jobs/partner-program-manager-551268) — Waltham, MA, United States
 - ★ [Senior Application Security Engineer - Remote](https://www.3ds.com/careers/jobs/senior-application-security-engineer-remote-550192) — New York, NY, United States
 
+## General Medicine
+- ★ [Security Engineer (Boston)](https://jobs.ashbyhq.com/general-medicine/95ce1d2f-d318-46fd-96df-31511c59ba9a) — Boston
+- ★ [Security Engineer (SF)](https://jobs.ashbyhq.com/general-medicine/a860a66f-54f8-451e-97c2-3c3643e4f8fa) — San Francisco
+- ★ [Software Engineer, Infrastructure (Boston)](https://jobs.ashbyhq.com/general-medicine/c40a13f5-1585-41f0-a7d4-957d7c3ceab2) — Boston
+- ★ [Software Engineer, Infrastructure (SF)](https://jobs.ashbyhq.com/general-medicine/fd910db8-211a-4a6e-8d32-075b2298538a) — San Francisco
+
+## Intertek Pharmaceutical Services
+- ★ [Chief Revenue Officer - SaaS](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16456) — Bozeman, MT, United States
+- ★ [Construction Materials Testing Field Technician - I](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16495) — Oklahoma City, OK, United States
+- ★ [Department Manager - Construction Materials Testing](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16494) — Oklahoma City, OK, United States
+- ★ [Laboratory Manager - Construction Material Testing](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16499) — Dallas, TX, United States
+
 ## ICF
 - ★ [Department Manager: Physical Design Engineer](https://careers.icf.com/us/en/job/R2604020/Department-Manager-Physical-Design-Engineer) — Reston, Virginia, United States of America
 - ★ [Manager, Energy Strategy & Programs](https://careers.icf.com/us/en/job/R2604051/Manager-Energy-Strategy-Programs) — Arlington, Virginia, United States of America
@@ -85,6 +97,12 @@
 - [Head Start Grants Management Specialist - REMOTE](https://careers.icf.com/us/en/job/R2604079/Head-Start-Grants-Management-Specialist-REMOTE) — Reston, Virginia, United States of America
 - [Junior Human Capital Consultant](https://careers.icf.com/us/en/job/R2603934/Junior-Human-Capital-Consultant) — Reston, Virginia, United States of America
 - [ON-CALL Medical SME](https://careers.icf.com/us/en/job/R2603813/ON-CALL-Medical-SME) — Fairfax, Virginia, United States of America
+
+## Memorial Health
+- ★ [Area Security Manager](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178236) — Bellevue, WA, United States
+- ★ [FT Security Officer - LOCKPORT, NY - 4:00 P.M. TO MIDNIGHT - $17.75/HR.](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178237) — Lockport, NY, United States
+- ★ [PT Security Officers - WEEKENDS/VARIOUS SHIFTS AND LOCATIONS - $16.53 - $18.00/hr.](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/177990) — Buffalo, NY, United States
+- [Security Officer](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/177673) — Bel Air, MD, United States; Belcamp, MD, United States; Aberdeen, MD, United States
 
 ## Google
 - ★ [Tech Solutions Senior Specialist - Customer Support (Orion) - SA360](https://google.wd501.myworkdayjobs.com/en-US/gocjobs/job/IN-HYD-SAR1/Tech-Solutions-Senior-Specialist---Customer-Support--Orion----SA360_JR6557) — IN-HYD-SAR1
@@ -102,11 +120,20 @@
 - ★ [Omnichannel Marketing Partner - Oncology](https://jobs.smartrecruiters.com/abbvie/3743990017416637) — Irvine, CA, US
 - [Senior Medical Director, Eye Care Clinical Development](https://jobs.smartrecruiters.com/abbvie/3743990017414996) — Irvine, CA, US
 
+## Cancer & Hematology Centers of West Michigan (CHCWM)
+- ★ [Medical Office Assistant](https://oneoncology.wd1.myworkdayjobs.com/en-US/chc/job/Holland-MI/Scheduling-Coordinator_R-0000023463) — Holland, MI
+
 ## Capable Labs
 - ★ [Medicinal Chemistry Lead](https://jobs.ashbyhq.com/Capable/ae9c70c8-1ec7-425c-aae4-d9e33c6ec9f4) — San Francisco
 
+## Celldex Therapeutics
+- ★ [Senior Data Scientist, Commercial - Hampton, NJ](https://careers-celldex.icims.com/jobs/2085/senior-data-scientist%2c-commercial---hampton%2c-njk/job) — Hampton, NJ
+
 ## Color Health
 - ★ [Automation Support Engineer (Contractor)](https://jobs.ashbyhq.com/color-health/ad9f1148-5ddd-4bf2-90fd-8b9bf612d035) — South San Francisco, California
+
+## Domestic And General
+- ★ [Customer service agent (m/w/d)](https://domesticandgeneral.wd3.myworkdayjobs.com/en-US/degcareers/job/Wiesbaden-DE/Customer-service-agent_JR102379) — Wiesbaden, DE
 
 ## Eli Lilly
 - ★ [Senior Director - Medical Development-Obesity](https://careers.lilly.com/us/en/job/R-117064/Senior-Director-Medical-Development-Obesity) — Indianapolis, Indiana, United States of America; Remote, Indiana, United States of America
@@ -114,22 +141,13 @@
 - [CMC Digital Insights & Enablement Lead](https://careers.lilly.com/us/en/job/R-111153/CMC-Digital-Insights-Enablement-Lead) — Indianapolis, Indiana, United States of America
 - [Pharmaceutical Sales - Associate Territory Manager - Cardiometabolic Health](https://careers.lilly.com/us/en/job/R-116889/Pharmaceutical-Sales-Associate-Territory-Manager-Cardiometabolic-Health) — Hollister, California, United States of America
 - [Pharmaceutical Sales - Associate Territory Manager - Cardiometabolic Health](https://careers.lilly.com/us/en/job/R-117136/Pharmaceutical-Sales-Associate-Territory-Manager-Cardiometabolic-Health) — Costa Mesa, California, United States of America
-- [Principal Associate - HSE](https://careers.lilly.com/us/en/job/R-109815/Principal-Associate-HSE) — Richmond, Virginia, United States of America
-- [Senior Director, Regulatory CMC (remote)](https://careers.lilly.com/us/en/job/R-112252/Senior-Director-Regulatory-CMC-Early-Development-remote) — Indianapolis, Indiana, United States of America; Boston, Massachusetts, United States of America
 - [Sr. Principal Scientist, Early-Stage RNA-LNP Drug Product Formulation Development (DDCS)](https://careers.lilly.com/us/en/job/R-115859/Sr-Principal-Scientist-Early-Stage-RNA-LNP-Drug-Product-Formulation-Development-DDCS) — Boston, Massachusetts, United States of America
-
-## Intertek Pharmaceutical Services
-- ★ [Chief Revenue Officer - SaaS](https://hcog.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16456) — Bozeman, MT, United States
 
 ## Juno Diagnostics
 - ★ [Lead BackEnd PHP Developer](https://job-boards.greenhouse.io/juno/jobs/4550256009) — Miami, FL
 
 ## Kingdom
 - ★ [Founding Engineer, AI](https://jobs.ashbyhq.com/Kingdom/dd7599cb-4e64-4bdf-97da-f7e9cb1f875e) — Brooklyn, NY
-
-## Memorial Health
-- ★ [Area Security Manager](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/178236) — Bellevue, WA, United States
-- [Security Officer](https://ekaw.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/177673) — Bel Air, MD, United States; Belcamp, MD, United States; Aberdeen, MD, United States
 
 ## Pattern Bioscience
 - ★ [Senior Scientist, Synthetic Biology](https://jobs.lever.co/pantheon-bio/07ab8ad7-aab0-4a12-8724-db1c9746b242) — South San Francisco
@@ -139,6 +157,25 @@
 
 ## Shield Therapeutics
 - ★ [Staff Field Solutions Engineer (SD/TX)](https://jobs.ashbyhq.com/shield/90f63b07-c70a-45a2-b647-24d73bef5768) — Dallas, TX, US
+
+## Sysmex
+- ★ [Specialist I, Interface Support](https://careers-sysmex.icims.com/jobs/5241/specialist-i%2c-interface-support/job) — US
+
+## Valeris
+- ★ [Care Coordinator - Bilingual desired](https://valeris.wd108.myworkdayjobs.com/en-US/valeris/job/Remote-North-Carolina/Care-Coordinator--Bilingual-desired_JR1242) — Remote, North Carolina
+
+## Werfen
+- ★ [Change Systems Analyst/Supervisor](https://careers-werfen.icims.com/jobs/11002/change-systems-analyst-supervisor/job) — Bedford, MA
+
+## Zealand Pharma
+- ★ [Launch Excellence Director](https://zealandpharma.wd3.myworkdayjobs.com/en-US/externalcareer/job/Remote-US/Launch-Excellence-Director_JR472) — Remote (US)
+
+## Alcami Corporation
+- [Sr. Scientist II - Analytical Testing](https://careers-alcami.icims.com/jobs/2698/sr.-scientist-ii---analytical-testing/job) — 
+
+## American Society of Clinical Oncology
+- [Director, Social Media Strategy](https://asco.wd5.myworkdayjobs.com/en-US/ASCO/job/Alexandria-VA/Director--Social-Media-Strategy_R1130-2) — Alexandria, VA; Remote United States
+- [Education Programs Coordinator](https://asco.wd5.myworkdayjobs.com/en-US/ASCO/job/Alexandria-VA/Education-Programs-Coordinator_R1129-1) — Alexandria, VA; Hybrid
 
 ## AxoGen
 - [Azure DevOps AI Infrastructure Engineer](https://www.axogeninc.com/about-axogen/careers/?gh_jid=8958934002) — Tampa, Florida, United States
@@ -170,8 +207,34 @@
 - [Research Scientist II](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a21467f2-5c74-46bf-bd5c-61cdb598d8b3&ccId=19000101_000001&jobId=586453&source=IN&lang=en_US) — Fremont, CA, USA
 - [Sr. Director, Cybersecurity](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a21467f2-5c74-46bf-bd5c-61cdb598d8b3&ccId=19000101_000001&jobId=586451&source=IN&lang=en_US) — Fremont, CA, USA
 
+## EnquBio
+- [Scientist I/II, Discovery Biology](https://www.indeed.com/viewjob?jk=131dc9ace3aa06d2) — San Diego, CA, USA
+
+## Ergomed
+- [Senior Clinical Research Associate (Pediatrics experience required)](https://jobs.smartrecruiters.com/Ergomed/744000166934813) — Raleigh, NC, US
+- [Senior Clinical Research Associate (Pediatrics experience required)](https://jobs.smartrecruiters.com/Ergomed/744000166934525) — Philadelphia, PA, US
+- [Senior Clinical Research Associate (Pediatrics experience required)](https://jobs.smartrecruiters.com/Ergomed/744000166934949) — New York, NY, US
+- [Senior Clinical Research Associate (Pediatrics experience required)](https://jobs.smartrecruiters.com/Ergomed/744000166934829) — Washington, DC, US
+- [Senior Clinical Research Associate (Pediatrics experience required)](https://jobs.smartrecruiters.com/Ergomed/744000166934623) — Boston, MA, US
+
+## Esperion Therapeutics
+- [Territory Manager, Sales](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8d0943e5-972d-4b22-826e-1c2985a87c02&ccId=19000101_000001&jobId=568677&source=IN&lang=en_US) — Jackson, MS, USA
+
+## Ferring Pharmaceuticals
+- [Director, Marketing - EUFLEXXA](https://ferring.wd3.myworkdayjobs.com/en-US/Ferring/job/Parsippany-New-Jersey-United-States/Director--Marketing---EUFLEXXA_R0038602) — Parsippany-Troy Hills, NJ, USA
+- [Field Reimbursement Manager, Uro-Oncology - Mid Atlantic](https://ferring.wd3.myworkdayjobs.com/en-US/Ferring/job/Parsippany-New-Jersey-United-States/Field-Reimbursement-Manager--Uro-Oncology---Mid-Atlantic_R0038955) — Parsippany-Troy Hills, NJ, USA
+- [Sales Representative, Orthopaedics - Peoria, IL](https://ferring.wd3.myworkdayjobs.com/en-US/Ferring/job/Peoria-Illinois-United-States/Sales-Representative--Orthopaedics---Peoria--IL_R0038631) — Peoria, IL, USA
+- [Sales Representative, Orthopedics - Manhattan, NY](https://ferring.wd3.myworkdayjobs.com/en-US/Ferring/job/New-York-New-York-United-States/Sales-Representative--Orthopedics---Manhattan--NY_R0038658-1) — New York, NY, USA
+- [Senior Environmental, Health and Safety Site Lead](https://ferring.wd3.myworkdayjobs.com/en-US/Ferring/job/Minneapolis-Minnesota-United-States/Senior-Environmental--Health-and-Safety-Site-Lead_R0038597) — Minneapolis, MN, USA
+
 ## HeartFlow
 - [Senior Benefits Specialist](https://job-boards.greenhouse.io/heartflowinc/jobs/6290426004) — Rohnert Park, California
+
+## IDEXX
+- [Laboratory Lead](https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Altamonte-Springs-FL/Laboratory-Lead_J-056122) — Altamonte Springs, FL
+- [Laboratory Technician](https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Glen-Burnie-MD/Laboratory-Specimen-Processor_J-055001) — Glen Burnie, MD
+- [Laboratory Technician, 3rd shift](https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Portland-OR/Laboratory-Technician--3rd-shift_J-055504) — Portland, OR
+- [Veterinary Laboratory Technician](https://idexx.wd115.myworkdayjobs.com/en-US/idexx/job/Sandston-VA/Veterinary-Laboratory-Technician_J-055898) — Sandston, VA
 
 ## LifeScan
 - [Growth Intelligence Lead, NA](https://intl-eng-lifescan.icims.com/jobs/2039/growth-intelligence-lead%2c-na/job) — Radnor, PA
@@ -181,6 +244,7 @@
 - [Recruiter - PBG](https://oxfordcorp.wd108.myworkdayjobs.com/en-US/oxford_careers/job/Palm-Beach-Gardens-FL/Recruiter--PBG_R26_00325) — Palm Beach Gardens, FL
 
 ## Quest Diagnostics
+- [Medical Laboratory Scientist II Generalist](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76329) — Westfield, IN, United States
 - [Phlebotomist I](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/75910) — Grand Rapids, MI, United States
 - [Phlebotomist I](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76097) — Orlando, FL, United States
 - [Phlebotomist I](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76169) — Orlando, FL, United States
@@ -189,6 +253,9 @@
 - [Phlebotomist I](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76471) — Tampa, FL, United States
 - [Phlebotomist II](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76404) — Tampa, FL, United States
 - [Phlebotomist II](https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76428) — Southern Pines, NC, United States
+
+## Sobi
+- [Associate Director, HCP Marketing](https://jobs.smartrecruiters.com/Sobi/744000166945179) — Waltham, MA, US
 
 ## Starling Oncology
 - [Medical Assistant Outpatient Oncology Bilingual](https://job-boards.greenhouse.io/theoncologyinstitute/jobs/8232187003) — Las Vegas, Nevada, United States
