@@ -126,7 +126,8 @@ def alerts():
             new = [j for j in jobs if (j.get("first_seen") or "") > cut and j.get("first_seen") != first]
             if new:
                 sel[n] = new
-        return gen, sel
+        import curation
+        return gen, curation.for_email(sel, data)
 
     os.environ["BREVO_ALERT_LIST"] = str(lst)
     os.environ["ALERT_ATTR"] = "IT_ALERT"

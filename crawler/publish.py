@@ -33,6 +33,7 @@ import urllib.request
 import os as _os2, sys as _sys2
 _sys2.path.insert(0, _os2.path.dirname(_os2.path.abspath(__file__)))
 from curation import tidy as _tidy  # noqa: E402  (known misspellings fixed in emailed titles)
+import curation  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -52,7 +53,7 @@ def collect(since_days=None):
         sel = [j for j in c["jobs"] if keep(j) and not j.get("old")]   # "old": listed over a month ago
         if sel:
             out[name] = sel
-    return latest, out
+    return latest, curation.for_email(out, jobs["companies"])
 
 
 def only_here(j):
@@ -72,7 +73,9 @@ def render(latest, by_co, site_url="", period=""):
     when = PERIOD[period][1] if period in PERIOD else latest
     title = f"{n} new biotech & genomics jobs {when}" if period else f"{n} new biotech & genomics jobs — {latest}"
     md = [f"# {title}", ""]
-    hl = [f"<h1>{html.escape(title)}</h1>"]
+    hl = [f"<h1>{html.escape(title)}</h1>",
+          "<p>Only jobs you are unlikely to see on LinkedIn, Indeed, Glassdoor or Google: companies we found on "
+          "those sites, and large employers, are left out of this email (they are still on the website).</p>"]
     if exclusive:
         md += [f"**{exclusive}** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).", ""]
         hl.append(f"<p><b>{exclusive}</b> of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).</p>")
