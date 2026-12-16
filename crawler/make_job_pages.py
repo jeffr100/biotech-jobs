@@ -366,6 +366,7 @@ def main():
     ap.add_argument("--name", required=True)
     ap.add_argument("--country", default="US")
     ap.add_argument("--data", default="site.json", help="the site file in data/ to make pages for")
+    ap.add_argument("--guides", action="store_true", help="also write the career guides, About, Contact and Privacy pages")
     ap.add_argument("--pages", default="", help="other list pages for the sitemap, e.g. startups/,all/")
     ap.add_argument("--fields-from", default="", help="index.html whose job fields the landing pages use (US)")
     ap.add_argument("--noun", default="", help='what the jobs are, for landing-page titles ("Biotech")')
@@ -499,6 +500,12 @@ def main():
     # landing pages: "<field> jobs", "<noun> jobs in <place>", "<field> jobs in <place>"
     n_land = landing_pages(a, site, base, lang, urls)
     print(f"landing pages: {n_land}")
+
+    if a.guides:
+        import make_guides
+        g = make_guides.build(a.out, base)
+        urls.extend(g)
+        print(f"guides and info pages: {len(g)}")
 
     # sitemap(s): at most 50,000 addresses each
     chunks = [urls[i:i + 50000] for i in range(0, len(urls), 50000)] or [[]]

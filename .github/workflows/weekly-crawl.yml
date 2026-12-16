@@ -255,7 +255,7 @@ jobs:
             git show origin/desc-data:desc.json.gz > data/desc.json.gz || true
           fi
           # one page per job (for Google job search), sitemap.xml and robots.txt
-          python3 crawler/make_job_pages.py --out _site --site-url "$SITE_URL" --name "Biotech & Genomics Jobs" --noun Biotech --fields-from index.html --country US --pages startups/,all/ || echo "::warning::job pages not built"
+          python3 crawler/make_job_pages.py --out _site --site-url "$SITE_URL" --name "Biotech & Genomics Jobs" --noun Biotech --fields-from index.html --country US --guides --pages startups/,all/ || echo "::warning::job pages not built"
           mb=$(du -sm _site | cut -f1); echo "With job pages: ${mb} MB"
           if [ "$mb" -gt 1000 ]; then rm -rf _site/jobs; echo "::warning::Job pages left out this time to stay under 1 GB."; fi
           touch _site/.nojekyll
