@@ -389,6 +389,7 @@ def snapshot(out, base, site, fields, places_fn, country="US", names=None):
             if (j.get("first_seen") or j.get("posted") or "") > cut:
                 new7 += 1
             for st in places_fn(j, country) or []:
+                st = st[0] if isinstance(st, (tuple, list)) else st   # (code, name) pairs
                 states[st] += 1
             for i in j.get("f") or []:
                 if 0 <= i < len(fields):
