@@ -21,6 +21,7 @@ article.g p,article.g li{line-height:1.65} article.g .lede{color:var(--mut);font
 .glist{list-style:none;padding:0;margin:0} .glist li{margin:0 0 12px;padding:14px 16px;border:1px solid var(--line);
 border-radius:10px;background:var(--paper)} .glist a{font-weight:600;font-size:17px;text-decoration:none}
 .glist span{display:block;color:var(--mut);font-size:14px;margin-top:2px}
+table.snap{border-collapse:collapse;width:100%;font-size:15px}table.snap td,table.snap th{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left}table.snap td+td,table.snap th+th{text-align:right}
 footer.g{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}"""
 
 # (slug, title, one-line summary, body HTML)
@@ -367,6 +368,55 @@ under 13.</p>
 <p>If this policy changes, the new version will appear on this page with a new date.</p></article>"""
 
 
+import guides_more  # noqa: E402
+
+GUIDES = [(sl, t, d, b + guides_more.EXTRA.get(sl, "")) for sl, t, d, b in GUIDES] + list(guides_more.NEW)
+
+
+def snapshot(out, base, site, fields, places_fn, country="US", names=None):
+    """A page rebuilt with every publish from the current data: where biotech employers are hiring today."""
+    import collections
+    import datetime as dt
+    states, flds, cos = collections.Counter(), collections.Counter(), collections.Counter()
+    total = new7 = 0
+    cut = (dt.date.fromisoformat(site["generated"]) - dt.timedelta(days=7)).isoformat()
+    for co, c in site.get("companies", {}).items():
+        for j in c.get("jobs", []):
+            if not j.get("title") or j.get("source") == "aggregator":
+                continue
+            total += 1
+            cos[co] += 1
+            if (j.get("first_seen") or j.get("posted") or "") > cut:
+                new7 += 1
+            for st in places_fn(j, country) or []:
+                states[st] += 1
+            for i in j.get("f") or []:
+                if 0 <= i < len(fields):
+                    flds[fields[i]] += 1
+    if not total:
+        return []
+    def rows(counter, n, label=lambda k: k):
+        return "".join(f"<tr><td>{html.escape(str(label(k)))}</td><td>{v:,}</td></tr>" for k, v in counter.most_common(n))
+    gen = dt.date.fromisoformat(site["generated"]).strftime("%B %-d, %Y") if os.name != "nt" else site["generated"]
+    body = (f'<article class="g card"><h1>Biotech hiring snapshot</h1><p class="lede">What the {total:,} open jobs on this site look '
+            f'like today, rebuilt every morning. Last updated {html.escape(gen)}.</p>'
+            f'<p>{new7:,} of the jobs were first listed in the past week, across {len(cos):,} employers. The tables below show '
+            f'where and in which fields the openings are concentrated. A job in several places is counted once for each state, '
+            f'so state totals add up to more than the number of jobs.</p>'
+            f'<h2>States with the most openings</h2><table class="snap"><tr><th>State</th><th>Open jobs</th></tr>'
+            f'{rows(states, 15, lambda k: (names or {}).get(k, k))}</table>'
+            f'<h2>Fields with the most openings</h2><table class="snap"><tr><th>Field</th><th>Open jobs</th></tr>{rows(flds, 12)}</table>'
+            f'<h2>Employers with the most openings</h2><table class="snap"><tr><th>Employer</th><th>Open jobs</th></tr>{rows(cos, 15)}</table>'
+            f'<p>Counts cover employers whose career pages we read directly. To see the jobs behind any number, '
+            f'<a href="{base}">search the home page</a> and filter by state or field. How the data are collected is explained '
+            f'on <a href="{base}how-it-works.html">how this site works</a>.</p></article>')
+    rel = "guides/hiring-snapshot.html"
+    with open(os.path.join(out, rel), "w", encoding="utf-8") as f:
+        f.write(_page(base, "Biotech hiring snapshot: where and what employers are hiring | My Job Spotter",
+                      "Daily counts of open biotech and genomics jobs by state, field and employer.", body, base + rel))
+    return [(base + rel, site["generated"])]
+
+
 def _page(base, title, desc, body, canonical):
     nav = NAV.format(b=base)
     foot = (f'<footer class="g">{html.escape("© My Job Spotter")} · <a href="{base}about.html">About</a> · '
@@ -400,7 +450,7 @@ def build(out, base):
     write("guides/index.html", "Career guides for biotech, genomics and diagnostics | My Job Spotter",
           "Plain-language guides to careers in biotech, genomics, diagnostics and bioinformatics.",
           f'<article class="g card"><h1>Career guides</h1><p class="lede">Plain-language guides for people entering or '
-          f'changing jobs in biotech, genomics and diagnostics.</p><ul class="glist">{items}</ul></article>')
+          f'changing jobs in biotech, genomics and diagnostics.</p><ul class="glist"><li><a href="{base}guides/hiring-snapshot.html">Biotech hiring snapshot</a><span>Updated every morning: open jobs by state, field and employer.</span></li>{items}</ul></article>')
     write("how-it-works.html", "How this site works | My Job Spotter",
           "Where the jobs come from, how often they are updated and what is left out.", HOW)
     write("about.html", "About My Job Spotter", "A free job search for biotech and genomics, built from employers' own career pages.",
