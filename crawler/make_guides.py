@@ -22,6 +22,11 @@ article.g p,article.g li{line-height:1.65} article.g .lede{color:var(--mut);font
 border-radius:10px;background:var(--paper)} .glist a{font-weight:600;font-size:17px;text-decoration:none}
 .glist span{display:block;color:var(--mut);font-size:14px;margin-top:2px}
 table.snap{border-collapse:collapse;width:100%;font-size:15px}table.snap td,table.snap th{border-bottom:1px solid var(--line);padding:5px 8px;text-align:left}table.snap td+td,table.snap th+th{text-align:right}
+figure.fig{margin:18px 0;padding:12px 10px;border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+figure.fig svg{display:block;max-width:100%;height:auto}figcaption{font-size:13px;color:var(--mut);margin-top:8px;text-align:center}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.cmp h4{margin:0 0 4px;font-size:15px;color:var(--hem)}.cmp ul{margin:0;padding-left:18px;font-size:14px}
+aside.callout{margin:18px 0;padding:12px 16px;border-left:4px solid var(--hem);background:var(--paper);border-radius:6px;font-size:15px}
+ul.chk{list-style:none;padding-left:4px;margin:6px 0 0}ul.chk li:before{content:"\2713\00a0";color:var(--hem);font-weight:700}
 footer.g{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}"""
 
 # (slug, title, one-line summary, body HTML)
@@ -371,6 +376,7 @@ under 13.</p>
 import guides_more  # noqa: E402
 
 import guides_more2  # noqa: E402
+import guides_deep1  # noqa: E402
 
 GUIDES = ([(sl, t, d, b + guides_more.EXTRA.get(sl, "")) for sl, t, d, b in GUIDES] + list(guides_more.NEW))
 GUIDES = [(sl, t, d, b + guides_more2.EXTRA2.get(sl, "")) for sl, t, d, b in GUIDES] + list(guides_more2.NEW2)
@@ -421,6 +427,31 @@ def snapshot(out, base, site, fields, places_fn, country="US", names=None):
     return [(base + rel, site["generated"])]
 
 
+def _render(body, base, figs=()):
+    """Expand [[g:..]] [[f:..]] [[s:..]] [[x:..]] link tokens and {FIGn} placeholders."""
+    import re
+    import urllib.parse as up
+
+    def tok(m):
+        k, arg, text = m.group(1), m.group(2), m.group(3)
+        if k == "g":
+            u = f"{base}guides/{arg}.html"
+        elif k == "f":
+            u = f"{base}find/{arg}-jobs.html"
+        elif k == "s":
+            u = base + ("#q=" + up.quote(arg) if arg else "")
+        else:
+            return f'<a href="{arg}" rel="noopener" target="_blank">{text}</a>'
+        return f'<a href="{u}">{text}</a>'
+    body = re.sub(r"\[\[([gfsx]):([^|\]]*)\|([^\]]*)\]\]", tok, body)
+    for i, f in enumerate(figs):
+        if "{FIG%d}" % i in body:
+            body = body.replace("{FIG%d}" % i, f)
+        else:
+            body = f + body if i == 0 else body + f
+    return body
+
+
 def _page(base, title, desc, body, canonical):
     nav = NAV.format(b=base)
     foot = (f'<footer class="g">{html.escape("© My Job Spotter")} · <a href="{base}about.html">About</a> · '
@@ -434,6 +465,17 @@ def _page(base, title, desc, body, canonical):
             f'<body><main>{nav}{body}{foot}</main></body></html>')
 
 
+DEEP = {}
+ART = {}
+for _m in ("guides_deep1", "guides_deep2", "guides_deep3", "guides_deep4", "guides_deep5"):
+    try:
+        _mod = __import__(_m)
+        DEEP.update(_mod.DEEP)
+        ART.update(_mod.ART)
+    except ImportError:
+        pass
+
+
 def build(out, base):
     """Write the pages; return [(url, "")] for the sitemap."""
     urls = []
@@ -445,6 +487,7 @@ def build(out, base):
         urls.append((base + rel, ""))
 
     for slug, title, summary, body in GUIDES:
+        body = _render(body + DEEP.get(slug, ""), base, ART.get(slug, ()))
         art = (f'<article class="g card"><p><a href="{base}guides/">← All career guides</a></p><h1>{html.escape(title)}</h1>'
                f'<p class="lede">{html.escape(summary)}</p>{body}'
                f'<p style="margin-top:22px"><a class="apply" href="{base}">Search current biotech jobs</a></p></article>')
