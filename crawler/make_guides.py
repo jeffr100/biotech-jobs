@@ -467,11 +467,13 @@ def _page(base, title, desc, body, canonical):
 
 DEEP = {}
 ART = {}
-for _m in ("guides_deep1", "guides_deep2", "guides_deep3", "guides_deep4", "guides_deep5"):
+for _m in ("guides_deep1", "guides_deep2", "guides_deep3", "guides_deep4", "guides_deep5", "guides_deep6", "guides_deep7"):
     try:
         _mod = __import__(_m)
-        DEEP.update(_mod.DEEP)
-        ART.update(_mod.ART)
+        for _k, _v in _mod.DEEP.items():
+            DEEP[_k] = DEEP.get(_k, "") + _v
+        for _k, _v in getattr(_mod, "ART", {}).items():
+            ART.setdefault(_k, _v)
     except ImportError:
         pass
 
