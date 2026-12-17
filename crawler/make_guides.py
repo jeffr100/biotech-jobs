@@ -370,7 +370,10 @@ under 13.</p>
 
 import guides_more  # noqa: E402
 
-GUIDES = [(sl, t, d, b + guides_more.EXTRA.get(sl, "")) for sl, t, d, b in GUIDES] + list(guides_more.NEW)
+import guides_more2  # noqa: E402
+
+GUIDES = ([(sl, t, d, b + guides_more.EXTRA.get(sl, "")) for sl, t, d, b in GUIDES] + list(guides_more.NEW))
+GUIDES = [(sl, t, d, b + guides_more2.EXTRA2.get(sl, "")) for sl, t, d, b in GUIDES] + list(guides_more2.NEW2)
 
 
 def snapshot(out, base, site, fields, places_fn, country="US", names=None):
