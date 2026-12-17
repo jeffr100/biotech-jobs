@@ -18,12 +18,6 @@
   "why": "name may be words run together or outside life sciences"
  },
  {
-  "name": "Knownwell",
-  "careers": "https://jobs.ashbyhq.com/knownwell",
-  "origin": "commoncrawl",
-  "why": "name may be words run together or outside life sciences"
- },
- {
   "name": "Mintdrugs",
   "careers": "https://mintdrugs.bamboohr.com/careers",
   "origin": "commoncrawl",
