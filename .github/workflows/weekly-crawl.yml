@@ -1,0 +1,295 @@
+name: Job crawl
+on:
+  schedule:
+    # Tried every hour; the "when" job below lets the first one at or after 6:00 New York time crawl, and the
+    # rest of the day's tries stop after a few seconds. GitHub often starts scheduled runs hours late or
+    # drops some, and a failed crawl is simply tried again the next hour.
+    - cron: "23 * * * *"
+  # Pushing a change to the page or its settings republishes the site straight away (no crawl).
+  push:
+    branches: [main]
+    paths: [index.html, site.config.js, ads.txt, crawler/make_startups_page.py]
+  workflow_dispatch:
+    inputs:
+      crawl:
+        description: "Crawl the job boards (untick to only re-publish the current data)"
+        type: boolean
+        default: true
+      daily:
+        description: "Daily start (from the Cloudflare timer): crawl only if today's crawl hasn't happened yet"
+        type: boolean
+        default: false
+env:
+  PYTHONUNBUFFERED: "1"   # logs appear line by line (live log)
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+jobs:
+  # Decides whether a scheduled run should crawl: only at or after 6:00 New York time, and only if
+  # today's crawl hasn't happened yet. Runs started by hand always go ahead.
+  when:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+    steps:
+      - uses: actions/checkout@v5
+        with: { sparse-checkout: data/jobs.json, sparse-checkout-cone-mode: false }
+      - id: check
+        env: { TZ: America/New_York, GH_TOKEN: "${{ github.token }}" }
+        run: |
+          today=$(date +%Y-%m-%d); hour=$(date +%-H)
+          last=$(python3 -c "import json;print(json.load(open('data/jobs.json')).get('generated',''))" 2>/dev/null || true)
+          go=true
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.daily }}" = "true" ]; then
+            if [ "$hour" -lt 6 ]; then go=false; echo "It's $(date +%H:%M) in New York: waiting for the 6:00 run."; fi
+            if [ "$last" = "$today" ]; then go=false; echo "Already crawled today ($today)."; fi
+            # a crawl started earlier today may still be running (it saves only at its end): the crawl job
+            # marks branch crawl-started with the date when it begins, so a second one isn't queued behind it
+            if [ "$go" = true ]; then
+              when=$(gh api "repos/${{ github.repository }}/branches/crawl-started" --jq .commit.commit.committer.date 2>/dev/null || true)
+              if [ -n "$when" ] && [ "$(date -d "$when" +%Y-%m-%d)" = "$today" ] && [ $(( $(date +%s) - $(date -d "$when" +%s) )) -lt 18000 ]; then
+                go=false; echo "Today's crawl started at $(date -d "$when" +%H:%M) and is still within its 5 hours."
+              fi
+            fi
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+
+  crawl:
+    needs: when
+    if: ${{ needs.when.outputs.go == 'true' }}
+    concurrency: { group: pages, cancel-in-progress: false }
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    # Each attempt uploads the site under its own name, so re-running a run never leaves
+    # two "github-pages" uploads for the publish step to choose between.
+    outputs:
+      pages_artifact: github-pages-${{ github.run_attempt }}
+    env:
+      TZ: America/New_York        # dates on the site and in the emails follow New York's calendar
+      SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
+      # Optional: Indeed / LinkedIn / Google Jobs feed and the "not on LinkedIn/Indeed" check
+      JOBSEARCH_PROVIDER: ${{ secrets.JOBSEARCH_PROVIDER }}
+      JOBSEARCH_API_KEY: ${{ secrets.JOBSEARCH_API_KEY }}
+      JOBSEARCH_SCOPE: ${{ vars.JOBSEARCH_SCOPE || secrets.JOBSEARCH_SCOPE }}
+      JOBSPY_SITES: ${{ vars.JOBSPY_SITES || secrets.JOBSPY_SITES }}
+      JOBSPY_PROXIES: ${{ secrets.JOBSPY_PROXIES }}
+      JOBSPY_PROXIES_2: ${{ secrets.JOBSPY_PROXIES_2 }}
+      JOBSPY_PROXIES_3: ${{ secrets.JOBSPY_PROXIES_3 }}
+      JOBSPY_PROXIES_4: ${{ secrets.JOBSPY_PROXIES_4 }}
+      JOBSPY_PROXIES_5: ${{ secrets.JOBSPY_PROXIES_5 }}
+      SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}      # optional backup for the newest jobs when LinkedIn refuses
+      JSEARCH_KEY: ${{ secrets.JSEARCH_KEY }}
+      COVERAGE_NEW_DAYS: ${{ vars.COVERAGE_NEW_DAYS }}   # check jobs from the past N days (default 7)
+      SITE_MAX_DAYS: ${{ vars.SITE_MAX_DAYS }}       # show jobs from the past N days (default 31)
+      JOBSPY_PROXY_SITES: ${{ vars.JOBSPY_PROXY_SITES || secrets.JOBSPY_PROXY_SITES }}
+      JOBSPY_MAX_COMPANIES: ${{ vars.JOBSPY_MAX_COMPANIES || secrets.JOBSPY_MAX_COMPANIES }}
+      # Optional: newsletter / blog destinations
+      BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+      BREVO_SENDER_EMAIL: ${{ (vars.BREVO_SENDER_EMAIL && !contains(vars.BREVO_SENDER_EMAIL, '@gmail.')) && vars.BREVO_SENDER_EMAIL || 'jobs@myjobspotter.com' }}   # a Gmail sender fails other mail servers' checks
+      BREVO_SENDER_NAME: ${{ vars.BREVO_SENDER_NAME || 'My Job Spotter' }}
+      BREVO_LIST_DAILY: ${{ vars.BREVO_LIST_DAILY || '6' }}
+      BREVO_LIST_WEEKLY: ${{ vars.BREVO_LIST_WEEKLY || '7' }}
+      BREVO_LIST_MONTHLY: ${{ vars.BREVO_LIST_MONTHLY || '8' }}
+      BREVO_SEND: ${{ vars.BREVO_SEND || '1' }}
+      BREVO_ALERT_LIST: ${{ vars.BREVO_ALERT_LIST || '12' }}
+      ALERT_ATTR: ${{ vars.ALERT_ATTR }}
+      ALERT_MAX: ${{ vars.ALERT_MAX }}
+      BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+      BUTTONDOWN_SEND: ${{ secrets.BUTTONDOWN_SEND }}
+      WP_URL: ${{ secrets.WP_URL }}
+      WP_USER: ${{ secrets.WP_USER }}
+      WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+      WP_STATUS: ${{ secrets.WP_STATUS }}
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: "${{ github.event.repository.default_branch }}" }   # the latest data, not the commit the run started from
+      - name: Site address (the custom domain from Settings > Pages, if one is set)
+        if: ${{ !vars.SITE_URL }}
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          cname=$(gh api "repos/${{ github.repository }}/pages" --jq '.cname // empty' 2>/dev/null || true)
+          if [ -n "$cname" ]; then echo "SITE_URL=https://$cname/" >> "$GITHUB_ENV"; echo "site address: https://$cname/"; fi
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - name: Install JobSpy (only used when JOBSEARCH_PROVIDER is jobspy)
+        if: ${{ (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl)) && env.JOBSEARCH_PROVIDER == 'jobspy' }}
+        run: pip install python-jobspy
+      # Full job descriptions (for the job pages) live on the "desc-data" branch, replaced each run,
+      # so they never enter the main branch's history.
+      - name: Saved job descriptions from the desc-data branch
+        run: |
+          if git fetch -q --depth 1 origin desc-data 2>/dev/null; then
+            git show origin/desc-data:desc.json.gz > data/desc.json.gz && echo "descriptions: $(du -h data/desc.json.gz | cut -f1)"
+          fi
+      - name: Mark today's crawl as started
+        if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
+        env: { TZ: America/New_York }
+        run: |
+          c=$(git -c user.name=jobs-crawler -c user.email=jobs-crawler@users.noreply.github.com commit-tree "$(git rev-parse HEAD^{tree})" -m "$(date +%Y-%m-%d)")
+          git push -q -f origin "$c:refs/heads/crawl-started" || true
+      - name: Crawl job boards (US jobs only)
+        if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
+        run: |
+          set -o pipefail
+          bash tools/live-log.sh crawl.log crawl & LIVE=$!   # follow along: branch live-log-crawl
+          trap 'kill $LIVE 2>/dev/null; bash tools/live-log.sh --once crawl.log crawl' EXIT
+          if ! python3 crawler/crawl.py 2>&1 | tee crawl.log; then
+            # the last lines of the error, as a note on the run that can be read without signing in
+            msg=$(tail -n 25 crawl.log | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')
+            echo "::error title=Crawl failed::${msg}"
+            exit 1
+          fi
+      # The startups crawl's state (every job with its first-seen date) is big and changes daily, so it
+      # lives on the "startups-data" branch, replaced each run, not in the main branch's history.
+      - name: Startup jobs from the startups-data branch
+        run: |
+          if git fetch -q --depth 1 origin startups-data 2>/dev/null; then
+            git show origin/startups-data:startup-jobs.json.gz | gunzip > data/startup-jobs.json
+            git show origin/startups-data:startup-changes.json > data/startup-changes.json 2>/dev/null || true
+            echo "startup jobs: $(du -h data/startup-jobs.json | cut -f1)"
+          fi
+      - name: Crawl startup job boards (the /startups/ page)
+        if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
+        continue-on-error: true   # a problem here never stops the biotech site from updating
+        timeout-minutes: 150
+        run: |
+          if [ ! -f data/startups.json ]; then echo "No startups list yet: run the 'Find startups' workflow."; exit 0; fi
+          bash tools/live-log.sh startups.log startups & LIVE=$!
+          trap 'kill $LIVE 2>/dev/null; bash tools/live-log.sh --once startups.log startups' EXIT
+          python3 crawler/crawl.py --list startups --workers 48 > startups.log 2>&1 || true
+          tail -n 5 startups.log
+          rm -rf /tmp/sd && mkdir -p /tmp/sd
+          gzip -c data/startup-jobs.json > /tmp/sd/startup-jobs.json.gz
+          if [ -f data/startup-changes.json ]; then cp data/startup-changes.json /tmp/sd/; fi
+          cd /tmp/sd && git init -q -b startups-data
+          git add -A && git -c user.name=jobs-crawler -c user.email=jobs-crawler@users.noreply.github.com commit -q -m "Startup jobs $(date -u +%F)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" startups-data
+      - name: Save job descriptions to the desc-data branch
+        if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
+        continue-on-error: true
+        run: |
+          if [ ! -f data/desc.json.gz ]; then exit 0; fi
+          rm -rf /tmp/dd && mkdir -p /tmp/dd && cp data/desc.json.gz /tmp/dd/
+          cd /tmp/dd && git init -q -b desc-data
+          git add -A && git -c user.name=jobs-crawler -c user.email=jobs-crawler@users.noreply.github.com commit -q -m "Job descriptions $(date -u +%F)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" desc-data
+      - name: Write digest and publish to newsletter / WordPress (if configured)
+        if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
+        env:
+          BREVO_INTERN_ALERT_LIST: ${{ vars.BREVO_INTERN_ALERT_LIST || '16' }}
+        run: |
+          python3 crawler/publish.py || echo "::warning::digest or alert emails failed (the site still updates)"
+          # internships (internships.myjobspotter.com): today's list from all three crawls, then its alerts
+          if git fetch -q --depth 1 origin all-data 2>/dev/null; then git show origin/all-data:state.json.gz > data/all-state.json.gz || true; fi
+          { python3 crawler/make_internships.py && python3 crawler/make_internships.py --alerts; } || echo "::warning::internship alerts failed"
+          # tech alerts (it.myjobspotter.com): new tech jobs from all three crawls
+          python3 crawler/tech.py --alerts || true
+      - name: Commit updated data
+        if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
+        run: |
+          git config user.name "jobs-crawler"
+          git config user.email "jobs-crawler@users.noreply.github.com"
+          # Files rebuilt on every publish, and the startups state (kept on its own branch), stay out of history.
+          git rm -r -q --cached --ignore-unmatch data/site-startups.json data/startup-jobs.json data/startup-changes.json data/zips data/places.json data/site.json data/feed.xml data/kw.json data/kw-startups.json data/kw-all.json
+          git add data/
+          git diff --cached --quiet || git commit -m "Job crawl $(date -u +%Y-%m-%d)"
+          # Someone may have pushed while the crawl ran (a code update, the company finder): catch up and retry.
+          for i in 1 2 3; do
+            if git pull --rebase -X theirs -q; then git push -q && break
+            else git rebase --abort 2>/dev/null || true; fi
+            sleep 5
+          done
+          if [ -d .git/rebase-merge ] || [ -d .git/rebase-apply ]; then git rebase --abort || true; fi
+      # Only the public files go on the website (not the crawler or the raw job file).
+      - name: Check today's crawl finished
+        if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
+        run: |
+          if ! got=$(python3 -c "import json;print(json.load(open('data/jobs.json')).get('generated',''))" 2>&1); then
+            echo "::error::data/jobs.json can't be read: $got"; exit 1
+          fi
+          if [ "$got" != "$(date +%Y-%m-%d)" ]; then
+            echo "::error::The job data is dated $got, not today. The crawl did not finish; see the steps above."
+            exit 1
+          fi
+          echo "Job data is from today ($got)."
+      - name: Build the public site folder
+        run: |
+          # The startups page's data lives on the startups-data branch: fetch it again here, so nothing
+          # earlier in the run (a catch-up with newer commits) can leave the page without it.
+          if git fetch -q --depth 1 origin startups-data 2>/dev/null; then
+            git show origin/startups-data:startup-jobs.json.gz | gunzip > data/startup-jobs.json
+            git show origin/startups-data:startup-changes.json > data/startup-changes.json 2>/dev/null || true
+          fi
+          python3 -c "import sys; sys.path.insert(0, 'crawler'); import crawl; crawl.write_site()"
+          if [ -f data/startups.json ] && [ ! -f data/site-startups.json ]; then echo "::warning::The startups page has no data this time."; fi
+          python3 crawler/make_startups_page.py || echo "::warning::startups/all/internships/tech pages not rebuilt (yesterday's stay)"   # also writes all/, internships/ and tech/ pages
+          # the internships site: every internship from the biotech, startups and All US jobs crawls
+          if [ ! -s data/all-state.json.gz ] && git fetch -q --depth 1 origin all-data 2>/dev/null; then git show origin/all-data:state.json.gz > data/all-state.json.gz || true; fi
+          python3 crawler/make_internships.py || echo "::warning::internships list not rebuilt"
+          rm -rf _site && mkdir -p _site/data
+          for f in index.html site.config.js ads.txt; do if [ -f "$f" ]; then cp "$f" _site/; fi; done
+          cp data/site.json data/places.json data/feed.xml _site/data/
+          for f in data/kw.json data/kw-startups.json data/kw-internships.json data/site-internships.json; do if [ -f "$f" ]; then cp "$f" _site/data/; fi; done
+          cp -r startups internships _site/
+          if [ -d data/zips ]; then cp -r data/zips _site/data/; fi
+          if [ -f data/site-startups.json ]; then cp data/site-startups.json _site/data/; fi
+          # The All US jobs page: its per-state files live on the all-data branch (see all-jobs.yml).
+          mkdir -p _site/all/data && cp all/index.html _site/all/
+          if git fetch -q --depth 1 origin all-data 2>/dev/null; then
+            mkdir -p /tmp/alldata && git archive origin/all-data site | tar -x -C /tmp/alldata
+            git archive origin/all-data tech-site 2>/dev/null | tar -x -C /tmp/alldata || true
+            cp /tmp/alldata/site/*.json.gz _site/all/data/   # kept compressed; the page unpacks them
+            echo "All US jobs: $(ls _site/all/data | wc -l) files, $(du -sh _site/all/data | cut -f1)"
+          fi
+          # the tech site (it.myjobspotter.com, served from /tech/): its per-state files are on all-data too
+          mkdir -p _site/tech/data && cp tech/index.html _site/tech/
+          if [ -d /tmp/alldata/tech-site ] || { git fetch -q --depth 1 origin all-data 2>/dev/null && mkdir -p /tmp/alldata && git archive origin/all-data tech-site 2>/dev/null | tar -x -C /tmp/alldata; }; then
+            cp /tmp/alldata/tech-site/*.json.gz _site/tech/data/ 2>/dev/null && echo "Tech jobs: $(ls _site/tech/data | wc -l) files, $(du -sh _site/tech/data | cut -f1)"
+          fi
+          printf '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>https://it.myjobspotter.com/</loc><lastmod>%s</lastmod><changefreq>daily</changefreq></url>\n</urlset>\n' "$(date +%F)" > _site/tech/sitemap.xml
+          # GitHub Pages allows a site of up to 1 GB.
+          mb=$(du -sm _site | cut -f1); echo "Whole site: ${mb} MB of GitHub Pages' 1,024 MB"
+          if [ "$mb" -gt 900 ]; then echo "::warning::The site is ${mb} MB, close to GitHub Pages' 1 GB limit (see README: Staying under 1 GB)."; fi
+          if [ ! -f data/desc.json.gz ] && git fetch -q --depth 1 origin desc-data 2>/dev/null; then
+            git show origin/desc-data:desc.json.gz > data/desc.json.gz || true
+          fi
+          # one page per job (for Google job search), sitemap.xml and robots.txt
+          python3 crawler/make_job_pages.py --out _site --site-url "$SITE_URL" --name "Biotech & Genomics Jobs" --noun Biotech --fields-from index.html --country US --guides --pages startups/,all/ || echo "::warning::job pages not built"
+          mb=$(du -sm _site | cut -f1); echo "With job pages: ${mb} MB"
+          if [ "$mb" -gt 1000 ]; then rm -rf _site/jobs; echo "::warning::Job pages left out this time to stay under 1 GB."; fi
+          touch _site/.nojekyll
+      - if: ${{ vars.HOSTING != 'netlify' }}
+        uses: actions/configure-pages@v5
+      - if: ${{ vars.HOSTING != 'netlify' }}
+        uses: actions/upload-pages-artifact@v4
+        with: { path: "_site", name: "github-pages-${{ github.run_attempt }}" }
+      # ---- Netlify (set the repository variable HOSTING=netlify to use this instead of GitHub Pages) ----
+      # Each Netlify production deploy costs credits, so by default the site is deployed once a week
+      # (Mondays) and whenever you run the workflow by hand. Set NETLIFY_DEPLOY=daily to deploy every day.
+      - name: Deploy to Netlify
+        if: ${{ vars.HOSTING == 'netlify' }}
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}
+          NETLIFY_DEPLOY: ${{ vars.NETLIFY_DEPLOY }}
+        run: |
+          if [ "$NETLIFY_DEPLOY" != "daily" ] && [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%u)" != "1" ]; then
+            echo "Not a deploy day (set NETLIFY_DEPLOY=daily to deploy every day)."; exit 0
+          fi
+          if [ -f netlify.toml ]; then cp netlify.toml _site/; fi
+          npx -y netlify-cli@latest deploy --prod --dir _site --site "$NETLIFY_SITE_ID" --auth "$NETLIFY_AUTH_TOKEN" --message "Job crawl $(date -u +%Y-%m-%d)"
+
+  # Publishing to GitHub Pages is its own job, so if it ever fails it can be re-run
+  # ("Re-run failed jobs") in seconds without crawling again.
+  deploy:
+    needs: crawl
+    if: ${{ vars.HOSTING != 'netlify' }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
+        with: { artifact_name: "${{ needs.crawl.outputs.pages_artifact }}" }

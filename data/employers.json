@@ -1,0 +1,193 @@
+{
+ "Self Financial": {
+  "status": "exclude",
+  "note": "consumer credit / fintech, not life sciences",
+  "industry": "financial services"
+ },
+ "South Texas Spine Hospital": {
+  "status": "exclude",
+  "note": "spine surgery hospital; patient-care jobs, not biotech",
+  "industry": "hospital"
+ },
+ "TGH Senior Center Powered by Greenbrook Medical": {
+  "status": "exclude",
+  "note": "senior primary-care center",
+  "industry": "primary care"
+ },
+ "Advanced Medaesthetic Partners Inc": {
+  "status": "exclude",
+  "note": "medical aesthetics clinics",
+  "industry": "aesthetics"
+ },
+ "Welcome to the Tarsanet Internal Career Center!": {
+  "status": "exclude",
+  "note": "careers-page heading read as a name; internal board"
+ },
+ "Mostdfw": {
+  "status": "exclude",
+  "note": "pediatric therapy clinics",
+  "industry": "therapy services"
+ },
+ "Tct": {
+  "status": "exclude",
+  "note": "pediatric therapy clinics",
+  "industry": "therapy services"
+ },
+ "Proteinsourcesmill": {
+  "status": "exclude",
+  "note": "animal-feed milling and trucking",
+  "industry": "agriculture"
+ },
+ "Cnas": {
+  "status": "exclude",
+  "note": "Center for a New American Security (policy think tank)",
+  "industry": "policy"
+ },
+ "Aisobservers": {
+  "status": "exclude",
+  "note": "fisheries and protected-species observers",
+  "industry": "marine services"
+ },
+ "NVIDIA": {
+  "status": "life-science",
+  "industry": "technology",
+  "note": "large technology company: only healthcare, life-science and scientific-computing roles are shown"
+ },
+ "Google": {
+  "status": "life-science",
+  "industry": "technology",
+  "note": "large technology company: only healthcare, life-science and scientific-computing roles are shown"
+ },
+ "Microsoft": {
+  "status": "life-science",
+  "industry": "technology",
+  "note": "large technology company: only healthcare, life-science and scientific-computing roles are shown"
+ },
+ "Amazon (AWS)": {
+  "status": "life-science",
+  "industry": "technology",
+  "note": "large technology company: only healthcare, life-science and scientific-computing roles are shown"
+ },
+ "Google DeepMind": {
+  "status": "life-science",
+  "industry": "technology",
+  "note": "large technology company: only healthcare, life-science and scientific-computing roles are shown"
+ },
+ "Oicr": {
+  "status": "include",
+  "display": "Ontario Institute for Cancer Research",
+  "industry": "research institute"
+ },
+ "Startresearch": {
+  "status": "include",
+  "display": "START Research",
+  "industry": "oncology clinical research"
+ },
+ "Mydnainc": {
+  "status": "include",
+  "display": "MyDNA Inc.",
+  "industry": "genetic testing"
+ },
+ "Oxfordbiotherapeutics": {
+  "status": "include",
+  "display": "Oxford BioTherapeutics",
+  "industry": "biotech"
+ },
+ "Bostonanalytical": {
+  "status": "include",
+  "display": "Boston Analytical",
+  "industry": "contract testing lab"
+ },
+ "Pharmdondemand": {
+  "status": "include",
+  "display": "PharmD on Demand",
+  "industry": "pharmacy services"
+ },
+ "Abiologics": {
+  "status": "include"
+ },
+ "Alpherabio": {
+  "status": "include"
+ },
+ "Biofidelity": {
+  "status": "include"
+ },
+ "Bioceramed": {
+  "status": "include"
+ },
+ "Biomatrica": {
+  "status": "include"
+ },
+ "Carcinotech": {
+  "status": "include"
+ },
+ "Curenetics": {
+  "status": "include"
+ },
+ "Cytokinetics": {
+  "status": "include"
+ },
+ "Debiopharm": {
+  "status": "include"
+ },
+ "Everlywell": {
+  "status": "include"
+ },
+ "Fairtility": {
+  "status": "include"
+ },
+ "Geneverify": {
+  "status": "include"
+ },
+ "Genomatica": {
+  "status": "include"
+ },
+ "Histogenetics": {
+  "status": "include"
+ },
+ "Intralytix": {
+  "status": "include"
+ },
+ "Invivoscribe": {
+  "status": "include"
+ },
+ "Italfarmaco": {
+  "status": "include"
+ },
+ "Omicscouts": {
+  "status": "include"
+ },
+ "Oncotartis": {
+  "status": "include"
+ },
+ "Pentixapharm": {
+  "status": "include"
+ },
+ "Personalis": {
+  "status": "include"
+ },
+ "Plasmidsaurus": {
+  "status": "include"
+ },
+ "Quantumcyte": {
+  "status": "include"
+ },
+ "Schrödinger": {
+  "status": "include"
+ },
+ "Sinocelltech": {
+  "status": "include"
+ },
+ "Targepeutics": {
+  "status": "include"
+ },
+ "Theralytica": {
+  "status": "include"
+ },
+ "Visiopharm": {
+  "status": "include"
+ },
+ "37degrees": {
+  "status": "include"
+ }
+}

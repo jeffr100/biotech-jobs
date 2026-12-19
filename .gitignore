@@ -1,0 +1,28 @@
+*.zip
+.DS_Store
+.netlify/
+__pycache__/
+_site/
+update/
+us-biotech-jobs/
+# rebuilt on every publish, or kept on the startups-data / all-data branches
+data/site-startups.json
+data/startup-jobs.json
+data/startup-changes.json
+data/zips/
+data/places.json
+all/data/
+parts/
+out/
+# the website's job file and feed: rebuilt from data/jobs.json on every publish
+data/site.json
+data/feed.xml
+# search words for the pages: rebuilt on every publish
+data/kw*.json
+# full job descriptions: kept on the desc-data branch
+data/desc.json.gz
+# the internships site: rebuilt on every publish
+data/site-internships.json
+data/internship-jobs.json
+data/all-state.json.gz
+internships/sitemap.xml
