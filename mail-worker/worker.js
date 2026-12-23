@@ -11,17 +11,17 @@
 
 // it.myjobspotter.com alerts: their Brevo list and contact attributes are made on first use (see ensureList)
 const SITES = {
-  BIO_ALERT: { freq: "BIO_ALERT_FREQ", list: 12, home: "https://myjobspotter.com/" },
+  BIO_ALERT: { freq: "BIO_ALERT_FREQ", list: 12, home: "https://biotech.myjobspotter.com/" },
   IL_ALERT: { freq: "IL_ALERT_FREQ", list: 13, home: "https://il.myjobspotter.com/" },
   INTERN_ALERT: { freq: "INTERN_ALERT_FREQ", list: 16, home: "https://internships.myjobspotter.com/" },
   IT_ALERT: { freq: "IT_ALERT_FREQ", list: 0, listName: "Tech job alerts", home: "https://it.myjobspotter.com/" },
 };
 const ORIGINS = ["https://myjobspotter.com", "https://www.myjobspotter.com", "https://il.myjobspotter.com",
-                 "https://internships.myjobspotter.com", "https://it.myjobspotter.com",
+                 "https://internships.myjobspotter.com", "https://it.myjobspotter.com", "https://biotech.myjobspotter.com",
                  "https://jeffr100.github.io"];
 const FREQS = ["daily", "weekly", "monthly"];
 // Newsletter lists anyone may join (Brevo list id -> the site that offers it)
-const DIGEST_LISTS = { 6: "https://myjobspotter.com/", 7: "https://myjobspotter.com/", 8: "https://myjobspotter.com/",
+const DIGEST_LISTS = { 6: "https://biotech.myjobspotter.com/", 7: "https://biotech.myjobspotter.com/", 8: "https://biotech.myjobspotter.com/",
                        9: "https://il.myjobspotter.com/", 10: "https://il.myjobspotter.com/", 11: "https://il.myjobspotter.com/" };
 const KEEP_DAYS = 14;   // mail not yet summarised is kept at most this long
 
@@ -57,6 +57,8 @@ export default {
     const url = new URL(request.url);
     if (url.hostname === "internships.myjobspotter.com") return subsite(request, url, "internships", false);
     if (url.hostname === "it.myjobspotter.com") return subsite(request, url, "tech", true);
+    if (url.hostname === "biotech.myjobspotter.com") return subsite(request, url, "biotech", false);
+    if (url.hostname === "myjobspotter.com" || url.hostname === "www.myjobspotter.com") return mainSite(request, url);
     const origin = request.headers.get("Origin") || "";
     const cors = {
       "Access-Control-Allow-Origin": ORIGINS.includes(origin) ? origin : ORIGINS[0],
@@ -85,6 +87,20 @@ export default {
 // internships.myjobspotter.com and it.myjobspotter.com are the /internships/ and /tech/ pages of the main site
 // (GitHub Pages), each served under its own name: "/" is that page; everything else (data files, settings,
 // job pages) is the main site's file. The tech page's per-state files are its own (/tech/data/).
+// myjobspotter.com is the hub (home page, career guides, info pages). The biotech site moved to biotech.myjobspotter.com:
+// its old addresses on the main domain are redirected there for good (301), so search engines move with it.
+// Our own proxy fetches (header x-mjs-proxy) and every other path go straight to the GitHub Pages files.
+async function mainSite(request, url) {
+  if ((request.method !== "GET" && request.method !== "HEAD") || request.headers.get("x-mjs-proxy")) return fetch(request);
+  const p = url.pathname;
+  if (/^\/(jobs|companies|find|startups|all)(\/|$)/.test(p)) return Response.redirect("https://biotech.myjobspotter.com" + p + url.search, 301);
+  if (/^\/biotech(\/|$)/.test(p)) return Response.redirect("https://biotech.myjobspotter.com" + p.replace(/^\/biotech/, "") + url.search, 301);
+  if (/^\/internships(\/|$)/.test(p)) return Response.redirect("https://internships.myjobspotter.com" + p.replace(/^\/internships/, "") + url.search, 301);
+  if (/^\/tech(\/|$)/.test(p) && !/^\/tech\/data\//.test(p)) return Response.redirect("https://it.myjobspotter.com" + p.replace(/^\/tech/, "") + url.search, 301);
+  if (/^\/sitemap-\d+\.xml$/.test(p)) return Response.redirect("https://biotech.myjobspotter.com/biotech-" + p.slice(1) + url.search, 301);
+  return fetch(request);
+}
+
 async function subsite(request, url, folder, ownData) {
   if (request.method !== "GET" && request.method !== "HEAD") return new Response("Not allowed", { status: 405 });
   let path = url.pathname;
@@ -94,12 +110,18 @@ async function subsite(request, url, folder, ownData) {
   }
   // job, company and "find" pages live on the main site: send search engines and visitors there, so
   // Google sees one address per page instead of a copy on each subdomain
-  if (/^\/(jobs|companies|find)\//.test(path)) return Response.redirect("https://myjobspotter.com" + path + url.search, 301);
+  // (the biotech site is where they live, so it serves them itself)
+  if (folder !== "biotech" && /^\/(jobs|companies|find)\//.test(path)) return Response.redirect("https://biotech.myjobspotter.com" + path + url.search, 301);
   if (path === "/" || path === "/index.html") path = `/${folder}/`;
-  else if (path === "/sitemap.xml") path = `/${folder}/sitemap.xml`;
+  else if (path === "/sitemap.xml") path = folder === "biotech" ? "/biotech-sitemap.xml" : `/${folder}/sitemap.xml`;
   else if (ownData && /^\/data\/[A-Za-z_-]+\.json\.gz$/.test(path)) path = `/${folder}${path}`;
-  const res = await fetch("https://myjobspotter.com" + path + url.search, { cf: { cacheTtl: 300, cacheEverything: true } });
-  const out = new Response(res.body, res);
+  const res = await fetch("https://myjobspotter.com" + path + url.search, { headers: { "x-mjs-proxy": "1" }, cf: { cacheTtl: 300, cacheEverything: true } });
+  let res2 = res;
+  if (folder === "biotech" && (url.pathname === "/" || url.pathname === "/index.html") && res.status === 404) {
+    // before the first publish with the new layout, the biotech page is still the old home page
+    res2 = await fetch("https://myjobspotter.com/" + url.search, { headers: { "x-mjs-proxy": "1" } });
+  }
+  const out = new Response(res2.body, res2);
   out.headers.delete("x-github-request-id");
   // browsers keep a copy for 5 minutes at most (Cloudflare would otherwise say 4 hours), so updates show quickly
   out.headers.set("Cache-Control", "public, max-age=300");

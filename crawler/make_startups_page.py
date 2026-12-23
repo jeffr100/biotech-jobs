@@ -100,9 +100,9 @@ make("internships", {"startups": True, "data": "../data/site-internships.json", 
                      "home": "https://internships.myjobspotter.com/", "brand_name": "My Job Spotter Internships",
                      "alerts": {"form": "https://mail.myjobspotter.com/alert", "filtersField": "INTERN_ALERT",
                                 "freqField": "INTERN_ALERT_FREQ", "allowAll": True, "allName": "internship"}},
-     '<a class="nav" href="https://myjobspotter.com/" id="otherpage">Biotech jobs</a>'
-     '<a class="nav" href="https://myjobspotter.com/startups/" id="allpage">Startup jobs</a>'
-     '<a class="nav" href="https://myjobspotter.com/all/" id="internpage">All US jobs</a>',
+     '<a class="nav" href="https://biotech.myjobspotter.com/" id="otherpage">Biotech jobs</a>'
+     '<a class="nav" href="https://biotech.myjobspotter.com/startups/" id="allpage">Startup jobs</a>'
+     '<a class="nav" href="https://biotech.myjobspotter.com/all/" id="internpage">All US jobs</a>',
      "Internships: summer internships, co-ops and student jobs in the US",
      "Summer internships, co-ops, apprenticeships and student positions at thousands of US employers, read straight from their own job boards and checked every day.",
      "Internships, straight from the employer",
@@ -114,8 +114,8 @@ make("tech", {"startups": True, "sharded": True, "data": "../data/site.json", "i
               "fields": _tech.FIELDS, "home": "https://it.myjobspotter.com/", "brand_name": "My Job Spotter Tech",
               "alerts": {"form": "https://mail.myjobspotter.com/alert", "filtersField": "IT_ALERT",
                          "freqField": "IT_ALERT_FREQ", "allowAll": True, "allName": "tech"}},
-     '<a class="nav" href="https://myjobspotter.com/" id="otherpage">Biotech jobs</a>'
-     '<a class="nav" href="https://myjobspotter.com/all/" id="allpage">All US jobs</a>'
+     '<a class="nav" href="https://biotech.myjobspotter.com/" id="otherpage">Biotech jobs</a>'
+     '<a class="nav" href="https://biotech.myjobspotter.com/all/" id="allpage">All US jobs</a>'
      '<a class="nav" href="https://internships.myjobspotter.com/" id="internpage">Internships</a>',
      "Tech jobs in the US: software, data, AI, cybersecurity and IT, straight from employers",
      "Software, data, AI and machine learning, cybersecurity, cloud and IT jobs at thousands of US employers, read straight from their own job boards and checked every day.",

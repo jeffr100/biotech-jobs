@@ -382,6 +382,8 @@ def main():
     ap.add_argument("--country", default="US")
     ap.add_argument("--data", default="site.json", help="the site file in data/ to make pages for")
     ap.add_argument("--guides", action="store_true", help="also write the career guides, About, Contact and Privacy pages")
+    ap.add_argument("--guides-url", default="", help="the guides and info pages live on this address (the main site) while the jobs live on --site-url")
+    ap.add_argument("--sitemap-name", default="sitemap", help="file name stem of the job sitemap")
     ap.add_argument("--pages", default="", help="other list pages for the sitemap, e.g. startups/,all/")
     ap.add_argument("--fields-from", default="", help="index.html whose job fields the landing pages use (US)")
     ap.add_argument("--noun", default="", help='what the jobs are, for landing-page titles ("Biotech")')
@@ -518,17 +520,33 @@ def main():
 
     if a.guides:
         import make_guides
-        g = make_guides.build(a.out, base)
+        gbase = (a.guides_url.rstrip("/") + "/") if a.guides_url else base
+        g = make_guides.build(a.out, gbase, base if gbase != base else None)
         fl = _fields_from(a.fields_from) if a.fields_from else []
-        g += make_guides.snapshot(a.out, base, site, [n for n, _ in fl], _places, a.country, US_NAMES)
-        urls.extend(g)
+        g += make_guides.snapshot(a.out, gbase, site, [n for n, _ in fl], _places, a.country, US_NAMES, base if gbase != base else None)
+        if gbase != base:
+            main_urls = [(gbase, "")] + g   # the main site's own sitemap (home page plus guides and info pages)
+        else:
+            urls.extend(g)
         print(f"guides and info pages: {len(g)}")
+
+    if a.guides and a.guides_url and (a.guides_url.rstrip("/") + "/") != base:
+        gbase = a.guides_url.rstrip("/") + "/"
+        with open(os.path.join(a.out, "sitemap.xml"), "w", encoding="utf-8") as f:
+            f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
+            for u, d in main_urls:
+                d = good_date(d)
+                f.write(f"<url><loc>{esc(u)}</loc>" + (f"<lastmod>{esc(d)}</lastmod>" if d else "") + "</url>\n")
+            f.write("</urlset>\n")
+        with open(os.path.join(a.out, "robots.txt"), "w", encoding="utf-8") as f:
+            f.write(f"User-agent: *\nAllow: /\nSitemap: {gbase}sitemap.xml\n")
+        print(f"main site sitemap: {len(main_urls)} addresses")
 
     # sitemap(s): at most 50,000 addresses each
     chunks = [urls[i:i + 50000] for i in range(0, len(urls), 50000)] or [[]]
     names = []
     for k, ch in enumerate(chunks):
-        name = "sitemap.xml" if len(chunks) == 1 else f"sitemap-{k + 1}.xml"
+        name = f"{a.sitemap_name}.xml" if len(chunks) == 1 else f"{a.sitemap_name}-{k + 1}.xml"
         names.append(name)
         with open(os.path.join(a.out, name), "w", encoding="utf-8") as f:
             f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
@@ -537,13 +555,14 @@ def main():
                 f.write(f"<url><loc>{esc(u)}</loc>" + (f"<lastmod>{esc(d)}</lastmod>" if d else "") + "</url>\n")
             f.write("</urlset>\n")
     if len(chunks) > 1:
-        with open(os.path.join(a.out, "sitemap.xml"), "w", encoding="utf-8") as f:
+        with open(os.path.join(a.out, f"{a.sitemap_name}.xml"), "w", encoding="utf-8") as f:
             f.write('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
             for name in names:
                 f.write(f"<sitemap><loc>{esc(base + name)}</loc></sitemap>\n")
             f.write("</sitemapindex>\n")
-    with open(os.path.join(a.out, "robots.txt"), "w", encoding="utf-8") as f:
-        f.write(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
+    if not a.guides_url:
+        with open(os.path.join(a.out, "robots.txt"), "w", encoding="utf-8") as f:
+            f.write(f"User-agent: *\nAllow: /\nSitemap: {base}sitemap.xml\n")
     print(f"job pages: {n:,} written, sitemap with {len(urls):,} addresses")
 
 

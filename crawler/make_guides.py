@@ -11,7 +11,7 @@ ADSENSE = ('<meta name="google-adsense-account" content="ca-pub-8320655952951692
            'src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8320655952951692" '
            'crossorigin="anonymous"></script>')
 
-NAV = ('<nav class="top"><a href="{b}">Biotech jobs</a> <a href="{b}guides/">Career guides</a> '
+NAV = ('<nav class="top"><a href="{b}">All job sites</a> <a href="{j}">Biotech jobs</a> <a href="{b}guides/">Career guides</a> '
        '<a href="{b}how-it-works.html">How this site works</a> <a href="{b}about.html">About</a> '
        '<a href="{b}contact.html">Contact</a> <a href="{b}privacy.html">Privacy</a></nav>')
 
@@ -382,7 +382,9 @@ GUIDES = ([(sl, t, d, b + guides_more.EXTRA.get(sl, "")) for sl, t, d, b in GUID
 GUIDES = [(sl, t, d, b + guides_more2.EXTRA2.get(sl, "")) for sl, t, d, b in GUIDES] + list(guides_more2.NEW2)
 
 
-def snapshot(out, base, site, fields, places_fn, country="US", names=None):
+def snapshot(out, base, site, fields, places_fn, country="US", names=None, jobs_base=None):
+    global JOBS
+    JOBS = jobs_base
     """A page rebuilt with every publish from the current data: where biotech employers are hiring today."""
     import collections
     import datetime as dt
@@ -418,13 +420,20 @@ def snapshot(out, base, site, fields, places_fn, country="US", names=None):
             f'<h2>Fields with the most openings</h2><table class="snap"><tr><th>Field</th><th>Open jobs</th></tr>{rows(flds, 12)}</table>'
             f'<h2>Employers with the most openings</h2><table class="snap"><tr><th>Employer</th><th>Open jobs</th></tr>{rows(cos, 15)}</table>'
             f'<p>Counts cover employers whose career pages we read directly. To see the jobs behind any number, '
-            f'<a href="{base}">search the home page</a> and filter by state or field. How the data are collected is explained '
+            f'<a href="{_jb(base)}">search the home page</a> and filter by state or field. How the data are collected is explained '
             f'on <a href="{base}how-it-works.html">how this site works</a>.</p></article>')
     rel = "guides/hiring-snapshot.html"
     with open(os.path.join(out, rel), "w", encoding="utf-8") as f:
         f.write(_page(base, "Biotech hiring snapshot: where and what employers are hiring | My Job Spotter",
                       "Daily counts of open biotech and genomics jobs by state, field and employer.", body, base + rel))
     return [(base + rel, site["generated"])]
+
+
+JOBS = None   # where the job search lives when it is not on the same host as the guides
+
+
+def _jb(base):
+    return JOBS or base
 
 
 def _render(body, base, figs=()):
@@ -437,9 +446,9 @@ def _render(body, base, figs=()):
         if k == "g":
             u = f"{base}guides/{arg}.html"
         elif k == "f":
-            u = f"{base}find/{arg}-jobs.html"
+            u = f"{_jb(base)}find/{arg}-jobs.html"
         elif k == "s":
-            u = base + ("#q=" + up.quote(arg) if arg else "")
+            u = _jb(base) + ("#q=" + up.quote(arg) if arg else "")
         else:
             return f'<a href="{arg}" rel="noopener" target="_blank">{text}</a>'
         return f'<a href="{u}">{text}</a>'
@@ -453,7 +462,7 @@ def _render(body, base, figs=()):
 
 
 def _page(base, title, desc, body, canonical):
-    nav = NAV.format(b=base)
+    nav = NAV.format(b=base, j=_jb(base))
     foot = (f'<footer class="g">{html.escape("© My Job Spotter")} · <a href="{base}about.html">About</a> · '
             f'<a href="{base}guides/">Career guides</a> · <a href="{base}how-it-works.html">How this site works</a> · '
             f'<a href="{base}contact.html">Contact</a> · <a href="{base}privacy.html">Privacy</a></footer>')
@@ -461,7 +470,7 @@ def _page(base, title, desc, body, canonical):
             f'<meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)}</title>'
             f'<meta name="description" content="{html.escape(desc, quote=True)}">'
             f'<link rel="canonical" href="{html.escape(canonical, quote=True)}">'
-            f'<link rel="stylesheet" href="{base}jobs/job.css"><style>{EXTRA_CSS}</style></head>'
+            f'<link rel="stylesheet" href="{_jb(base)}jobs/job.css"><style>{EXTRA_CSS}</style></head>'
             f'<body><main>{nav}{body}{foot}</main></body></html>')
 
 
@@ -478,7 +487,9 @@ for _m in ("guides_deep1", "guides_deep2", "guides_deep3", "guides_deep4", "guid
         pass
 
 
-def build(out, base):
+def build(out, base, jobs_base=None):
+    global JOBS
+    JOBS = jobs_base
     """Write the pages; return [(url, "")] for the sitemap."""
     urls = []
     os.makedirs(os.path.join(out, "guides"), exist_ok=True)
@@ -492,7 +503,7 @@ def build(out, base):
         body = _render(body + DEEP.get(slug, ""), base, ART.get(slug, ()))
         art = (f'<article class="g card"><p><a href="{base}guides/">← All career guides</a></p><h1>{html.escape(title)}</h1>'
                f'<p class="lede">{html.escape(summary)}</p>{body}'
-               f'<p style="margin-top:22px"><a class="apply" href="{base}">Search current biotech jobs</a></p></article>')
+               f'<p style="margin-top:22px"><a class="apply" href="{_jb(base)}">Search current biotech jobs</a></p></article>')
         write(f"guides/{slug}.html", f"{title} | My Job Spotter", summary, art)
     items = "".join(f'<li><a href="{base}guides/{s}.html">{html.escape(t)}</a><span>{html.escape(d)}</span></li>'
                     for s, t, d, _ in GUIDES)
