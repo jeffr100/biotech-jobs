@@ -76,14 +76,22 @@ class _Paced:
     """A semaphore that also keeps a minimum gap between the requests it lets through."""
     def __init__(self, n, gap):
         self.sem, self.gap, self.lock, self.last = threading.BoundedSemaphore(n), gap, threading.Lock(), 0.0
+        self.base, self.cool = gap, 0.0
+
+    def penalize(self, secs):
+        """The data centre said "too many requests": everyone using it waits, and the gap between requests widens."""
+        with self.lock:
+            self.cool = max(self.cool, time.time() + secs)
+            self.gap = min(4.0, self.gap * 1.3)
 
     def __enter__(self):
         self.sem.acquire()
         with self.lock:
-            wait = self.last + self.gap - time.time()
+            wait = max(self.last + self.gap, self.cool) - time.time()
             if wait > 0:
                 time.sleep(wait)
             self.last = time.time()
+            self.gap = max(self.base, self.gap * 0.995)   # eases back to normal while requests go through
         return self
 
     def __exit__(self, *exc):
@@ -145,7 +153,10 @@ def http_json(url, body=None, headers=None, tries=3):
                     wait = int(e.headers.get("Retry-After") or 0)
                 except ValueError:
                     wait = 0
-                if attempt + 1 < tries:
+                slot = _host_slot(url)
+                if hasattr(slot, "penalize"):   # Workday: pause the whole data centre, not just this request
+                    slot.penalize(min(120, max(wait, 20 * (attempt + 1)) + random.random() * 5))
+                elif attempt + 1 < tries:
                     time.sleep(min(90, max(wait, 4 * 2 ** attempt + random.random() * 3)))
                 continue
         except Exception as e:  # network hiccup: back off and retry
@@ -1108,10 +1119,10 @@ def main():
     if again:
         print(f"retrying {len(again)} boards that were busy", flush=True)
         time.sleep(30)
-        # bounded: at most RETRY_MINUTES (default 30) more, and each board at most 5 minutes
+        # bounded: at most RETRY_MINUTES (default 60) more, and each board at most 5 minutes
         global COMPANY_MAX_SECONDS
         COMPANY_MAX_SECONDS = 300
-        _RUN_DEADLINE[0] = min(_RUN_DEADLINE[0] or 1e18, time.time() + float(os.environ.get("RETRY_MINUTES") or 30) * 60)
+        _RUN_DEADLINE[0] = min(_RUN_DEADLINE[0] or 1e18, time.time() + float(os.environ.get("RETRY_MINUTES") or 60) * 60)
         with ThreadPoolExecutor(max_workers=4) as ex:
             for name, jobs, err in ex.map(crawl_company, again):
                 if jobs is not None:

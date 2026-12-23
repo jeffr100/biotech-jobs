@@ -422,6 +422,18 @@ def main():
 
     # passes 1 and 2
     missing = [c for c in companies if not c.get("ats") or c["ats"].get("platform") not in crawl.ADAPTERS]
+    # Boards that have disappeared (the last crawl got "404 Not Found": a company changed job-board system or
+    # slug) are looked up again too, so a moved board is found instead of the company staying empty.
+    try:
+        last = json.load(open(os.path.join(DATA, "jobs.json"))).get("companies", {})
+    except (OSError, ValueError):
+        last = {}
+    gone = {n for n, v in last.items() if "404" in str(v.get("error") or "")}
+    have_missing = {c["name"] for c in missing}
+    stale = [c for c in companies if c["name"] in gone and c["name"] not in have_missing]
+    if stale:
+        print(f"{len(stale)} tracked boards no longer exist (404): looking for where they moved", flush=True)
+    missing = missing + stale
     cands = read_candidates(os.path.join(HERE, "candidates.txt"))
     sites = {norm(c["name"]): c["website"] for c in cands if c["website"]}
     for c in missing:   # a tracked company with no website yet: use the one from the list
