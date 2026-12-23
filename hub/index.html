@@ -33,6 +33,25 @@ h2{font-size:24px;margin:34px 0 8px}
 ul.l{margin:6px 0 0;padding-left:18px}ul.l li{margin:5px 0}
 .small{color:var(--mut);font-size:14px}
 footer{margin-top:40px;padding:18px 0 34px;border-top:1px solid var(--line);color:var(--mut);font-size:13.5px}
+
+.find{background:var(--card);border-radius:14px;padding:14px;margin:26px 0 0;box-shadow:0 6px 24px rgba(0,0,0,.25);max-width:820px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.tabs button{font:inherit;font-size:14px;font-weight:600;border:1px solid var(--line);background:#fff;color:var(--mut);border-radius:999px;padding:6px 14px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--hem);border-color:var(--hem);color:#fff}
+.tabs button:focus-visible,.go:focus-visible,#kw:focus-visible,.chips a:focus-visible{outline:3px solid var(--eos);outline-offset:2px}
+.row{display:flex;gap:8px}
+#kw{flex:1;min-width:0;font:inherit;font-size:17px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;color:var(--ink)}
+.go{font:inherit;font-weight:700;font-size:16px;background:var(--eos);color:#fff;border:0;border-radius:10px;padding:0 22px;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;font-size:14px;color:var(--mut);align-items:center}
+.chips a{border:1px solid var(--line);border-radius:999px;padding:3px 11px;text-decoration:none;color:var(--hem);background:#fff}
+.chips a:hover{background:var(--soft)}
+.card small{display:block;color:var(--mut);font-size:13px;margin:-6px 0 10px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:6px 0 10px}
+.facts div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.facts b{display:block;margin-bottom:4px}
+.facts p{margin:0;color:var(--mut);font-size:14.5px}
+.browse a{display:inline-block;margin:3px 6px 3px 0}
+@media (max-width:560px){.row{flex-direction:column}.go{padding:12px}}
 @media (prefers-reduced-motion:reduce){.card{transition:none}}
 </style>
 </head>
@@ -41,15 +60,36 @@ footer{margin-top:40px;padding:18px 0 34px;border-top:1px solid var(--line);colo
   <a class="brand" href="/"><i></i>My Job Spotter</a>
   <nav><a href="guides/">Career guides</a><a href="how-it-works.html">How it works</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
   <h1>Jobs from employers' own career pages, checked every day</h1>
-  <p>Most job boards repeat the same listings. We read employers' own career pages directly, so you also see openings that never reach LinkedIn or Indeed. Pick a board to start.</p>
+  <p>Most job boards repeat the same listings. We read employers' own career pages directly, so you also see openings that never reach LinkedIn or Indeed. Choose a board, type a job title, and search.</p>
+  <form class="find" id="find" role="search" aria-label="Search jobs">
+    <div class="tabs" role="group" aria-label="Which board">
+      <button type="button" data-b="biotech" aria-pressed="true">Biotech &amp; genomics</button>
+      <button type="button" data-b="it" aria-pressed="false">Tech &amp; IT</button>
+      <button type="button" data-b="internships" aria-pressed="false">Internships</button>
+      <button type="button" data-b="il" aria-pressed="false">Israel tech</button>
+    </div>
+    <div class="row"><input id="kw" type="search" autocomplete="off" aria-label="Job title or keyword" placeholder="Job title or keyword, e.g. bioinformatics scientist"><button class="go" type="submit">Search jobs</button></div>
+    <div class="chips" id="chips" aria-label="Popular searches"></div>
+  </form>
 </div></header>
 <main class="wrap">
   <div class="cards">
-    <a class="card" href="https://biotech.myjobspotter.com/"><b>Biotech &amp; genomics</b><span>Genomics, diagnostics, life-science tools and biopharma jobs across the US, plus startups and all-US boards.</span><em>Search biotech jobs</em></a>
-    <a class="card" href="https://it.myjobspotter.com/"><b>Tech &amp; IT</b><span>Software, data, AI, cybersecurity and IT roles at thousands of US employers.</span><em>Search tech jobs</em></a>
-    <a class="card" href="https://internships.myjobspotter.com/"><b>Internships</b><span>Summer internships, co-ops, apprenticeships and student positions in every field.</span><em>Search internships</em></a>
-    <a class="card" href="https://il.myjobspotter.com/"><b>Israel tech</b><span>Tech jobs in Israel from company career pages, plus all jobs in Israel.</span><em>Search Israel jobs</em></a>
+    <a class="card" href="https://biotech.myjobspotter.com/"><b>Biotech &amp; genomics</b><small>3,000+ employers tracked</small><span>Genomics, diagnostics, life-science tools and biopharma jobs across the US, plus startups and all-US boards.</span><em>Search biotech jobs</em></a>
+    <a class="card" href="https://it.myjobspotter.com/"><b>Tech &amp; IT</b><small>30,000+ US jobs</small><span>Software, data, AI, cybersecurity and IT roles at thousands of US employers.</span><em>Search tech jobs</em></a>
+    <a class="card" href="https://internships.myjobspotter.com/"><b>Internships</b><small>14,000+ internships</small><span>Summer internships, co-ops, apprenticeships and student positions in every field.</span><em>Search internships</em></a>
+    <a class="card" href="https://il.myjobspotter.com/"><b>Israel tech</b><small>2,400+ jobs in Israel</small><span>Tech jobs in Israel from company career pages, plus all jobs in Israel.</span><em>Search Israel jobs</em></a>
   </div>
+
+  <h2>Why use it</h2>
+  <div class="facts">
+    <div><b>Straight from employers</b><p>Every listing is read from the company's own career page and links to its own application form, so no middlemen and no reposts.</p></div>
+    <div><b>Open roles only</b><p>Duplicates and closed jobs are removed every day, and jobs older than a month drop off.</p></div>
+    <div><b>Filters that matter</b><p>Pay, level, field, remote or onsite, distance from you, visa sponsorship and company size.</p></div>
+    <div><b>Save, hide, track</b><p>Star jobs, hide ones you have seen and see what you opened. No account needed; it stays in your browser.</p></div>
+  </div>
+
+  <h2>Browse biotech jobs by field</h2>
+  <p class="browse" id="browse"></p>
 
   <div class="cols">
     <section class="panel">
@@ -72,5 +112,23 @@ footer{margin-top:40px;padding:18px 0 34px;border-top:1px solid var(--line);colo
   </div>
 </main>
 <footer><div class="wrap">&copy; My Job Spotter &middot; <a href="about.html">About</a> &middot; <a href="guides/">Career guides</a> &middot; <a href="how-it-works.html">How this site works</a> &middot; <a href="contact.html">Contact</a> &middot; <a href="privacy.html">Privacy</a></div></footer>
+<script>
+(function(){
+var HOST={biotech:'https://biotech.myjobspotter.com/',it:'https://it.myjobspotter.com/',internships:'https://internships.myjobspotter.com/',il:'https://il.myjobspotter.com/'};
+var POP={biotech:['bioinformatics','genomics scientist','clinical laboratory scientist','research associate','regulatory affairs','field application scientist'],
+ it:['software engineer','data scientist','machine learning','cybersecurity','devops','product manager'],
+ internships:['software','biology','finance','marketing','engineering','data'],
+ il:['software engineer','backend','data scientist','devops','embedded','product manager']};
+var FIELDS=['Bioinformatics','Genomics','Clinical laboratory','Research & development','Manufacturing','Quality','Regulatory affairs','Clinical operations','Data science','Sales & marketing'];
+var b='biotech',kw=document.getElementById('kw'),chips=document.getElementById('chips');
+function url(q){return HOST[b]+(q?'#q='+encodeURIComponent(q):'')}
+function paint(){chips.innerHTML='<span>Popular:</span>';POP[b].forEach(function(t){var a=document.createElement('a');a.href=url(t);a.textContent=t;chips.appendChild(a)});
+ [].forEach.call(document.querySelectorAll('.tabs button'),function(x){x.setAttribute('aria-pressed',x.dataset.b===b?'true':'false')})}
+[].forEach.call(document.querySelectorAll('.tabs button'),function(x){x.addEventListener('click',function(){b=x.dataset.b;paint();kw.focus()})});
+document.getElementById('find').addEventListener('submit',function(e){e.preventDefault();location.href=url(kw.value.trim())});
+var br=document.getElementById('browse');FIELDS.forEach(function(f){var a=document.createElement('a');a.className='chip';a.href=HOST.biotech+'#q='+encodeURIComponent(f);a.textContent=f;a.style.cssText='border:1px solid #e6e2ef;border-radius:999px;padding:3px 12px;background:#fff;text-decoration:none';br.appendChild(a)});
+paint();
+})();
+</script>
 </body>
 </html>
