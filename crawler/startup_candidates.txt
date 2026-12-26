@@ -1,0 +1,3 @@
+# Startups and small companies to add to the /startups/ page: Name|website (one per line).
+# The 'Find startups' workflow finds their job boards. Example:
+# Acme Robotics|acmerobotics.com
