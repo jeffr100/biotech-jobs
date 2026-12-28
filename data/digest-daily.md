@@ -1,40 +1,30 @@
-# 23 new biotech & genomics jobs today
+# 13 new biotech & genomics jobs today
 
-**9** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).
+**7** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).
 
-## ALS
-- ★ [Account Executive](https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Purchase-New-York-United-States-of-America/Account-Executive_R11765) — Purchase, New York, United States of America
-- ★ [Client Services Account Manager](https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Tucson-Arizona-United-States-of-America/Client-Services-Account-Manager_R11661) — Tucson, Arizona, United States of America; Elko, Nevada, United States of America; Twin Falls, Idaho, United States of America; Reno, Nevada, United States of America
-- ★ [Laboratory Technician 1](https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Cleveland-Ohio-United-States-of-America/Laboratory-Technician-1_R11748-2) — Cleveland, Ohio, United States of America
-- ★ [Sample Receiving Technician](https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Kelso-Washington-United-States-of-America/Sample-Receiving-Technician_R11593) — Kelso, Washington, United States of America
+## Cold Spring Harbor Laboratory
+- ★ [Grant Accounting Manager](https://cshl.wd12.myworkdayjobs.com/en-US/cshl/job/Genome-Center-Woodbury-NY/Grant-Accounting-Manager_JR453-1) — Genome Center, Woodbury, NY
+- ★ [HVAC Apprentice](https://cshl.wd12.myworkdayjobs.com/en-US/cshl/job/Main-Campus---Long-Island-NY/HVAC-Apprentice_JR477) — Main Campus - Long Island, NY
+- ★ [Master Electrician](https://cshl.wd12.myworkdayjobs.com/en-US/cshl/job/Main-Campus---Long-Island-NY/Master-Electrician_JR480-1) — Main Campus - Long Island, NY
+- [Computational Postdoctoral Fellow in AI, Plant Genomics & Regulatory Biology](https://cshl.wd12.myworkdayjobs.com/en-US/cshl/job/Main-Campus---Long-Island-NY/Computational-Postdoctoral-Fellow-in-AI--Plant-Genomics---Regulatory-Biology_JR331) — Main Campus - Long Island, NY
+- [Director, Hospitality Services](https://cshl.wd12.myworkdayjobs.com/en-US/cshl/job/Main-Campus---Long-Island-NY/Director--Hospitality-Services_JR431-1) — Main Campus - Long Island, NY; Main Campus - Cold Spring Harbor, NY
+- [Groundskeeper](https://cshl.wd12.myworkdayjobs.com/en-US/cshl/job/Main-Campus---Long-Island-NY/Groundskeeper_JR449-1) — Main Campus - Long Island, NY
+- [Master Plumber](https://cshl.wd12.myworkdayjobs.com/en-US/cshl/job/Main-Campus---Long-Island-NY/Master-Plumber_JR458-1) — Main Campus - Long Island, NY
+- [Mechanic II](https://cshl.wd12.myworkdayjobs.com/en-US/cshl/job/Main-Campus---Long-Island-NY/Mechanic-II_JR429-1) — Main Campus - Long Island, NY
 
-## Precision Value & Health
-- ★ [Managing Counsel, Director of Contracts](https://job-boards.greenhouse.io/precisionaq/jobs/6303889004) — Remote, United States
-- ★ [Senior Studio Artist - Medical Communications](https://job-boards.greenhouse.io/precisionaq/jobs/6303153004) — Remote, United States
-- [Account Supervisor - Healthcare and Pharmaceutical Advertising](https://job-boards.greenhouse.io/precisionaq/jobs/6299240004) — Boston, MA, USA
-- [Senior Research Scientist, Evidence Synthesis](https://job-boards.greenhouse.io/precisionaq/jobs/6284283004) — Remote, United States
-- [Senior Scientific Associate / Senior Medical Writer - Promotional Medical Writing](https://job-boards.greenhouse.io/precisionaq/jobs/6293396004) — Remote, United States
-- [Social Media Manager, Healthcare Advertising](https://job-boards.greenhouse.io/precisionaq/jobs/6292008004) — Remote, United States
-- [Vice President, Engagement, Healthcare Advertising](https://job-boards.greenhouse.io/precisionaq/jobs/6291970004) — Remote, United States
-- [Vice President, Human Resources](https://job-boards.greenhouse.io/precisionaq/jobs/6298521004) — Remote, United States
+## Air Pro Diagnostics
+- ★ [Systems Administrator](https://airprodiagnostics.bamboohr.com/careers/406) — 
 
 ## Foundation Medicine
-- ★ [Software Engineer III](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104129) — Boston, MA, United States
+- ★ [Sr Analyst, Commercial Engine Strategy & Data Intelligence](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104131) — Boston, MA, United States
 
-## Halozyme Hypercon, Inc.
-- ★ [Senior Analyst 1, Information Technology - Cybersecurity](https://halozyme.wd115.myworkdayjobs.com/en-US/halozymecareers/job/San-Diego-CA/Senior-Analyst-1--Information-Technology---Cybersecurity_R0001304) — San Diego, CA
-- [Director, HR - Learning & Development](https://halozyme.wd115.myworkdayjobs.com/en-US/halozymecareers/job/San-Diego-CA/Director--HR---Learning---Development_R0001291) — San Diego, CA
-- [Director, Regulatory Affairs](https://halozyme.wd115.myworkdayjobs.com/en-US/halozymecareers/job/San-Diego-CA/Director--Regulatory-Affairs_R0001275) — San Diego, CA
-- [Executive Director, Pharmaceutical Manufacturing & Supply Transactions Counsel](https://halozyme.wd115.myworkdayjobs.com/en-US/halozymecareers/job/San-Diego-CA/Executive-Director--Pharmaceutical-Manufacturing---Supply-Transactions-Counsel_R0001267) — San Diego, CA
-- [Manager, Information Technology – GxP Systems](https://halozyme.wd115.myworkdayjobs.com/en-US/halozymecareers/job/San-Diego-CA/Manager--Information-Technology---GxP-Systems_R0001298) — San Diego, CA
-- [Principal Engineer 1, Information Technology - Microsoft 365 Admin](https://halozyme.wd115.myworkdayjobs.com/en-US/halozymecareers/job/San-Diego-CA/Principle-Engineer-1--Information-Technology---Microsoft-365-Admin_R0001299) — San Diego, CA
-- [Senior Director, Treasurer](https://halozyme.wd115.myworkdayjobs.com/en-US/halozymecareers/job/San-Diego-CA/Senior-Director--Treasury_R0001264) — San Diego, CA
-- [Senior Principal Engineer, Spray Drying Process Development](https://halozyme.wd115.myworkdayjobs.com/en-US/halozymecareers/job/San-Diego-CA/Senior-Principal-Engineer--Spray-Drying-Process-Development_R0001276) — San Diego, CA
+## Kapadi
+- ★ [In House CRA](https://humaneva.bamboohr.com/careers/104) — United States
 
-## Protege
-- ★ [Associate General Counsel](https://jobs.ashbyhq.com/protege/2b3427e6-dadc-4037-83b1-784d9f593ee9) — Remote
+## Nimbus Therapeutics
+- ★ [Senior Scientist / Associate Director, Translational Medicine](https://job-boards.greenhouse.io/nimbustherapeutics/jobs/6298871004) — Boston, MA
 
-## Harrow
-- [Key Account Manager-Retina-San Francisco](https://job-boards.greenhouse.io/harrowhealth/jobs/4736629006) — San Francisco CA
+## ALS
+- [Oracle Fusion Cloud Developer](https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/North-Vancouver-British-Columbia-Canada/Oracle-Fusion-Cloud-Developer_R9637-1) — North Vancouver, British Columbia, Canada; Atlanta, Georgia, United States of America; Calgary, Alberta, Canada; Regina, Saskatchewan, Canada; Vancouver, British Columbia, Canada; Tallahassee, Florida, United States of America; Winnipeg, Manitoba, Canada; Austin, Texas, United States of America; London, Ontario, Canada
 
 Search every open job: https://biotech.myjobspotter.com/
