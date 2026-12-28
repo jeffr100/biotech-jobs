@@ -697,7 +697,7 @@ function matchScore(j,q){let sc=0;const t=' '+j.title.toLowerCase()+' ',co=j.co.
   return sc}
 /* ---------- state ---------- */
 const PER=25;          // jobs per page
-let ALL=[],COS=[],page=1,HAS_COV=false,LATEST='',FIRST='';
+let ALL=[],COS=[],page=1,HAS_COV=false,LATEST='',FIRST='',VF=false;
 /* Pay range filter: a job matches when its stated range overlaps From–To, in the site's usual terms
    (US: dollars a year; Israel: shekels a month). Hourly and monthly pay are converted. */
 const PAYCFG=LOCCFG.key==='state'
@@ -727,13 +727,14 @@ const dateOf=j=>j.posted?j.posted.slice(0,10):(j.first_seen&&j.first_seen!==FIRS
 const inWindow=(j,w)=>{if(!w)return true;if(w==='new')return j.first_seen===LATEST&&LATEST!==FIRST;if(w==='visit')return !!PREV_VISIT&&j.first_seen>PREV_VISIT&&j.first_seen!==FIRST;const d=dateOf(j);return !!d&&d>=ago(+w-1)};
 
 function load(d){
-  ALL=[];LATEST=d.generated;FIRST=d.first_run;STEMMED=false;setTimeout(()=>{const g=$('reqgroup');if(g)g.hidden=!ALL.some(j=>j.deg||j.yx!=null||j.vs||j.clr)},0);
+  ALL=[];LATEST=d.generated;FIRST=d.first_run;VF=!!d.vf;STEMMED=false;setTimeout(()=>{const g=$('reqgroup');if(g)g.hidden=!ALL.some(j=>j.deg||j.yx!=null||j.vs||j.clr)},0);
   const meta=Object.fromEntries((d.meta||[]).map(c=>[c.name,c]));
   for(const [name,c] of Object.entries(d.companies)){
     const m=meta[name]||{};
     let ji=0;
     for(const j of c.jobs){const _i=ji++;
       if(j.cv){const v=x=>x==='1'?true:x==='0'?false:null;j.coverage={linkedin:v(j.cv[0]),indeed:v(j.cv[1]),glassdoor:v(j.cv[2]),google:v(j.cv[3])}}
+      if(c.nv)j.nv=1;                               // this employer's board wasn't read OK at the latest check
       if(c.u)j.url=c.u+j.url;                       // compact form (startups page): shared address prefix
       if(!j.first_seen)j.first_seen=j.posted||FIRST;  // and "first seen" left out when it equals the posting date
       const lv=d.pre?(j.lv||'mid'):level(j.title);   // the startups page gets levels and fields from the crawler
@@ -843,7 +844,14 @@ function onSite(j){
   if(j.from==='aggregator'||!LATEST)return'';
   const age=Math.round((new Date(TODAY_STR+'T12:00')-new Date(LATEST+'T12:00'))/864e5);
   if(age>2)return'';
+  // data from the daily crawl says per employer whether its board was read OK (vf); then only those count as verified
+  if(VF){if(j.nv||age>1)return'';return `<span class="tag ok" title="${esc(j.co)}'s own job board was read ${age<=0?'today':'yesterday'} and still lists this job">✓ Verified open ${age<=0?'today':'yesterday'}</span>`}
   return `<span class="tag ok" title="Listed on ${esc(j.co)}'s own job board when we checked ${age<=0?'today':age===1?'yesterday':'2 days ago'}">✓ Open on company site</span>`}
+/* "Open N days": days since the posting date (or since we first saw it, unless that was the very first check). */
+function openFor(j){
+  const d=dateOf(j);if(!d||j.old)return'';
+  const n=Math.round((new Date(LATEST+'T12:00')-new Date(d+'T12:00'))/864e5);
+  return n>=1&&n<=400?`<span class="tag loc" title="Listed since ${esc(d)}">Open ${n} ${n===1?'day':'days'}</span>`:''}
 /* Requirements read from descriptions: deg = the lowest degree the posting accepts, yx = fewest years asked for,
    vs = visa sponsorship ("yes"/"no"), clr = security clearance. Jobs that don't say pass every "up to" filter. */
 const DEGN={bs:1,ms:2,phd:3};
@@ -864,7 +872,7 @@ function row(j){
   return `<article class="job${OPENED.has(j.url)?' opened':''}" data-url="${esc(j.url)}"><div class="tick" style="background:${LV[j.lv].color}" title="${LV[j.lv].name}"></div><div class="mono t${coTint(j.co)}" aria-hidden="true">${esc(initials(j.co))}</div><div>
     <h4><a href="${esc(/^[a-z][a-z0-9+.-]*:/i.test(j.url||'')?j.url:'https://'+String(j.url||'').replace(/^\/+/,''))}" target="_blank" rel="noopener">${esc(j.title)}</a></h4>
     <div class="co"><button type="button" data-co="${esc(j.co)}">${esc(j.co)}</button>${j.location?`<span class="dot">${esc(j.location.length>70?j.location.slice(0,67)+'…':j.location)}</span>`:''}${j.yc?`<span class="dot">Y Combinator ${esc(j.yc)}</span>`:''}${j.size==='large'?'<span class="dot">large company</span>':''}${j.from==='aggregator'?`<span class="dot">via ${esc(j.via||'job search')}</span>`:''}</div>
-    <div class="meta">${j.pay?`<span class="tag pay">${esc(j.pay)}</span>`:''}<span class="tag">${LV[j.lv].name}</span>${j.n>1?`<span class="tag" title="Posted ${j.n} times for this title and place">${j.n} openings</span>`:''}${/;|\||multiple locations|\d+ locations/i.test(j.location||'')?'<span class="tag">Several locations</span>':''}${j.wp==='remote'||j.wp==='hybrid'?`<span class="tag wp">${j.wp==='remote'?'Remote':'Hybrid'}</span>`:''}${j.et!=='full'&&ETS.find(e=>e[0]===j.et)?`<span class="tag wp">${ETS.find(e=>e[0]===j.et)[1]}</span>`:''}${j.season?`<span class="tag">${esc(j.season)}</span>`:''}${S.nearPt&&away(j)!=null&&away(j)<=2*S.within?`<span class="tag loc">${fmtAway(away(j))} away</span>`:''}${reqTags(j)}${covTag(j)}${onSite(j)}</div>
+    <div class="meta">${j.pay?`<span class="tag pay">${esc(j.pay)}</span>`:''}<span class="tag">${LV[j.lv].name}</span>${j.n>1?`<span class="tag" title="Posted ${j.n} times for this title and place">${j.n} openings</span>`:''}${/;|\||multiple locations|\d+ locations/i.test(j.location||'')?'<span class="tag">Several locations</span>':''}${j.wp==='remote'||j.wp==='hybrid'?`<span class="tag wp">${j.wp==='remote'?'Remote':'Hybrid'}</span>`:''}${j.et!=='full'&&ETS.find(e=>e[0]===j.et)?`<span class="tag wp">${ETS.find(e=>e[0]===j.et)[1]}</span>`:''}${j.season?`<span class="tag">${esc(j.season)}</span>`:''}${S.nearPt&&away(j)!=null&&away(j)<=2*S.within?`<span class="tag loc">${fmtAway(away(j))} away</span>`:''}${reqTags(j)}${covTag(j)}${onSite(j)}${openFor(j)}</div>
     <div class="hidebar" hidden>Hide <button type="button" data-hide-job>this job</button><button type="button" data-hide-co>every job at ${esc(j.co)}</button><button type="button" data-hide-x>Cancel</button></div>
   </div><div class="side"><button class="star" type="button" data-save aria-pressed="${!!SAVED[j.url]}" aria-label="${SAVED[j.url]?'Saved. Tap to remove':'Save this job'}" title="${SAVED[j.url]?'Saved':'Save'}">${SAVED[j.url]?'★':'☆'}</button><button class="star act" type="button" data-share aria-label="Share this job" title="Share">↗</button><button class="star act" type="button" data-hide aria-label="Hide this job" title="Hide">✕</button>${isNew?'<div class="new">New</div>':''}<div class="ago" title="${esc(day||'')}">${esc(when)}</div>${OPENED.has(j.url)?'<div class="opened-l">Opened</div>':''}</div></article>`;
 }
@@ -964,10 +972,10 @@ function loadShards(){
   $('count').textContent='Loading '+want.map(LOCCFG.name).join(', ')+'…';
   Promise.all(want.map(st=>SHARD_CACHE[st]||(SHARD_CACHE[st]=getJSON(PAGE.shards+st+'.json.gz')))).then(ds=>{
     if(want.join(',')!==LOADED)return;            // the picks changed while loading
-    const m={generated:IDX.generated,first_run:IDX.first_run,changes:IDX.changes,meta:[],companies:{}},seenCo=new Set();
+    const m={generated:IDX.generated,first_run:IDX.first_run,vf:IDX.vf,changes:IDX.changes,meta:[],companies:{}},seenCo=new Set();
     for(const d of ds){for(const c of d.meta)if(!seenCo.has(c.name)){seenCo.add(c.name);m.meta.push(c)}
       for(const [n,c] of Object.entries(d.companies)){
-        const jobs=c.jobs.map(j=>c.u?{...j,url:c.u+j.url}:j),t=m.companies[n]||(m.companies[n]={jobs:[]});
+        const jobs=c.jobs.map(j=>c.u?{...j,url:c.u+j.url}:j),t=m.companies[n]||(m.companies[n]={jobs:[]});if(c.nv)t.nv=1;
         const have=new Set(t.jobs.map(j=>j.url));for(const j of jobs)if(!have.has(j.url)){have.add(j.url);t.jobs.push(j)}}}
     $('empty').textContent=EMPTY_TEXT;$('empty').hidden=true;load(m);
   }).catch(()=>{$('count').textContent='Could not load these jobs';});

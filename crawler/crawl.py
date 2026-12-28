@@ -796,92 +796,255 @@ def teamtailor(ats):
 
 # ---- iCIMS and Oracle Recruiting Cloud ----
 
-ICIMS_MAX_PAGES = int(os.environ.get("ICIMS_MAX_PAGES") or "20")      # 50 jobs a page
-_ICIMS_ROW = re.compile(r'<li class="iCIMS_JobCardItem"', re.I)
+ICIMS_MAX_PAGES = int(os.environ.get("ICIMS_MAX_PAGES") or "60")      # 20-50 jobs a page, up to ~3000 jobs
+ICIMS_GAP = float(os.environ.get("ICIMS_GAP") or "0.4")               # polite pause between one portal's pages
+_ICIMS_ROW = re.compile(r'<(?:li|div|tr)[^>]+class="[^"]*iCIMS_JobCardItem', re.I)
+_ICIMS_PLACE = re.compile(r"\b[A-Z]{2}-[A-Z0-9]{2,3}-[^<|;\n]+")
+_ICIMS_DATE = re.compile(r"(\d{1,2})/(\d{1,2})/(\d{4})")
+_ICIMS_ISO = re.compile(r"(\d{4})-(\d{2})-(\d{2})")
+
+
+_ISO_COUNTRY = {"CA": "Canada", "GB": "United Kingdom", "UK": "United Kingdom", "IN": "India", "DE": "Germany", "FR": "France",
+                "IE": "Ireland", "CN": "China", "JP": "Japan", "SG": "Singapore", "AU": "Australia", "MX": "Mexico",
+                "BR": "Brazil", "IL": "Israel", "CH": "Switzerland", "NL": "Netherlands", "ES": "Spain", "IT": "Italy",
+                "SE": "Sweden", "DK": "Denmark", "BE": "Belgium", "PL": "Poland", "KR": "Korea", "TW": "Taiwan",
+                "NZ": "New Zealand", "AT": "Austria", "NO": "Norway", "FI": "Finland", "PT": "Portugal", "CZ": "Czech",
+                "HU": "Hungary", "RO": "Romania", "MY": "Malaysia", "TH": "Thailand", "PH": "Philippines",
+                "AR": "Argentina", "CL": "Chile", "CO": "Colombia", "PE": "Peru", "ZA": "South Africa", "AE": "UAE"}
+
+
+def _icims_country(code):
+    """Country as a word: "CA" is Canada here but California in a US place string, so is_us() needs the name."""
+    return "" if code in ("US", "PR") else _ISO_COUNTRY.get(code, code)
 
 
 def _icims_place(raw):
-    """iCIMS writes places as "US-NJ-Moorestown" (country-state-city); several are joined with " | "."""
+    """iCIMS writes places as "US-NJ-Moorestown" (country-state-city); several are joined with " | " or ", ".
+    Non-US places end in the country's name ("CA-ON-Toronto" -> "Toronto, ON, Canada") so the US filter drops them."""
     out = []
-    for p in re.split(r"\s*\|\s*|\s*;\s*", raw or ""):
-        m = re.match(r"^([A-Z]{2})-([A-Z]{2,3})-(.+)$", p.strip())
+    raw = re.sub(r"\s+", " ", raw or "").strip()
+    parts = re.split(r"\s*\|\s*|\s*;\s*", raw)
+    if len(parts) == 1 and len(re.findall(r"\b[A-Z]{2}-[A-Z0-9]{2,3}-", raw)) > 1:    # "US-NJ-A, US-NY-B"
+        parts = [p for p in re.split(r"\s*,\s*(?=[A-Z]{2}-)", raw) if p]
+    for p in parts:
+        p = p.strip()
+        m = re.match(r"^([A-Z]{2})-([A-Z0-9]{2,3})-(.+)$", p)
         if m:
-            out.append(f"{m.group(3).strip()}, {m.group(2)}" + ("" if m.group(1) == "US" else f", {m.group(1)}"))
-        elif re.match(r"^[A-Z]{2}-[A-Z]{2,3}$", p.strip()):
-            out.append(p.strip()[3:] + ", " + p.strip()[:2])
-        elif p.strip():
-            out.append(p.strip())
-    return "; ".join(out)
+            c = _icims_country(m.group(1))
+            out.append(f"{m.group(3).strip()}, {m.group(2)}" + (f", {c}" if c else ""))
+        elif re.match(r"^[A-Z]{2}-[A-Z0-9]{2,3}$", p):
+            c = _icims_country(p[:2])
+            out.append(p[3:] + (f", {c}" if c else ", US"))
+        elif re.match(r"^[A-Z]{2}-[A-Za-z .'-]+$", p):       # country-city: "GB-London"
+            c = _icims_country(p[:2])
+            out.append(p[3:] + (f", {c}" if c else ""))
+        elif p:
+            out.append(p)
+    return "; ".join(dict.fromkeys(out))
+
+
+def _icims_tokens(card):
+    t = re.sub(r"(?is)<(script|style)\b.*?</\1>", " ", card)
+    return [re.sub(r"\s+", " ", html.unescape(x)).strip() for x in re.split(r"<[^>]+>", t) if x.strip()]
+
+
+def _icims_field(tokens, *labels):
+    """The text that follows a label ("Job Locations", "Category", …) in a job card, or ''."""
+    want = {l.lower() for l in labels}
+    for i, t in enumerate(tokens[:-1]):
+        if t.lower().rstrip(":") in want:
+            return tokens[i + 1]
+    return ""
+
+
+def _icims_posted(card, tokens):
+    """ISO date from the card's "Posted Date" cell: the <span title="12/2/2026 9:00 AM"> iCIMS prints, or a date in
+    its text, or schema.org datePosted. M/D/YYYY (iCIMS shows US dates)."""
+    m = re.search(r'(?:Posted\s*Date|Date\s*Posted)[^<]*</[^>]+>(?:\s*<[^>]+>)*?\s*<span[^>]*title="([^"]+)"', card, re.I | re.S)
+    cands = [m.group(1)] if m else []
+    cands.append(_icims_field(tokens, "Posted Date", "Date Posted", "Posted"))
+    cands.append(card)
+    for c in cands:
+        d = _ICIMS_ISO.search(c) if re.search(r"datePosted|^\d{4}-\d{2}-\d{2}", c) else None
+        if d:
+            return f"{d.group(1)}-{d.group(2)}-{d.group(3)}"
+        d = _ICIMS_DATE.search(c)
+        if d and 1 <= int(d.group(1)) <= 12 and 1 <= int(d.group(2)) <= 31:
+            return f"{d.group(3)}-{int(d.group(1)):02d}-{int(d.group(2)):02d}"
+    return ""
+
+
+def _icims_clean_url(u):
+    u = html.unescape(u)
+    u = re.sub(r"[?&](?:in_iframe|mobile|needsRedirect|jan1offset|jun1offset)=[^&]*", "", u)
+    return u.replace("?&", "?").rstrip("?&")
+
+
+def icims_parse_page(html_, base=""):
+    """Job dicts from one iCIMS search-results page (the ?in_iframe=1 HTML). Returns (jobs, ids, last_page_no or None)."""
+    rows = _ICIMS_ROW.split(html_)[1:]
+    jobs, ids = [], []
+    for r in rows:
+        m = re.search(r'href="((?:https?:)?//[^"\s]+?/jobs/(\d+)/[^"?\s]*?/job)(?:\?[^"]*)?"', r) or \
+            re.search(r'href="(/jobs/(\d+)/[^"?\s]*?/job)(?:\?[^"]*)?"', r)
+        if not m:
+            continue
+        url = m.group(1)
+        url = ("https:" + url) if url.startswith("//") else (base + url if url.startswith("/") else url)
+        ids.append(m.group(2))
+        tokens = _icims_tokens(r)
+        title = re.search(r"<h[23][^>]*>(.*?)</h[23]>", r, re.S)
+        title = re.sub(r"<[^>]+>", " ", title.group(1)) if title else (tokens[0] if tokens else "")
+        title = re.sub(r"\s+", " ", html.unescape(title)).strip()
+        title = re.sub(r"^(?:Job\s*Title|Title)\s*:?\s*", "", title, flags=re.I)
+        loc = _icims_field(tokens, "Job Locations", "Job Location", "Location", "Locations")
+        if not loc:                                    # label missing: read the "US-NJ-City" token itself
+            pm = _ICIMS_PLACE.search(" | ".join(tokens))
+            loc = pm.group(0) if pm else ""
+        place = _icims_place(loc)
+        cat = _icims_field(tokens, "Category", "Job Category", "Department", "Function")
+        wt = _icims_field(tokens, "Location Type", "Job Location Type", "Work Location Type", "Remote Type")
+        et = _icims_field(tokens, "Position Type", "Job Type", "Employment Type", "Type")
+        desc = re.search(r'class="[^"]*description[^"]*">(.*?)</div>', r, re.S)
+        jobs.append(job(title, place, cat, _icims_clean_url(url), _icims_posted(r, tokens), wp=norm_wp(wt),
+                        et=norm_et(et), desc=desc.group(1) if desc else None))
+    pages = [int(x) for x in re.findall(r"[?&]pr=(\d+)", html_)]
+    of = re.search(r"Page\s+\d+\s+of\s+(\d+)", re.sub(r"<[^>]+>", " ", html_), re.I)
+    last = int(of.group(1)) - 1 if of else (max(pages) if pages else None)
+    return jobs, ids, last
 
 
 def icims(ats):
     # iCIMS careers portals: https://{slug}.icims.com/jobs/search?pr={page}&in_iframe=1 (the HTML iCIMS serves
     # inside the employer's own careers page; it needs the headers a browser sends for an embedded page).
-    host = ats["slug"] if "." in ats["slug"] else f"{ats['slug']}.icims.com"
+    slug = ats["slug"].lower().replace("https://", "").replace("http://", "").strip("/")
+    host = slug if "." in slug else f"{slug}.icims.com"
+    base = f"https://{host}"
     hdr = {"Sec-Fetch-Dest": "iframe", "Sec-Fetch-Mode": "navigate", "Sec-Fetch-Site": "same-origin",
-           "Referer": f"https://{host}/jobs/search", "Upgrade-Insecure-Requests": "1",
+           "Referer": f"{base}/jobs/search", "Upgrade-Insecure-Requests": "1",
            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"}
-    out, seen = [], set()
+    out, seen, last_page = [], set(), None
     for page in range(ICIMS_MAX_PAGES):
-        html_ = http_text(f"https://{host}/jobs/search?pr={page}&in_iframe=1", headers=hdr)
-        rows = _ICIMS_ROW.split(html_)[1:]
+        if page:
+            time.sleep(ICIMS_GAP)
+        html_ = http_text(f"{base}/jobs/search?pr={page}&ss=1&in_iframe=1", headers=hdr)
+        jobs, ids, lp = icims_parse_page(html_, base)
+        last_page = lp if lp is not None else last_page
         new = 0
-        for r in rows:
-            m = re.search(r'href="(https?://[^"]+?/jobs/(\d+)/[^"?]+/job)', r)
-            if not m or m.group(2) in seen:
-                continue
-            seen.add(m.group(2))
-            new += 1
-            title = re.search(r"<h3[^>]*>(.*?)</h3>", r, re.S)
-            loc = re.search(r'field-label">Job Locations</span>\s*<span[^>]*>(.*?)</span>', r, re.S)
-
-            def field(name):
-                f = re.search(r">\s*" + name + r"\s*</dt>\s*<dd[^>]*>\s*<span[^>]*>(.*?)</span>", r, re.S | re.I)
-                return re.sub(r"<[^>]+>|\s+", " ", f.group(1)).strip() if f else ""
-            when = re.search(r"\((\d{1,2})/(\d{1,2})/(\d{4})[^)]*\)", r)
-            posted = f"{when.group(3)}-{int(when.group(1)):02d}-{int(when.group(2)):02d}" if when else ""
-            desc = re.search(r'class="col-xs-12 description">(.*?)</div>', r, re.S)
-            place = _icims_place(re.sub(r"<[^>]+>", "", loc.group(1)).strip() if loc else "")
-            out.append(job(re.sub(r"<[^>]+>|\s+", " ", title.group(1)).strip() if title else "", place,
-                           field("Category"), m.group(1), posted, wp=norm_wp(field("Location Type")),
-                           et=norm_et(field("Position Type")), desc=desc.group(1) if desc else None))
-        if not new or len(rows) < 20:
+        for j, i in zip(jobs, ids):
+            if i not in seen:
+                seen.add(i)
+                new += 1
+                out.append(j)
+        if not new or (last_page is not None and page >= last_page):
             break
     return out
 
 
 ORACLE_DAYS = int(os.environ.get("ORACLE_DAYS") or "45")     # read the newest jobs, back this many days
+ORACLE_PAGE = 200
+ORACLE_SITES = ["CX_1", "CX_1001", "CX", "CX_2", "CX_1002", "CX_3", "CX_2001", "CX_1003", "CX_4"]
+_ORACLE_SITE_CACHE = {}
+_REQ_API = "/hcmRestApi/resources/latest/recruitingCEJobRequisitions"
+
+
+def _oracle_url(host, site, limit, offset):
+    return (f"https://{host}{_REQ_API}?onlyData=true&expand=requisitionList.secondaryLocations"
+            f"&finder=findReqs;siteNumber={site},limit={limit},offset={offset},sortBy=POSTING_DATES_DESC")
+
+
+def _oracle_total(host, site):
+    """Number of openings on a careers site, or 0 if the site number is wrong (Oracle answers 400/404/empty)."""
+    try:
+        d = http_json(_oracle_url(host, site, 1, 0), tries=2)
+    except Exception as e:
+        if isinstance(e, urllib.error.HTTPError) and e.code in (400, 404, 410, 500):
+            return 0
+        raise
+    it = ((d or {}).get("items") or [{}])[0]
+    return int(it.get("TotalJobsCount") or len(it.get("requisitionList") or []) or 0)
+
+
+def oracle_site(host, site=""):
+    """The careers-site number to read. Uses the one in the slug; else asks the tenant for its sites
+    (recruitingCESites), else tries the usual numbers (CX_1, CX_1001, CX, …) and keeps the one with most jobs."""
+    if site:
+        return site
+    if host in _ORACLE_SITE_CACHE:
+        return _ORACLE_SITE_CACHE[host]
+    cands = []
+    try:
+        d = http_json(f"https://{host}/hcmRestApi/resources/latest/recruitingCESites?onlyData=true&limit=50", tries=2)
+        for it in (d or {}).get("items") or []:
+            n = it.get("SiteNumber") or it.get("siteNumber")
+            if n and not re.search(r"internal|employee|agency|referral", str(it.get("SiteName") or ""), re.I):
+                cands.append(n)
+    except Exception:
+        pass
+    best, best_n = "CX_1", -1
+    for c in list(dict.fromkeys(cands + ORACLE_SITES))[:10]:
+        try:
+            n = _oracle_total(host, c)
+        except Exception:
+            continue
+        if n > best_n:
+            best, best_n = c, n
+        if n > 0 and c in cands:      # the tenant itself named this site
+            break
+    _ORACLE_SITE_CACHE[host] = best
+    return best
+
+
+def _oracle_posted(r):
+    for k in ("PostedDate", "PostingStartDate", "PostedDateTime", "StartDate"):
+        v = str(r.get(k) or "")
+        if re.match(r"\d{4}-\d{2}-\d{2}", v):
+            return v[:10]
+    return ""
+
+
+def oracle_job(r, host, site):
+    prim = r.get("PrimaryLocation") or ""
+    country = r.get("PrimaryLocationCountry") or ""
+    if prim and country and len(country) == 2 and country.upper() not in ("US", "PR") and not re.search(re.escape(country), prim, re.I):
+        prim += ", " + _icims_country(country.upper())
+    elif not prim and country:
+        prim = country
+    locs = [prim] + [x.get("Name") or "" for x in r.get("secondaryLocations") or []]
+    return job(r.get("Title"), "; ".join(dict.fromkeys(l for l in locs if l)),
+               r.get("JobFamily") or r.get("JobFunction") or r.get("Department") or "",
+               f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{r.get('Id')}", _oracle_posted(r),
+               wp=norm_wp(r.get("WorkplaceType") or r.get("WorkplaceTypeCode")),
+               et=norm_et(" ".join(str(r.get(k) or "") for k in ("JobSchedule", "WorkerType", "ContractType"))),
+               desc=[r.get("ShortDescriptionStr"), r.get("ExternalResponsibilitiesStr"),
+                     r.get("ExternalQualificationsStr")])
 
 
 def oracle(ats):
     # Oracle Recruiting Cloud (careers sites at *.oraclecloud.com/hcmUI/CandidateExperience/…/sites/CX_n):
     # the public job search the site itself calls, newest first, 200 at a time.
     host, _, site = ats["slug"].partition("/")
-    site = ats.get("site") or site or "CX_1"
+    host = host.lower().replace("https://", "").strip("/")
+    site = oracle_site(host, ats.get("site") or site)
     import datetime as _dt
     cut = (_dt.date.today() - _dt.timedelta(days=ORACLE_DAYS)).isoformat()
-    out = []
-    for offset in range(0, 4000, 200):
-        d = http_json(f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true"
-                      f"&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber={site},"
-                      f"limit=200,offset={offset},sortBy=POSTING_DATES_DESC")
-        items = (d or {}).get("items") or [{}]
-        reqs = items[0].get("requisitionList") or []
+    out, total = [], None
+    for offset in range(0, 6000, ORACLE_PAGE):
+        if offset:
+            time.sleep(0.3)
+        d = http_json(_oracle_url(host, site, ORACLE_PAGE, offset))
+        it = ((d or {}).get("items") or [{}])[0]
+        reqs = it.get("requisitionList") or []
+        if total is None and it.get("TotalJobsCount") is not None:
+            total = int(it["TotalJobsCount"])
         old = 0
         for r in reqs:
-            posted = (r.get("PostedDate") or "")[:10]
+            posted = _oracle_posted(r)
             if posted and posted < cut:
                 old += 1
                 continue
-            locs = [r.get("PrimaryLocation") or ""] + [x.get("Name") or "" for x in r.get("secondaryLocations") or []]
-            out.append(job(r.get("Title"), "; ".join(dict.fromkeys(l for l in locs if l)),
-                           r.get("JobFamily") or r.get("JobFunction") or r.get("Department") or "",
-                           f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{r.get('Id')}", posted,
-                           wp=norm_wp(r.get("WorkplaceType") or r.get("WorkplaceTypeCode")),
-                           et=norm_et(" ".join(str(r.get(k) or "") for k in ("JobSchedule", "WorkerType", "ContractType"))),
-                           desc=[r.get("ShortDescriptionStr"), r.get("ExternalResponsibilitiesStr"),
-                                 r.get("ExternalQualificationsStr")]))
-        if len(reqs) < 200 or old == len(reqs):
+            out.append(oracle_job(r, host, site))
+        if len(reqs) < ORACLE_PAGE or old == len(reqs) or (total is not None and offset + ORACLE_PAGE >= total):
             break
     return out
 
@@ -893,7 +1056,25 @@ JSONLD_MAX_PAGES = int(os.environ.get("JSONLD_MAX_PAGES") or "150")
 JSONLD_DAYS = int(os.environ.get("JSONLD_DAYS") or "60")
 _JOBLIKE = re.compile(r"/(?:jobs?|careers?|positions?|openings?|opportunit(?:y|ies)|vacanc(?:y|ies)|requisitions?|"
                       r"job-?details?|jobdetail|posting|role)s?/[^?#]*[a-z0-9]", re.I)
-_LD = re.compile(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', re.S | re.I)
+_LD = re.compile(r'<script[^>]+type=["\']?application/ld\+json["\']?[^>]*>(.*?)</script>', re.S | re.I)
+
+
+def _sitemap_text(url):
+    """A sitemap as text; .xml.gz (or gzip-looking) files are unpacked. Polite like http_text."""
+    import gzip
+    _check_deadline()
+    with _host_slot(url):
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity"})
+        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+            raw = r.read(20_000_000)
+    if raw[:2] == b"\x1f\x8b":
+        raw = gzip.decompress(raw)
+    return raw.decode("utf-8", "replace")
+
+
+def _loc(v):
+    v = re.sub(r"^<!\[CDATA\[|\]\]>$", "", v.strip())
+    return html.unescape(v.strip())
 
 
 def _sitemap_urls(root, limit=4000):
@@ -903,7 +1084,7 @@ def _sitemap_urls(root, limit=4000):
         maps = re.findall(r"(?im)^\s*sitemap:\s*(\S+)", http_text(root + "/robots.txt", tries=1))
     except Exception:
         pass
-    maps = maps or [root + "/sitemap.xml"]
+    maps = maps or [root + "/sitemap.xml", root + "/sitemap_index.xml", root + "/sitemap-jobs.xml"]
     out, seen = [], set()
     while maps and len(seen) < 12:
         m = maps.pop(0)
@@ -911,19 +1092,21 @@ def _sitemap_urls(root, limit=4000):
             continue
         seen.add(m)
         try:
-            x = http_text(m, tries=1)
+            x = _sitemap_text(m)
+        except TimeoutError:
+            break
         except Exception:
             continue
         if "<sitemapindex" in x:
-            kids = re.findall(r"<loc>\s*(.*?)\s*</loc>", x)
+            kids = [_loc(k) for k in re.findall(r"<loc>\s*(.*?)\s*</loc>", x, re.S)]
             # job sitemaps first
-            maps += sorted(kids, key=lambda u: 0 if re.search(r"job|career|position|posting", u, re.I) else 1)[:20]
+            maps += sorted(kids, key=lambda u: 0 if re.search(r"job|career|position|posting|vacanc", u, re.I) else 1)[:20]
             continue
         for block in re.findall(r"<url>(.*?)</url>", x, re.S):
-            loc = re.search(r"<loc>\s*(.*?)\s*</loc>", block)
+            loc = re.search(r"<loc>\s*(.*?)\s*</loc>", block, re.S)
             mod = re.search(r"<lastmod>\s*(.*?)\s*</lastmod>", block)
             if loc:
-                out.append((html.unescape(loc.group(1)), (mod.group(1)[:10] if mod else "")))
+                out.append((_loc(loc.group(1)), (mod.group(1)[:10] if mod else "")))
         if len(out) >= limit:
             break
     return out
@@ -939,17 +1122,18 @@ def _postings(page):
                 walk(x)
         elif isinstance(o, dict):
             t = o.get("@type")
-            if t == "JobPosting" or (isinstance(t, list) and "JobPosting" in t):
+            ts = t if isinstance(t, list) else [t]
+            if any(isinstance(x, str) and x.rstrip("/").rsplit("/", 1)[-1].rsplit(":", 1)[-1] == "JobPosting" for x in ts):
                 found.append(o)
-            for k in ("@graph", "mainEntity", "itemListElement", "item"):
+            for k in ("@graph", "mainEntity", "itemListElement", "item", "hasPart", "mainEntityOfPage", "about"):
                 if k in o:
                     walk(o[k])
     for block in _LD.findall(page or ""):
-        try:
-            walk(json.loads(block.strip()))
-        except ValueError:
+        b = re.sub(r"^\s*(?:<!--|<!\[CDATA\[|//<!\[CDATA\[)|(?:-->|\]\]>)\s*$", "", block.strip()).strip()
+        for cand in (b, re.sub(r"[\x00-\x1f]", " ", b), html.unescape(b), re.sub(r"[\x00-\x1f]", " ", html.unescape(b))):
             try:
-                walk(json.loads(re.sub(r"[\x00-\x1f]", " ", block.strip())))
+                walk(json.loads(cand))
+                break
             except ValueError:
                 continue
     return found
@@ -989,31 +1173,85 @@ def posting_job(o, url):
                et=norm_et(et.replace("_", " ")), desc=o.get("description"))
 
 
+def _listing_pages(start, max_pages=12):
+    """Job-listing pages (?page=N / rel=next / /page/N) from a careers page: JobPostings found in them
+    and links to job pages. Used when the sitemaps don't list job pages."""
+    posts, links, seen = [], [], set()
+    root = re.match(r"https?://[^/]+", start).group(0)
+    nxt = [start]
+    while nxt and len(seen) < max_pages:
+        u = nxt.pop(0)
+        if u in seen:
+            continue
+        seen.add(u)
+        try:
+            h = http_text(u, tries=1)
+        except TimeoutError:
+            break
+        except Exception:
+            continue
+        for o in _postings(h):
+            posts.append((o, u))
+        for m in re.finditer(r'href=["\']([^"\'#]+)["\']', h):
+            full = urllib.parse.urljoin(u, html.unescape(m.group(1)))
+            if full.startswith(root) and _JOBLIKE.search(full) and full not in links:
+                links.append(full)
+        n = re.search(r'<link[^>]+rel=["\']next["\'][^>]*href=["\']([^"\']+)', h, re.I) or \
+            re.search(r'<a[^>]+rel=["\']next["\'][^>]*href=["\']([^"\']+)', h, re.I) or \
+            re.search(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*rel=["\']next["\']', h, re.I)
+        if n:
+            nxt.append(urllib.parse.urljoin(u, html.unescape(n.group(1))))
+    return posts, links
+
+
 def jsonld(ats):
     # ats: {"platform": "jsonld", "slug": "https://careers.example.com"} — the job pages listed in the site's
-    # sitemap, newest first, read for their JobPosting data.
-    root = re.match(r"https?://[^/]+", ats["slug"] if "://" in ats["slug"] else "https://" + ats["slug"]).group(0)
+    # sitemaps (robots.txt Sitemap lines, sitemap indexes, .xml.gz), newest first, read for their JobPosting
+    # data; if the sitemaps list none, the careers listing pages (following "next") are read instead.
+    slug = ats["slug"] if "://" in ats["slug"] else "https://" + ats["slug"]
+    root = re.match(r"https?://[^/]+", slug).group(0)
     import datetime as _dt
+    today = _dt.date.today().isoformat()
     cut = (_dt.date.today() - _dt.timedelta(days=JSONLD_DAYS)).isoformat()
-    pages = [(u, m) for u, m in _sitemap_urls(root) if _JOBLIKE.search(u) and (not m or m >= cut)]
-    pages.sort(key=lambda x: x[1], reverse=True)
-    out, misses = [], 0
-    for u, _ in pages[:JSONLD_MAX_PAGES]:
-        try:
-            found = _postings(http_text(u, tries=1))
-        except Exception:
-            found = []
-        if not found:
-            misses += 1
-            if misses >= 15 and not out:
-                break          # these pages don't carry job data
-            continue
-        for o in found:
-            if str(o.get("validThrough") or "9999")[:10] < _dt.date.today().isoformat():
-                continue       # closed
-            j = posting_job(o, u)
-            if j["title"]:
-                out.append(j)
+    out, seen_urls = [], set()
+
+    def add(o, u):
+        if str(o.get("validThrough") or "9999")[:10] < today:
+            return     # closed
+        j = posting_job(o, u)
+        if j["title"] and j["url"] not in seen_urls:
+            seen_urls.add(j["url"])
+            out.append(j)
+
+    try:
+        pages = [(u, m) for u, m in _sitemap_urls(root) if _JOBLIKE.search(u) and (not m or m >= cut)]
+        pages.sort(key=lambda x: x[1], reverse=True)
+        listing = []
+        if not pages:
+            posts, links = _listing_pages(slug if len(slug) > len(root) + 1 else root + "/careers")
+            if not posts and not links:
+                posts, links = _listing_pages(root + "/jobs")
+            for o, u in posts:
+                add(o, u)
+            pages = [(u, "") for u in links]
+        misses = 0
+        for u, _ in pages[:JSONLD_MAX_PAGES]:
+            try:
+                found = _postings(http_text(u, tries=1))
+            except TimeoutError:
+                raise
+            except Exception:
+                found = []
+            if not found:
+                misses += 1
+                if misses >= 15 and not out:
+                    break          # these pages don't carry job data
+                continue
+            for o in found:
+                add(o, u)
+    except TimeoutError:
+        if not out:
+            raise              # nothing read: keep yesterday's jobs
     return out
 
 
@@ -1316,6 +1554,14 @@ def write_site(companies=None, list_name="main"):
     if list_name == "startups":
         slim = {n: _compact(c["jobs"]) for n, c in recent.items()}
         extra = {"pre": 1}   # jobs carry their level ("lv") and fields ("f")
+    # "Verified open today" on the page: a company whose board was not read OK in this crawl (its jobs are
+    # last time's) is marked "nv" (not verified); the page tags every other board job as verified.
+    _disp = {curation.display_name(n): n for n in jobs["companies"]}
+    for n, c in slim.items():
+        o = jobs["companies"].get(_disp.get(n, n)) or jobs["companies"].get(n)
+        if not o or o.get("last_ok") != jobs["generated"]:
+            c["nv"] = 1
+    extra["vf"] = 1
     # search words from the job descriptions, downloaded by the page only when someone searches
     keywords.write(os.path.join(DATA, F["site"].replace("site", "kw", 1)), recent, jobs["generated"])
     json.dump(nan_safe({"generated": jobs["generated"], "first_run": first, **extra, "meta": meta, "companies": slim,

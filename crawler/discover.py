@@ -131,9 +131,18 @@ def careers_url(ats):
             "rippling": f"https://ats.rippling.com/{s}/jobs", "gem": f"https://jobs.gem.com/{s}",
             "workday": f"https://{ats.get('host')}/en-US/{ats.get('site')}",
             "icims": f"https://{s if '.' in s else s + '.icims.com'}/jobs/search",
-            "oracle": "https://{}/hcmUI/CandidateExperience/en/sites/{}/jobs".format(*(s.partition('/')[::2])),
+            "oracle": "https://{}/hcmUI/CandidateExperience/en/sites/{}/jobs".format(s.partition('/')[0], s.partition('/')[2] or "CX_1")
+            if s else "",
             "pinpoint": f"https://{s}.pinpointhq.com/", "personio": f"https://{s}.jobs.personio.com/",
             "teamtailor": f"https://{s}.teamtailor.com/jobs", "comeet": ""}.get(p, "")   # unknown: no link
+
+
+# Oracle Recruiting Cloud: "host/hcmUI/CandidateExperience/en/sites/CX_1/jobs"; the site number can be missing
+# (…/CandidateExperience/en/ or …/hcmUI/CandidateExperience/en/jobs), and some tenants sit on oraclegovcloud.com.
+ORACLE_HOST = r"([a-z0-9-]+\.fa\.(?:[a-z0-9-]+\.)+oracle(?:gov)?cloud\.com)"
+ORACLE_LINK = ORACLE_HOST + r"/hcmUI/CandidateExperience/(?:[a-z]{2}(?:-[A-Z]{2})?/)?(?:sites/(CX(?:_\d+)?))?"
+# iCIMS hosts that are never an employer's board
+ICIMS_NOT_BOARDS = {"careers", "jobs", "www", "app", "login", "static", "cdn", "api", "community", "icims", "ims", "portal", "assets"}
 
 
 # Links to readable job boards as they appear on companies' own careers pages.
@@ -155,8 +164,7 @@ LINKS = [
     (r"([a-z0-9-]+)\.teamtailor\.com", lambda m: board("teamtailor", slug=m[0].lower())),
     (r"comeet\.(?:com|co)/jobs/([a-z0-9_.-]+)/([0-9A-F]{2}\.[0-9A-F]{3})", lambda m: board("comeet", slug=m[0].lower() + "/" + m[1].upper())),
     (r"//([a-z0-9-]+)\.icims\.com", lambda m: board("icims", slug=m[0].lower())),
-    (r"//([a-z0-9-]+\.fa\.[a-z0-9-]+\.oraclecloud\.com)/hcmUI/CandidateExperience/[a-z]{2}(?:-[A-Z]{2})?/sites/(CX(?:_\d+)?)",
-     lambda m: board("oracle", slug=m[0].lower() + "/" + m[1])),
+    (ORACLE_LINK, lambda m: board("oracle", slug=m[0].lower() + ("/" + m[1] if m[1] else ""))),
 ]
 LINKS = [(re.compile(rx, re.I), fn) for rx, fn in LINKS]
 SKIP_SLUGS = {"www", "api", "app", "careers", "jobs", "embed", "static", "assets", "cdn", "help", "support",
@@ -200,9 +208,14 @@ def scan_site(url, quick=False):
             if h and re.search(r"job|career|position", h[:20000], re.I):
                 careers = re.match(r"https?://[^/]+", u).group(0)
                 break
-        r = board("jsonld", slug=careers)
-        if r and r[3]:
-            found.append(r)
+        # try the careers page's own site first, then the home site and the usual careers sub-sites
+        host = re.sub(r"^www\.", "", urllib.parse.urlparse(root).netloc)
+        cands = list(dict.fromkeys([careers, root] + [f"https://{p}.{host}" for p in ("careers", "jobs")]))
+        for cand in cands:
+            r = board("jsonld", slug=cand)
+            if r and r[3]:
+                found.append(r)
+                break
     return found
 
 
@@ -220,6 +233,29 @@ def slugs(name, website=""):
     return [s for s in dict.fromkeys(out) if len(s) > 2]
 
 
+ICIMS_PREFIXES = ["careers-", "jobs-", "", "uscareers-", "careers2-", "external-"]
+
+
+def icims_guesses(name, website=""):
+    """Portal host names iCIMS employers commonly get: careers-<name>, jobs-<name>, <name>, …(.icims.com)."""
+    out = []
+    for s in slugs(name, website):
+        if "-" in s and s.count("-") > 2:
+            continue
+        for p in ICIMS_PREFIXES:
+            out.append(p + s)
+    return list(dict.fromkeys(out))
+
+
+def try_icims(slug):
+    """A guessed iCIMS portal: a cheap look at the search page first (a wrong name fails DNS at once), then the
+    crawler's own adapter. (ats, us, bio, total) or None."""
+    t = _text(f"https://{slug}.icims.com/jobs/search?ss=1&in_iframe=1")
+    if not t or "iCIMS" not in t:
+        return None
+    return board("icims", slug=slug)
+
+
 def probe(c):
     """Best US board for a company: (ats, us, bio, total) or None, and everything seen."""
     found = scan_site(c.get("careers") or c.get("website") or "")
@@ -233,6 +269,12 @@ def probe(c):
             r = try_smartrecruiters(s)
             if r:
                 found.append(r)
+        if not found:       # still nothing: iCIMS portals are named careers-<name>, jobs-<name>, <name>
+            for g in icims_guesses(c["name"], c.get("website") or "")[:12]:
+                r = try_icims(g)
+                if r and r[3]:
+                    found.append(r)
+                    break
     best = None
     for i, r in enumerate(found):
         ats, us, bio, total = r
@@ -267,8 +309,9 @@ INDEX_PATTERNS = [
     # Comeet: the "slug" kept is "company/uid".
     ("comeet", "www.comeet.com/jobs/*", r"comeet\.com/jobs/([a-z0-9_.-]+)/([0-9A-F]{2}\.[0-9A-F]{3})"),
     ("icims", "*.icims.com", r"//([a-z0-9-]+)\.icims\.com/jobs"),
-    # Oracle: the "slug" kept is "host/CX_n" (the careers site number).
-    ("oracle", "*.oraclecloud.com", r"//([a-z0-9-]+\.fa\.[a-z0-9-]+\.oraclecloud\.com)/hcmUI/CandidateExperience/[a-z]{2}(?:-[A-Z]{2})?/sites/(CX(?:_\d+)?)"),
+    # Oracle: the "slug" kept is "host/CX_n" (the careers site number), or just the host when no number is in the URL.
+    ("oracle", "*.oraclecloud.com", ORACLE_LINK),
+    ("oracle", "*.oraclegovcloud.com", ORACLE_LINK),
 ]
 _WD_NOT_SITES = {"wday", "login", "job", "jobs", "d", "api", "cxs", "assets", "static"}
 INDEX_TIMEOUT = 240   # seconds; the web index can be slow to answer a big page
@@ -336,7 +379,9 @@ def index_slugs(only=None, crawls=2, max_pages=0, minutes=0, log=print):
                     elif platform == "comeet":
                         out.add((platform, m.group(1).lower() + "/" + m.group(2).upper()))
                     elif platform == "oracle":
-                        out.add((platform, m.group(1).lower() + "/" + m.group(2)))
+                        out.add((platform, m.group(1).lower() + ("/" + m.group(2) if m.group(2) else "")))
+                    elif platform == "icims" and m.group(1).lower() in ICIMS_NOT_BOARDS:
+                        continue
                     elif m.group(1).lower() not in SKIP_SLUGS:
                         keep_case = platform in ("ashby", "smartrecruiters")
                         out.add((platform, urllib.parse.unquote(m.group(1)) if keep_case else m.group(1).lower()))
@@ -367,13 +412,15 @@ def board_name(ats, fallback):
         return ats["tenant"].replace("-", " ").replace("_", " ").title()
     if ats["platform"] == "icims":
         # the portal's page title: "Job Listings at EMCOR Group Inc" / "Careers at …"
-        t = _text(f"https://{ats['slug']}.icims.com/jobs/search")
+        sl = ats["slug"]
+        t = _text(f"https://{sl if '.' in sl else sl + '.icims.com'}/jobs/search")
         m = re.search(r"<title>\s*(?:Job Listings at|Careers at|Jobs at|Search Jobs at)?\s*(.*?)\s*(?:\||-|</title>)", t or "", re.S | re.I)
         if m and m.group(1).strip():
             return m.group(1).strip()
         fallback = re.sub(r"^(?:careers|jobs|uscareers|career|external)-|-careers$", "", fallback)
     if ats["platform"] == "oracle":
         host, _, site = ats["slug"].partition("/")
+        site = site or crawl.oracle_site(host)
         d = _json(f"https://{host}/hcmRestApi/resources/latest/recruitingCESites?onlyData=true&finder=SiteByNumberFinder;SiteNumber={site}")
         name = (((d or {}).get("items") or [{}])[0]).get("SiteName") or ""
         name = re.sub(r"\s*(?:external\s+)?(?:careers?|career site|jobs|job search)\s*$", "", name, flags=re.I).strip()
