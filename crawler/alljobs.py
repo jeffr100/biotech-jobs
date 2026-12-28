@@ -133,6 +133,9 @@ def regions(j, recs):
     return out or ["US"]
 
 
+STALE = set()   # employers whose board was not read today (they keep yesterday's jobs): "not verified"
+
+
 def build(parts_dir, state_in, site_dir, state_out, tech_dir="", tech_extra=None):
     allcos = load_cos()
     by_name = {c["name"]: c for c in allcos}
@@ -154,6 +157,7 @@ def build(parts_dir, state_in, site_dir, state_out, tech_dir="", tech_extra=None
         if c and name not in now and (slice_of(c["ats"], of) not in got or name in failed):
             now[name] = jobs
             kept += 1
+            STALE.add(name)
     if len(got) < of or failed:
         print(f"{of - len(got)} crawl slices missing, {len(failed)} boards unreadable; {kept} employers keep yesterday's jobs")
 
@@ -194,6 +198,7 @@ def build(parts_dir, state_in, site_dir, state_out, tech_dir="", tech_extra=None
                 js = [j for j in (c.get("jobs") if isinstance(c, dict) else c) or [] if not j.get("old")]
                 if n not in both and js:
                     both[n] = js
+                    STALE.add(n)   # read by another crawl: not verified by this one
         tk = {}
         for n, jobs in _newer_than(both, MAX_AGE_DAYS).items():
             t = [j for j in jobs if tech.is_tech(j)]
@@ -253,12 +258,14 @@ def write_site_files(now, by_name, allcos, first_run, changes, site_dir):
             k = crawl._compact(jobs)
             for kj, j in zip(k["jobs"], jobs):
                 kj["r"] = j["r"]
+            if name in STALE:
+                k["nv"] = 1
             comp[name] = k
         write_json(os.path.join(site_dir, f"{st}.json.gz"),
-                   {"generated": TODAY, "first_run": first_run, "meta": meta, "companies": comp})
+                   {"generated": TODAY, "first_run": first_run, "vf": 1, "meta": meta, "companies": comp})
     total = sum(len(v) for v in now.values())
     write_json(os.path.join(site_dir, "index.json.gz"), {
-        "generated": TODAY, "first_run": first_run, "jobs": total, "hiring": len(now), "tracked": len(allcos),
+        "generated": TODAY, "first_run": first_run, "vf": 1, "jobs": total, "hiring": len(now), "tracked": len(allcos),
         "counts": counts, "bbox": {k: [round(x, 2) for x in v] for k, v in bbox.items()}, "changes": changes[:30]})
     print(f"{total:,} US jobs at {len(now):,} employers ({len(allcos):,} tracked); {len(shards)} state files; "
           f"{added:,} new today")
