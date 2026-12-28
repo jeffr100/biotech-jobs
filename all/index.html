@@ -282,6 +282,38 @@ h1{font-size:clamp(26px,3.3vw,40px);max-width:26ch}
   .top{flex-wrap:wrap}.hdr-r{display:flex;width:100%;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
   .hdr-r::-webkit-scrollbar{display:none}.hdr-r>a{flex:none}
 }
+/* ---------- job detail panel (side panel; bottom sheet on phones) ---------- */
+.jdet{all:unset;cursor:pointer;font:600 12.5px/1 var(--text);color:var(--hem);padding:5px 8px;border:1px solid var(--line);border-radius:999px;background:var(--card);white-space:nowrap}
+.jdet:hover{border-color:var(--hem-2)}.jdet:focus-visible{outline:2px solid var(--eos);outline-offset:2px}
+.job[data-url]{cursor:pointer}
+#jp{position:fixed;z-index:60;top:0;right:0;bottom:0;width:min(440px,100vw);background:var(--card);color:var(--ink);border-left:1px solid var(--line);box-shadow:-8px 0 32px rgba(29,22,48,.18);display:flex;flex-direction:column;transform:translateX(105%);visibility:hidden;transition:transform .2s ease,visibility 0s .2s}
+#jp.open{transform:none;visibility:visible;transition:transform .2s ease}
+#jp .jp-h{display:flex;align-items:flex-start;gap:10px;padding:16px 16px 10px}
+#jp h2{font:700 19px/1.25 var(--display);margin:0;flex:1;outline:none}
+#jp .jp-x{all:unset;cursor:pointer;font-size:20px;line-height:1;padding:6px 9px;border-radius:8px;color:var(--mut)}
+#jp .jp-x:hover{color:var(--ink);background:var(--hem-soft)}#jp .jp-x:focus-visible{outline:2px solid var(--eos)}
+#jp .jp-b{overflow:auto;padding:0 16px 16px;flex:1;overscroll-behavior:contain}
+#jp .jp-co{color:var(--mut);font-size:14px;margin:0 0 10px}
+#jp dl{display:grid;grid-template-columns:auto 1fr;gap:5px 14px;margin:10px 0;font-size:14px}
+#jp dt{color:var(--mut)}#jp dd{margin:0}
+#jp .jp-desc{border-top:1px solid var(--line);margin-top:12px;padding-top:12px;font-size:14.5px}
+#jp .jp-desc p{margin:0 0 .7em}#jp .jp-desc ul{margin:0 0 .8em;padding-left:1.2em}#jp .jp-note{color:var(--mut);font-size:13.5px}
+#jp .jp-more{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
+#jp .jp-more h3{font:700 14px/1.3 var(--display);margin:0 0 6px}
+#jp .jp-more ul{list-style:none;margin:0;padding:0}#jp .jp-more li{margin:0}
+#jp .jp-more button{all:unset;cursor:pointer;display:block;width:100%;padding:5px 0;font-size:14px;color:var(--hem)}
+#jp .jp-more button:hover{text-decoration:underline}#jp .jp-more button:focus-visible{outline:2px solid var(--eos)}
+#jp .jp-more small{color:var(--mut)}
+#jp .jp-f{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:12px 16px;border-top:1px solid var(--line);background:var(--card)}
+#jp .jp-apply{background:var(--hem);color:var(--card);text-decoration:none;font-weight:600;padding:9px 18px;border-radius:999px}
+#jp .jp-apply:hover{background:var(--eos);color:#fff}
+#jbk{display:none}
+@media (max-width:700px){
+  #jp{top:auto;left:0;width:100%;height:min(82vh,720px);border-left:0;border-top:1px solid var(--line);border-radius:16px 16px 0 0;box-shadow:0 -8px 32px rgba(29,22,48,.25);transform:translateY(105%)}
+  #jp.open{transform:none}
+  #jbk{display:block;position:fixed;z-index:59;inset:0;background:rgba(20,14,34,.45)}#jbk[hidden]{display:none}
+}
+@media (prefers-reduced-motion:reduce){#jp,#jp.open{transition:none}}
 </style>
 </head>
 <body>
@@ -408,6 +440,13 @@ h1{font-size:clamp(26px,3.3vw,40px);max-width:26ch}
   </section>
 </div>
 <footer><div class="wrap" id="foot"></div></footer>
+<div id="jbk" hidden></div>
+<aside id="jp" role="dialog" aria-modal="false" aria-labelledby="jp-t" aria-hidden="true">
+  <div class="jp-h"><h2 id="jp-t" tabindex="-1"></h2><button type="button" class="jp-x" id="jp-x" aria-label="Close job details">✕</button></div>
+  <div class="jp-b" id="jp-b" aria-live="polite"></div>
+  <div class="jp-f" id="jp-f"></div>
+</aside>
+
 
 <dialog id="alertdlg" aria-labelledby="alerttitle">
   <form class="subscribe" id="alertform">
@@ -1124,6 +1163,74 @@ function ads(){
       el.innerHTML='<span class="adlabel">Sponsored</span><div class="adph"><b>Text ad goes here</b>A one- or two-line Google text ad appears in this spot once AdSense is set up in site.config.js.</div>'}
   }
 }
+
+/* ---------- job detail panel ---------- */
+// Click a job (or its "Details" button) to read more without leaving the list. The description is read, only
+// when the panel opens, from the job's own generated page (jobs/<id>.html), which holds the saved posting text;
+// if that page isn't there, the panel shows what the list knows and the Apply button.
+const JP={el:$('jp'),cur:null,from:null,desc:new Map(),pages:new Map()};
+const jpMobile=()=>matchMedia('(max-width:700px)').matches;
+async function jpId(url){
+  try{const b=await crypto.subtle.digest('SHA-1',new TextEncoder().encode(url||''));
+    return [...new Uint8Array(b)].slice(0,6).map(x=>x.toString(16).padStart(2,'0')).join('')}catch(e){return ''}}
+function jpDate(d){const t=new Date((d||'').slice(0,10)+'T12:00');return isNaN(t)?'':whenText(d.slice(0,10))+' ('+t.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})+')'}
+function jpApplyUrl(u){return /^[a-z][a-z0-9+.-]*:/i.test(u||'')?u:'https://'+String(u||'').replace(/^\/+/,'')}
+async function jpLoadDesc(j){   // -> {paras:[{li:bool,t}], page:url} or null
+  if(JP.desc.has(j.url))return JP.desc.get(j.url);
+  let out=null;
+  try{const id=await jpId(j.url);if(id){const page=new URL('/jobs/'+id+'.html',location.href).href;
+    const r=await fetch(page);if(r.ok){const doc=new DOMParser().parseFromString(await r.text(),'text/html'),jd=doc.querySelector('section.jd');
+      out={page,paras:jd?[...jd.querySelectorAll('p,li')].map(n=>({li:n.tagName==='LI',t:n.textContent.trim()})).filter(x=>x.t):[]}}}}catch(e){}
+  JP.desc.set(j.url,out);return out}
+function jpOpen(url,from){
+  const j=ALL.find(x=>x.url===url);if(!j)return;
+  if(from)JP.from=from;JP.cur=j;
+  const h=[],d=j.posted||'',loc=j.location||'';
+  h.push(`<p class="jp-co"><button type="button" class="jp-co-b" data-jp-co="${esc(j.co)}" style="all:unset;cursor:pointer;color:var(--ink);font-weight:600">${esc(j.co)}</button>${loc?' · '+esc(loc):''}</p>`);
+  const away_=S.nearPt&&away(j)!=null?fmtAway(away(j))+' away':'';
+  const rows=[['Pay',j.pay],['Level',LV[j.lv]&&LV[j.lv].name],['Location',loc?loc+(away_?' ('+away_+')':''):away_],
+    ['Work type',j.wp==='remote'?'Remote':j.wp==='hybrid'?'Hybrid':''],['Posted',d?jpDate(d):''],['First seen here',j.first_seen?jpDate(j.first_seen):'']].filter(r=>r[1]);
+  h.push('<dl>'+rows.map(r=>`<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join('')+'</dl>');
+  h.push('<div class="jp-desc" id="jp-d"><p class="jp-note">Loading description…</p></div>');
+  const more=ALL.filter(x=>x.co===j.co&&x.url!==j.url).slice(0,6);
+  if(more.length)h.push(`<div class="jp-more"><h3>More jobs at ${esc(j.co)}</h3><ul>${more.map(x=>`<li><button type="button" data-jp-url="${esc(x.url)}">${esc(x.title)}${x.location?` <small>${esc(x.location.length>40?x.location.slice(0,38)+'…':x.location)}</small>`:''}</button></li>`).join('')}</ul></div>`);
+  $('jp-t').textContent=j.title;$('jp-b').innerHTML=h.join('');$('jp-b').scrollTop=0;
+  $('jp-f').innerHTML=`<a class="jp-apply" href="${esc(jpApplyUrl(j.url))}" target="_blank" rel="noopener nofollow" id="jp-ap">Apply${j.from==='aggregator'?' (view posting)':' on employer site'}</a><span id="jp-full"></span>`;
+  $('jp-ap').addEventListener('click',()=>{markOpened(j.url);document.querySelectorAll('article.job').forEach(a=>{if(a.dataset.url===j.url)a.classList.add('opened')})});
+  const el=JP.el;
+  el.classList.add('open');el.setAttribute('aria-hidden','false');el.setAttribute('aria-modal',jpMobile()?'true':'false');$('jbk').hidden=!jpMobile();
+  $('jp-t').focus({preventScroll:true});
+  jpLoadDesc(j).then(r=>{if(JP.cur!==j)return;const box=$('jp-d');
+    if(r&&r.paras.length){let n=0,ps=r.paras.filter(p=>{const keep=n<900;n+=p.t.length;return keep}),cut=ps.length<r.paras.length;   // a short read: the rest is on the full page
+      if(ps.length===1&&ps[0].t.length>1200){ps=[{li:ps[0].li,t:ps[0].t.slice(0,1100).replace(/\s+\S*$/,'')+'…'}];cut=true}
+      box.innerHTML=ps.reduce((s,p,i,a)=>s+(p.li?(i&&a[i-1].li?'':'<ul>')+'<li>'+esc(p.t)+'</li>'+(a[i+1]&&a[i+1].li?'':'</ul>'):'<p>'+esc(p.t)+'</p>'),'')+(cut?'<p class="jp-note">… The rest is on the full page and on the employer\'s site.</p>':'')}
+    else box.innerHTML='<p class="jp-note">The employer\'s description isn\'t saved here. Use Apply to read the full posting on their site.</p>';
+    if(r)$('jp-full').innerHTML=`<a href="${esc(r.page)}">Open full page</a>`})}
+function jpClose(){
+  if(!JP.el.classList.contains('open'))return;
+  JP.el.classList.remove('open');JP.el.setAttribute('aria-hidden','true');$('jbk').hidden=true;JP.cur=null;
+  const f=JP.from;JP.from=null;if(f&&document.contains(f))f.focus({preventScroll:true})}
+$('rows').addEventListener('click',e=>{
+  const art=e.target.closest('article.job');if(!art)return;
+  if(e.target.closest('a,button:not([data-jdet]),input,select,textarea,.hidebar'))return;   // titles, stars, hide etc. keep their own actions
+  if(String(getSelection()).trim())return;
+  jpOpen(art.dataset.url,e.target.closest('[data-jdet]')||art.querySelector('[data-jdet]'))});
+// a "Details" button on each row (the keyboard way in), added after each draw so row() stays as it is
+new MutationObserver(()=>{for(const a of $('rows').querySelectorAll('article.job:not([data-jd])')){a.dataset.jd=1;
+  const s=a.querySelector('.side');if(s){const b=document.createElement('button');b.type='button';b.className='jdet';b.dataset.jdet='';b.textContent='Details';b.setAttribute('aria-haspopup','dialog');
+    b.setAttribute('aria-label','Job details: '+(a.querySelector('h4')?a.querySelector('h4').textContent:''));s.insertBefore(b,s.firstChild)}}}).observe($('rows'),{childList:true});
+$('jp-x').addEventListener('click',jpClose);$('jbk').addEventListener('click',jpClose);
+$('jp-b').addEventListener('click',e=>{
+  const u=e.target.closest('[data-jp-url]');if(u){jpOpen(u.dataset.jpUrl);return}
+  const c=e.target.closest('[data-jp-co]');if(c){S.q=c.dataset.jpCo;$('q').value=S.q;S.in='co';$('qin').value='co';jpClose();go()}});
+document.addEventListener('keydown',e=>{
+  if(!JP.el.classList.contains('open'))return;
+  if(e.key==='Escape'&&!document.querySelector('dialog[open]')){e.preventDefault();jpClose();return}
+  if(e.key==='Tab'&&jpMobile()){   // the bottom sheet covers the page, so keep Tab inside it
+    const f=[...JP.el.querySelectorAll('a[href],button:not([disabled]),[tabindex="-1"]')].filter(x=>x.offsetParent);
+    const first=f[0],last=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+    else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});
 
 $('count').textContent='Loading jobs…';
 if(PAGE.sharded)startAll();else fetch(PAGE.data).then(r=>r.json()).then(d=>new Promise(res=>requestAnimationFrame(()=>setTimeout(()=>res(d),0)))).then(load).catch(()=>{
