@@ -1316,6 +1316,14 @@ def write_site(companies=None, list_name="main"):
     if list_name == "startups":
         slim = {n: _compact(c["jobs"]) for n, c in recent.items()}
         extra = {"pre": 1}   # jobs carry their level ("lv") and fields ("f")
+    # "Verified open today" on the page: a company whose board was not read OK in this crawl (its jobs are
+    # last time's) is marked "nv" (not verified); the page tags every other board job as verified.
+    _disp = {curation.display_name(n): n for n in jobs["companies"]}
+    for n, c in slim.items():
+        o = jobs["companies"].get(_disp.get(n, n)) or jobs["companies"].get(n)
+        if not o or o.get("last_ok") != jobs["generated"]:
+            c["nv"] = 1
+    extra["vf"] = 1
     # search words from the job descriptions, downloaded by the page only when someone searches
     keywords.write(os.path.join(DATA, F["site"].replace("site", "kw", 1)), recent, jobs["generated"])
     json.dump(nan_safe({"generated": jobs["generated"], "first_run": first, **extra, "meta": meta, "companies": slim,
