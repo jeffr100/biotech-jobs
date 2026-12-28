@@ -200,9 +200,14 @@ def scan_site(url, quick=False):
             if h and re.search(r"job|career|position", h[:20000], re.I):
                 careers = re.match(r"https?://[^/]+", u).group(0)
                 break
-        r = board("jsonld", slug=careers)
-        if r and r[3]:
-            found.append(r)
+        # try the careers page's own site first, then the home site and the usual careers sub-sites
+        host = re.sub(r"^www\.", "", urllib.parse.urlparse(root).netloc)
+        cands = list(dict.fromkeys([careers, root] + [f"https://{p}.{host}" for p in ("careers", "jobs")]))
+        for cand in cands:
+            r = board("jsonld", slug=cand)
+            if r and r[3]:
+                found.append(r)
+                break
     return found
 
 

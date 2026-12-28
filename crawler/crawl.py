@@ -893,7 +893,25 @@ JSONLD_MAX_PAGES = int(os.environ.get("JSONLD_MAX_PAGES") or "150")
 JSONLD_DAYS = int(os.environ.get("JSONLD_DAYS") or "60")
 _JOBLIKE = re.compile(r"/(?:jobs?|careers?|positions?|openings?|opportunit(?:y|ies)|vacanc(?:y|ies)|requisitions?|"
                       r"job-?details?|jobdetail|posting|role)s?/[^?#]*[a-z0-9]", re.I)
-_LD = re.compile(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', re.S | re.I)
+_LD = re.compile(r'<script[^>]+type=["\']?application/ld\+json["\']?[^>]*>(.*?)</script>', re.S | re.I)
+
+
+def _sitemap_text(url):
+    """A sitemap as text; .xml.gz (or gzip-looking) files are unpacked. Polite like http_text."""
+    import gzip
+    _check_deadline()
+    with _host_slot(url):
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Encoding": "identity"})
+        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+            raw = r.read(20_000_000)
+    if raw[:2] == b"\x1f\x8b":
+        raw = gzip.decompress(raw)
+    return raw.decode("utf-8", "replace")
+
+
+def _loc(v):
+    v = re.sub(r"^<!\[CDATA\[|\]\]>$", "", v.strip())
+    return html.unescape(v.strip())
 
 
 def _sitemap_urls(root, limit=4000):
@@ -903,7 +921,7 @@ def _sitemap_urls(root, limit=4000):
         maps = re.findall(r"(?im)^\s*sitemap:\s*(\S+)", http_text(root + "/robots.txt", tries=1))
     except Exception:
         pass
-    maps = maps or [root + "/sitemap.xml"]
+    maps = maps or [root + "/sitemap.xml", root + "/sitemap_index.xml", root + "/sitemap-jobs.xml"]
     out, seen = [], set()
     while maps and len(seen) < 12:
         m = maps.pop(0)
@@ -911,19 +929,21 @@ def _sitemap_urls(root, limit=4000):
             continue
         seen.add(m)
         try:
-            x = http_text(m, tries=1)
+            x = _sitemap_text(m)
+        except TimeoutError:
+            break
         except Exception:
             continue
         if "<sitemapindex" in x:
-            kids = re.findall(r"<loc>\s*(.*?)\s*</loc>", x)
+            kids = [_loc(k) for k in re.findall(r"<loc>\s*(.*?)\s*</loc>", x, re.S)]
             # job sitemaps first
-            maps += sorted(kids, key=lambda u: 0 if re.search(r"job|career|position|posting", u, re.I) else 1)[:20]
+            maps += sorted(kids, key=lambda u: 0 if re.search(r"job|career|position|posting|vacanc", u, re.I) else 1)[:20]
             continue
         for block in re.findall(r"<url>(.*?)</url>", x, re.S):
-            loc = re.search(r"<loc>\s*(.*?)\s*</loc>", block)
+            loc = re.search(r"<loc>\s*(.*?)\s*</loc>", block, re.S)
             mod = re.search(r"<lastmod>\s*(.*?)\s*</lastmod>", block)
             if loc:
-                out.append((html.unescape(loc.group(1)), (mod.group(1)[:10] if mod else "")))
+                out.append((_loc(loc.group(1)), (mod.group(1)[:10] if mod else "")))
         if len(out) >= limit:
             break
     return out
@@ -939,17 +959,18 @@ def _postings(page):
                 walk(x)
         elif isinstance(o, dict):
             t = o.get("@type")
-            if t == "JobPosting" or (isinstance(t, list) and "JobPosting" in t):
+            ts = t if isinstance(t, list) else [t]
+            if any(isinstance(x, str) and x.rstrip("/").rsplit("/", 1)[-1].rsplit(":", 1)[-1] == "JobPosting" for x in ts):
                 found.append(o)
-            for k in ("@graph", "mainEntity", "itemListElement", "item"):
+            for k in ("@graph", "mainEntity", "itemListElement", "item", "hasPart", "mainEntityOfPage", "about"):
                 if k in o:
                     walk(o[k])
     for block in _LD.findall(page or ""):
-        try:
-            walk(json.loads(block.strip()))
-        except ValueError:
+        b = re.sub(r"^\s*(?:<!--|<!\[CDATA\[|//<!\[CDATA\[)|(?:-->|\]\]>)\s*$", "", block.strip()).strip()
+        for cand in (b, re.sub(r"[\x00-\x1f]", " ", b), html.unescape(b), re.sub(r"[\x00-\x1f]", " ", html.unescape(b))):
             try:
-                walk(json.loads(re.sub(r"[\x00-\x1f]", " ", block.strip())))
+                walk(json.loads(cand))
+                break
             except ValueError:
                 continue
     return found
@@ -989,31 +1010,85 @@ def posting_job(o, url):
                et=norm_et(et.replace("_", " ")), desc=o.get("description"))
 
 
+def _listing_pages(start, max_pages=12):
+    """Job-listing pages (?page=N / rel=next / /page/N) from a careers page: JobPostings found in them
+    and links to job pages. Used when the sitemaps don't list job pages."""
+    posts, links, seen = [], [], set()
+    root = re.match(r"https?://[^/]+", start).group(0)
+    nxt = [start]
+    while nxt and len(seen) < max_pages:
+        u = nxt.pop(0)
+        if u in seen:
+            continue
+        seen.add(u)
+        try:
+            h = http_text(u, tries=1)
+        except TimeoutError:
+            break
+        except Exception:
+            continue
+        for o in _postings(h):
+            posts.append((o, u))
+        for m in re.finditer(r'href=["\']([^"\'#]+)["\']', h):
+            full = urllib.parse.urljoin(u, html.unescape(m.group(1)))
+            if full.startswith(root) and _JOBLIKE.search(full) and full not in links:
+                links.append(full)
+        n = re.search(r'<link[^>]+rel=["\']next["\'][^>]*href=["\']([^"\']+)', h, re.I) or \
+            re.search(r'<a[^>]+rel=["\']next["\'][^>]*href=["\']([^"\']+)', h, re.I) or \
+            re.search(r'<a[^>]+href=["\']([^"\']+)["\'][^>]*rel=["\']next["\']', h, re.I)
+        if n:
+            nxt.append(urllib.parse.urljoin(u, html.unescape(n.group(1))))
+    return posts, links
+
+
 def jsonld(ats):
     # ats: {"platform": "jsonld", "slug": "https://careers.example.com"} — the job pages listed in the site's
-    # sitemap, newest first, read for their JobPosting data.
-    root = re.match(r"https?://[^/]+", ats["slug"] if "://" in ats["slug"] else "https://" + ats["slug"]).group(0)
+    # sitemaps (robots.txt Sitemap lines, sitemap indexes, .xml.gz), newest first, read for their JobPosting
+    # data; if the sitemaps list none, the careers listing pages (following "next") are read instead.
+    slug = ats["slug"] if "://" in ats["slug"] else "https://" + ats["slug"]
+    root = re.match(r"https?://[^/]+", slug).group(0)
     import datetime as _dt
+    today = _dt.date.today().isoformat()
     cut = (_dt.date.today() - _dt.timedelta(days=JSONLD_DAYS)).isoformat()
-    pages = [(u, m) for u, m in _sitemap_urls(root) if _JOBLIKE.search(u) and (not m or m >= cut)]
-    pages.sort(key=lambda x: x[1], reverse=True)
-    out, misses = [], 0
-    for u, _ in pages[:JSONLD_MAX_PAGES]:
-        try:
-            found = _postings(http_text(u, tries=1))
-        except Exception:
-            found = []
-        if not found:
-            misses += 1
-            if misses >= 15 and not out:
-                break          # these pages don't carry job data
-            continue
-        for o in found:
-            if str(o.get("validThrough") or "9999")[:10] < _dt.date.today().isoformat():
-                continue       # closed
-            j = posting_job(o, u)
-            if j["title"]:
-                out.append(j)
+    out, seen_urls = [], set()
+
+    def add(o, u):
+        if str(o.get("validThrough") or "9999")[:10] < today:
+            return     # closed
+        j = posting_job(o, u)
+        if j["title"] and j["url"] not in seen_urls:
+            seen_urls.add(j["url"])
+            out.append(j)
+
+    try:
+        pages = [(u, m) for u, m in _sitemap_urls(root) if _JOBLIKE.search(u) and (not m or m >= cut)]
+        pages.sort(key=lambda x: x[1], reverse=True)
+        listing = []
+        if not pages:
+            posts, links = _listing_pages(slug if len(slug) > len(root) + 1 else root + "/careers")
+            if not posts and not links:
+                posts, links = _listing_pages(root + "/jobs")
+            for o, u in posts:
+                add(o, u)
+            pages = [(u, "") for u in links]
+        misses = 0
+        for u, _ in pages[:JSONLD_MAX_PAGES]:
+            try:
+                found = _postings(http_text(u, tries=1))
+            except TimeoutError:
+                raise
+            except Exception:
+                found = []
+            if not found:
+                misses += 1
+                if misses >= 15 and not out:
+                    break          # these pages don't carry job data
+                continue
+            for o in found:
+                add(o, u)
+    except TimeoutError:
+        if not out:
+            raise              # nothing read: keep yesterday's jobs
     return out
 
 
