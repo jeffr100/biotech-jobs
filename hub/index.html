@@ -50,7 +50,8 @@ footer{margin-top:40px;padding:18px 0 34px;border-top:1px solid var(--line);colo
 .facts div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .facts b{display:block;margin-bottom:4px}
 .facts p{margin:0;color:var(--mut);font-size:14.5px}
-.browse a{display:inline-block;margin:3px 6px 3px 0}
+.browse a{display:inline-block;margin:3px 6px 3px 0;border:1px solid var(--line);border-radius:999px;padding:3px 12px;background:#fff;text-decoration:none}
+.guidelist{columns:2 320px;column-gap:28px}.guidelist li{break-inside:avoid;margin:0 0 12px}.panel h3{font-size:16px;margin:14px 0 2px}
 @media (max-width:560px){.row{flex-direction:column}.go{padding:12px}}
 @media (prefers-reduced-motion:reduce){.card{transition:none}}
 </style>
@@ -89,7 +90,7 @@ footer{margin-top:40px;padding:18px 0 34px;border-top:1px solid var(--line);colo
   </div>
 
   <h2>Browse biotech jobs by field</h2>
-  <p class="browse" id="browse"></p>
+  <p class="browse" id="browse"><!--BROWSE--></p>
 
   <div class="cols">
     <section class="panel">
@@ -110,6 +111,11 @@ footer{margin-top:40px;padding:18px 0 34px;border-top:1px solid var(--line);colo
       </ul>
     </section>
   </div>
+  <h2>All career guides</h2>
+  <p class="small">Plain-language guides for people entering or moving within biotech, genomics and diagnostics: reading job postings, resumes, interviews, salaries, career ladders and more.</p>
+  <ul class="l guidelist"><!--GUIDES--></ul>
+  <h2>Questions</h2>
+  <div class="panel"><!--FAQ--></div>
 </main>
 <footer><div class="wrap">&copy; My Job Spotter &middot; <a href="about.html">About</a> &middot; <a href="guides/">Career guides</a> &middot; <a href="how-it-works.html">How this site works</a> &middot; <a href="contact.html">Contact</a> &middot; <a href="privacy.html">Privacy</a></div></footer>
 <script>
@@ -126,7 +132,6 @@ function paint(){chips.innerHTML='<span>Popular:</span>';POP[b].forEach(function
  [].forEach.call(document.querySelectorAll('.tabs button'),function(x){x.setAttribute('aria-pressed',x.dataset.b===b?'true':'false')})}
 [].forEach.call(document.querySelectorAll('.tabs button'),function(x){x.addEventListener('click',function(){b=x.dataset.b;paint();kw.focus()})});
 document.getElementById('find').addEventListener('submit',function(e){e.preventDefault();location.href=url(kw.value.trim())});
-var br=document.getElementById('browse');FIELDS.forEach(function(f){var a=document.createElement('a');a.className='chip';a.href=HOST.biotech+'#q='+encodeURIComponent(f);a.textContent=f;a.style.cssText='border:1px solid #e6e2ef;border-radius:999px;padding:3px 12px;background:#fff;text-decoration:none';br.appendChild(a)});
 paint();
 })();
 </script>
