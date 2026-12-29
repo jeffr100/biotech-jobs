@@ -1,6 +1,6 @@
-# 270 new biotech & genomics jobs this week
+# 292 new biotech & genomics jobs this week
 
-**233** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).
+**254** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).
 
 ## Achieve Life Sciences
 - ★ [Director/Sr. Director, National Accounts – Medicaid](https://achievelifesciences.bamboohr.com/careers/70) — United States
@@ -14,6 +14,18 @@
 - ★ [Medical Science Liaison - Ohio Valley Territory](https://achievelifesciences.bamboohr.com/careers/75) — Columbus, Ohio, United States
 - ★ [Medical Science Liaison - Philadelphia and Mid-Atlantic Territory](https://achievelifesciences.bamboohr.com/careers/76) — Philadelphia, Pennsylvania, United States
 
+## Foundation Medicine
+- ★ [Clinical Data Solutions Manager](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104130) — Boston, MA, United States
+- ★ [Computational Biologist I](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104141) — Boston, MA, United States
+- ★ [Endpoint Vulnerability Engineer I](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104142) — Boston, MA, United States; Morrisville, NC, United States
+- ★ [Molecular Technologist I: Tuesday – Saturday (3pm – 11:30pm)](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104132) — Boston, MA, United States
+- ★ [Software Engineer III](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104129) — Boston, MA, United States
+- ★ [Sr Analyst, Commercial Engine Strategy & Data Intelligence](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104131) — Boston, MA, United States
+- ★ [Sr Dir, Cybersecurity](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104128) — Boston, MA, United States
+- ★ [Sr. Financial Analyst, Finance Partnering](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104139) — Boston, MA, United States
+- ★ [Strategic Account Manager – Chicago, IL / Milwaukee, WI](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104140) — Chicago, IL, United States; WI, United States
+- ★ [Supervisor, Molecular Laboratory: Monday – Friday (3:00pm -11:30pm)](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104136) — Morrisville, NC, United States
+
 ## Kodiak Sciences
 - ★ [CDL Driver - General Application](https://job-boards.greenhouse.io/kodiak/jobs/4560057009) — Mountain View, CA
 - ★ [G&A - General Application](https://job-boards.greenhouse.io/kodiak/jobs/4560039009) — Mountain View, CA
@@ -26,6 +38,17 @@
 - ★ [Software - General Application](https://job-boards.greenhouse.io/kodiak/jobs/4523224009) — Mountain View, CA
 - ★ [Software Internships - General Application](https://job-boards.greenhouse.io/kodiak/jobs/4560162009) — Mountain View, CA
 
+## Clearwayhealth
+- ★ [Certified Pharmacy Technician: Children's National Hospital](https://clearwayhealth.bamboohr.com/careers/175) — 
+- ★ [Certified Pharmacy Technician: Med Center Health](https://clearwayhealth.bamboohr.com/careers/176) — 
+- ★ [Certified Pharmacy Technician: Providence, RI](https://clearwayhealth.bamboohr.com/careers/170) — 
+- ★ [Clinical Pharmacist: Providence, RI](https://clearwayhealth.bamboohr.com/careers/172) — 
+- ★ [Pharmacy Technician - Children's National Hospital](https://clearwayhealth.bamboohr.com/careers/153) — 
+- ★ [Pharmacy Technician: Cottage Health](https://clearwayhealth.bamboohr.com/careers/174) — 
+- ★ [Senior Analyst, Pharmacy Finance](https://clearwayhealth.bamboohr.com/careers/171) — Boston, Massachusetts, United States
+- ★ [Site Director, Specialty Pharmacy Operations: Providence, RI](https://clearwayhealth.bamboohr.com/careers/169) — 
+- ★ [Specialty Pharmacist: Cottage Health](https://clearwayhealth.bamboohr.com/careers/173) — 
+
 ## Definium Therapeutics US
 - ★ [Associate Director, Site Engagement & Access Manager - Southwest (8 available positions)](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6301334004) — Remote
 - ★ [Associate Director, Site Engagement & Access Manager-Great Lakes (8 available positions)](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6299471004) — Remote
@@ -36,17 +59,6 @@
 - ★ [Director, R & D Counsel](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6305854004) — Remote
 - ★ [Manager TMF](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6306077004) — Remote
 - ★ [TMF Associate](https://job-boards.greenhouse.io/definiumtherapeutics/jobs/6306065004) — Remote
-
-## Foundation Medicine
-- ★ [Clinical Data Solutions Manager](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104130) — Boston, MA, United States
-- ★ [Molecular Technologist I: Tuesday – Saturday (3pm – 11:30pm)](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104132) — Boston, MA, United States
-- ★ [Molecular Technologist I: Tuesday – Saturday (7am – 3:30pm)](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104133) — Boston, MA, United States
-- ★ [Software Engineer III](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104129) — Boston, MA, United States
-- ★ [Sr Analyst, Commercial Engine Strategy & Data Intelligence](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104131) — Boston, MA, United States
-- ★ [Sr Dir, Cybersecurity](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104128) — Boston, MA, United States
-- ★ [Sr. Financial Analyst, Finance Partnering](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104139) — Boston, MA, United States
-- ★ [Strategic Account Manager – Chicago, IL / Milwaukee, WI](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104140) — Chicago, IL, United States; WI, United States
-- ★ [Supervisor, Molecular Laboratory: Monday – Friday (3:00pm -11:30pm)](https://hcyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/104136) — Morrisville, NC, United States
 
 ## ALS
 - ★ [Account Executive](https://alsglobal.wd103.myworkdayjobs.com/en-US/external/job/Purchase-New-York-United-States-of-America/Account-Executive_R11765) — Purchase, New York, United States of America
@@ -83,19 +95,19 @@
 - ★ [Senior Manager, CMC](https://xerispharma.wd503.myworkdayjobs.com/en-US/xerispharmaceuticalscareers/job/Chicago-IL/Senior-Manager--CMC_JR1244) — Chicago, IL
 - ★ [Senior Manager, Manufacturing Science & Technology](https://xerispharma.wd503.myworkdayjobs.com/en-US/xerispharmaceuticalscareers/job/Chicago-IL/Senior-Manager--Manufacturing-Science---Technology_JR1245) — Chicago, IL
 
-## Clearwayhealth
-- ★ [Certified Pharmacy Technician: Providence, RI](https://clearwayhealth.bamboohr.com/careers/170) — 
-- ★ [Clinical Pharmacist: Providence, RI](https://clearwayhealth.bamboohr.com/careers/172) — 
-- ★ [Pharmacy Technician - Children's National Hospital](https://clearwayhealth.bamboohr.com/careers/153) — 
-- ★ [Senior Analyst, Pharmacy Finance](https://clearwayhealth.bamboohr.com/careers/171) — Boston, Massachusetts, United States
-- ★ [Site Director, Specialty Pharmacy Operations: Providence, RI](https://clearwayhealth.bamboohr.com/careers/169) — 
-
 ## E11 Bio
 - ★ [Nanopore Scientist](https://jobs.lever.co/convergentresearch/a06fe37a-5a6f-4ba2-b045-6996df331da9) — Cambridge, MA
 - ★ [Proximity Labeling Scientist](https://jobs.lever.co/convergentresearch/f6e74f00-7e66-4b0d-9b94-b79b746742a9) — Cambridge, MA
 - ★ [Science Portfolio Coordinator](https://jobs.lever.co/convergentresearch/abe34534-32f6-43ac-ae72-8d1f10529795) — East Coast, US
 - ★ [Senior Operations Manager](https://jobs.lever.co/convergentresearch/839b29d7-28a9-4dd7-b546-dd9b5f50bd47) — Cambridge, MA
 - ★ [Strategic Engagement and Convenings Lead](https://jobs.lever.co/convergentresearch/1567a874-622f-438f-aeb3-d3871d6e32e4) — Remote US
+
+## Google
+- ★ [Developer Specialist - TOMO - Admin & Dev (Integration Developer)](https://google.wd501.myworkdayjobs.com/en-US/gocjobs/job/IN-HYD-SAR1/Developer-Specialist---TOMO---Admin---Dev--Integration-Developer-_JR6587) — IN-HYD-SAR1
+- ★ [Graphic Design Senior Associate - Digital Transformation - Content Operations (Multimedia Video Producer)](https://google.wd501.myworkdayjobs.com/en-US/gocjobs/job/IN-HYD-SAR1/Graphic-Design-Senior-Associate---Digital-Transformation---Content-Operations--Multimedia-Video-Producer-_JR6580) — IN-HYD-SAR1
+- ★ [Graphic Design Specialist - Digital Transformation - Content Operations](https://google.wd501.myworkdayjobs.com/en-US/gocjobs/job/IN-HYD-SAR1/Graphic-Design-Specialist---Digital-Transformation---Content-Operations_JR6362) — IN-HYD-SAR1
+- ★ [Solution Lead - Applied AI and Engineering](https://google.wd501.myworkdayjobs.com/en-US/gocjobs/job/IN-BLR-BCPV/Solution-Lead---Applied-AI-and-Engineering_JR6589) — IN-BLR-BCPV
+- ★ [Technical Delivery Manager - Applied AI and Engineering](https://google.wd501.myworkdayjobs.com/en-US/gocjobs/job/IN-BLR-BCPV/Technical-Delivery-Manager---Applied-AI-and-Engineering-Management_JR6297) — IN-BLR-BCPV
 
 ## Absci
 - ★ [AI Scientist, Virtual Tissue](https://jobs.ashbyhq.com/absci/922a9046-c2a2-4b5d-aa33-56b5eeb5f5a7) — New York City
@@ -108,12 +120,6 @@
 - ★ [Occupational Therapist](https://benchmarktherapy.bamboohr.com/careers/40) — 
 - ★ [Physical Therapist](https://benchmarktherapy.bamboohr.com/careers/115) — 
 - ★ [Speech Therapist](https://benchmarktherapy.bamboohr.com/careers/184) — 
-
-## Google
-- ★ [Developer Specialist - TOMO - Admin & Dev (Integration Developer)](https://google.wd501.myworkdayjobs.com/en-US/gocjobs/job/IN-HYD-SAR1/Developer-Specialist---TOMO---Admin---Dev--Integration-Developer-_JR6587) — IN-HYD-SAR1
-- ★ [Graphic Design Senior Associate - Digital Transformation - Content Operations (Multimedia Video Producer)](https://google.wd501.myworkdayjobs.com/en-US/gocjobs/job/IN-HYD-SAR1/Graphic-Design-Senior-Associate---Digital-Transformation---Content-Operations--Multimedia-Video-Producer-_JR6580) — IN-HYD-SAR1
-- ★ [Graphic Design Specialist - Digital Transformation - Content Operations](https://google.wd501.myworkdayjobs.com/en-US/gocjobs/job/IN-HYD-SAR1/Graphic-Design-Specialist---Digital-Transformation---Content-Operations_JR6362) — IN-HYD-SAR1
-- ★ [Solution Lead - Applied AI and Engineering](https://google.wd501.myworkdayjobs.com/en-US/gocjobs/job/IN-BLR-BCPV/Solution-Lead---Applied-AI-and-Engineering_JR6589) — IN-BLR-BCPV
 
 ## Komodo Health
 - ★ [Analytic Product Owner, Marmot Commercial Analytics](https://job-boards.greenhouse.io/komodohealth/jobs/8982133002) — United States
@@ -163,6 +169,16 @@
 - ★ [Director, Biostatistics](https://apply.workable.com/j/E4E13BA32B) — United States
 - ★ [Senior Manager, Statistical Programming](https://apply.workable.com/j/BC816AE9CB) — United States
 
+## Galvanize Therapeutics
+- ★ [Manager, New Product Development](https://ats.rippling.com/galvanizetherapeutics/jobs/04d79d28-66d8-40dd-8183-407d7a77bbda) — Redwood City, CA
+- ★ [Manager, Software Engineering](https://ats.rippling.com/galvanizetherapeutics/jobs/eaa8c242-366c-422d-a17f-38de6deeba8a) — Redwood City, CA
+- ★ [Senior Manager, KOL Engagement & Medical Oncology Strategy](https://ats.rippling.com/galvanizetherapeutics/jobs/679be0a3-26ff-483c-85bf-66e509f6c72f) — Remote (United States)
+
+## Main Street Health
+- ★ [Community & Patient Liaison - Denison, IA](https://job-boards.greenhouse.io/mainstreethealth/jobs/4767170005) — Denison, IA
+- ★ [Community & Patient Liaison - Winslow, AZ](https://job-boards.greenhouse.io/mainstreethealth/jobs/4767171005) — Winslow, AZ
+- ★ [Health Navigator](https://job-boards.greenhouse.io/mainstreethealth/jobs/4766243005) — Sioux City, IA
+
 ## Parallel
 - ★ [Bilingual Speech-Language Pathologist – California (26-27 School Year)](https://job-boards.greenhouse.io/parallellearning/jobs/4766507005) — United States
 - ★ [Speech-Language Pathologist – Georgia (26-27 School Year)](https://job-boards.greenhouse.io/parallellearning/jobs/4766514005) — United States
@@ -173,25 +189,29 @@
 - ★ [Scientist II, Clinical Biomarker Strategy](https://sumitomopharma.wd5.myworkdayjobs.com/en-US/smpa/job/US-Remote/Scientist-II--Clinical-Biomarker-Strategy_R01635) — US-Remote
 - ★ [Senior Manager, Enterprise Apps, Workday Architect](https://sumitomopharma.wd5.myworkdayjobs.com/en-US/smpa/job/US-Remote/Senior-Manager--Enterprise-Apps--Workday-Architect_R01669) — US-Remote
 
-## Air Pro Diagnostics
-- ★ [Manufacturing Assembly Technician](https://airprodiagnostics.bamboohr.com/careers/399) — 
-- ★ [Systems Administrator](https://airprodiagnostics.bamboohr.com/careers/406) — 
-
 ## Aisobservers
 - ★ [Protected Species Observer - Houma, LA](https://aisobservers.bamboohr.com/careers/219) — 
 - ★ [Protected Species Observer - Port Fourchon, LA](https://aisobservers.bamboohr.com/careers/218) — 
 
 ## Baptist Health
-- ★ [Patient Registration Specialist](https://baptistfirst.wd12.myworkdayjobs.com/en-US/baptistfirst/job/Central-Alabama-Womens-Care---Central/Patient-Registration-Specialist_JR108448) — Central Alabama Women's Care - Central
+- ★ [Patient Registration Specialist - Women's care](https://baptistfirst.wd12.myworkdayjobs.com/en-US/baptistfirst/job/Central-Alabama-Womens-Care---Central/Patient-Registration-Specialist_JR108448) — Central Alabama Women's Care - Central
 - ★ [RN - Women's Care nurse](https://baptistfirst.wd12.myworkdayjobs.com/en-US/baptistfirst/job/Central-Alabama-Womens-Care---South/RN-Physician-Practice_JR104338) — Central Alabama Women's Care - South
 
 ## Biocytogen Boston Corporation
 - ★ [Administrative Coordinator](https://apply.workable.com/j/A390447D2D) — Waltham, Massachusetts, United States
 - ★ [Business Operations Associate](https://apply.workable.com/j/8A4CF1BF25) — Waltham, Massachusetts, United States
 
+## Bora Biologics
+- ★ [Manufacturing Associate I - Production Support](https://boracorpcdmo.wd108.myworkdayjobs.com/en-US/boraexternalcareers/job/US---Rockville/Manufacturing-Associate-I---Production-Support_10075) — US - Rockville
+- ★ [Project Manager](https://boracorpcdmo.wd108.myworkdayjobs.com/en-US/boraexternalcareers/job/Baltimore/Project-Manager_10089) — Baltimore
+
 ## Bostonanalytical
 - ★ [Director of Business Development, Mid-Atlantic](https://bostonanalytical.bamboohr.com/careers/180) — Annapolis, Maryland, United States
 - ★ [Sr Director of Business Development, New England](https://bostonanalytical.bamboohr.com/careers/181) — 
+
+## Cancer & Hematology Centers of West Michigan (CHCWM)
+- ★ [Phlebotomist](https://oneoncology.wd1.myworkdayjobs.com/en-US/chc/job/Grand-Rapids-MI/Phlebotomist_R-0000028069) — Grand Rapids, MI
+- ★ [Research Quality Coordinator](https://oneoncology.wd1.myworkdayjobs.com/en-US/chc/job/Grand-Rapids-MI/Research-Quality-Coordinator_R-0000027876) — Grand Rapids, MI
 
 ## CRIO
 - ★ [Clinical Trial Study Design Specialist (Data Management)](https://ats.rippling.com/crio/jobs/aef4eff4-00e4-444b-a625-37820b4f2bb8) — Remote (United States)
@@ -201,13 +221,21 @@
 - ★ [Full Stack Engineer](https://cronoslabs.bamboohr.com/careers/91) — United States
 - ★ [Product Designer](https://cronoslabs.bamboohr.com/careers/90) — United States
 
+## Dendreon
+- ★ [Key Account Manager - Michigan](https://job-boards.greenhouse.io/dendreon/jobs/4568077009) — Michigan
+- ★ [Manager, Supplier Quality](https://job-boards.greenhouse.io/dendreon/jobs/4570089009) — Seal Beach, California, United States
+
+## Disc Medicine
+- ★ [Director, GMP Quality Assurance, Biologics](https://job-boards.greenhouse.io/discmedicine/jobs/5511979008) — Massachusetts - Hybrid
+- ★ [Manager, Clinical Data Management](https://job-boards.greenhouse.io/discmedicine/jobs/5515405008) — Massachusetts - Hybrid
+
 ## Dyne Therapeutics
 - ★ [Director, Pathology (Preclinical Development)](https://job-boards.greenhouse.io/dynetherapeutics/jobs/6296322004) — Waltham, MA
 - ★ [Senior Director, Revenue](https://job-boards.greenhouse.io/dynetherapeutics/jobs/6301383004) — Waltham, MA
 
-## Galvanize Therapeutics
-- ★ [Manager, New Product Development](https://ats.rippling.com/galvanizetherapeutics/jobs/04d79d28-66d8-40dd-8183-407d7a77bbda) — Redwood City, CA
-- ★ [Senior Manager, KOL Engagement & Medical Oncology Strategy](https://ats.rippling.com/galvanizetherapeutics/jobs/679be0a3-26ff-483c-85bf-66e509f6c72f) — Remote (United States)
+## GenScript ProBio
+- ★ [Project Manager, Nucleic Acid & Peptide GMP Operations](https://job-boards.greenhouse.io/genscript/jobs/5335180007) — United States
+- ★ [Quality Control (QC) Specialist, Molecular Biology Production](https://job-boards.greenhouse.io/genscript/jobs/5338714007) — Piscataway, New Jersey, United States
 
 ## Insitro
 - ★ [Associate Scientist II, Biobanking](https://jobs.ashbyhq.com/insitro/2d38230d-9449-4c27-8aa5-d342920765c3) — South San Francisco, CA
@@ -216,6 +244,11 @@
 ## ITF Therapeutics
 - ★ [Associate Director, Compliance Operations](https://job-boards.greenhouse.io/itftherapeutics/jobs/4562650009) — United States
 - ★ [Associate Director, Sales Training](https://job-boards.greenhouse.io/itftherapeutics/jobs/4562574009) — Concord, MA
+
+## Kashiv BioSciences
+- ★ [Quality Assurance Inspector](https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2005/job/9935) — Branchburg Township, NJ, United States
+- ★ [Scientist, Analytical Chemistry](https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2005/job/9512) — Branchburg Township, NJ, United States
+- [Senior Set-Up Mechanic](https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2005/job/7939) — Branchburg Township, NJ, United States
 
 ## Mecka AI
 - ★ [Senior Design Lead](https://jobs.ashbyhq.com/mecka.ai/faaa11ca-a551-41b2-a640-5c310c6f14a3) — San Francisco
@@ -266,6 +299,10 @@
 - ★ [Clinical Data Specialist/Developer](https://job-boards.greenhouse.io/pulsebiosciences/jobs/5513312008) — US Remote
 - ★ [Sr. Project Manager/Program Manager](https://job-boards.greenhouse.io/pulsebiosciences/jobs/5514460008) — Hayward, CA - Onsite
 
+## Rady Children's Health
+- ★ [LVN II, Specialty Clinics (Irvine)](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/Center-for-Advanced-Care-Irvine/LVN-II--Specialty-Clinics--Irvine-_R-33862-1) — Center for Advanced Care, Irvine
+- ★ [Orthopedic Technician 8 hours](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/Orthopedic-Center-Irvine/Orthopedic-Technician-8-hours_R-33914) — Orthopedic Center, Irvine
+
 ## Sapho Bio
 - ★ [Business Operations Manager](https://saphobio.bamboohr.com/careers/49) — 
 - ★ [Member of Technical Staff, Materials Science](https://saphobio.bamboohr.com/careers/50) — 
@@ -277,6 +314,9 @@
 ## Ultragenyx Pharmaceutical
 - ★ [Patient Access Liaison](https://job-boards.greenhouse.io/ultragenyxpharmaceutical/jobs/4765203005?gh_jid=4765203005) — United States - Remote
 - ★ [Senior Director, CMC Quality Control](https://job-boards.greenhouse.io/ultragenyxpharmaceutical/jobs/4765511005?gh_jid=4765511005) — Novato, CA
+
+## Air Pro Diagnostics
+- ★ [Manufacturing Assembly Technician](https://airprodiagnostics.bamboohr.com/careers/399) — 
 
 ## Analyte Health Careers
 - ★ [Telemedicine Physician & Telemedicine Nurse Practitioners](https://ats.rippling.com/analyte-health-careers/jobs/1d52f5b0-21de-4586-b7d2-24e467f09299) — Remote (United States)
@@ -314,17 +354,14 @@
 ## Benchling
 - ★ [HR Generalist](https://jobs.ashbyhq.com/benchling/a030973a-2296-4314-9ea7-950e14aea89a) — San Francisco, CA
 
-## Bora Biologics
-- ★ [Manufacturing Associate I - Production Support](https://boracorpcdmo.wd108.myworkdayjobs.com/en-US/boraexternalcareers/job/US---Rockville/Manufacturing-Associate-I---Production-Support_10075) — US - Rockville
-
 ## Cagents
 - ★ [HRIS Technical Administrator](https://jobs.lever.co/cagents/a878a9d7-d426-4d90-9f40-3ae1101382f7) — United States
 
 ## Calico
 - ★ [Project Team Leader](https://www.calicolabs.com/careers/?gh_jid=8998034002) — South San Francisco, CA
 
-## Cancer & Hematology Centers of West Michigan (CHCWM)
-- ★ [Phlebotomist](https://oneoncology.wd1.myworkdayjobs.com/en-US/chc/job/Grand-Rapids-MI/Phlebotomist_R-0000028069) — Grand Rapids, MI
+## Capable Labs
+- ★ [Formulation Scientist, Peptide Therapeutics](https://jobs.ashbyhq.com/Capable/3bea63ad-bea4-47cc-a274-2b76c59830e5) — San Francisco
 
 ## Cerus
 - ★ [Chief Medical Officer](https://www.cerus.com/careers/job-board?gh_jid=5330634007) — Concord, California
@@ -338,20 +375,17 @@
 ## Deciphera
 - ★ [Associate Director, Pharmacovigilance Operations](https://jobs.smartrecruiters.com/DecipheraPharmaceuticals1/744000168797529) — Waltham, MA, US
 
-## Dendreon
-- ★ [Key Account Manager - Michigan](https://job-boards.greenhouse.io/dendreon/jobs/4568077009) — Michigan
-
-## Disc Medicine
-- ★ [Manager, Clinical Data Management](https://job-boards.greenhouse.io/discmedicine/jobs/5515405008) — Massachusetts - Hybrid
-
 ## Domestic And General
 - ★ [Finance Business Partner US](https://domesticandgeneral.wd3.myworkdayjobs.com/en-US/degcareers/job/Norwalk-US/Finance-Business-Partner-US_JR102387) — Norwalk US (2 Locations)
+
+## Edgewise Therapeutics
+- ★ [Manager, Patient Advocacy Operations](https://edgewisetx.com/company/careers/?gh_jid=4555496009) — US
 
 ## Enveda
 - ★ [Sr. Medical Writing Director](https://jobs.lever.co/enveda/60bd88c5-54d7-403a-91a5-39d8157c377d) — Remote, United States
 
-## GenScript ProBio
-- ★ [Project Manager, Nucleic Acid & Peptide GMP Operations](https://job-boards.greenhouse.io/genscript/jobs/5335180007) — United States
+## Florence Healthcare
+- ★ [AI Product Manager](https://job-boards.greenhouse.io/florencehealthcare/jobs/4766660005) — Atlanta, GA
 
 ## Gossamer Bio
 - ★ [Medical Science Liaison / Sr Medical Science Liaison](https://www.gossamerbio.com/careers-culture/open-positions/8633910002?gh_jid=8633910002) — San Diego, California, United States
@@ -393,9 +427,6 @@
 ## Lifebit
 - ★ [Solutions Manager, Federal Health](https://lifebit.bamboohr.com/careers/50) — Washington, District of Columbia, United States
 
-## Main Street Health
-- ★ [Health Navigator](https://job-boards.greenhouse.io/mainstreethealth/jobs/4766243005) — Sioux City, IA
-
 ## MapLight Therapeutics
 - ★ [Senior Clinical Research Associate (CRA) - Southern California](https://job-boards.greenhouse.io/maplighttherapeutics/jobs/5517862008) — Southern California
 
@@ -404,6 +435,9 @@
 
 ## MBX Biosciences
 - ★ [Regulatory Operations Manager](https://mbxbio.com/job-details/?gh_jid=5519718008) — Burlington, MA
+
+## Mintdrugs
+- ★ [Licensed Practical Nurse - Casual - Blue Bottle](https://mintdrugs.bamboohr.com/careers/111) — 
 
 ## Nelson Labs
 - ★ [Operator](https://soterahealth.wd501.myworkdayjobs.com/en-US/External/job/Fort-Worth/Operator_R-2026-1247-1) — Fort Worth

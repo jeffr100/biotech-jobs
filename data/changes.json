@@ -1,6 +1,5015 @@
 [
 {
 "date": "2026-12-28",
+"added": 2173,
+"removed": 2329,
+"added_jobs": [
+{
+"company": "AbbVie",
+"title": "Operator, Clinical Supply Line",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017636266"
+},
+{
+"company": "AbbVie",
+"title": "Associate Supervisor, Clinical Supply Line",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017636056"
+},
+{
+"company": "AbbVie",
+"title": "Clinical Account Executive, Oncology - San Antonio, TX",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017635877"
+},
+{
+"company": "AbbVie",
+"title": "Associate Director, Maintenance",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017635836"
+},
+{
+"company": "AbbVie",
+"title": "Senior Operator, Clinical Supply Line",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017635766"
+},
+{
+"company": "AbbVie",
+"title": "Associate Director, Business HR- Commercial Neuroscience",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017635546"
+},
+{
+"company": "AbbVie",
+"title": "Director, Epidemiology",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017634306"
+},
+{
+"company": "AbbVie",
+"title": "Senior Recruiter, Talent Acquisition",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017633866"
+},
+{
+"company": "AbbVie",
+"title": "Account Executive, Immunology – Portland, OR",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017632966"
+},
+{
+"company": "AbbVie",
+"title": "Accounts Receivable Administrator III",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017631576"
+},
+{
+"company": "AbbVie",
+"title": "Account Executive I/II - Nashville, TN",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017629946"
+},
+{
+"company": "AbbVie",
+"title": "Specialty Representative, Psychiatry - Bucks County, PA",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017629906"
+},
+{
+"company": "AbbVie",
+"title": "Account Executive I/II, Parkinson's - New Orleans, LA",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017629866"
+},
+{
+"company": "AbbVie",
+"title": "Manufacturing Associate II",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017629116"
+},
+{
+"company": "Adams Clinical",
+"title": "Clinical Rater",
+"url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4570037009"
+},
+{
+"company": "Adams Clinical",
+"title": "Clinical Rater",
+"url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4570059009"
+},
+{
+"company": "Adams Clinical",
+"title": "Clinical Research Coordinator",
+"url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4566589009"
+},
+{
+"company": "Adams Clinical",
+"title": "Licensed Mental Health Professional",
+"url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4570055009"
+},
+{
+"company": "Adams Clinical",
+"title": "Licensed Mental Health Professional",
+"url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4570043009"
+},
+{
+"company": "Adams Clinical",
+"title": "Nurse Practitioner or Physician Assistant",
+"url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4568498009"
+},
+{
+"company": "Adams Clinical",
+"title": "Part-time Infusion Nurse",
+"url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4570231009"
+},
+{
+"company": "Adams Clinical",
+"title": "Part-time Infusion Nurse",
+"url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4570223009"
+},
+{
+"company": "Advanced Medaesthetic Partners Inc",
+"title": "Medical Assistant- Part-Time- Main Line Center for Laser Surgery- Ardmore, PA",
+"url": "https://ats.rippling.com/advanced-medaesthetic-partners-inc/jobs/9cb82116-9609-495a-aa51-bb37c967e4f8"
+},
+{
+"company": "Alamar Biosciences",
+"title": "Validation Associate (Contract)",
+"url": "https://job-boards.greenhouse.io/alamarbiosciences/jobs/6254917004"
+},
+{
+"company": "American Oncology Network",
+"title": "Financial Counselor",
+"url": "https://aoncology.wd12.myworkdayjobs.com/en-US/aoncology_careers/job/US-NC-Brevard/Financial-Counselor_JR7913-1"
+},
+{
+"company": "Amneal Pharmaceuticals",
+"title": "Scientist, Analytical Chemistry",
+"url": "https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2005/job/9512"
+},
+{
+"company": "Amneal Pharmaceuticals",
+"title": "Quality Assurance Inspector",
+"url": "https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2005/job/9935"
+},
+{
+"company": "Amneal Pharmaceuticals",
+"title": "Senior Set-Up Mechanic",
+"url": "https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2005/job/7939"
+},
+{
+"company": "Amneal Pharmaceuticals",
+"title": "Janitor - 2nd Shift",
+"url": "https://hcfa.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2005/job/9579"
+},
+{
+"company": "Antech Diagnostics",
+"title": "Serology Lab Aide (Overnight)",
+"url": "https://mvh.wd115.myworkdayjobs.com/en-US/antechcareers/job/Lake-Success-NY/Serology-Lab-Aide--Overnight-_R-265575-1"
+},
+{
+"company": "Antech Diagnostics",
+"title": "Specimen Processor (Overnight)",
+"url": "https://mvh.wd115.myworkdayjobs.com/en-US/antechcareers/job/Lake-Success-NY/Specimen-Processor--Overnight-_R-265528"
+},
+{
+"company": "Antech Diagnostics",
+"title": "Hematology Technician I (Overnight)",
+"url": "https://mvh.wd115.myworkdayjobs.com/en-US/antechcareers/job/Lake-Success-NY/Hematology-Technician-I--Overnight-_R-265524"
+},
+{
+"company": "Anthropic",
+"title": "Strategic Sourcing Business Partner, Life Sciences",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5520359008"
+},
+{
+"company": "Aoncology",
+"title": "Financial Counselor",
+"url": "https://aoncology.wd12.myworkdayjobs.com/en-US/aoncology_careers/job/US-NC-Brevard/Financial-Counselor_JR7913-1"
+},
+{
+"company": "Axil Health",
+"title": "Clinical Pharmacist- North Carolina",
+"url": "https://ats.rippling.com/axil-health/jobs/11bc11e6-3a54-4762-9ee9-2ee6d357d83a"
+},
+{
+"company": "Axil Health",
+"title": "Clinical Pharmacist- Primary Care/Internal Medicine",
+"url": "https://ats.rippling.com/axil-health/jobs/ffab7ca6-0139-43c8-8577-06ece8756bf4"
+},
+{
+"company": "Axle",
+"title": "Research Scientist – Membrane Biochemistry and Parasitology",
+"url": "https://job-boards.greenhouse.io/axle/jobs/5338636007"
+},
+{
+"company": "Axle",
+"title": "Spatial Technologies Bioinformatician",
+"url": "https://job-boards.greenhouse.io/axle/jobs/5338632007"
+},
+{
+"company": "AxoGen",
+"title": "Clinical Research Associate II (Prostate Specialty)",
+"url": "https://www.axogeninc.com/about-axogen/careers/?gh_jid=8984058002"
+},
+{
+"company": "Banner Alzheimer's Institute",
+"title": "Registered Nurse RN Cardiac Medical PCU",
+"url": "https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Registered-Nurse-RN-Cardiac-PCU_R4464118"
+},
+{
+"company": "Banner Alzheimer's Institute",
+"title": "Patient Financial Service Rep Call Center",
+"url": "https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/Wyoming-Medical-Center-East-6600-E-Second-St/Patient-Financial-Service-Rep-Call-Center_R4464170"
+},
+{
+"company": "Banner Alzheimer's Institute",
+"title": "Perioperative Services Support Associate Manager",
+"url": "https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/Banner-North-Colorado-Medical-Center-1801-16th-St/Perioperative-Services-Support-Associate-Manager_R4462935"
+},
+{
+"company": "Banner Alzheimer's Institute",
+"title": "Paramedic Flight",
+"url": "https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/Banner-North-Colorado-Medical-Center-1801-16th-St/Paramedic-Flight_R4459785"
+},
+{
+"company": "Banner Alzheimer's Institute",
+"title": "Sterile Processing Technician III PHX Trauma",
+"url": "https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Sterile-Processing-Technician-III-PHX-Trauma_R4463746"
+},
+{
+"company": "Banner Alzheimer's Institute",
+"title": "RN Medical Management Services",
+"url": "https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/Remote-Arizona/RN-Medical-Management-Services_R4463309"
+},
+{
+"company": "Beacon Biosignals",
+"title": "Corporate Controller",
+"url": "https://job-boards.greenhouse.io/beaconbiosignals/jobs/4560765009"
+},
+{
+"company": "Blink Health",
+"title": "Senior Executive Assistant",
+"url": "https://job-boards.greenhouse.io/blinkhealth/jobs/9000672002"
+},
+{
+"company": "Bora Biologics",
+"title": "Project Manager",
+"url": "https://boracorpcdmo.wd108.myworkdayjobs.com/en-US/boraexternalcareers/job/Baltimore/Project-Manager_10089"
+},
+{
+"company": "Bora Pharmaceuticals",
+"title": "Project Manager",
+"url": "https://boracorpcdmo.wd108.myworkdayjobs.com/en-US/boraexternalcareers/job/Baltimore/Project-Manager_10089"
+},
+{
+"company": "Cancer & Hematology Centers of West Michigan (CHCWM)",
+"title": "Research Quality Coordinator",
+"url": "https://oneoncology.wd1.myworkdayjobs.com/en-US/chc/job/Grand-Rapids-MI/Research-Quality-Coordinator_R-0000027876"
+},
+{
+"company": "Capable Labs",
+"title": "Formulation Scientist, Peptide Therapeutics",
+"url": "https://jobs.ashbyhq.com/Capable/3bea63ad-bea4-47cc-a274-2b76c59830e5"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Pediatric Intensive Care Unit (PICU) - 12 hours Full Time Nights - $10,000 Hiring Incentive",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20992"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Internal Medicine - Marina Del Rey4 1.00",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21517"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN - OBGYN - $3,000 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22315"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Sr. Consultant - Emergency Department - Per Diem, Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21874"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Associate I, Per Diem – Bilingual English/Hindi Preferred",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22344"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Grant Specialist I - Heart Institute - Makkar Team",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22901"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Dietitian III - Digestive Disease Center - Full Time",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22926"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Coordinator I - Guerin Children's - Pediatric Neurology - Full-Time, On-Site, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23101"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II – Float Pool, Full-time, 7PM Night Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/12486"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - OBGYN",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/19758"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - 4S Oncology - 12hr Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/19929"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nursing Assistant, Part-time, Med Surg (South/Unit 3), 12hr Nights - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21321"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nursing Assistant, Full-time,  PACU, 10hr days- Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21629"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Craftworker - General Maintenance - Full Time",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22457"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Construction Senior Administrative Assistant",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22484"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - 8N Surgical Neurology/Spine - 12hr Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22541"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN - Urgent Care - Culver City - $3,000 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22558"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Surgery Scheduler - Ops Surgery Scheduling/Pod 7",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22651"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Operations Analyst - Cancer Integration and Ops, Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22766"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Cybersecurity Engineer (Security Operations & AI Security) - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22823"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Access Supervisor (Hybrid)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22850"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Data Scientist - Center for Autonomous Robotic Surgery",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22931"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Pathologists' Assistant, Anatomic Pathology - FT - Day",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22960"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior EIS Project Manager - Remote",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22972"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Security Associate Director",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22987"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Access Rep III - Central Authorization - Neurosciences - Full-Time, On-Site, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22989"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Sonographer II - Cardiology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23066"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Surgical Pathologist - Breast - Full-Time - Beverly Pathology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23067"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Academic Genitourinary Pathologist - Full-Time - Beverly Pathology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23068"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Academic Head & Neck Pathologist - Full-Time - Beverly Pathology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23070"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Radiology Manager - CT Imaging - #1 Hospital in California!",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23079"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Respiratory Therapist II - PER DIEM - 12 Hour Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/19372"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Speech Pathologist II (Part-Time) - Acute Therapy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20917"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Respiratory Therapist II - PER DIEM - 12 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20999"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Occupational Therapist I - Acute Therapy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21043"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Respiratory Therapist II - PER DIEM - 12 Hour Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22543"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Director, Strategic Initiative - Coronet Investment Fund",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22561"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Cardiology - Marina Del Rey",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22563"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Access Rep II - Patient Access Contact Center - Pediatrics - Full-Time, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22588"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Inventory Control Specialist, Part Time - Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22585"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Programs Administrator (CLS) - Clinical Laboratory - Full time - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22748"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Food Service Tech - Food Services Commissary - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22784"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN- Dermatology - $3,000 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22810"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Central Issues Assistant, Full Time - Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22833"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Representative II - Rehab OP - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22843"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Coordinator I - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22882"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Kidney Transplant Coordinator - 10 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22952"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Security Plant Systems Administrator",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22986"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical PhD II, Associate Director, Cytogenetics and Molecular Pathology - Full-Time - Cedars-Sinai Beverly Pathology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23053"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse IV - 4S Oncology - 12hr Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23054"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Medical Assistant - Fair Oaks",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23060"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Revenue Cycle Specialist I - Commercial Collections",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/14008"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Graveyard (Night Shift) Pharmacy Technician, Full Time, Marina Hospital-$5,000 Sign-On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18678"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Graveyard (Night Shift) Pharmacy Technician, Full Time, Marina Hospital-$5,000 Sign-On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18680"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Financial Counselor III - FT, 8hr, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20933"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Santa Monica Orthopedics Medical Group (Santa Monica)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22105"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Fair Oaks",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22172"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Fair Oaks",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22173"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN - Urgent Care - Culver City - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22560"
+},
+{
+"company": "Cedars-Sinai",
+"title": "EMT Trainer - Simulation Center - Per Diem, On-Site",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22643"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Revenue Cycle Specialist I",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22691"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinic Assistant Certified Nursing Assistant - Outpatient Cell Therapy - Full Time - 10hr Days \"",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22982"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Director, Change Enablement - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/23000"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Transplant and Cell Therapy (TACT/OASIS) Clinic - 12-Hours Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22815"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Epic Clarity Developer (Inpatient Clinical) - Remote",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18891"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Multi Modality Tech - Oncology - Los Angeles",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21572"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Program Manager, Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22091"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Postdoctoral Scientist - Rutishauser Lab - Department of Neurosurgery",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22156"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Vascular Technologist - Vascular Surgery",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22403"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nurse Practitioner - Pediatric Developmental and Behavioral Professional Services  - 8-Hour - Full Time - Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22581"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior AI and Analytics Engineer - Remote",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22688"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nursing Assistant, Full-time, Float Pool, 12hr Nights, Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22734"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Charge Nurse, Operating Room (Calabasas ASC) - FT, 8hr, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22795"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II, Operating Room (Calabasas ASC) - FT, 8hr, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22804"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN - LGBTQ+ - $3,000 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22830"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nursing Assistant, Part-time, Float Pool, 12hr Nights, Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22869"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacy Technician - Floater - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22942"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Coder III (Hospital Outpatient)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22950"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Phlebotomist/Lab Assistant (CPT I) - Clinical Laboratory - Per Diem - Variable 8-hr Shifts - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22999"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nurse Practitioner - Urgent Care - Beverly Hills, CA",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20769"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Representative II - SOCCI Physician Support (Hematology and Cellular Therapy Program)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21982"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Diabetes Educator - 8 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22509"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Neuro Stroke Unit Senior Administrative Assistant",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22548"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II, Procedural (Operating Room), Torrance ASC - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22683"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Coordinator II - California Heart Center",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22697"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Patient Service Rep, PACT - Ops Float Pool",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22745"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Ambulatory Float Pool - 8 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22744"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Sterile Processing Technician (SPD) - Full time - 8-hour Day Shift - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22751"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Surgical Stepdown/Transplant - 6NW - 12-Hour Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22796"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Storekeeper - Surgical Supplies - 8-Hour Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22800"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Orthopedics (Park Terrace)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22842"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Internal Medicine (Santa Monica)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22844"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacist, Full-Time, 10hr. Variable Shift, Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22862"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Director, MH Clin Ops - Imaging, Cardiology and Neurology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22884"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Cancer Center Infusion - 12-Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22890"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Program Manager- Quality Management, Risk Adjustment",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22893"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Cardiology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22914"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Storekeeper - Central Supply - 8-Hour Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22928"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Urgent Care Physician - Cedars-Sinai Medical Group - Beverly Hills, CA",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20612"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Coordinator II, Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21396"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Revenue Cycle Specialist I (Remote)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21784"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Representative II - Neurology Clinics",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21873"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Pediatric Clinic - COACH for Kids - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22169"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Physician Assistant (PA-C) - Cardiovascular Surgery - 8-Hour - Full Time - Days - ($10,000 Sign on Bonus for External Hires)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22555"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Gastroenterology Senior Administrative Assistant",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22626"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Referral Coordinator II, Cardiology -Marina Del Rey; FT. Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22742"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Transporter - Per Diem - 8hr Shifts",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22770"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Cardiac Surgical Intensive Care - 6SCCT - 12-Hour Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22848"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacy Manager - Outpatient Ambulatory Care",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22851"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacist - Outpatient Oncology Investigational Pharmacist - $10,000 Hiring Incentive - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22898"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nursing Communications Tech - Labor & Delivery - Full Time - 12hr Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22932"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Development Operations Program/Project Coordinator - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22936"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Graveyard (Night Shift) Pharmacist, Full-Time, Marina Hospital -$5,000 Sign-On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18681"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Surgical Tech II - Operating Room - 12-Hour - Full Time - Days - (Hours: 0630 – 1900)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18707"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Graveyard (Night Shift) Pharmacist, Full-Time, Marina Hospital -$5,000 Sign-On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/19046"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - 4S Oncology - 12hr Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20509"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Respiratory Therapist - Pulmonary - Beverly Hills",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21385"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - IM - Hillhurst",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21550"
+},
+{
+"company": "Cedars-Sinai",
+"title": "EVS Lead - Environmental Services - Full Time - 2:30PM - 11:00PM - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22129"
+},
+{
+"company": "Cedars-Sinai",
+"title": "EVS Lead - Environmental Services - Full Time - 6:00AM - 2:30PM - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22128"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Care Coordinator - 8 Hour Evenings ***5K SIGNON BONUS***",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22213"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Care Coordinator - 8 Hour Day **5K SIGN ON BONUS*",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22217"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Access Rep II - Patient Access Contact Center - Primary Care / Urgent Care - Full-Time, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22436"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Tax Accountant (Hybrid)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22479"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN - Urgent Care - $3,000 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22504"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Operations Supervisor, Orthopedics - Arcadia; FT, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22596"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Interventional Radiology Tech III, Full-time, 8hr. Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22723"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Family Medicine - Adult Primary Care - Valley Internal Medicine",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22909"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Surgical Technologist II - Operating Room - Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22917"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Postdoctoral Scientist - Guerin Children's - Regenerative Medicine - L. Gao Lab",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22919"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Heart Institute -  Clinical Research Data Specialist I, Susan Cheng Team",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16178"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Surgical Technologist III - Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/18766"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - OBGYN",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/19746"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Anesthesiology Project Administrator",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22094"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Hematology Cellular Therapy - 8-Hour Days - $10000 Hiring Incentive!!",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22290"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Associate Director, Pharmacy - Business Operations/Financial Management - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22348"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN - Oncology - $3,000 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22353"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Licensed Vocational Nurse II (LVN) - Reproductive Medicine Center - Full Time - 8hr Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22518"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Coord II, Per Diem - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22529"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Associate II, Surgery Chair- Ronai Lab",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22673"
+},
+{
+"company": "Cedars-Sinai",
+"title": "CT Technologist II, Full-time, Days - $7,500 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22721"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Radiologic Technologist I, Per Diem, Variable Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22722"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nursing Assistant, Float Pool, Per Diem, 12hr Days- Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22769"
+},
+{
+"company": "Cedars-Sinai",
+"title": "First Cook/Line Cook - Food & Nutrition Services - Full Time",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22383"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Anesthesia Technician – OR - Per Diem (8-hour variable shifts) – Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/19961"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Float Pool",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20467"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Medical Assistant - Float Pool",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20471"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Coordinator II – Medically Associated Science & Technology (MAST) Research Program",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21877"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Postdoctoral Scientist - Bottini Lab - Kao Autoimmunity Institute",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21981"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II – ICU Medical/Respiratory, Full-time, 7PM-7AM Night Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22125"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinic Assistant - COACH for Kids Mobile Clinic - Full Time - 8hr Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22168"
+},
+{
+"company": "Cedars-Sinai",
+"title": "PT Therapy Aide, Arcadia - FT, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22309"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Project Scientist - Gong Lab",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22364"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Associate I - Chen/Liu Lab - Pulmonary Division / Department of Medicine",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22386"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Associate I, Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22500"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Minimally Invasive Gynecologic Surgery - Full Time - 8hr Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22502"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nurse Navigator - Lung - 8 Hour  Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22505"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Prenatal Diagnostic Center - Full Time - 8hr Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22514"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Endocrinology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22547"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Patient Service Rep - Family Practice (Culver City)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22565"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Dermatology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22627"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Neurosurgery (Pasadena)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22669"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Lab Scientist I, Core Laboratory - FT - Night",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22678"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Laboratory Asst I, Lab Support Services - FT - Evening",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22712"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Surgical Technologist II/III - Full time - Variable Day Shifts - Marina Hospital ($2,500 Sign on Bonus)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22724"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Emergency Department - 12-Hour Day",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22772"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Dietitian II - Clinical Nutrition (NICU/Pediatrics) - Part Time (0.6FTE)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22781"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Academic Genitourinary and Gynecologic Pathologist – Translational Research - Full-Time - Beverly Pathology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22829"
+},
+{
+"company": "Cedars-Sinai",
+"title": "AGVS Logistics Technician - Part Time, 2nd Shift (Evening)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/19970"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Hospital Inpatient Coder",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20416"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Postdoctoral Scientist - Immuno-metabolism (Zheng Lab)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20715"
+},
+{
+"company": "Cedars-Sinai",
+"title": "T32 Research Fellow (U.S. Citizenship/Residency required) - Pulmonary Division - Department of Medicine (On-site)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21542"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Manager, Supply Chain Sourcing - IT and Administrative Services",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21593"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nurse Practitioner - Dermatology - Beverly Hills, CA",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21837"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN Supervisor Clinical Operations - Playa Vista",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22123"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN - Valley Internal Medicine -$3,000 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22295"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Program Manager - Advanced Practice - 8-Hour - Full Time - Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22313"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Associated Sci and Tech Program Administrative Assistant",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22321"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Grant Specialist III - Guerin Children's - Pediatric Neuroscience - Full-Time, Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22343"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registration Associate - Patient Access - Full-time - Nights - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22347"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Representative II - Virtual Care at Home",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22354"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II, Full time (South/Unit 3) - Med Surg Tele, 12-HR Days- Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22488"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Associate I - Chen Lab - Pulmonary Division / Department of Medicine",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22511"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Lead LVN - Urgent Care - Culver City",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22553"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN- Urgent Care - Culver City - $3,000 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22556"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Family Practice - Culver City",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22564"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Medical Assistant - Neurology - Towers - Los Angeles",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22578"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Education Program Coordinator (RN) - Nursing, Full-time",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22620"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Dermatology - Beverly Hills",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22630"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Manager, MN Oncology Infusion Nursing - Angeles Clinic",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22631"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II, Full time (South/Unit 3) - Med Surg Tele, 12-HR Nights- Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22642"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Neurosurgery - San Gabriel Valley/Pasadena",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22671"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Urgent Care - Culver City",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22681"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Physician Assistant - Dermatology - Beverly Hills, CA",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22764"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Imaging Team Leader - Vascular Lab - 8-Hour Evening Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22818"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Polysomnographic Tech -  Pulmonary - 10hr Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21259"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Polysomnographic Tech -  Pulmonary - 8hr Nights - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21537"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Steward/Stewardess - Patient Food Service - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21830"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Social Work Educator LCSW",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21937"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior NP/PA-C - Pediatric Hematology Oncology - 10-Hour - Full Time - Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21963"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - 4N Neuro/Stroke- 12hr Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22063"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Staff Nurse II - Community Health Improvement - Per Diem - Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22103"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Cloud Infrastructure Engineer - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22255"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Neurology Clinic - Full Time - 10hr Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22375"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Operating Room Image Guided Surgery Tech III",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22394"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Vascular Surgery - Los Angeles",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22404"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Nephrology - Los Angeles",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22440"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Histologist, Anatomic Pathology - FT - Day",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22485"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Representative II - Pediatric Children's Health Center",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22503"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Orthopedics -  Park Terrace",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22554"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant -Concierge - San Fernando Valley",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22600"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nursing Assistant, Per Diem, Float Pool, 12hr Day Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22647"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Med Lab Asst, SSB Clinical Laboratories - Per Diem - Evening",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22654"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Lab Scientist II, SSB Clinical Laboratories - FT - Day",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22655"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Per Diem Technical Assistant - CT Imaging - 8-Hour Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/19521"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Linen Services Tech - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20983"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Postdoctoral Scientist - Won Lab - Computational Biomedicine",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21475"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Assistant Manager, Supply Chain Ops (AGVS) - 8-Hour Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22084"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Exercise Physiologist - Cardiac Rehab - 8-Hour Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22089"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Lab Assistant II - Guerin Children's - Pediatric Genetics - Full-Time, On-Site, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22109"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Patient Service Rep - Ambulatory Surgery Center (Torrance)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22137"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Financial Analyst, General Accounting - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22269"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Pacific Heart (Marina Del Rey)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22332"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Dietitian I - Clinical Nutrition - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22335"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Government Relations Specialist",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22342"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Occupational Therapist II - Pediatrics",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22470"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Imaging Transportation Services Coordinator I - Part-Time Weekends",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22506"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Emergency Department - 12-Hour Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22508"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Executive Health (San Fernando Valley)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22602"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - 7S General Medical - 12hr Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22606"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Intern (Academic Credit) - Department of Medicine - Per Diem (On-site)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22667"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Associate I - Immunology - Vujkovic-Cvijin Lab",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20176"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Medical Assistant - Float Pool - Part-time",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20556"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Virtual Care Nurse Per Diem - (HYBRID - ONSITE - Not Remote) - Care at Home - 12-Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20930"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Orthopedic Cast Technician  - Anaheim - Orthopedics and Sports Medicine",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21132"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II - Minimally Invasive Urology - 10 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22036"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Case Management Administrative Assistant",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22279"
+},
+{
+"company": "Cedars-Sinai",
+"title": "AI Platform Manager - Remote",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22329"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacy Manager - Infusion Services - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22341"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Speech Pathologist I - Acute Therapy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22684"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Care Coordinator - The Angeles Clinic & Research Institute",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22365"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Coder IV - Surgical (Remote)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22594"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Tarzana Endocrine and Medical Group (Tarzana)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20698"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nurse Practitioner - Endocrinology (Inpatient & Outpatient) - 8-Hour - Full Time - Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21205"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep (days/evenings & weekends) - Internal Medicine",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21330"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Human Resources (HR) Coordinator - Onsite @ Huntington Health",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22104"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Med Lab Asst, Point of Care Testing - Per Diem - Evening",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22400"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Atrium Urology (Tarzana)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22438"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Surgical Oncology Clinic - 8-Hour Days - $10,000 Hiring Incentive!!**",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22524"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Prospect Management Specialist - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22576"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Prospect Development Associate - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22577"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacy Technician - OR Float - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22604"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Partner / Certified Nursing Assistant (CNA) - Cedars-Sinai - Full Time - 12hrs",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22632"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Radiologic Intervention Technologist - Ambulatory Interventional Procedure Center - 8-Hour Days **$5k SIGN ON BONUS**",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22634"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Timeshare (Marina Del Rey)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22659"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Sterile Processing Coordinator - Full Time - Evening Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/17985"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Sterile Processing Instrument Tech (Liaison) - Evening Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20868"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nurse Practitioner - Children's Research - 8-Hour - Full Time - Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21683"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Patient Service Rep - Pulmonary",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22001"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Supervisor, Neurophysiology (EEG) - 8-Hour Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22160"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse III - Heart Institute - 10 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22185"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacy Technician - Controlled Substance Surveillance - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22237"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse III - Procedural/ GI Lab - 12 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22391"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Lab Scientist III, Point of Care Testing - FT - Day",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22395"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacist - General Internal Medicine - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22526"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Imaging Team Leader - Breast Services - 8-Hour Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22607"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Access Rep II - Patient Access Contact Center - Ambulatory - Full-Time, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22110"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Care Coordinator - Part Time - 8 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22183"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Care Coordinator - 8 Hour Evenings",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22214"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - IM - Ventana - CSMG",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22296"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - OBGYN - Beverly Hills",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22307"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - OBGYN - Playa Vista",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22308"
+},
+{
+"company": "Cedars-Sinai",
+"title": "CT Technologist II - 12-Hour Night Shift - $7500 Hiring Incentive!",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22593"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Access Rep I - ED & LD Registration and Operations - Part-Time, 8 Hour, Evenings & Weekends",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/19844"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Procedure Center Vascular Access - Full Time - 10hr Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21786"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Command Center Specialist, Part-Time",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21890"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Associate Director of Respiratory - 8 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22262"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Supervisor, Perioperative Nursing (CS Endoscopy)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22317"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Per Diem - Neonatal Intensive Care Unit (NICU)  - 12hours Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22320"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Accounts Payable Specialist II",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22501"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Access Rep I - ED LD Registration & Operations - Full-Time, 10 Hour, On-Site, Evenings & Weekend",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22527"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Purchasing Contract Administrator - Medical and Surgical Supplies",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22531"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Functional and Stereotactic Neurosurgeon - Huntington Multi-Specialty Medical Group - Pasadena",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22545"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Exercise Physiologist - Per Diem - 8-Hour Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22557"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Labor & Delivery - 12 Hour Days - $10,000 Hiring Incentive!",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/19822"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Pediatrics",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22236"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Patient Service Rep - Oncology (Pasadena)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22250"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep 10HR - Urgent Care (Culver City)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22499"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Project Scientist - Slomka Lab - Innovation in Imaging / Department of Medicine / Division of AIM",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22463"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Postdoctoral Scientist - Slomka Lab - Innovation in Imaging / Department of Medicine / Division of AIM",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22468"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nurse Practitioner or Physician Assistant - Urgent Care - Los Angeles, CA",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20003"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Coordinator II – Health Services Research",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21806"
+},
+{
+"company": "Cedars-Sinai",
+"title": "First Cook/Line Cook - Food & Nutrition Services - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21826"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Medical Laboratory Asst, Anatomic Pathology - FT - Day",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21866"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Med Lab Asst I CPT, Lab Support Services - FT - Night",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21902"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Postdoctoral Scientist - Yang Lab - Thrombosis Research Center in Department of Medicine",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21954"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Director, Cedars-Sinai Concierge Medicine",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21967"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Representative II - Ambulatory Division Float Pool",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22201"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Representative II - Breast Center",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22223"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Facility Inpatient Surgical and Claims Edit Auditor",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22238"
+},
+{
+"company": "Cedars-Sinai",
+"title": "EIS Senior Product Manager (Ambulatory Patient Access) - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22274"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Phlebotomist/Lab Assistant (CPT I) - Clinical Laboratory - Per Diem - Night Shifts - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22293"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Phlebotomist/Lab Assistant (CPT I) - Clinical Laboratory - Per Diem - Evening Shifts - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22292"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Marketing Analyst (Digital Analytics & Insights) - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22454"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Postdoctoral Scientist – Dyadic Research",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/15742"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Managed Care Senior Financial Analyst - Managed Care (Hybrid)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21370"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Project Scientist – Ajami Lab – Alzheimer’s and Parkinson’s Disease Neuroimmunology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21741"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Environmental Services (EVS): Floor Care – Full Time - Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21893"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - SMOG",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22029"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Representative II - Heart Transplant Clinic (Comprehensive Transplant Center)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22050"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Administrative Assistant - The Angeles Clinic & Research Institute",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22132"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Physical Therapist (Clinical Resident) - Outpatient Orthopedics",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22141"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Postdoctoral Scientist - Svendsen Lab - Regenerative Medicine Institute",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22142"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Regulatory Coordinator I - Heart Institute - Makkar Team",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22144"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Associate Data Scientist - Levy Lab - Digital Pathology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22166"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Associate I - Levy Lab - Digital Pathology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22170"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Fair Oaks",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22171"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Pediatrics",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22235"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Occupational Therapist (Clinical Resident) - Acute Therapy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22248"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Access Rep I - Physician Billing Registration - Part-Time, On-Site, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22256"
+},
+{
+"company": "Cedars-Sinai",
+"title": "General Obstetrics & Gynecology Physician – Full-Time - Beverly Hills",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22351"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Associate I (Per Diem) - Heart Institute - Ibrahim Lab",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22291"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - ENT - Pasadena",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22298"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Data Specialist II (Per Diem) - Heart Institute - Ouyang Lab",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22325"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Multi-Specialty - MDR",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22435"
+},
+{
+"company": "Cedars-Sinai",
+"title": "E/M Multi-Specialty Coder - Coder II (Remote)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/16019"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II, Oncology Imaging - Per Diem; 8hr; Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20880"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - ISP Care Coordinator - 8 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21575"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II - GI Motility - 8 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21860"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse III - Bronchoscopy - 12 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21950"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Administrative Fellowship (TMP Admin Fellow) - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22277"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Sales Outreach Specialist - NSI/GI",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22387"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Coordinator I - Department of Neurology (Hybrid)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22376"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Community Health Worker, Hybrid - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22361"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Data Associate II - The Angeles Clinic & Research Institute",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20340"
+},
+{
+"company": "Cedars-Sinai",
+"title": "NP/PA-C - Breast Surgical Oncology/GI Pancreas - 8-Hour - Full Time - Days - (Outpatient) - ($10,000 Sign on Bonus for External Candidates Only)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21764"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Manager, Sterile Processing - 10 hour shifts - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21771"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Associate III - Ramin Lab",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21801"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Health Information Technician II - Release of Information",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22042"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacist  - IV Room - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22306"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Physical Therapist II - Acute Therapy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22352"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Inpatient Care Coordinator - Per Diem - 8 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/15507"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Tarzana Endocrine and Medical Group",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20703"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse – Float Pool, Per Diem, 7PM Night Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21440"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Lead Patient Service Rep - Cardiology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21869"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Lead LVN - Cardiology - $3,000 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21943"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse III -  Anesthesia Pain Center - 10 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22027"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Lead Registration Associate - Patient Access - Evening Shift - Full time - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22176"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nursing Assistant, Part-time, Med Surg (South/Unit 3), 12hr Days - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22239"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II - PreOp/PACU - Full-Time - 12 hour shifts ($5000 Sign on Bonus) - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22271"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacy Program Coordinator - Clinical Pharmacy - Diabetes Stewardship",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22319"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Safety Program Administrator, On-Site",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21457"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Health Information Technician II - Release of Information",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21840"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II, Oncology - PT, 4hr, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21859"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Neurology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21965"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Associate I - Heart Institute - Chugh Lab",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21970"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Data Specialist I - Heart Institute - Chugh Team",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21973"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II, Oncology - FT 10hr, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21986"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Program/Project Coordinator - Clinical Nutrition - Full Time",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21988"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacy Program Coordinator - Data Analyst - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22087"
+},
+{
+"company": "Cedars-Sinai",
+"title": "HR Employee Services Associate (ESA) - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22102"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Radiation Therapist - 10-Hour Day Shift - $10,000 Hiring Incentive!",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22135"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Director, MN Clinical Operations - Ortho - SGV & BH (multiple site flexibility)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20757"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Medical Assistant - Angeles Clinic",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21759"
+},
+{
+"company": "Cedars-Sinai",
+"title": "New Patient Nurse Navigator – Multiple Myeloma Clinic – 10-Hour Days - $10,000 Hiring Incentive!!**",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21815"
+},
+{
+"company": "Cedars-Sinai",
+"title": "New Patient Nurse Navigator – Lymphoma Clinic – 10-Hour Days - $10,000 Hiring Incentive!!**",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21814"
+},
+{
+"company": "Cedars-Sinai",
+"title": "New Patient Nurse Navigator – Leukemia Clinic – 10-Hour Days - $10,000 Hiring Incentive!!**",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21812"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - CRIMG",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21907"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Neurology - Towers",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21966"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Medical Assistant - Hematology/Oncology - Beverly Hills",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22000"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Lead Medical Assistant - Orthopedics - Park Terrace",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22028"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Postdoctoral Scientist - Meyer Lab - Neurodegeneration, Data Science, and Multi-Omics (i.e. Proteomics, Metabolomics)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22060"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Surgical Pathologist (Breast and/or Gastrointestinal) - Full-Time - Beverly Pathology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22232"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Medical Assistant - Orthopedics (Marina)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22218"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Postdoctoral Scientist - Guerin Children's Genetics Research - Khokha Lab",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22221"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Care Coordinator - 8 Hour Part Time Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20535"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Orthopedics / Risser (Pasadena)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21091"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Internal Communications Project Manager - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21534"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II, Float Pool (Urgent Care)- FT, 8hr, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21618"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Lead Radiologic Technologist - Orthopedics - Los Angeles",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21718"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Associate II - Ader Lab - Biomedical Sciences",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21788"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Biomedical Technician - Genomics Core",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21842"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Surgical, Trauma, Transplant Intensive Care Unit - 5SCCT - 12-Hour Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21953"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Lead Medical Assistant - Float Pool - Beverly Hills",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22022"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Constituent Relations Program/Project Coordinator",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22179"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Constituent Relations Program Manager",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22181"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Radiation Oncology - Clinical Faculty",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/20954"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Lab Scientist II, Blood Bank Compatibility Tests - Per Diem - Evening",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21563"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Med Lab Asst, Blood Bank Donor Services - Per Diem - Day",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21565"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse III - IMG  - 10 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21594"
+},
+{
+"company": "Cedars-Sinai",
+"title": "RN Case Manager - Inpatient Case Management - Per Diem - Day Shift - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/21976"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacy Technician - Transition of Care - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22086"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Coordinator I, Laboratory (Onsite) + Phlebotomist CPT I - The Angeles Clinic & Research Institute",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22164"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Nurse Coordinator II (10HR/Full-Time) - The Angeles Clinic & Research Institute - $10,000 Sign On Bonus!",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22163"
+},
+{
+"company": "Certified Group",
+"title": "Courier",
+"url": "https://job-boards.greenhouse.io/certifiedgroup/jobs/4570143009"
+},
+{
+"company": "Certified Group",
+"title": "Lab Analyst",
+"url": "https://job-boards.greenhouse.io/certifiedgroup/jobs/4569859009"
+},
+{
+"company": "Certified Group",
+"title": "Lab Supervisor",
+"url": "https://job-boards.greenhouse.io/certifiedgroup/jobs/4524009009"
+},
+{
+"company": "CFD Research",
+"title": "Software Engineer for Uncrewed Aircraft Systems (UAS)",
+"url": "https://www.cfd-research.com/jobs?gh_jid=4560471009"
+},
+{
+"company": "Clearwayhealth",
+"title": "Specialty Pharmacist: Cottage Health",
+"url": "https://clearwayhealth.bamboohr.com/careers/173"
+},
+{
+"company": "Clearwayhealth",
+"title": "Pharmacy Technician: Cottage Health",
+"url": "https://clearwayhealth.bamboohr.com/careers/174"
+},
+{
+"company": "Clearwayhealth",
+"title": "Certified Pharmacy Technician: Children's National Hospital",
+"url": "https://clearwayhealth.bamboohr.com/careers/175"
+},
+{
+"company": "Clearwayhealth",
+"title": "Certified Pharmacy Technician: Med Center Health",
+"url": "https://clearwayhealth.bamboohr.com/careers/176"
+},
+{
+"company": "Clearwayhealth",
+"title": "Certified Pharmacy Technician: Children's National Hospital",
+"url": "https://clearwayhealth.bamboohr.com/careers/177"
+},
+{
+"company": "Curia",
+"title": "Quality Control Analyst III",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2004948"
+},
+{
+"company": "Curia",
+"title": "Manager, Incoming Quality Assurance",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005115"
+},
+{
+"company": "Curia",
+"title": "Manufacturing Quality Assurance Analyst",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005096"
+},
+{
+"company": "Curia",
+"title": "Research Scientist II; Analytical Development",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005113"
+},
+{
+"company": "Curia",
+"title": "Associate Director, Solid Form Development",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005118"
+},
+{
+"company": "Curia",
+"title": "Senior Specialist LIMS",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2004945"
+},
+{
+"company": "Curia",
+"title": "Associate Director/Director, Business Development; Biologics Development",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005095"
+},
+{
+"company": "Curia",
+"title": "Journeyman Maintenance Technician",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005087"
+},
+{
+"company": "Curia",
+"title": "Maintenance Supervisor",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005092"
+},
+{
+"company": "Curia",
+"title": "Senior Specialist, Manufacturing",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005108"
+},
+{
+"company": "Curia",
+"title": "Principal Process Equipment Engineer",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005052"
+},
+{
+"company": "Curia",
+"title": "Manufacturing/Production Engineer I",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005093"
+},
+{
+"company": "Curia",
+"title": "Manager, Human Resources; Human Resources",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005094"
+},
+{
+"company": "Curia",
+"title": "Supervisor, Quality Control Stability",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2004847"
+},
+{
+"company": "Curia",
+"title": "Manager, Production; Manufacturing (Night Shift)",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2004890"
+},
+{
+"company": "Curia",
+"title": "Quality Investigations Specialist III",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005045"
+},
+{
+"company": "Curia",
+"title": "Director, Quality Operations Support",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005088"
+},
+{
+"company": "Curia",
+"title": "Manager, Production; Manufacturing",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005073"
+},
+{
+"company": "Curia",
+"title": "Director, Engineering & Maintenance",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005084"
+},
+{
+"company": "Curia",
+"title": "Chemist IV",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005090"
+},
+{
+"company": "Curia",
+"title": "Principal Analytical Chemist",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005091"
+},
+{
+"company": "Curia",
+"title": "Director, Business Development; Biologics Development",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005077"
+},
+{
+"company": "Curia",
+"title": "Director, Business Development; Small Molecule Development",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005081"
+},
+{
+"company": "Curia",
+"title": "Quality Assurance Validation Specialist II",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2004995"
+},
+{
+"company": "Curia",
+"title": "Financial Analyst",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005054"
+},
+{
+"company": "Curia",
+"title": "Research Scientist II; Process Development Science",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005074"
+},
+{
+"company": "Curia",
+"title": "Director, Production Operations",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005075"
+},
+{
+"company": "Curia",
+"title": "Corporate Recruiter",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005080"
+},
+{
+"company": "Curia",
+"title": "Manager, Validation",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005039"
+},
+{
+"company": "Curia",
+"title": "Pilot Plant Technician",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005062"
+},
+{
+"company": "Curia",
+"title": "Manager, Quality Assurance",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005071"
+},
+{
+"company": "Curia",
+"title": "Production Operator II",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2004933"
+},
+{
+"company": "Curia",
+"title": "Quality Control Analyst II",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2004941"
+},
+{
+"company": "Curia",
+"title": "Chemist III",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005051"
+},
+{
+"company": "Curia",
+"title": "Production Technician L1 Min",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2004908"
+},
+{
+"company": "Curia",
+"title": "Production Technician L1 Min",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2004951"
+},
+{
+"company": "Curia",
+"title": "Process Chemist II",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2004871"
+},
+{
+"company": "Curia",
+"title": "Quality Assurance Specialist III",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005050"
+},
+{
+"company": "Curia",
+"title": "Research Scientist II; Medicinal Chemistry",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005042"
+},
+{
+"company": "Curia",
+"title": "Research Scientist I; Medicinal Chemistry",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005040"
+},
+{
+"company": "Curia",
+"title": "Quality Incoming Materials Technician II",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005046"
+},
+{
+"company": "Curia",
+"title": "Manufacturing Quality Assurance Analyst",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005047"
+},
+{
+"company": "Curia",
+"title": "Quality Program Manager",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005022"
+},
+{
+"company": "Dendreon",
+"title": "Manager, Supplier Quality",
+"url": "https://job-boards.greenhouse.io/dendreon/jobs/4570089009"
+},
+{
+"company": "Disc Medicine",
+"title": "Director, GMP Quality Assurance, Biologics",
+"url": "https://job-boards.greenhouse.io/discmedicine/jobs/5511979008"
+},
+{
+"company": "Edgewise Therapeutics",
+"title": "Manager, Patient Advocacy Operations",
+"url": "https://edgewisetx.com/company/careers/?gh_jid=4555496009"
+}
+],
+"removed_jobs": [
+{
+"company": "A-TEK",
+"title": "",
+"url": "https://job-boards.greenhouse.io/atek/jobs/5472737008"
+},
+{
+"company": "AbbVie",
+"title": "Principal Scientist I",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017547346"
+},
+{
+"company": "AbbVie",
+"title": "Director, Epidemiology - Hybrid, Florham Park, NJ",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017546496"
+},
+{
+"company": "AbbVie",
+"title": "Director, Epidemiology - Irvine, Hybrid",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017546466"
+},
+{
+"company": "AbbVie",
+"title": "Director, Epidemiology - Boston, MA",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017546417"
+},
+{
+"company": "AbbVie",
+"title": "Director, Epidemiology - Hybrid, Pleasanton, CA",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017546326"
+},
+{
+"company": "AbbVie",
+"title": "Director, Epidemiology - Hybrid, Chicago",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017546236"
+},
+{
+"company": "AbbVie",
+"title": "Principal AI Engineer II",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017261577"
+},
+{
+"company": "AbbVie",
+"title": "Sr Specialist, Speaker Program Operations",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017250906"
+},
+{
+"company": "AbbVie",
+"title": "Sr Specialist, Speaker Program Operations",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017250856"
+},
+{
+"company": "AbbVie",
+"title": "Principal Research Scientist I",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017132326"
+},
+{
+"company": "AbbVie",
+"title": "Associate Director, Business HR- Commercial Neuroscience",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017131566"
+},
+{
+"company": "AbbVie",
+"title": "",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990017072506"
+},
+{
+"company": "AbbVie",
+"title": "",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016949656"
+},
+{
+"company": "AbbVie",
+"title": "",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016912276"
+},
+{
+"company": "AbbVie",
+"title": "",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016537616"
+},
+{
+"company": "AbbVie",
+"title": "",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990016227026"
+},
+{
+"company": "AbbVie",
+"title": "",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990015329406"
+},
+{
+"company": "AbbVie",
+"title": "",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990014901076"
+},
+{
+"company": "AbbVie",
+"title": "",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990014731146"
+},
+{
+"company": "AbbVie",
+"title": "",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990013955066"
+},
+{
+"company": "AbbVie",
+"title": "",
+"url": "https://jobs.smartrecruiters.com/abbvie/3743990013749336"
+},
+{
+"company": "Adams Clinical",
+"title": "Mental Health Clinician",
+"url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4556677009"
+},
+{
+"company": "Adams Clinical",
+"title": "Mental Health Clinician/Professional",
+"url": "https://job-boards.greenhouse.io/adamsclinical/jobs/4551104009"
+},
+{
+"company": "Air Pro Diagnostics",
+"title": "Systems Administrator",
+"url": "https://airprodiagnostics.bamboohr.com/careers/406"
+},
+{
+"company": "Akebia Therapeutics",
+"title": "Associate Director, Clinical Project Management",
+"url": "https://job-boards.greenhouse.io/akebiatherapeutics/jobs/4557961009"
+},
+{
+"company": "Akebia Therapeutics",
+"title": "",
+"url": "https://job-boards.greenhouse.io/akebiatherapeutics/jobs/4402404009"
+},
+{
+"company": "Alamar Biosciences",
+"title": "",
+"url": "https://job-boards.greenhouse.io/alamarbiosciences/jobs/6254151004"
+},
+{
+"company": "Ansa Biotechnologies",
+"title": "",
+"url": "https://job-boards.greenhouse.io/ansabiotechnologies/jobs/4749957005"
+},
+{
+"company": "Axle",
+"title": "",
+"url": "https://job-boards.greenhouse.io/axle/jobs/5277542007"
+},
+{
+"company": "Axle",
+"title": "",
+"url": "https://job-boards.greenhouse.io/axle/jobs/5186415007"
+},
+{
+"company": "Axle",
+"title": "",
+"url": "https://job-boards.greenhouse.io/axle/jobs/5285543007"
+},
+{
+"company": "Axle",
+"title": "",
+"url": "https://job-boards.greenhouse.io/axle/jobs/5300962007"
+},
+{
+"company": "Axle",
+"title": "",
+"url": "https://job-boards.greenhouse.io/axle/jobs/5278592007"
+},
+{
+"company": "Axsome Therapeutics",
+"title": "",
+"url": "https://job-boards.greenhouse.io/axsometherapeutics/jobs/6236589004"
+},
+{
+"company": "Axsome Therapeutics",
+"title": "",
+"url": "https://job-boards.greenhouse.io/axsometherapeutics/jobs/6164302004"
+},
+{
+"company": "Axsome Therapeutics",
+"title": "",
+"url": "https://job-boards.greenhouse.io/axsometherapeutics/jobs/5983803004"
+},
+{
+"company": "Banner Alzheimer's Institute",
+"title": "Senior Compliance Analyst Human Subject Research Compliance Program",
+"url": "https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/Banner-Health-Corp-Phoenix-at-The-Bond-3200-E-Camelback-Rd/Senior-Compliance-Analyst_R4462353"
+},
+{
+"company": "Banner Alzheimer's Institute",
+"title": "Medical Assistant Oncology",
+"url": "https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/Banner-MD-Anderson-Cancer-Center-2946-E-Gateway-Dr/Medical-Assistant-Oncology_R4458198-1"
+},
+{
+"company": "Banner Alzheimer's Institute",
+"title": "Front Office Representative Internal Medicine Clinic",
+"url": "https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/BUMC-Phoenix-Internal-Medicine-1300-N-12th-St-Suite-508/Front-Office-Representative-Behavioral-Health-Clinic_R4458448"
+},
+{
+"company": "Banner Alzheimer's Institute",
+"title": "Acute Pharmacy Technician",
+"url": "https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/Banner-North-Colorado-Medical-Center-1801-16th-St/Acute-Pharmacy-Technician_R4461781"
+},
+{
+"company": "Banner Alzheimer's Institute",
+"title": "Certified Patient Care Assistant Hospice",
+"url": "https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/Banner-Home-Care-CO-2001-70th-Ave-Suite-110/Certified-Patient-Care-Assistant-Home-Care_R4460679"
+},
+{
+"company": "BillionToOne",
+"title": "",
+"url": "https://job-boards.greenhouse.io/billiontoone/jobs/4747896005"
+},
+{
+"company": "Biodesix",
+"title": "Billing Specialist I",
+"url": "https://www.biodesix.com/careers/current-openings?gh_jid=4558663009"
+},
+{
+"company": "Biodesix",
+"title": "Client Services Specialist I",
+"url": "https://www.biodesix.com/careers/current-openings?gh_jid=4530000009"
+},
+{
+"company": "Bios Life",
+"title": "",
+"url": "https://job-boards.greenhouse.io/bioslife/jobs/4409784009"
+},
+{
+"company": "Care Access",
+"title": "Clinical Research Coordinator II",
+"url": "https://job-boards.greenhouse.io/careaccess/jobs/4531421009"
+},
+{
+"company": "Caris Life Sciences",
+"title": "Oncology Account Executive - Los Angeles",
+"url": "https://carislifesciences.wd12.myworkdayjobs.com/en-US/cls/job/Remote---California/Oncology-Account-Executive---Los-Angeles_JR105712"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Sr. Consultant - Emergency Department - Per Diem, Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21874"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Associate I, Per Diem – Bilingual English/Hindi Preferred",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22344"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Grant Specialist I - Heart Institute - Makkar Team",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22901"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Dietitian III - Digestive Disease Center - Full Time",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22926"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Coordinator I - Guerin Children's - Pediatric Neurology - Full-Time, On-Site, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23101"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II – Float Pool, Full-time, 7PM Night Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12486"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - OBGYN",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19758"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - 4S Oncology - 12hr Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19929"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nursing Assistant, Part-time, Med Surg (South/Unit 3), 12hr Nights - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21321"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nursing Assistant, Full-time,  PACU, 10hr days- Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21629"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Craftworker - General Maintenance - Full Time",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22457"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Construction Senior Administrative Assistant",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22484"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - 8N Surgical Neurology/Spine - 12hr Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22541"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN - Urgent Care - Culver City - $3,000 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22558"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Surgery Scheduler - Ops Surgery Scheduling/Pod 7",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22651"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Operations Analyst - Cancer Integration and Ops, Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22766"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Cybersecurity Engineer (Security Operations & AI Security) - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22823"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Access Supervisor (Hybrid)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22850"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Data Scientist - Center for Autonomous Robotic Surgery",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22931"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Pathologists' Assistant, Anatomic Pathology - FT - Day",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22960"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior EIS Project Manager - Remote",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22972"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Security Associate Director",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22987"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Access Rep III - Central Authorization - Neurosciences - Full-Time, On-Site, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22989"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Sonographer II - Cardiology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23066"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Surgical Pathologist - Breast - Full-Time - Beverly Pathology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23067"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Academic Genitourinary Pathologist - Full-Time - Beverly Pathology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23068"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Academic Head & Neck Pathologist - Full-Time - Beverly Pathology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23070"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Radiology Manager - CT Imaging - #1 Hospital in California!",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23079"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Respiratory Therapist II - PER DIEM - 12 Hour Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19372"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Speech Pathologist II (Part-Time) - Acute Therapy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20917"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Respiratory Therapist II - PER DIEM - 12 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20999"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Occupational Therapist I - Acute Therapy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21043"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Respiratory Therapist II - PER DIEM - 12 Hour Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22543"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Director, Strategic Initiative - Coronet Investment Fund",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22561"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Cardiology - Marina Del Rey",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22563"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Access Rep II - Patient Access Contact Center - Pediatrics - Full-Time, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22588"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Inventory Control Specialist, Part Time - Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22585"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Programs Administrator (CLS) - Clinical Laboratory - Full time - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22748"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Food Service Tech - Food Services Commissary - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22784"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN- Dermatology - $3,000 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22810"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Central Issues Assistant, Full Time - Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22833"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Representative II - Rehab OP - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22843"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Coordinator I - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22882"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Kidney Transplant Coordinator - 10 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22952"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Security Plant Systems Administrator",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22986"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical PhD II, Associate Director, Cytogenetics and Molecular Pathology - Full-Time - Cedars-Sinai Beverly Pathology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23053"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse IV - 4S Oncology - 12hr Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23054"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Medical Assistant - Fair Oaks",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23060"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Revenue Cycle Specialist I - Commercial Collections",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/14008"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Graveyard (Night Shift) Pharmacy Technician, Full Time, Marina Hospital-$5,000 Sign-On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18678"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Graveyard (Night Shift) Pharmacy Technician, Full Time, Marina Hospital-$5,000 Sign-On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18680"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Financial Counselor III - FT, 8hr, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20933"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Santa Monica Orthopedics Medical Group (Santa Monica)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22105"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Fair Oaks",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22172"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Fair Oaks",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22173"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN - Urgent Care - Culver City - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22560"
+},
+{
+"company": "Cedars-Sinai",
+"title": "EMT Trainer - Simulation Center - Per Diem, On-Site",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22643"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Revenue Cycle Specialist I",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22691"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinic Assistant Certified Nursing Assistant - Outpatient Cell Therapy - Full Time - 10hr Days \"",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22982"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Director, Change Enablement - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/23000"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Transplant and Cell Therapy (TACT/OASIS) Clinic - 12-Hours Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22815"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Epic Clarity Developer (Inpatient Clinical) - Remote",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18891"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Multi Modality Tech - Oncology - Los Angeles",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21572"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Program Manager, Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22091"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Postdoctoral Scientist - Rutishauser Lab - Department of Neurosurgery",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22156"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Vascular Technologist - Vascular Surgery",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22403"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nurse Practitioner - Pediatric Developmental and Behavioral Professional Services  - 8-Hour - Full Time - Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22581"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior AI and Analytics Engineer - Remote",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22688"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nursing Assistant, Full-time, Float Pool, 12hr Nights, Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22734"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Charge Nurse, Operating Room (Calabasas ASC) - FT, 8hr, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22795"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II, Operating Room (Calabasas ASC) - FT, 8hr, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22804"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN - LGBTQ+ - $3,000 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22830"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nursing Assistant, Part-time, Float Pool, 12hr Nights, Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22869"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacy Technician - Floater - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22942"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Coder III (Hospital Outpatient)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22950"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Phlebotomist/Lab Assistant (CPT I) - Clinical Laboratory - Per Diem - Variable 8-hr Shifts - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22999"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nurse Practitioner - Urgent Care - Beverly Hills, CA",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20769"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Representative II - SOCCI Physician Support (Hematology and Cellular Therapy Program)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21982"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Diabetes Educator - 8 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22509"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Neuro Stroke Unit Senior Administrative Assistant",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22548"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II, Procedural (Operating Room), Torrance ASC - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22683"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Coordinator II - California Heart Center",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22697"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Patient Service Rep, PACT - Ops Float Pool",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22745"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Ambulatory Float Pool - 8 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22744"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Sterile Processing Technician (SPD) - Full time - 8-hour Day Shift - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22751"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Surgical Stepdown/Transplant - 6NW - 12-Hour Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22796"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Storekeeper - Surgical Supplies - 8-Hour Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22800"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Orthopedics (Park Terrace)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22842"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Internal Medicine (Santa Monica)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22844"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacist, Full-Time, 10hr. Variable Shift, Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22862"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Director, MH Clin Ops - Imaging, Cardiology and Neurology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22884"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Cancer Center Infusion - 12-Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22890"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Program Manager- Quality Management, Risk Adjustment",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22893"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Cardiology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22914"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Storekeeper - Central Supply - 8-Hour Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22928"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Urgent Care Physician - Cedars-Sinai Medical Group - Beverly Hills, CA",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20612"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Coordinator II, Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21396"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Revenue Cycle Specialist I (Remote)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21784"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Representative II - Neurology Clinics",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21873"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Pediatric Clinic - COACH for Kids - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22169"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Physician Assistant (PA-C) - Cardiovascular Surgery - 8-Hour - Full Time - Days - ($10,000 Sign on Bonus for External Hires)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22555"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Gastroenterology Senior Administrative Assistant",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22626"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Referral Coordinator II, Cardiology -Marina Del Rey; FT. Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22742"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Transporter - Per Diem - 8hr Shifts",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22770"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Cardiac Surgical Intensive Care - 6SCCT - 12-Hour Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22848"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacy Manager - Outpatient Ambulatory Care",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22851"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacist - Outpatient Oncology Investigational Pharmacist - $10,000 Hiring Incentive - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22898"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nursing Communications Tech - Labor & Delivery - Full Time - 12hr Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22932"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Development Operations Program/Project Coordinator - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22936"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Graveyard (Night Shift) Pharmacist, Full-Time, Marina Hospital -$5,000 Sign-On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18681"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Surgical Tech II - Operating Room - 12-Hour - Full Time - Days - (Hours: 0630 – 1900)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18707"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Graveyard (Night Shift) Pharmacist, Full-Time, Marina Hospital -$5,000 Sign-On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19046"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - 4S Oncology - 12hr Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20509"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Respiratory Therapist - Pulmonary - Beverly Hills",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21385"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - IM - Hillhurst",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21550"
+},
+{
+"company": "Cedars-Sinai",
+"title": "EVS Lead - Environmental Services - Full Time - 2:30PM - 11:00PM - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22129"
+},
+{
+"company": "Cedars-Sinai",
+"title": "EVS Lead - Environmental Services - Full Time - 6:00AM - 2:30PM - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22128"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Care Coordinator - 8 Hour Evenings ***5K SIGNON BONUS***",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22213"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Care Coordinator - 8 Hour Day **5K SIGN ON BONUS*",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22217"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Access Rep II - Patient Access Contact Center - Primary Care / Urgent Care - Full-Time, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22436"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Tax Accountant (Hybrid)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22479"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN - Urgent Care - $3,000 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22504"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Operations Supervisor, Orthopedics - Arcadia; FT, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22596"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Interventional Radiology Tech III, Full-time, 8hr. Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22723"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Family Medicine - Adult Primary Care - Valley Internal Medicine",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22909"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Surgical Technologist II - Operating Room - Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22917"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Postdoctoral Scientist - Guerin Children's - Regenerative Medicine - L. Gao Lab",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22919"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Heart Institute -  Clinical Research Data Specialist I, Susan Cheng Team",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16178"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Surgical Technologist III - Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18766"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - OBGYN",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19746"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Anesthesiology Project Administrator",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22094"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Hematology Cellular Therapy - 8-Hour Days - $10000 Hiring Incentive!!",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22290"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Associate Director, Pharmacy - Business Operations/Financial Management - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22348"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN - Oncology - $3,000 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22353"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Licensed Vocational Nurse II (LVN) - Reproductive Medicine Center - Full Time - 8hr Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22518"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Coord II, Per Diem - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22529"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Associate II, Surgery Chair- Ronai Lab",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22673"
+},
+{
+"company": "Cedars-Sinai",
+"title": "CT Technologist II, Full-time, Days - $7,500 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22721"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Radiologic Technologist I, Per Diem, Variable Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22722"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nursing Assistant, Float Pool, Per Diem, 12hr Days- Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22769"
+},
+{
+"company": "Cedars-Sinai",
+"title": "First Cook/Line Cook - Food & Nutrition Services - Full Time",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22383"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Anesthesia Technician – OR - Per Diem (8-hour variable shifts) – Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19961"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Float Pool",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20467"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Medical Assistant - Float Pool",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20471"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Coordinator II – Medically Associated Science & Technology (MAST) Research Program",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21877"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Postdoctoral Scientist - Bottini Lab - Kao Autoimmunity Institute",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21981"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II – ICU Medical/Respiratory, Full-time, 7PM-7AM Night Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22125"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinic Assistant - COACH for Kids Mobile Clinic - Full Time - 8hr Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22168"
+},
+{
+"company": "Cedars-Sinai",
+"title": "PT Therapy Aide, Arcadia - FT, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22309"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Project Scientist - Gong Lab",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22364"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Associate I - Chen/Liu Lab - Pulmonary Division / Department of Medicine",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22386"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Research Associate I, Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22500"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Minimally Invasive Gynecologic Surgery - Full Time - 8hr Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22502"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nurse Navigator - Lung - 8 Hour  Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22505"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Prenatal Diagnostic Center - Full Time - 8hr Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22514"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Endocrinology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22547"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Patient Service Rep - Family Practice (Culver City)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22565"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Dermatology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22627"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Neurosurgery (Pasadena)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22669"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Lab Scientist I, Core Laboratory - FT - Night",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22678"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Laboratory Asst I, Lab Support Services - FT - Evening",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22712"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Surgical Technologist II/III - Full time - Variable Day Shifts - Marina Hospital ($2,500 Sign on Bonus)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22724"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Emergency Department - 12-Hour Day",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22772"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Dietitian II - Clinical Nutrition (NICU/Pediatrics) - Part Time (0.6FTE)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22781"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Academic Genitourinary and Gynecologic Pathologist – Translational Research - Full-Time - Beverly Pathology",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22829"
+},
+{
+"company": "Cedars-Sinai",
+"title": "AGVS Logistics Technician - Part Time, 2nd Shift (Evening)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19970"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Hospital Inpatient Coder",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20416"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Postdoctoral Scientist - Immuno-metabolism (Zheng Lab)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20715"
+},
+{
+"company": "Cedars-Sinai",
+"title": "T32 Research Fellow (U.S. Citizenship/Residency required) - Pulmonary Division - Department of Medicine (On-site)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21542"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Manager, Supply Chain Sourcing - IT and Administrative Services",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21593"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nurse Practitioner - Dermatology - Beverly Hills, CA",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21837"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN Supervisor Clinical Operations - Playa Vista",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22123"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN - Valley Internal Medicine -$3,000 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22295"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Program Manager - Advanced Practice - 8-Hour - Full Time - Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22313"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Associated Sci and Tech Program Administrative Assistant",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22321"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Grant Specialist III - Guerin Children's - Pediatric Neuroscience - Full-Time, Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22343"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registration Associate - Patient Access - Full-time - Nights - Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22347"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Representative II - Virtual Care at Home",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22354"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II, Full time (South/Unit 3) - Med Surg Tele, 12-HR Days- Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22488"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Associate I - Chen Lab - Pulmonary Division / Department of Medicine",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22511"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Lead LVN - Urgent Care - Culver City",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22553"
+},
+{
+"company": "Cedars-Sinai",
+"title": "LVN- Urgent Care - Culver City - $3,000 Sign On Bonus",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22556"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Family Practice - Culver City",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22564"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Medical Assistant - Neurology - Towers - Los Angeles",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22578"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Education Program Coordinator (RN) - Nursing, Full-time",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22620"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Dermatology - Beverly Hills",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22630"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Manager, MN Oncology Infusion Nursing - Angeles Clinic",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22631"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II, Full time (South/Unit 3) - Med Surg Tele, 12-HR Nights- Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22642"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Neurosurgery - San Gabriel Valley/Pasadena",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22671"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Urgent Care - Culver City",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22681"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Physician Assistant - Dermatology - Beverly Hills, CA",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22764"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Imaging Team Leader - Vascular Lab - 8-Hour Evening Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22818"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Polysomnographic Tech -  Pulmonary - 10hr Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21259"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Polysomnographic Tech -  Pulmonary - 8hr Nights - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21537"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Steward/Stewardess - Patient Food Service - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21830"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Social Work Educator LCSW",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21937"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior NP/PA-C - Pediatric Hematology Oncology - 10-Hour - Full Time - Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21963"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - 4N Neuro/Stroke- 12hr Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22063"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Staff Nurse II - Community Health Improvement - Per Diem - Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22103"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Cloud Infrastructure Engineer - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22255"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Neurology Clinic - Full Time - 10hr Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22375"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Operating Room Image Guided Surgery Tech III",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22394"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Vascular Surgery - Los Angeles",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22404"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Nephrology - Los Angeles",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22440"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Histologist, Anatomic Pathology - FT - Day",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22485"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Representative II - Pediatric Children's Health Center",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22503"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Orthopedics -  Park Terrace",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22554"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant -Concierge - San Fernando Valley",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22600"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nursing Assistant, Per Diem, Float Pool, 12hr Day Marina Hospital",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22647"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Med Lab Asst, SSB Clinical Laboratories - Per Diem - Evening",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22654"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Lab Scientist II, SSB Clinical Laboratories - FT - Day",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22655"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Per Diem Technical Assistant - CT Imaging - 8-Hour Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19521"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Linen Services Tech - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20983"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Postdoctoral Scientist - Won Lab - Computational Biomedicine",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21475"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Assistant Manager, Supply Chain Ops (AGVS) - 8-Hour Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22084"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Exercise Physiologist - Cardiac Rehab - 8-Hour Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22089"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Lab Assistant II - Guerin Children's - Pediatric Genetics - Full-Time, On-Site, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22109"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Patient Service Rep - Ambulatory Surgery Center (Torrance)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22137"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Financial Analyst, General Accounting - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22269"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Pacific Heart (Marina Del Rey)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22332"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Dietitian I - Clinical Nutrition - Per Diem",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22335"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Government Relations Specialist",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22342"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Occupational Therapist II - Pediatrics",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22470"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Imaging Transportation Services Coordinator I - Part-Time Weekends",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22506"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Emergency Department - 12-Hour Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22508"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Executive Health (San Fernando Valley)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22602"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - 7S General Medical - 12hr Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22606"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Intern (Academic Credit) - Department of Medicine - Per Diem (On-site)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22667"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Research Associate I - Immunology - Vujkovic-Cvijin Lab",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20176"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Medical Assistant - Float Pool - Part-time",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20556"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Virtual Care Nurse Per Diem - (HYBRID - ONSITE - Not Remote) - Care at Home - 12-Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20930"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Orthopedic Cast Technician  - Anaheim - Orthopedics and Sports Medicine",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21132"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse II - Minimally Invasive Urology - 10 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22036"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Case Management Administrative Assistant",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22279"
+},
+{
+"company": "Cedars-Sinai",
+"title": "AI Platform Manager - Remote",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22329"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacy Manager - Infusion Services - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22341"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Speech Pathologist I - Acute Therapy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22684"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Care Coordinator - The Angeles Clinic & Research Institute",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22365"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Coder IV - Surgical (Remote)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22594"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Tarzana Endocrine and Medical Group (Tarzana)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20698"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nurse Practitioner - Endocrinology (Inpatient & Outpatient) - 8-Hour - Full Time - Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21205"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep (days/evenings & weekends) - Internal Medicine",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21330"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Human Resources (HR) Coordinator - Onsite @ Huntington Health",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22104"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Med Lab Asst, Point of Care Testing - Per Diem - Evening",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22400"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Atrium Urology (Tarzana)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22438"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Surgical Oncology Clinic - 8-Hour Days - $10,000 Hiring Incentive!!**",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22524"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Prospect Management Specialist - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22576"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Prospect Development Associate - Hybrid",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22577"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacy Technician - OR Float - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22604"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Partner / Certified Nursing Assistant (CNA) - Cedars-Sinai - Full Time - 12hrs",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22632"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Radiologic Intervention Technologist - Ambulatory Interventional Procedure Center - 8-Hour Days **$5k SIGN ON BONUS**",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22634"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Timeshare (Marina Del Rey)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22659"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Sterile Processing Coordinator - Full Time - Evening Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17985"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Sterile Processing Instrument Tech (Liaison) - Evening Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20868"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Nurse Practitioner - Children's Research - 8-Hour - Full Time - Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21683"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Patient Service Rep - Pulmonary",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22001"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Supervisor, Neurophysiology (EEG) - 8-Hour Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22160"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse III - Heart Institute - 10 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22185"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacy Technician - Controlled Substance Surveillance - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22237"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse III - Procedural/ GI Lab - 12 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22391"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Lab Scientist III, Point of Care Testing - FT - Day",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22395"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Pharmacist - General Internal Medicine - Clinical Pharmacy",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22526"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Imaging Team Leader - Breast Services - 8-Hour Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22607"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Access Rep II - Patient Access Contact Center - Ambulatory - Full-Time, Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22110"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Care Coordinator - Part Time - 8 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22183"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Care Coordinator - 8 Hour Evenings",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22214"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - IM - Ventana - CSMG",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22296"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - OBGYN - Beverly Hills",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22307"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - OBGYN - Playa Vista",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22308"
+},
+{
+"company": "Cedars-Sinai",
+"title": "CT Technologist II - 12-Hour Night Shift - $7500 Hiring Incentive!",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22593"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Access Rep I - ED & LD Registration and Operations - Part-Time, 8 Hour, Evenings & Weekends",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19844"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Medical Assistant - Procedure Center Vascular Access - Full Time - 10hr Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21786"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Command Center Specialist, Part-Time",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21890"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Associate Director of Respiratory - 8 Hour Days",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22262"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Supervisor, Perioperative Nursing (CS Endoscopy)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22317"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Per Diem - Neonatal Intensive Care Unit (NICU)  - 12hours Nights",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22320"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Accounts Payable Specialist II",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22501"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Access Rep I - ED LD Registration & Operations - Full-Time, 10 Hour, On-Site, Evenings & Weekend",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22527"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Purchasing Contract Administrator - Medical and Surgical Supplies",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22531"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Functional and Stereotactic Neurosurgeon - Huntington Multi-Specialty Medical Group - Pasadena",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22545"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Clinical Exercise Physiologist - Per Diem - 8-Hour Day Shift",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22557"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Registered Nurse - Labor & Delivery - 12 Hour Days - $10,000 Hiring Incentive!",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/19822"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep - Pediatrics",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22236"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Senior Patient Service Rep - Oncology (Pasadena)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22250"
+},
+{
+"company": "Cedars-Sinai",
+"title": "Patient Service Rep 10HR - Urgent Care (Culver City)",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22499"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22463"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22468"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20003"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21806"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21826"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21866"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21902"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21954"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21967"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22201"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22223"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22238"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22274"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22293"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22292"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22454"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/15742"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21370"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21741"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21893"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22029"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22050"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22132"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22141"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22142"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22144"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22166"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22170"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22171"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22235"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22248"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22256"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22351"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22291"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22298"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22325"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22435"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16019"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20880"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21575"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21860"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21950"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22277"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22387"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22376"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22361"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20340"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21764"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21771"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21801"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22042"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22306"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22352"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/15507"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20703"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21440"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21869"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21943"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22027"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22176"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22239"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22271"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22319"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21457"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21840"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21859"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21965"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21970"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21973"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21986"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21988"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22087"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22102"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22135"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20757"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21759"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21815"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21814"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21812"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21907"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21966"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22000"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22028"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22060"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22232"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22218"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22221"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20535"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21091"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21534"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21618"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21718"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21788"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21842"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21953"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22022"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22179"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22181"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20954"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21563"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21565"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21594"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21976"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22086"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22164"
+},
+{
+"company": "Cedars-Sinai",
+"title": "",
+"url": "https://hdkk.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22163"
+},
+{
+"company": "Certified Group",
+"title": "",
+"url": "https://job-boards.greenhouse.io/certifiedgroup/jobs/4354166009"
+},
+{
+"company": "Certified Group",
+"title": "",
+"url": "https://job-boards.greenhouse.io/certifiedgroup/jobs/4483723009"
+},
+{
+"company": "Certified Group",
+"title": "",
+"url": "https://job-boards.greenhouse.io/certifiedgroup/jobs/4438625009"
+},
+{
+"company": "Clarify Health",
+"title": "Director, People Operations",
+"url": "https://jobs.lever.co/clarifyhealth/9f767568-0147-4d66-8ad5-3d2bedfe8ffd"
+},
+{
+"company": "Color Health",
+"title": "",
+"url": "https://jobs.ashbyhq.com/color-health/a8e65f01-1f3d-49d1-98ad-cb4897d0ee34"
+},
+{
+"company": "Compass Pathways",
+"title": "",
+"url": "https://job-boards.eu.greenhouse.io/compasspathways/jobs/4987878101"
+},
+{
+"company": "Curia",
+"title": "Manufacturing Quality Assurance Analyst",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005096"
+},
+{
+"company": "Curia",
+"title": "Research Scientist II; Analytical Development",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005113"
+},
+{
+"company": "Curia",
+"title": "Associate Director, Solid Form Development",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005118"
+},
+{
+"company": "Curia",
+"title": "Senior Specialist LIMS",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2004945"
+},
+{
+"company": "Curia",
+"title": "Associate Director/Director, Business Development; Biologics Development",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005095"
+},
+{
+"company": "Curia",
+"title": "Production Operator II",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005114"
+},
+{
+"company": "Curia",
+"title": "Journeyman Maintenance Technician",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005087"
+},
+{
+"company": "Curia",
+"title": "Maintenance Supervisor",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005092"
+},
+{
+"company": "Curia",
+"title": "Senior Specialist, Manufacturing",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005108"
+},
+{
+"company": "Curia",
+"title": "Principal Process Equipment Engineer",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005052"
+},
+{
+"company": "Curia",
+"title": "Manufacturing/Production Engineer I",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005093"
+},
+{
+"company": "Curia",
+"title": "Manager, Human Resources; Human Resources",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005094"
+},
+{
+"company": "Curia",
+"title": "Supervisor, Quality Control Stability",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2004847"
+},
+{
+"company": "Curia",
+"title": "Manager, Production; Manufacturing (Night Shift)",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2004890"
+},
+{
+"company": "Curia",
+"title": "Quality Investigations Specialist III",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005045"
+},
+{
+"company": "Curia",
+"title": "Director, Quality Operations Support",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005088"
+},
+{
+"company": "Curia",
+"title": "Manager, Production; Manufacturing",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005073"
+},
+{
+"company": "Curia",
+"title": "Director, Engineering & Maintenance",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005084"
+},
+{
+"company": "Curia",
+"title": "Chemist IV",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005090"
+},
+{
+"company": "Curia",
+"title": "Principal Analytical Chemist",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005091"
+},
+{
+"company": "Curia",
+"title": "Director, Business Development; Biologics Development",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005077"
+},
+{
+"company": "Curia",
+"title": "Director, Business Development; Small Molecule Development",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005081"
+},
+{
+"company": "Curia",
+"title": "Quality Assurance Validation Specialist II",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2004995"
+},
+{
+"company": "Curia",
+"title": "Financial Analyst",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005054"
+},
+{
+"company": "Curia",
+"title": "Research Scientist II; Process Development Science",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005074"
+},
+{
+"company": "Curia",
+"title": "Director, Production Operations",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005075"
+},
+{
+"company": "Curia",
+"title": "Corporate Recruiter",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005080"
+},
+{
+"company": "Curia",
+"title": "Manager, Validation",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005039"
+},
+{
+"company": "Curia",
+"title": "Pilot Plant Technician",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005062"
+},
+{
+"company": "Curia",
+"title": "Manager, Quality Assurance",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005071"
+},
+{
+"company": "Curia",
+"title": "Production Operator II",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2004933"
+},
+{
+"company": "Curia",
+"title": "Quality Control Analyst II",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2004941"
+},
+{
+"company": "Curia",
+"title": "Chemist III",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005051"
+},
+{
+"company": "Curia",
+"title": "",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2004908"
+},
+{
+"company": "Curia",
+"title": "",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2004951"
+},
+{
+"company": "Curia",
+"title": "",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2004871"
+},
+{
+"company": "Curia",
+"title": "",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005050"
+},
+{
+"company": "Curia",
+"title": "",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005042"
+},
+{
+"company": "Curia",
+"title": "",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005040"
+},
+{
+"company": "Curia",
+"title": "",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005046"
+},
+{
+"company": "Curia",
+"title": "",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005047"
+},
+{
+"company": "Curia",
+"title": "",
+"url": "https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2005022"
+},
+{
+"company": "Dassault Systèmes",
+"title": "AI Scientific Software Engineer - Marie",
+"url": "https://www.3ds.com/careers/jobs/ai-scientific-software-engineer-marie-550021"
+},
+{
+"company": "Eli Lilly",
+"title": "Advisor – Data Science (R5-R6)",
+"url": "https://careers.lilly.com/us/en/job/R-116894/Advisor-Data-Science-R5-R6"
+},
+{
+"company": "Eli Lilly",
+"title": "Director - Safety Physician - CNS - Remote",
+"url": "https://careers.lilly.com/us/en/job/R-117202/Director-Safety-Physician-CNS-Remote"
+},
+{
+"company": "Eli Lilly",
+"title": "Head of Lilly Data Factory (LDF)",
+"url": "https://careers.lilly.com/us/en/job/R-117288/Head-of-Lilly-Data-Factory-LDF"
+},
+{
+"company": "Eli Lilly",
+"title": "Advisor - Project Planning & Scheduling",
+"url": "https://careers.lilly.com/us/en/job/R-117567/Advisor-Project-Planning-Scheduling"
+},
+{
+"company": "Eli Lilly",
+"title": "Associate Director, LillyDirect Payment Service Delivery",
+"url": "https://careers.lilly.com/us/en/job/R-117514/Associate-Director-LillyDirect-Payment-Service-Delivery"
+},
+{
+"company": "Eli Lilly",
+"title": "Associate Design Director – Employer Experience",
+"url": "https://careers.lilly.com/us/en/job/R-113655/Associate-Design-Director-Employer-Experience"
+},
+{
+"company": "Eli Lilly",
+"title": "Director, Clinical Biomarker Development",
+"url": "https://careers.lilly.com/us/en/job/R-116966/Director-Clinical-Biomarker-Development"
+},
+{
+"company": "Eli Lilly",
+"title": "GFD HSE Advisor",
+"url": "https://careers.lilly.com/us/en/job/R-117330/GFD-HSE-Advisor"
+},
+{
+"company": "Eurofins BioPharma Product Testing",
+"title": "Laboratory Analyst (PLM) - Eurofins Built Environment Testing East - Fort Lauderdale, FL",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000168781989"
+},
+{
+"company": "Eurofins BioPharma Product Testing",
+"title": "Scientist - LCMS",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000168529909"
+},
+{
+"company": "Eurofins BioPharma Product Testing",
+"title": "Courier- Environmental Testing,  New Hampshire",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000168320769"
+},
+{
+"company": "Eurofins BioPharma Product Testing",
+"title": "SAP Master Data Specialist",
+"url": "https://jobs.smartrecruiters.com/eurofins/744000168306179"
+}
+]
+},
+{
+"date": "2026-12-28",
 "added": 249,
 "removed": 192,
 "added_jobs": [
