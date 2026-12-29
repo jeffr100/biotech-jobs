@@ -179,6 +179,8 @@ def main():
         freqs = [sys.argv[sys.argv.index("--only") + 1]]
     else:
         freqs = due_today(dt.date.today())
+    import mailed_today
+    force = "--force" in sys.argv
     for f in freqs:
         latest, by_co = collect(PERIOD[f][0])
         title, md, body_html, n = render(latest, by_co, site, f)
@@ -187,9 +189,13 @@ def main():
         print(f"{f} digest: {n} new jobs -> data/digest-{f}.md")
         if not n:
             continue
+        if mailed_today.sent(f) and not force:
+            print(f"{f} digest: already emailed today - not sending again (the site still updates)")
+            continue
         if os.environ.get("BREVO_API_KEY"):
             try:
                 send_brevo(title, body_html, f)
+                mailed_today.mark(f)
             except Exception as e:   # one failed list shouldn't stop the others
                 if "no contacts associated" in str(e):
                     print(f"brevo ({f}): no subscribers on this list yet - nothing sent")
@@ -201,12 +207,15 @@ def main():
             send_wordpress(title, body_html)
 
     # Personal alerts: each subscriber gets only the new jobs matching the filters they saved on the site.
-    if os.environ.get("BREVO_ALERT_LIST"):
+    alert_freqs = [f for f in freqs if force or not mailed_today.sent(f"alerts-{f}")]
+    if os.environ.get("BREVO_ALERT_LIST") and alert_freqs:
         import alerts
         meta = {m["name"]: m for m in json.load(open(os.path.join(DATA, "site.json"))).get("meta", [])}
         try:
-            alerts.send_alerts({f: PERIOD[f][0] for f in freqs}, collect, only_here, alerts.parse, alerts.matches,
+            alerts.send_alerts({f: PERIOD[f][0] for f in alert_freqs}, collect, only_here, alerts.parse, alerts.matches,
                                alerts.describe, meta, site, os.environ.get("BREVO_SENDER_NAME") or "Biotech & Genomics Jobs", "BIO_ALERT")
+            for f in alert_freqs:
+                mailed_today.mark(f"alerts-{f}")
         except Exception as e:   # alerts must never stop the digests or the site update
             print(f"alerts: failed: {e}")
 

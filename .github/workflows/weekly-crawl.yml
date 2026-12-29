@@ -182,9 +182,16 @@ jobs:
           python3 crawler/publish.py || echo "::warning::digest or alert emails failed (the site still updates)"
           # internships (internships.myjobspotter.com): today's list from all three crawls, then its alerts
           if git fetch -q --depth 1 origin all-data 2>/dev/null; then git show origin/all-data:state.json.gz > data/all-state.json.gz || true; fi
-          { python3 crawler/make_internships.py && python3 crawler/make_internships.py --alerts; } || echo "::warning::internship alerts failed"
-          # tech alerts (it.myjobspotter.com): new tech jobs from all three crawls
-          python3 crawler/tech.py --alerts || true
+          python3 crawler/make_internships.py || echo "::warning::internship list failed"
+          # the internship and tech alerts go out once a day; a second crawl the same day only updates the sites
+          if python3 crawler/mailed_today.py check side-alerts; then
+            echo "internship and tech alerts already went out today - not sending again"
+          else
+            python3 crawler/make_internships.py --alerts || echo "::warning::internship alerts failed"
+            # tech alerts (it.myjobspotter.com): new tech jobs from all three crawls
+            python3 crawler/tech.py --alerts || true
+            python3 crawler/mailed_today.py mark side-alerts
+          fi
       - name: Commit updated data
         if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.crawl) }}
         run: |
