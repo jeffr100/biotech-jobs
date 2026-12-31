@@ -1,68 +1,88 @@
-# 29 new biotech & genomics jobs today
+# 39 new biotech & genomics jobs today
 
-**27** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).
+**35** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).
 
 ## Rady Children's Health
-- ★ [Clinical - Medical Assistant I (CMA) - Otolaryngology](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Clinical---Medical-Assistant-I--CMA----Otolaryngology_R-342130) — San Diego
-- ★ [Clinical Nurse Specialist (CNS) - Pediatric Hematology/Oncology](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Clinical-Nurse-Specialist--CNS----Pediatric-Hematology-Oncology_R-342267-1) — San Diego
-- ★ [Manager, Inpatient Pharmacy - Pharmacy](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Manager--Inpatient-Pharmacy---Pharmacy_R-342443) — San Diego
-- ★ [Patient Access Representative II - Orthopedics (Casual)](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Patient-Access-Representative-II---Orthopedics--Casual-_R-342254) — San Diego
-- ★ [Registered Nurse - Pediatric Emergency Department](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego-Hospital-Main--ACP/Registered-Nurse---Pediatric-Emergency-Department_R-34047) — San Diego Hospital-Main & ACP
-- ★ [Respiratory Therapist (Per-Diem) - Pediatric Sub-Acute (Bernardy)](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Respiratory-Therapist--Per-Diem----Pediatric-Sub-Acute--Bernardy-_R-342126-1) — San Diego
-- ★ [RN Care Coordinator II - Allergy](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/RN-Care-Coordinator-II---Allergy_R-342283) — San Diego
-- ★ [RN Care Coordinator II - Orthopedics](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/RN-Care-Coordinator-II---Orthopedics_R-342253) — San Diego
-- ★ [RN Case Manager - Case Management](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/RN-Case-Manager---Case-Management_R-342335) — San Diego
-- ★ [Speech Language Pathologist - Outpatient](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Speech-Language-Pathologist---Outpatient_R-342220-1) — San Diego
+- ★ [Athletic Trainer Resident - Orthopedics](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Athletic-Trainer-Resident---Orthopedics_R-342371) — San Diego
+- ★ [Clinical - Medical Assistant I (CMA) - Gastroenterology](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Clinical---Medical-Assistant-I--CMA----Gastroenterology_R-342392) — San Diego
+- ★ [Clinical - Medical Assistant I (CMA) - Pulmonology](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Clinical---Medical-Assistant-I--CMA----Pulmonology_R-342384) — San Diego
+- ★ [Clinical Medical Assistant (CMA) I/Patient Access Representative II - Medical Practice Foundation - Otolaryngology](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Clinical-Medical-Assistant--CMA--I-Patient-Access-Representative-II---Medical-Practice-Foundation---Otolaryngology_R-342276-1) — San Diego
+- ★ [Integrated Health Therapist (Licensed) - Casual - MHI Outpatient Clinic](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Integrated-Health-Therapist--Licensed----Casual---MHI-Outpatient-Clinic_R-342439-1) — San Diego
+- ★ [Integrated Health Therapist (Licensed) - MHI Outpatient Clinic](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Integrated-Health-Therapist--Licensed----MHI-Outpatient-Clinic_R-342320-1) — San Diego
+- ★ [LVN II, Specialty Clinics (Irvine)](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/Center-for-Advanced-Care-Irvine/LVN-II--Specialty-Clinics--Irvine-_R-33862-1) — Center for Advanced Care, Irvine
+- ★ [Mental Health Clinician - Social Worker II - Center for Gender Affirming Care](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Mental-Health-Clinician---Social-Worker-II---Center-for-Gender-Affirming-Care_R-342164-1) — San Diego
+- ★ [Pharmacy Technician, Retail - Endocrinology](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Pharmacy-Technician--Retail---Endocrinology_R-342440-1) — San Diego
+- ★ [RN Care Coordinator II - Endocrinology](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/RN-Care-Coordinator-II---Endocrinology_R-342445-1) — San Diego
 
-## Orca Bio
-- ★ [Engineer, Computer Systems Validation (CSV)](https://jobs.lever.co/orcabiosystems/a870e1cf-7da6-4c24-8666-7b81c8e2213a) — Sacramento, CA
-- ★ [Scientist, Quality Control (3rd Shift)](https://jobs.lever.co/orcabiosystems/5b333381-3628-4fac-9723-1d6f324bfc24) — Princeton, NJ
+## NewLimit
+- ★ [Director, CMC Program Lead (Technical Development)](https://job-boards.greenhouse.io/newlimit/jobs/6310227004) — South San Francisco
+- ★ [Director, Quality](https://job-boards.greenhouse.io/newlimit/jobs/6310070004) — South San Francisco
+- ★ [Scientific Data Engineer](https://job-boards.greenhouse.io/newlimit/jobs/6309965004) — South San Francisco
 
-## Absci
-- ★ [Staff/Principal AI Scientist - Virtual Tissue](https://jobs.ashbyhq.com/absci/e976ca86-4a93-449f-8f9c-882679988473) — New York City
+## Protara Therapeutics
+- ★ [Associate Director/Senior Manager, Quality Control](https://job-boards.greenhouse.io/protaratherapeutics/jobs/8243835003) — Winston Salem, North Carolina
+- ★ [Senior Quality Control Analyst/Quality Control Analyst](https://job-boards.greenhouse.io/protaratherapeutics/jobs/8243859003) — Winston Salem, North Carolina
+- ★ [Senior Quality Control Microbiologist](https://job-boards.greenhouse.io/protaratherapeutics/jobs/8243917003) — Winston Salem, North Carolina
 
-## Bellotalabs
-- ★ [Senior Software Engineer — Training & Marketing](https://jobs.lever.co/bellotalabs/26064b1b-19d1-4e05-94c3-5ab553264b31) — Redwood City, CA
-- [Senior Software Engineer — WPT Home Game (Go)](https://jobs.lever.co/bellotalabs/dd9b59e8-df88-47ac-8db2-7b5a96c52911) — Redwood City, CA
-- [Software Engineer, Backend / Full Stack — WPT Home Game (Go)](https://jobs.lever.co/bellotalabs/9a062299-34d8-4b13-a9ed-d33746ec8725) — Redwood City, CA
+## Biocytogen Boston Corporation
+- ★ [Business Systems Analyst](https://apply.workable.com/j/D037F9B014) — Waltham, Massachusetts, United States
+- ★ [Human Resources Associate](https://apply.workable.com/j/5FDB42BAD9) — Waltham, Massachusetts, United States
 
-## Biosearch Technologies
-- ★ [Material Handler I](https://jobs.smartrecruiters.com/LGCGroup/744000169246939) — Milford, MA, US
+## CAS
+- ★ [Accountant](https://jobs.ashbyhq.com/cas/dc185fae-ea98-49ce-8e7d-308512ed3314) — USA
+- ★ [Tax Accountant](https://jobs.ashbyhq.com/cas/80f56bba-746c-45d8-bfeb-19ceb9fe49a8) — USA
+
+## Liquid AI
+- ★ [Member of Technical Staff - Compute Infrastructure & Security](https://jobs.ashbyhq.com/liquid-ai/a596c7da-bfbe-4d6e-a469-dc346c977738) — San Francisco
+- ★ [Member of Technical Staff - Distributed ML Systems & Algorithms](https://jobs.ashbyhq.com/liquid-ai/2a3d0db8-e6d3-4f1d-98a3-eb7a8cd4920e) — San Francisco
+
+## A-TEK
+- ★ [Associate Scientist I El Paso](https://job-boards.greenhouse.io/atek/jobs/5521465008) — El Paso, Texas, United States
+
+## Aisobservers
+- ★ [Vessel Strike Avoidance Observer - New London, CT](https://aisobservers.bamboohr.com/careers/91) — 
+
+## Alchemi
+- ★ [Fractional Product Designer](https://jobs.ashbyhq.com/Alchemi/20be2958-97f5-4f9e-8da4-224d2f757203) — NYC
+
+## ANDE
+- ★ [Hospitality Growth Lead](https://jobs.ashbyhq.com/ande/32466614-533e-4d62-ba85-0b05ccb16f33) — New York City
+
+## Aroabio
+- ★ [Process Technician](https://aroabio.bamboohr.com/careers/483) — 
 
 ## BreezeBio
-- ★ [Director, Regulatory Affairs & Quality Assurance](https://jobs.lever.co/BreezeBio/0c704a16-152f-4048-9cd7-b3a4a070d9f4) — Brisbane, CA
+- ★ [Medical Director, Clinical Development](https://jobs.lever.co/BreezeBio/563aa95e-d78b-448c-a49f-2085a991912f) — Brisbane, CA
 
 ## Curia
-- ★ [Director, Production Operations](https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2004966) — Springfield, MO, United States
+- ★ [Process Engineer II](https://hcug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2005086) — Springfield, MO, United States
 
-## Deciphera
-- ★ [Territory Manager – Hematology – FL, GA](https://jobs.smartrecruiters.com/DecipheraPharmaceuticals1/744000169234249) — Atlanta, GA, US
+## Dendreon
+- ★ [Patient Nurse Educator](https://job-boards.greenhouse.io/dendreon/jobs/4572986009) — Remote, USA
 
-## eClinical Solutions
-- ★ [Principal Data Engineer](https://job-boards.greenhouse.io/eclinicalsolutions/jobs/5336193007) — Mansfield, MA 2-3x a week
-
-## General Medicine
-- ★ [Executive Assistant](https://jobs.ashbyhq.com/general-medicine/5dad477f-de42-4a05-b9e4-80ad9d0e787e) — San Francisco
-
-## Kirkland Cancer Center
-- ★ [EKG Technician - Evening Shift](https://wth.wd501.myworkdayjobs.com/en-US/wth/job/Jackson-Madison-County-Hospital-District/EKG-Technician--Evening-Shift_R-202618288) — Jackson-Madison County Hospital District
+## GenScript ProBio
+- ★ [Business Development Manager, Custom Reagent Services](https://job-boards.greenhouse.io/genscript/jobs/5341102007) — San Francisco, California, United States
 
 ## La Jolla Institute for Immunology
-- ★ [SOC Analyst](https://lji.bamboohr.com/careers/222) — 
+- ★ [Senior Python Engineer](https://lji.bamboohr.com/careers/223) — 
 
-## Lakeshore Biotech
-- ★ [Vendor Manager (Hybrid)](https://jobs.smartrecruiters.com/lakeshore/744000169283054) — Carson, CA, US
+## Latigo Biotherapeutics
+- ★ [Director/ Senior Director, Clinical Development](https://latigobio.bamboohr.com/careers/78) — San Fran, California, United States
 
-## Niramedical
-- ★ [Physician Liaison](https://jobs.ashbyhq.com/niramedical/29d772a9-6521-4a05-a743-f29f75e88835) — Denver, Colorado
+## Model Oncology
+- ★ [Data Integration Engineer](https://job-boards.greenhouse.io/modeloncology/jobs/4570252009) — Nashville, TN
 
-## Piramalpharma
-- ★ [Chemical Operator I](https://piramalpharma.wd102.myworkdayjobs.com/en-US/piramal_external_careers/job/RiverviewMI/Chemical-Operator-I_R00005893) — Riverview,MI
+## Nelson Labs
+- ★ [Operator](https://soterahealth.wd501.myworkdayjobs.com/en-US/External/job/Salt-Lake-City/Operator_R-2026-127) — Salt Lake City
 
-## PolyPeptide Group
-- ★ [2nd Shift Facilities Technician - San Diego](https://polypeptideus.teamtailor.com/jobs/8953021-2nd-shift-facilities-technician-san-diego) — San Diego, United States
+## Ancestry
+- [AI Ops Specialist](https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Remote/AI-Ops-Specialist_R003513) — Remote
+- [Archival Digitization Specialist - Seattle, WA](https://ancestry.wd501.myworkdayjobs.com/en-US/Careers/job/Seattle-WA/Archival-Digitization-Specialist--Seattle--WA_R003517) — Seattle, WA
 
-## Premier Research
-- ★ [Senior Site Start up Associate](https://premierresearch.wd12.myworkdayjobs.com/en-US/PremierResearch/job/United-States-of-America/Senior-Site-Start-up-Associate_R7228) — United States of America
+## Inova
+- [Senior Director, Internal Communications](https://elar.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3004/job/694769) — Falls Church, VA, United States
+
+## Nurix Therapeutics
+- [Senior Scientist, High-Throughput Synthesis](https://job-boards.greenhouse.io/nurix/jobs/8996105002) — Brisbane, California
 
 Search every open job: https://biotech.myjobspotter.com/
