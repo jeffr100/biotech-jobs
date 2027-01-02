@@ -1,29 +1,21 @@
-# 12 new biotech & genomics jobs today
+# 10 new biotech & genomics jobs today
 
-**11** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).
+**8** of these were not found on LinkedIn, Indeed or Glassdoor (marked ★).
 
-## Rady Children's Health
-- ★ [Integrated Health Therapist (Licensed) - Casual - MHI Outpatient Clinic](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Integrated-Health-Therapist--Licensed----Casual---MHI-Outpatient-Clinic_R-342422-1) — San Diego
-- ★ [Manager, Medical Social Work - Social Services](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Manager--Medical-Social-Work---Social-Services_R-342391) — San Diego
-- ★ [Medical Social Worker (MSW or LCSW) - Social Services (Per Diem)](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Medical-Social-Worker--MSW-or-LCSW----Social-Services--Per-Diem-_R-342364) — San Diego
-- ★ [Patient Care Assistant II (PCA) - Neonatal Intensive Care (NICU) (Per Diem)](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Patient-Care-Assistant-II--PCA----Neonatal-Intensive-Care--NICU---Per-Diem-_R-342165) — San Diego
-- ★ [Postdoctoral Fellow - Developmental Services](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Postdoctoral-Fellow--Developmental-Services_R-342355-1) — San Diego
-- ★ [Project Manager, Administration - Behavioral Health Services Administration (In-Person Role)](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Project-Manager--Administration---Behavioral-Health-Services-Administration--In-Person-Role-_R-342339-1) — San Diego
-- ★ [Social Worker II (LMFT/LCSW/LPCC) - Behavioral Health Urgent Care](https://rch.wd108.myworkdayjobs.com/en-US/Careers/job/San-Diego/Social-Worker-II--LMFT-LCSW-LPCC----Behavioral-Health-Urgent-Care_R-342110-1) — San Diego
+## BBG Advanced Therapies
+- ★ [Account Manager, Donor Recruitment (Laredo - 714)](https://biobridgeglobal.bamboohr.com/careers/187) — 
+- ★ [Associate Account Manager, Donor Recruitment (723)](https://biobridgeglobal.bamboohr.com/careers/221) — 
+- ★ [Donor Care Specialist I, Fixed Sites (Donor Pavilion) 746](https://biobridgeglobal.bamboohr.com/careers/223) — 
+- ★ [Donor Care Specialist I, Fixed Sites (Westover) 718](https://biobridgeglobal.bamboohr.com/careers/206) — 
+- ★ [Operations Scientist, Premiva Core Laboratory 693](https://biobridgeglobal.bamboohr.com/careers/226) — 
+- ★ [Sales Support Administrator 744](https://biobridgeglobal.bamboohr.com/careers/220) — 
 
-## Biocytogen Boston Corporation
-- ★ [Human Resources Associate - Learning & Development](https://apply.workable.com/j/61F7190578) — Waltham, Massachusetts, United States
+## Behavior Care Therapy
+- ★ [ABA Therapist - RBT/Behavior Technician](https://jobs.lever.co/behaviorcaretherapy/e3643eb1-7467-4872-86a2-a925a7bf6bb6) — El Mirage, Arizona
 
-## Capable Labs
-- ★ [Scientist, In Vivo Pharmacology — Night Shift](https://jobs.ashbyhq.com/Capable/fc79d462-8c61-430d-bc46-545ad7d897b1) — San Francisco
-
-## Dyne Therapeutics
-- ★ [Executive Assistant - G&A](https://job-boards.greenhouse.io/dynetherapeutics/jobs/6303072004) — Waltham, MA
-
-## Nshsc
-- ★ [Speech-Language Pathologist - SLP2726](https://nshsc.bamboohr.com/careers/504) — 
-
-## BioCryst Pharmaceuticals
-- [Contracts Manager](https://biocryst.wd501.myworkdayjobs.com/en-US/External/job/US_North-Carolina_Remote/Contracts-Manager_JR100215) — US_North Carolina_Remote; USA Remote
+## IMO Health
+- ★ [Product Manager - Terminology Platform](https://jobs.lever.co/imo-online/d00e061b-d3ec-4eb5-be30-923e26870636) — United States
+- [Director, Product Management](https://jobs.lever.co/imo-online/d30eb144-0458-46b7-ad3d-4182379d15ab) — United States
+- [Sr. Manager, HEOR & AI Evidence Synthesis](https://jobs.lever.co/imo-online/785d17c1-41c4-4c71-824c-caa2dbf1c484) — United States
 
 Search every open job: https://biotech.myjobspotter.com/
